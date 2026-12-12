@@ -105,14 +105,6 @@
       "questionCount": 223
     },
     {
-      "id": "situationer",
-      "code": "SIT",
-      "title": "Situationer",
-      "subtitle": "Scenarier under tågfärd",
-      "file": "./modules/situationer.txt",
-      "questionCount": 20
-    },
-    {
       "id": "08m-tagfard-tillagg-system-m",
       "code": "8M",
       "title": "Tågfärd – tillägg system M",
@@ -271,6 +263,14 @@
       "subtitle": "Trafikverksamhet i system R",
       "file": "./modules/22-trafikverksamheter-system-r.txt",
       "questionCount": 10
+    },
+    {
+      "id": "situationer",
+      "code": "SIT",
+      "title": "Situationer",
+      "subtitle": "Scenarier under tågfärd",
+      "file": "./modules/situationer.txt",
+      "questionCount": 20
     }
   ]
 }

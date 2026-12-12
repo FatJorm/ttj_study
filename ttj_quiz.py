@@ -155,7 +155,6 @@ class QuizApp:
         self.progress = self._load_progress()
         self.questions: list[QuizQuestion] = []
         self.active_module: TTJModule | None = None
-        self.active_group_number: int | None = None
         self.position = 0
         self.answer_visible = False
 
@@ -311,10 +310,6 @@ class QuizApp:
             style="Meta.TLabel",
         )
         self.picker_subtitle.pack(anchor="w", pady=(5, 0))
-        self.group_back_button = ttk.Button(
-            intro, text="←  Alla nummer", style="Secondary.TButton",
-            command=self._show_module_picker,
-        )
 
         search_row = tk.Frame(
             self.picker_frame, bg=self.COLORS["white"], highlightthickness=1,
@@ -327,17 +322,17 @@ class QuizApp:
         ).pack(side="left", padx=(12, 4))
         self.search_var = tk.StringVar()
         self.search_var.trace_add("write", self._filter_modules)
-        tk.Label(
-            search_row, text="Sök nummer eller modul", bg=self.COLORS["white"],
-            fg="#94A1AF", font=("Segoe UI", 10),
-        ).pack(side="right", padx=(0, 12))
         self.search_entry = tk.Entry(
             search_row, textvariable=self.search_var, relief="flat",
             bg=self.COLORS["white"], fg=self.COLORS["text"],
             insertbackground=self.COLORS["text"], font=("Segoe UI", 11),
         )
         self.search_entry.pack(side="left", fill="x", expand=True, ipady=12, padx=(2, 12))
-        self.search_entry.insert(0, "")
+        self.search_placeholder = "Sök modul eller ämne"
+        self.search_var.set(self.search_placeholder)
+        self.search_entry.configure(fg="#94A1AF")
+        self.search_entry.bind("<FocusIn>", self._clear_search_placeholder)
+        self.search_entry.bind("<FocusOut>", self._restore_search_placeholder)
 
         total_questions = sum(module.question_count for module in self.modules)
         self.module_count_label = ttk.Label(
@@ -445,75 +440,28 @@ class QuizApp:
         ).pack(anchor="w", pady=(16, 0))
 
     def _filter_modules(self, *_args: object) -> None:
-        query = self.search_var.get().strip().casefold()
+        search_text = self.search_var.get().strip()
+        query = "" if search_text == self.search_placeholder else search_text.casefold()
         for child in self.module_list.winfo_children():
             child.destroy()
 
-        groups: dict[int, list[TTJModule]] = {}
-        for module in self.modules:
-            match = re.match(r"^(\d+)", module.code)
-            if match is None:
-                continue
-            groups.setdefault(int(match.group(1)), []).append(module)
-
-        if self.active_group_number is not None:
-            group = groups.get(self.active_group_number, [])
-            visible = [
-                module for module in group
-                if query in f"{module.code} {module.title} {module.subtitle}".casefold()
-            ]
-            self.module_count_label.config(
-                text=f"{len(visible)} AV {len(group)} MODULER"
-                if query else f"{len(group)} MODULER"
-            )
-            if not visible:
-                self._show_empty_modules()
-                return
-            for module in visible:
-                self._render_module_row(module, indent=2)
-            return
-
-        visible_groups = {
-            number: group for number, group in groups.items()
-            if not query or query in str(number).casefold() or any(
-                query in f"{module.code} {module.title} {module.subtitle}".casefold()
-                for module in group
-            )
-        }
+        visible = [
+            module for module in self.modules
+            if query in f"{module.code} {module.title} {module.subtitle}".casefold()
+        ]
         self.module_count_label.config(
-            text=f"{len(visible_groups)} AV {len(groups)} MODULNUMMER"
-            if query else f"{len(groups)} MODULNUMMER"
+            text=f"{len(visible)} AV {len(self.modules)} MODULER"
+            if query else (
+                f"{len(self.modules)} MODULER · "
+                f"{sum(module.question_count for module in self.modules)} FRÅGOR"
+            )
         )
-        if not visible_groups:
+        if not visible:
             self._show_empty_modules()
             return
 
-        for index, number in enumerate(sorted(visible_groups)):
-            number_button = tk.Button(
-                self.module_list,
-                text=str(number),
-                command=lambda item=number: self._show_group_modules(item),
-                bg=self.COLORS["white"],
-                fg=self.COLORS["blue"],
-                activebackground="#EDF3FC",
-                activeforeground=self.COLORS["blue_dark"],
-                font=("Segoe UI", 18, "bold"),
-                relief="flat",
-                highlightthickness=1,
-                highlightbackground=self.COLORS["border"],
-                cursor="hand2",
-                takefocus=True,
-            )
-            number_button.grid(
-                row=index // 5,
-                column=index % 5,
-                sticky="nsew",
-                padx=4,
-                pady=4,
-                ipady=20,
-            )
-        for column in range(5):
-            self.module_list.grid_columnconfigure(column, weight=1, uniform="module-number")
+        for module in visible:
+            self._render_module_row(module)
 
     def _show_empty_modules(self) -> None:
         ttk.Label(
@@ -522,21 +470,13 @@ class QuizApp:
             font=("Segoe UI", 11), padding=20,
         ).pack(fill="x")
 
-    def _show_group_modules(self, number: int) -> None:
-        self.active_group_number = number
-        self.picker_title.config(text=f"Modul {number}")
-        self.picker_subtitle.config(text="Välj den modul du vill studera.")
-        self.group_back_button.pack(anchor="w", pady=(12, 0))
-        self.module_canvas.yview_moveto(0)
-        self._filter_modules()
-
-    def _render_module_row(self, module: TTJModule, indent: int) -> None:
+    def _render_module_row(self, module: TTJModule) -> None:
         row = tk.Frame(
             self.module_list, bg=self.COLORS["white"], padx=14, pady=12,
             highlightthickness=1, highlightbackground=self.COLORS["border"],
             cursor="hand2",
         )
-        row.pack(fill="x", pady=(0, 7), padx=(indent, 2))
+        row.pack(fill="x", pady=(0, 9), padx=(0, 2))
         code_label = tk.Label(
             row, text=module.code, width=7, height=2, bg="#EDF3FC",
             fg=self.COLORS["blue"], font=("Segoe UI", 10, "bold"),
@@ -600,16 +540,26 @@ class QuizApp:
     def _show_module_picker(self) -> None:
         self._save_progress()
         self.active_module = None
-        self.active_group_number = None
         self.study_frame.pack_forget()
         self.back_button.pack_forget()
         self.header_title.config(text="TTJ")
         self.header_subtitle.config(text="Välj modul att studera")
-        self.picker_title.config(text="Välj ett nummer")
-        self.picker_subtitle.config(text="Välj nummer först, sedan den tillhörande TTJ-modulen.")
-        self.group_back_button.pack_forget()
+        self.picker_title.config(text="Välj en modul")
+        self.picker_subtitle.config(
+            text="Välj ett ämne för att börja eller fortsätta där du slutade."
+        )
         self.picker_frame.pack(fill="both", expand=True)
         self._filter_modules()
+
+    def _clear_search_placeholder(self, _event: tk.Event) -> None:
+        if self.search_var.get() == self.search_placeholder:
+            self.search_var.set("")
+            self.search_entry.configure(fg=self.COLORS["text"])
+
+    def _restore_search_placeholder(self, _event: tk.Event) -> None:
+        if not self.search_var.get().strip():
+            self.search_var.set(self.search_placeholder)
+            self.search_entry.configure(fg="#94A1AF")
 
     def _show_question(self) -> None:
         if self.active_module is None or not self.questions:

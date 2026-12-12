@@ -30,6 +30,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(next(m.question_count for m in modules if m.id == "01-termer"), 69)
         self.assertEqual(next(m.question_count for m in modules if m.id == "08hm-tagfard-system-h-m"), 223)
         self.assertEqual(next(m.question_count for m in modules if m.id == "situationer"), 20)
+        self.assertEqual(modules[-1].id, "situationer")
         self.assertEqual(len({module.id for module in modules}), len(modules))
         for module in modules:
             with self.subTest(module=module.id):
@@ -57,6 +58,20 @@ class CatalogTests(unittest.TestCase):
             for app_copy in app_copies:
                 with self.subTest(module=module_id, path=app_copy):
                     self.assertEqual(app_copy.read_bytes(), source.read_bytes())
+
+    def test_situationer_is_last_in_every_app_catalog(self):
+        catalogs = (
+            PROJECT_ROOT / "ttj_study-pwa" / "modules.json",
+            PROJECT_ROOT / "ttj-android-app" / "modules.json",
+            PROJECT_ROOT / "ttj-android-app-native" / "app" / "src" / "main"
+            / "assets" / "modules.json",
+            PROJECT_ROOT / "TTJ" / "_gemensamt" / "android-pwa-kallkod"
+            / "modules.json",
+        )
+        for catalog_path in catalogs:
+            with self.subTest(path=catalog_path):
+                catalog = json.loads(catalog_path.read_text(encoding="utf-8-sig"))
+                self.assertEqual(catalog["modules"][-1]["id"], "situationer")
 
     def test_catalog_rejects_empty_module_list(self):
         with tempfile.TemporaryDirectory() as directory:

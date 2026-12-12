@@ -55,7 +55,12 @@
         <span class="section-tag">SJÄLVTEST</span>
         <span class="question-number" id="question-number">—</span>
       </div>
-      <h2 class="question-text" id="question-label" tabindex="-1">Laddar frågorna…</h2>
+      <div class="question-heading">
+        <h2 class="question-text" id="question-label" tabindex="-1">Laddar frågorna…</h2>
+        <button class="mark-button" id="mark-button" type="button" aria-label="Markera som viktig" aria-pressed="false" title="Markera som viktig">
+          <span class="mark-icon" aria-hidden="true">☆</span>
+        </button>
+      </div>
       <p class="think-prompt" id="think-prompt">Fundera på svaret innan du visar facit.</p>
       <div class="answer-panel" id="answer-panel" hidden>
         <div class="answer-heading">
@@ -64,10 +69,12 @@
         </div>
         <p class="answer-text" id="answer-text"></p>
       </div>
-      <button class="reveal-button" id="reveal-button" type="button" aria-expanded="false" aria-controls="answer-panel">
-        <span class="reveal-icon" aria-hidden="true">＋</span>
-        <span id="reveal-label">Visa svar</span>
-      </button>
+      <div class="question-actions">
+        <button class="reveal-button" id="reveal-button" type="button" aria-expanded="false" aria-controls="answer-panel">
+          <span class="reveal-icon" aria-hidden="true">＋</span>
+          <span id="reveal-label">Visa svar</span>
+        </button>
+      </div>
     </section>
 
     <nav class="navigation" aria-label="Frågenavigering">

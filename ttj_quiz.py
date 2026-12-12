@@ -18,6 +18,7 @@ RESOURCE_DIR = Path(
 CATALOG_FILE = RESOURCE_DIR / "modules.json"
 MODULES_DIR = RESOURCE_DIR / "modules"
 PROGRESS_FILE = Path(os.environ.get("LOCALAPPDATA", Path.home())) / "TTJStudy" / "progress.json"
+MARKED_FILE = Path(os.environ.get("LOCALAPPDATA", Path.home())) / "TTJStudy" / "marked.json"
 
 
 @dataclass(frozen=True)
@@ -153,10 +154,12 @@ class QuizApp:
         self.root.configure(bg=self.COLORS["background"])
         self.modules = load_catalog()
         self.progress = self._load_progress()
+        self.marked_questions = self._load_marked_questions()
         self.questions: list[QuizQuestion] = []
         self.active_module: TTJModule | None = None
         self.position = 0
         self.answer_visible = False
+        self.marked_question_sources: dict[int, str] = {}
 
         self._configure_style()
         self._build()
@@ -184,6 +187,40 @@ class QuizApp:
                 parent=self.root,
             )
             return {}
+
+    def _load_marked_questions(self) -> set[str]:
+        if not MARKED_FILE.exists():
+            return set()
+        try:
+            saved = json.loads(MARKED_FILE.read_text(encoding="utf-8"))
+            if not isinstance(saved, list):
+                raise ValueError("Markeringsfilen har ett ogiltigt format.")
+            return {item for item in saved if isinstance(item, str)}
+        except (OSError, ValueError, json.JSONDecodeError) as error:
+            messagebox.showwarning(
+                "Markerade frågor kunde inte läsas",
+                f"De sparade markeringsinställningarna kunde inte läsas:\n{error}",
+                parent=self.root,
+            )
+            return set()
+
+    def _save_marked_questions(self) -> None:
+        try:
+            MARKED_FILE.parent.mkdir(parents=True, exist_ok=True)
+            MARKED_FILE.write_text(
+                json.dumps(sorted(self.marked_questions), ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+        except OSError as error:
+            messagebox.showerror(
+                "Kunde inte spara markeringar",
+                f"Markerade frågor kunde inte sparas:\n{error}",
+                parent=self.root,
+            )
+
+    @staticmethod
+    def _question_key(module_id: str, question_number: int) -> str:
+        return f"{module_id}:{question_number}"
 
     def _save_progress(self) -> None:
         if self.active_module is None:
@@ -392,10 +429,17 @@ class QuizApp:
         self.card.pack(fill="both", expand=True)
         self.question_kicker = ttk.Label(self.card, text="FRÅGA", style="Eyebrow.TLabel")
         self.question_kicker.pack(anchor="w", pady=(0, 15))
+        question_row = ttk.Frame(self.card, style="App.TFrame")
+        question_row.pack(fill="x")
         self.question_label = ttk.Label(
-            self.card, text="", wraplength=880, justify="left", style="Question.TLabel",
+            question_row, text="", wraplength=820, justify="left", style="Question.TLabel",
         )
-        self.question_label.pack(anchor="w", fill="x")
+        self.question_label.pack(side="left", anchor="w", fill="x", expand=True)
+        self.mark_button = ttk.Button(
+            question_row, text="☆", width=2, style="Secondary.TButton",
+            command=self._toggle_marked,
+        )
+        self.mark_button.pack(side="right", padx=(3, 0), anchor="n")
         self.answer_hint = ttk.Label(
             self.card, text="Ta en stund och formulera ditt svar innan du visar facit.",
             wraplength=880, justify="left", style="Meta.TLabel",
@@ -445,9 +489,18 @@ class QuizApp:
         for child in self.module_list.winfo_children():
             child.destroy()
 
+        marked_module = TTJModule(
+            id="__marked__",
+            code="★",
+            title="Markerade",
+            subtitle="Dina extra viktiga frågor",
+            file="",
+            question_count=len(self.marked_questions),
+        )
+        catalog = [marked_module, *self.modules]
         visible = [
-            module for module in self.modules
-            if query in f"{module.code} {module.title} {module.subtitle}".casefold()
+            item for item in catalog
+            if not query or query in f"{item.code} {item.title} {item.subtitle}".casefold()
         ]
         self.module_count_label.config(
             text=f"{len(visible)} AV {len(self.modules)} MODULER"
@@ -521,6 +574,56 @@ class QuizApp:
             )
 
     def _select_module(self, module: TTJModule) -> None:
+        if module.id == "__marked__":
+            if not self.marked_questions:
+                messagebox.showinfo(
+                    "Inga markerade frågor",
+                    "Markera frågor i studieläget för att samla dem här.",
+                    parent=self.root,
+                )
+                return
+            marked_questions: list[QuizQuestion] = []
+            self.marked_question_sources = {}
+            for catalog_module in self.modules:
+                try:
+                    questions = load_questions(catalog_module)
+                except (OSError, ValueError) as error:
+                    messagebox.showerror(
+                        "Kunde inte öppna modulen",
+                        str(error),
+                        parent=self.root,
+                    )
+                    return
+                for question in questions:
+                    if self._question_key(catalog_module.id, question.number) in self.marked_questions:
+                        marked_questions.append(question)
+                        self.marked_question_sources[len(marked_questions) - 1] = catalog_module.id
+            if not marked_questions:
+                messagebox.showinfo(
+                    "Inga markerade frågor",
+                    "De tidigare markerade frågorna hittades inte längre.",
+                    parent=self.root,
+                )
+                return
+            module = TTJModule(
+                id="__marked__",
+                code="★",
+                title="Markerade",
+                subtitle="Dina extra viktiga frågor",
+                file="",
+                question_count=len(marked_questions),
+            )
+            self.active_module = module
+            self.questions = marked_questions
+            self.position = 0
+            self.header_title.config(text="TTJ")
+            self.header_subtitle.config(text="Markerade frågor")
+            self.back_button.pack(side="right", padx=(12, 0))
+            self.picker_frame.pack_forget()
+            self.study_frame.pack(fill="both", expand=True)
+            self._show_question()
+            return
+
         try:
             questions = load_questions(module)
         except (OSError, ValueError) as error:
@@ -568,8 +671,17 @@ class QuizApp:
         self.progress_label.config(
             text=f"FRÅGA {self.position + 1} AV {len(self.questions)}"
         )
+        if self.active_module.id == "__marked__":
+            source_module_id = self.marked_question_sources.get(self.position)
+            source_module = next(
+                (item for item in self.modules if item.id == source_module_id),
+                None,
+            )
+            source_code = source_module.code if source_module else "★"
+        else:
+            source_code = self.active_module.code
         self.source_label.config(
-            text=f"MODUL {self.active_module.code} · FRÅGA {question.number}"
+            text=f"MODUL {source_code} · FRÅGA {question.number}"
         )
         self.question_kicker.config(
             text=f"FRÅGA {question.number:03d}"
@@ -585,6 +697,13 @@ class QuizApp:
             text="Avsluta  →" if self.position == len(self.questions) - 1
             else "Nästa fråga  →"
         )
+        if self.active_module.id == "__marked__":
+            source_module_id = self.marked_question_sources.get(self.position)
+        else:
+            source_module_id = self.active_module.id
+        key = self._question_key(source_module_id, question.number) if source_module_id else ""
+        is_marked = key in self.marked_questions
+        self.mark_button.config(text="★" if is_marked else "☆")
         self._save_progress()
         self.root.after_idle(self._resize_text)
 
@@ -596,6 +715,43 @@ class QuizApp:
             self.answer_frame.pack(fill="x", pady=(22, 0))
             self.show_answer_button.config(text="Dölj svar")
         self.answer_visible = not self.answer_visible
+
+    def _toggle_marked(self) -> None:
+        if self.active_module is None or not self.questions:
+            return
+        question = self.questions[self.position]
+        if self.active_module.id == "__marked__":
+            source_module_id = self.marked_question_sources.get(self.position)
+        else:
+            source_module_id = self.active_module.id
+        if not source_module_id:
+            return
+        key = self._question_key(source_module_id, question.number)
+        if key in self.marked_questions:
+            self.marked_questions.remove(key)
+            if self.active_module.id == "__marked__":
+                del self.questions[self.position]
+                del self.marked_question_sources[self.position]
+                remapped = {
+                    index - (1 if index > self.position else 0): module_id
+                    for index, module_id in self.marked_question_sources.items()
+                }
+                self.marked_question_sources = remapped
+                if not self.questions:
+                    self._save_marked_questions()
+                    self._show_module_picker()
+                    messagebox.showinfo(
+                        "Markerade frågor",
+                        "Det finns inga markerade frågor kvar.",
+                        parent=self.root,
+                    )
+                    return
+                self.position = min(self.position, len(self.questions) - 1)
+        else:
+            self.marked_questions.add(key)
+        self._save_marked_questions()
+        self._show_question()
+        self._filter_modules()
 
     def _resize_text(self, _event: tk.Event | None = None) -> None:
         available = max(360, self.root.winfo_width() - 150)

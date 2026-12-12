@@ -2,6 +2,7 @@
 
 const CATALOG_URL = "./modules.json";
 const STORAGE_PREFIX = "ttj-study-progress-v2:";
+const MARKED_STORAGE_KEY = "ttj-study-marked-v1";
 
 const elements = {
   appTitle: document.querySelector("#app-title"),
@@ -25,6 +26,7 @@ const elements = {
   moduleTotal: document.querySelector("#module-total"),
   studyScreen: document.querySelector("#study-screen"),
   toast: document.querySelector("#toast"),
+  markButton: document.querySelector("#mark-button"),
 };
 
 let modules = [];
@@ -33,6 +35,29 @@ let questions = [];
 let order = [];
 let position = 0;
 let toastTimer;
+let markedQuestions = readMarkedQuestions();
+
+function readMarkedQuestions() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(MARKED_STORAGE_KEY));
+    return new Set(Array.isArray(saved) ? saved.filter((item) => typeof item === "string") : []);
+  } catch {
+    localStorage.removeItem(MARKED_STORAGE_KEY);
+    return new Set();
+  }
+}
+
+function saveMarkedQuestions() {
+  try {
+    localStorage.setItem(MARKED_STORAGE_KEY, JSON.stringify([...markedQuestions]));
+  } catch {
+    showToast("Kunde inte spara markerade frågor på den här enheten.");
+  }
+}
+
+function questionKey(moduleId, questionNumber) {
+  return `${moduleId}:${questionNumber}`;
+}
 
 function expandTabs(value) {
   let result = "";
@@ -67,6 +92,8 @@ function parseQuestionFile(text, moduleTitle) {
       number: current.number,
       prompt: current.prompt,
       answer: answers.join(" • "),
+      moduleId: moduleTitle.id,
+      moduleCode: moduleTitle.code,
     });
   }
 
@@ -152,12 +179,20 @@ function currentQuestion() {
 
 function renderModuleList(filter = "") {
   const query = filter.trim().toLocaleLowerCase("sv");
-  const visibleModules = modules.filter((module) =>
+  const markedModule = {
+    id: "__marked__",
+    code: "★",
+    title: "Markerade",
+    subtitle: "Dina extra viktiga frågor",
+    questionCount: markedQuestions.size,
+  };
+  const catalogModules = [markedModule, ...modules];
+  const visibleModules = catalogModules.filter((module) =>
     `${module.code} ${module.title} ${module.subtitle}`.toLocaleLowerCase("sv").includes(query)
   );
   elements.moduleTotal.textContent = query
-    ? `${visibleModules.length} av ${modules.length} moduler`
-    : `${modules.length} moduler · ${modules.reduce((sum, module) => sum + module.questionCount, 0)} frågor`;
+    ? `${visibleModules.length} av ${catalogModules.length} moduler`
+    : `${catalogModules.length} moduler · ${modules.reduce((sum, module) => sum + module.questionCount, 0)} frågor`;
   elements.moduleList.replaceChildren();
 
   if (!visibleModules.length) {
@@ -226,7 +261,7 @@ function renderQuestion() {
   const progress = position + 1;
 
   elements.count.textContent = `Fråga ${progress} av ${questions.length}`;
-  elements.source.textContent = `Modul ${activeModule.code} · nr ${question.number}`;
+  elements.source.textContent = `Modul ${question.moduleCode || activeModule.code} · nr ${question.number}`;
   elements.questionNumber.textContent = `FRÅGA ${String(question.number).padStart(3, "0")}`;
   elements.question.textContent = question.prompt;
   elements.answer.textContent = question.answer;
@@ -241,6 +276,14 @@ function renderQuestion() {
   elements.progressFill.style.width = `${(progress / questions.length) * 100}%`;
   elements.progressTrack.setAttribute("aria-valuemax", String(questions.length));
   elements.progressTrack.setAttribute("aria-valuenow", String(progress));
+  const key = questionKey(question.moduleId || activeModule.id, question.number);
+  const isMarked = markedQuestions.has(key);
+  elements.markButton.setAttribute("aria-pressed", String(isMarked));
+  elements.markButton.classList.toggle("marked", isMarked);
+  const markLabel = isMarked ? "Ta bort markering" : "Markera som viktig";
+  elements.markButton.setAttribute("aria-label", markLabel);
+  elements.markButton.title = markLabel;
+  elements.markButton.querySelector(".mark-icon").textContent = isMarked ? "★" : "☆";
   saveProgress();
 }
 
@@ -276,6 +319,10 @@ window.TTJNavigateBack = () => {
 };
 
 async function selectModule(moduleId) {
+  if (moduleId === "__marked__") {
+    await selectMarkedModule();
+    return;
+  }
   const module = modules.find((item) => item.id === moduleId);
   if (!module) return;
 
@@ -301,6 +348,71 @@ async function selectModule(moduleId) {
     showToast(error instanceof Error ? error.message : String(error));
     console.error("Could not load module:", module.id, error);
   }
+}
+
+async function selectMarkedModule() {
+  if (!markedQuestions.size) {
+    showToast("Du har inga markerade frågor ännu.");
+    return;
+  }
+
+  try {
+    const marked = [];
+    for (const module of modules) {
+      const text = window.TTJAndroid && typeof window.TTJAndroid.getModuleText === "function"
+        ? window.TTJAndroid.getModuleText(module.id)
+        : await fetchModuleText(module);
+      for (const question of parseQuestionFile(text, module)) {
+        if (markedQuestions.has(questionKey(module.id, question.number))) {
+          marked.push(question);
+        }
+      }
+    }
+
+    activeModule = {
+      id: "__marked__",
+      code: "★",
+      title: "Markerade",
+      subtitle: "Dina extra viktiga frågor",
+      questionCount: marked.length,
+    };
+    questions = marked;
+    order = Array.from({ length: marked.length }, (_, index) => index);
+    position = 0;
+    elements.appTitle.textContent = "TTJ";
+    elements.appSubtitle.textContent = "Markerade frågor";
+    elements.back.hidden = false;
+    elements.moduleScreen.hidden = true;
+    elements.studyScreen.hidden = false;
+    renderQuestion();
+  } catch (error) {
+    showToast(error instanceof Error ? error.message : String(error));
+  }
+}
+
+function toggleMarkQuestion() {
+  const question = currentQuestion();
+  if (!question) return;
+  const key = questionKey(question.moduleId || activeModule.id, question.number);
+  if (markedQuestions.has(key)) {
+    markedQuestions.delete(key);
+  } else {
+    markedQuestions.add(key);
+  }
+  saveMarkedQuestions();
+  if (activeModule.id === "__marked__" && !markedQuestions.has(key)) {
+    questions.splice(position, 1);
+    order = Array.from({ length: questions.length }, (_, index) => index);
+    if (!questions.length) {
+      renderModuleScreen();
+      showToast("Markerad fråga borttagen.");
+      return;
+    }
+    position = Math.min(position, questions.length - 1);
+  }
+  renderQuestion();
+  renderModuleList(elements.moduleSearch.value);
+  showToast(markedQuestions.has(key) ? "Frågan markerad som viktig." : "Markeringen borttagen.");
 }
 
 async function fetchModuleText(module) {
@@ -346,6 +458,7 @@ async function startApp() {
 }
 
 elements.revealButton.addEventListener("click", revealAnswer);
+elements.markButton.addEventListener("click", toggleMarkQuestion);
 elements.previous.addEventListener("click", () => moveBy(-1));
 elements.next.addEventListener("click", () => moveBy(1));
 elements.back.addEventListener("click", renderModuleScreen);

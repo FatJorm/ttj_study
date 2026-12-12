@@ -25,9 +25,11 @@ class CatalogTests(unittest.TestCase):
     def test_project_catalog_has_all_expected_modules(self):
         modules = ttj_quiz.load_catalog()
 
-        self.assertEqual(len(modules), 33)
-        self.assertEqual(sum(module.question_count for module in modules), 632)
+        self.assertEqual(len(modules), 34)
+        self.assertEqual(sum(module.question_count for module in modules), 652)
         self.assertEqual(next(m.question_count for m in modules if m.id == "01-termer"), 69)
+        self.assertEqual(next(m.question_count for m in modules if m.id == "08hm-tagfard-system-h-m"), 223)
+        self.assertEqual(next(m.question_count for m in modules if m.id == "situationer"), 20)
         self.assertEqual(len({module.id for module in modules}), len(modules))
         for module in modules:
             with self.subTest(module=module.id):
@@ -42,18 +44,19 @@ class CatalogTests(unittest.TestCase):
                 self.assertTrue(all(question.prompt for question in questions))
                 self.assertTrue(all(question.answer for question in questions))
 
-    def test_module_one_questions_match_all_app_copies(self):
-        source = ttj_quiz.MODULES_DIR / "01-termer.txt"
-        app_copies = (
-            PROJECT_ROOT / "ttj-android-app" / "modules" / "01-termer.txt",
-            PROJECT_ROOT / "ttj-android-app-native" / "app" / "src" / "main" / "assets"
-            / "modules" / "01-termer.txt",
-            PROJECT_ROOT / "TTJ" / "_gemensamt" / "android-pwa-kallkod" / "modules"
-            / "01-termer.txt",
-        )
-        for app_copy in app_copies:
-            with self.subTest(path=app_copy):
-                self.assertEqual(app_copy.read_bytes(), source.read_bytes())
+    def test_question_banks_match_all_app_copies(self):
+        for module_id in ("01-termer", "08hm-tagfard-system-h-m", "situationer"):
+            source = ttj_quiz.MODULES_DIR / f"{module_id}.txt"
+            app_copies = (
+                PROJECT_ROOT / "ttj-android-app" / "modules" / f"{module_id}.txt",
+                PROJECT_ROOT / "ttj-android-app-native" / "app" / "src" / "main" / "assets"
+                / "modules" / f"{module_id}.txt",
+                PROJECT_ROOT / "TTJ" / "_gemensamt" / "android-pwa-kallkod" / "modules"
+                / f"{module_id}.txt",
+            )
+            for app_copy in app_copies:
+                with self.subTest(module=module_id, path=app_copy):
+                    self.assertEqual(app_copy.read_bytes(), source.read_bytes())
 
     def test_catalog_rejects_empty_module_list(self):
         with tempfile.TemporaryDirectory() as directory:

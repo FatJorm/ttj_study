@@ -1,7 +1,8 @@
 # TTJ Study
 
 TTJ Study is an offline study application for the Swedish railway rule modules
-(TTJ). It includes 33 modules and 632 questions with answers.
+(TTJ). It includes 34 modules and 652 questions with answers. Train-operation
+scenarios are grouped in a dedicated module named **Situationer**.
 
 ## Applications
 

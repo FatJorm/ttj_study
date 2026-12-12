@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "ttj-study-v4";
+const CACHE_NAME = "ttj-study-v6";
 const APP_SHELL = [
   "./",
   "./index.html",

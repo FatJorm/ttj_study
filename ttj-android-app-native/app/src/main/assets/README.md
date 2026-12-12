@@ -1,7 +1,8 @@
 # TTJ – Android-webbapp
 
 This is an installable, offline-capable web app (PWA) with a searchable picker for
-all 33 TTJ modules and 632 study questions. It contains no scorekeeping or
+all 34 TTJ modules and 652 study questions, including a dedicated **Situationer**
+module. It contains no scorekeeping or
 multiple-choice answers. Questions follow their original order from beginning to end,
 and each module keeps its own saved position.
 

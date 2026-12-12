@@ -6,13 +6,13 @@ Materialet är organiserat i en undermapp per TTJ-modul. Modulmapparna använder
 - lokalt extraherad text,
 - modulens frågor och svar i textformat.
 
-Modul 8HM:s frågebank ligger i `08hm-tagfard-system-h-m\fragor-svar.txt`. Frågebankerna för övriga moduler är uppdelade från de tre samlingsfilerna och placerade i respektive modulmapp.
+Modul 8HM:s frågebank ligger i `08hm-tagfard-system-h-m\fragor-svar.txt`. Situationsövningarna finns separat i `Situationer\fragor-svar.txt`. Frågebankerna för övriga moduler är uppdelade från de tre samlingsfilerna och placerade i respektive modulmapp.
 
 Mappen `_gemensamt` innehåller intervjuguiden och färdiga studieappar som inte hör till en enskild modul.
 
 ## Modulmappar
 
-Varje mapp innehåller en PDF, extraherad text och `fragor-svar.txt`.
+De ordinarie modulmapparna innehåller en PDF, extraherad text och `fragor-svar.txt`. Mappen `Situationer` innehåller situationsövningarna utan separat PDF.
 
 | Mapp | Modul | Frågor |
 |---|---|---:|
@@ -29,6 +29,7 @@ Varje mapp innehåller en PDF, extraherad text och `fragor-svar.txt`.
 | `07-vagvakt` | 7 – Vägvakt | 10 |
 | `08e-tagfard-system-e2-e3` | 8E – Tågfärd, system E2/E3 | 15 |
 | `08hm-tagfard-system-h-m` | 8HM – Tågfärd, system H/M | 223 |
+| `Situationer` | Situationer – scenarier under tågfärd | 20 |
 | `08m-tagfard-tillagg-system-m` | 8M – Tågfärd, tillägg system M | 12 |
 | `09e-sparrfard-system-e2-e3` | 9E – Spärrfärd, system E2/E3 | 15 |
 | `09hms-sparrfard-system-h-m-s` | 9HMS – Spärrfärd, system H/M/S | 14 |
@@ -50,7 +51,7 @@ Varje mapp innehåller en PDF, extraherad text och `fragor-svar.txt`.
 | `20-sidospar` | 20 – Sidospår | 10 |
 | `22-trafikverksamheter-system-r` | 22 – Trafikverksamheter, system R | 10 |
 
-Totalt finns **632 frågor**: 223 i modul 8HM och 409 i de övriga modulerna. Modul 1 har utökats med frågor som täcker fler centrala termer. De tre ursprungliga samlingsfilerna finns bevarade i `_gemensamt\originala-samlingsfiler`.
+Totalt finns **652 frågor** i 34 moduler: 223 i modul 8HM, 20 i Situationer och 409 i övriga moduler. Modul 1 har utökats med frågor som täcker fler centrala termer. De tre ursprungliga samlingsfilerna finns bevarade i `_gemensamt\originala-samlingsfiler`.
 
 ## Viktigt om källor
 

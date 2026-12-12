@@ -1,0 +1,67 @@
+Situationer
+Facit är studiestöd, inte körinstruktion. Följ alltid aktuell TTJ, säkerhetsorder,
+järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
+
+	1. Du ska starta från en driftplats efter ett uppehåll och det tidigare körtillståndet har upphört. Hur agerar du?
+		a. Starta inte utan giltigt körtillstånd.
+		b. Följ reglerna för igångsättning: kör med hel siktfart tills du säkert kan konstatera att närmaste huvudsignal visar kör och att sträckan fram till den är fri enligt reglerna.
+		c. Tillämpa bara ett undantag från hel siktfart om du säkert vet att villkoren i aktuell TTJ är uppfyllda.
+	2. Du kommer fram till en huvudsignal som visar stopp. Vad gör du?
+		a. Stanna före signalen och anmäl till tågklareraren vilken signal det gäller och att den visar stopp.
+		b. Repetera och dokumentera eventuellt stoppassagemedgivande enligt gällande rutin. Passera inte signalen utan det medgivande som krävs.
+	3. Du upptäcker att tåget har passerat en huvudsignal som visade stopp utan att du hade tillstånd. Hur agerar du?
+		a. Stanna omedelbart och kontakta tågklareraren.
+		b. Ange vilken signal som passerats, eller beskriv den så noggrant som möjligt. Fortsätt inte förrän tågklareraren lämnat det medgivande som krävs.
+	4. En stoppsignal visas oväntat nära framför tåget. Vad gör du?
+		a. Börja bromsa och stanna snarast möjligt; stanna före signalen om det kan göras.
+		b. Om tåget inte kan stanna före signalen stannar du snarast möjligt och kontaktar tågklareraren innan fortsatt färd.
+	5. Tågskyddssystemet anger att en stoppsignal har passerats, men den yttre signalen såg ut att visa kör. Vad gör du?
+		a. Agera enligt det mer restriktiva beskedet och hantera situationen som passage av en signal i stopp.
+		b. Stanna, underrätta tågklareraren och fortsätt inte utan nödvändigt medgivande.
+	6. En huvudsignal eller försignal är släckt och du har inte fått någon säkerhetsorder om felet. Hur agerar du?
+		a. Anmäl felet snarast till tågklareraren och invänta besked eller tillämplig säkerhetsorder.
+		b. Dra inte egna slutsatser om signalens betydelse eller fortsättningsvillkor.
+	7. Vid orienteringstavlan ser du att V-signalen visar stopp före plankorsningen. Vad gör du?
+		a. Börja bromsa genast och ge ljudsignalen ”tåg kommer” upprepade gånger enligt reglerna.
+		b. Stanna före plankorsningen om det är möjligt. Passera först när du har förvissat dig om att det kan ske säkert och följer gällande regler.
+	8. Du har fått en säkerhetsorder om fel på en plankorsning. I ordern står att en vägvakt finns på plats. Vad gör du?
+		a. Kontrollera att vägvakten faktiskt varnar den korsande trafiken.
+		b. Följ säkerhetsordern och aktuell regel för passage; enligt modulkällan får tåget då passera utan att stanna med högst 40 km/tim.
+	9. Du ska starta och en vägskyddsanläggning strax efter startplatsen ännu inte varnar trafiken. Hur agerar du?
+		a. Starta så sakta att anläggningen hinner varna den korsande trafiken innan tåget når plankorsningen.
+		b. Följ alltid eventuella ytterligare lokala säkerhetsbestämmelser.
+	10. Tågskyddssystemet larmar om balisinformationsfel på linjen. Vad gör du?
+		a. Anpassa körningen så att tåget kan stanna vid närmaste huvudsignal om den visar stopp.
+		b. Anmäl felet snarast och lämna de uppgifter som efterfrågas. Följ eventuella säkerhetsorder och besked.
+	11. Tågskyddssystemet slutar fungera under färd. Hur agerar du?
+		a. Bromsa omedelbart till stopp.
+		b. Fortsätt bara om du har konstaterat att inget hindrar det och villkoren för färd utan verksamt tågskyddssystem är uppfyllda.
+		c. Kontakta tågklareraren och följ gällande begränsningar och instruktioner till lämplig driftplats.
+	12. Du upptäcker att första eller sista fordonet saknar föreskriven broms. Vad gör du?
+		a. Underrätta tågklareraren och följ gällande regler för felet; modulkällan anger högst 40 km/tim fram till en driftplats där tågsättet kan åtgärdas.
+		b. Om resande finns i fordonet med felaktig broms ska handbromsen vara bemannad enligt modulkällan.
+	13. Du hör upprepade hårda slag från ett hjul under färd. Hur agerar du?
+		a. Underrätta tågklareraren och följ dennes säkerhetsorder; kör inte vidare som vanligt utan att felet har bedömts.
+		b. Modulkällan anger att tåget ska stannas före nästa driftplats och att särskild låg hastighet kan gälla vid införande för undersökning.
+	14. Säkerhetsgreppet slutar fungera. Vad gör du?
+		a. Underrätta tågklareraren och tillämpa reglerna för fordonsfelet.
+		b. Modulkällan anger högst 40 km/tim, om inte en person enligt reglerna kan övervaka föraren och nödbromsa vid behov.
+	15. Frontsignalen slocknar under färd. Vad gör du?
+		a. Underrätta tågklareraren och följ reglerna för sikt- och ljusförhållandena; fortsätt inte i mörker eller dålig sikt utan att villkoren för fortsatt färd är uppfyllda.
+		b. Modulkällan anger särskilda villkor, bland annat högst 40 km/tim och ljudsignal vid vissa plankorsningar. Kontrollera och följ aktuell regel och säkerhetsorder.
+	16. Du får veta att tågets slutsignal har slocknat. Hur agerar du?
+		a. Anmäl felet till tågklareraren.
+		b. Stanna på lämplig driftplats enligt besked, kontrollera att tåget är komplett och reparera eller ersätt slutsignalen. Fortsätt utan fungerande slutsignal bara om särskilt medgivande och regler tillåter det.
+	17. Tåget kan inte längre manövreras från den främsta förarhytten. Vad gör du?
+		a. Kontakta tågklareraren och följ reglerna för alternativ manövrering; fortsätt inte med en lösning som saknar föreskriven bemanning, uppsikt eller talförbindelse.
+		b. Om signalgivare används främst ska hen hålla uppsikt och ha talförbindelse med föraren; hastighet och övriga villkor följer gällande regler.
+	18. Tåget kan inte fortsätta och behöver hjälpfordon. Vad gör du?
+		a. Förbered begäran enligt blankett 22 och kontakta tågklareraren. Ange tågets beteckning och bevakningssträckan där det befinner sig.
+		b. Vänta på besked. Tågklareraren återkallar körtillståndet innan hjälpfordon anordnas; flytta inte tåget på eget initiativ.
+	19. Ett fordon måste lämnas kvar på linjen. Vad måste ordnas innan tåget skiljs åt?
+		a. Säkra fordonet mot rullning. Om det inte kan säkras betryggande ska du begära hjälpfordon.
+		b. Underrätta tågklareraren och följ reglerna för avspärrning och hämtning. Kontrollera även tågsättets ändrade sammansättning, bromsberäkning och slutsignal innan återstående tågsätt framförs.
+	20. Efter en störning föreslår någon att tåget backas en bit. Vad måste vara klart innan du börjar backa?
+		a. Backning vid tågfärd ska bedömas som nödvändig och ske efter tillstånd från tågklareraren, utom i det särskilda fall vid plattform som reglerna uttryckligen medger.
+		b. Tågklareraren ska fastställa och dokumentera backningssträckan och säkra den enligt reglerna. Kontrollera att du har rätt uppsikt, kommunikation och hastighet för den beslutade backningsformen.
+

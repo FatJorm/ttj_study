@@ -243,6 +243,7 @@ class QuizApp:
         style = ttk.Style(self.root)
         style.theme_use("clam")
         style.configure("App.TFrame", background=self.COLORS["background"])
+        style.configure("Card.TFrame", background=self.COLORS["white"])
         style.configure(
             "Title.TLabel", background=self.COLORS["navy"],
             foreground=self.COLORS["white"], font=("Segoe UI", 22, "bold"),
@@ -256,8 +257,21 @@ class QuizApp:
             foreground=self.COLORS["blue"], font=("Segoe UI", 9, "bold"),
         )
         style.configure(
+            "QuestionTag.TLabel", background=self.COLORS["white"],
+            foreground=self.COLORS["blue"], font=("Segoe UI", 9, "bold"),
+        )
+        style.configure(
+            "QuestionNumber.TLabel", background=self.COLORS["white"],
+            foreground="#8291A2", font=("Segoe UI", 9),
+        )
+        style.configure(
             "Question.TLabel", background=self.COLORS["white"],
-            foreground=self.COLORS["text"], font=("Segoe UI", 18, "bold"),
+            foreground=self.COLORS["text"], font=("Segoe UI", 22, "bold"),
+        )
+        style.map(
+            "Star.TButton",
+            background=[("active", "#FFF8DF")],
+            foreground=[("active", "#806000")],
         )
         style.configure(
             "AnswerTitle.TLabel", background=self.COLORS["answer_bg"],
@@ -379,8 +393,41 @@ class QuizApp:
         )
         self.module_count_label.pack(anchor="w", pady=(3, 7))
 
+        self.marked_module_row = tk.Frame(
+            self.picker_frame, bg=self.COLORS["white"], padx=14, pady=12,
+            highlightthickness=1, highlightbackground="#E4B84A", cursor="hand2",
+        )
+        self.marked_module_row.pack(fill="x", pady=(0, 9), padx=(0, 2))
+        marked_code = tk.Label(
+            self.marked_module_row, text="★", width=7, height=2, bg="#FFF8DF",
+            fg="#806000", font=("Segoe UI", 10, "bold"),
+        )
+        marked_code.pack(side="left", padx=(0, 13))
+        marked_copy = tk.Frame(self.marked_module_row, bg=self.COLORS["white"])
+        marked_copy.pack(side="left", fill="x", expand=True)
+        tk.Label(
+            marked_copy, text="Markerade", anchor="w", bg=self.COLORS["white"],
+            fg=self.COLORS["text"], font=("Segoe UI", 11, "bold"),
+        ).pack(fill="x")
+        self.marked_module_status = tk.Label(
+            marked_copy, text="", anchor="w", bg=self.COLORS["white"],
+            fg=self.COLORS["muted"], font=("Segoe UI", 9),
+        )
+        self.marked_module_status.pack(fill="x", pady=(3, 0))
+        marked_chevron = tk.Label(
+            self.marked_module_row, text="›", bg=self.COLORS["white"],
+            fg="#8A9AAB", font=("Segoe UI", 18),
+        )
+        marked_chevron.pack(side="right", padx=(8, 0))
+        for widget in (
+            self.marked_module_row, marked_code, marked_copy, marked_chevron,
+            *marked_copy.winfo_children(),
+        ):
+            widget.bind("<Button-1>", self._open_marked_module)
+
         list_border = tk.Frame(self.picker_frame, bg=self.COLORS["border"], padx=1, pady=1)
         list_border.pack(fill="both", expand=True)
+        self.module_list_border = list_border
         self.module_canvas = tk.Canvas(
             list_border, bg=self.COLORS["background"], highlightthickness=0,
         )
@@ -425,21 +472,33 @@ class QuizApp:
 
         card_border = tk.Frame(self.study_frame, bg=self.COLORS["border"], padx=1, pady=1)
         card_border.pack(fill="both", expand=True)
-        self.card = tk.Frame(card_border, bg=self.COLORS["white"], padx=34, pady=32)
+        self.card = tk.Frame(card_border, bg=self.COLORS["white"], padx=28, pady=26)
         self.card.pack(fill="both", expand=True)
-        self.question_kicker = ttk.Label(self.card, text="FRÅGA", style="Eyebrow.TLabel")
-        self.question_kicker.pack(anchor="w", pady=(0, 15))
-        question_row = ttk.Frame(self.card, style="App.TFrame")
+        card_topline = ttk.Frame(self.card, style="Card.TFrame")
+        card_topline.pack(fill="x", pady=(0, 17))
+        self.question_kicker = ttk.Label(
+            card_topline, text="SJÄLVTEST", style="QuestionTag.TLabel",
+        )
+        self.question_kicker.pack(side="left")
+        self.question_number_label = ttk.Label(
+            card_topline, text="", style="QuestionNumber.TLabel",
+        )
+        self.question_number_label.pack(side="right")
+        question_row = ttk.Frame(self.card, style="Card.TFrame")
         question_row.pack(fill="x")
+        self.mark_button = tk.Button(
+            question_row, text="★", font=("Segoe UI", 24, "bold"),
+            width=2, height=1, relief="flat", borderwidth=0,
+            bg=self.COLORS["white"], fg=self.COLORS["muted"],
+            activebackground=self.COLORS["white"], activeforeground="#806000",
+            cursor="hand2", takefocus=True,
+            command=self._toggle_marked,
+        )
+        self.mark_button.pack(side="right", padx=(6, 0), anchor="n")
         self.question_label = ttk.Label(
             question_row, text="", wraplength=820, justify="left", style="Question.TLabel",
         )
         self.question_label.pack(side="left", anchor="w", fill="x", expand=True)
-        self.mark_button = ttk.Button(
-            question_row, text="☆", width=2, style="Secondary.TButton",
-            command=self._toggle_marked,
-        )
-        self.mark_button.pack(side="right", padx=(3, 0), anchor="n")
         self.answer_hint = ttk.Label(
             self.card, text="Ta en stund och formulera ditt svar innan du visar facit.",
             wraplength=880, justify="left", style="Meta.TLabel",
@@ -458,6 +517,12 @@ class QuizApp:
         )
         self.answer_label.pack(anchor="w", fill="x")
 
+        self.show_answer_button = ttk.Button(
+            self.card, text="＋  Visa svar", style="Secondary.TButton",
+            command=self._toggle_answer,
+        )
+        self.show_answer_button.pack(anchor="w", pady=(12, 0))
+
         controls = ttk.Frame(self.study_frame, style="App.TFrame")
         controls.pack(fill="x", pady=(18, 0))
         self.previous_button = ttk.Button(
@@ -465,18 +530,11 @@ class QuizApp:
             command=self._previous,
         )
         self.previous_button.pack(side="left")
-        right_controls = ttk.Frame(controls, style="App.TFrame")
-        right_controls.pack(side="right")
-        self.show_answer_button = ttk.Button(
-            right_controls, text="Visa svar", style="Secondary.TButton",
-            command=self._toggle_answer,
-        )
-        self.show_answer_button.pack(side="left", padx=(0, 8))
         self.next_button = ttk.Button(
-            right_controls, text="Nästa fråga  →", style="Primary.TButton",
+            controls, text="Nästa fråga  →", style="Primary.TButton",
             command=self._next,
         )
-        self.next_button.pack(side="left")
+        self.next_button.pack(side="right")
         ttk.Label(
             self.study_frame,
             text="Studiehjälp · Följ alltid aktuell TTJ och järnvägsföretagets säkerhetsbestämmelser.",
@@ -489,7 +547,37 @@ class QuizApp:
         for child in self.module_list.winfo_children():
             child.destroy()
 
-        marked_module = TTJModule(
+        self.marked_module_status.config(
+            text=f"{len(self.marked_questions)} markerade frågor"
+        )
+        marked_matches = not query or query in "marked markerade viktiga frågor".casefold()
+        if marked_matches:
+            self.marked_module_row.pack(
+                fill="x", pady=(0, 9), padx=(0, 2), before=self.module_list_border
+            )
+        else:
+            self.marked_module_row.pack_forget()
+        visible = [
+            item for item in self.modules
+            if not query or query in f"{item.code} {item.title} {item.subtitle}".casefold()
+        ]
+        visible_count = len(visible) + int(marked_matches)
+        self.module_count_label.config(
+            text=f"{visible_count} AV {len(self.modules) + 1} MODULER"
+            if query else (
+                f"{len(self.modules) + 1} MODULER · "
+                f"{sum(module.question_count for module in self.modules)} FRÅGOR"
+            )
+        )
+        if not visible and not marked_matches:
+            self._show_empty_modules()
+            return
+
+        for module in visible:
+            self._render_module_row(module)
+
+    def _open_marked_module(self, _event: tk.Event) -> None:
+        module = TTJModule(
             id="__marked__",
             code="★",
             title="Markerade",
@@ -497,24 +585,7 @@ class QuizApp:
             file="",
             question_count=len(self.marked_questions),
         )
-        catalog = [marked_module, *self.modules]
-        visible = [
-            item for item in catalog
-            if not query or query in f"{item.code} {item.title} {item.subtitle}".casefold()
-        ]
-        self.module_count_label.config(
-            text=f"{len(visible)} AV {len(self.modules)} MODULER"
-            if query else (
-                f"{len(self.modules)} MODULER · "
-                f"{sum(module.question_count for module in self.modules)} FRÅGOR"
-            )
-        )
-        if not visible:
-            self._show_empty_modules()
-            return
-
-        for module in visible:
-            self._render_module_row(module)
+        self._select_module(module)
 
     def _show_empty_modules(self) -> None:
         ttk.Label(
@@ -669,7 +740,7 @@ class QuizApp:
             return
         question = self.questions[self.position]
         self.progress_label.config(
-            text=f"FRÅGA {self.position + 1} AV {len(self.questions)}"
+            text=f"Fråga {self.position + 1} av {len(self.questions)}"
         )
         if self.active_module.id == "__marked__":
             source_module_id = self.marked_question_sources.get(self.position)
@@ -684,8 +755,9 @@ class QuizApp:
             text=f"MODUL {source_code} · FRÅGA {question.number}"
         )
         self.question_kicker.config(
-            text=f"FRÅGA {question.number:03d}"
+            text="SJÄLVTEST"
         )
+        self.question_number_label.config(text=f"FRÅGA {question.number:03d}")
         self.progress_bar.configure(maximum=len(self.questions), value=self.position + 1)
         self.question_label.config(text=question.prompt)
         self.answer_label.config(text=question.answer)
@@ -703,17 +775,17 @@ class QuizApp:
             source_module_id = self.active_module.id
         key = self._question_key(source_module_id, question.number) if source_module_id else ""
         is_marked = key in self.marked_questions
-        self.mark_button.config(text="★" if is_marked else "☆")
+        self.mark_button.config(fg="#D29A00" if is_marked else self.COLORS["muted"])
         self._save_progress()
         self.root.after_idle(self._resize_text)
 
     def _toggle_answer(self) -> None:
         if self.answer_visible:
             self.answer_frame.pack_forget()
-            self.show_answer_button.config(text="Visa svar")
+            self.show_answer_button.config(text="＋  Visa svar")
         else:
-            self.answer_frame.pack(fill="x", pady=(22, 0))
-            self.show_answer_button.config(text="Dölj svar")
+            self.answer_frame.pack(fill="x", pady=(21, 0), before=self.show_answer_button)
+            self.show_answer_button.config(text="−  Dölj svar")
         self.answer_visible = not self.answer_visible
 
     def _toggle_marked(self) -> None:
@@ -754,10 +826,13 @@ class QuizApp:
         self._filter_modules()
 
     def _resize_text(self, _event: tk.Event | None = None) -> None:
-        available = max(360, self.root.winfo_width() - 150)
+        question_width = self.question_label.master.winfo_width()
+        available = max(300, (question_width - 44) if question_width > 1 else self.root.winfo_width() - 190)
+        card_width = self.card.winfo_width()
+        text_width = max(320, card_width - 60) if card_width > 1 else available
         self.question_label.configure(wraplength=available)
-        self.answer_label.configure(wraplength=max(320, available - 36))
-        self.answer_hint.configure(wraplength=available)
+        self.answer_label.configure(wraplength=max(280, text_width - 36))
+        self.answer_hint.configure(wraplength=text_width)
 
     def _previous(self) -> None:
         if self.position > 0:

@@ -1,0 +1,2283 @@
+Trafikbestämmelser för järnväg
+Modul 20
+Sidospår
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+2  
+20 Sidospår
+TTDOK 2016:0061 - Modul 20 Sidospår, version 6
+3
+20 Sidospår
+Trafikbestämmelser för järnväg
+Modul 20
+Sidospår
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2023
+TTJ Modul:
+1. Termer
+2. Introduktion
+3. Signaler
+4. Dialog och ordergivning
+10. Växling
+11. Broms
+12 A-skydd
+Regler för sidospår
+Regler för sidospår
+Regler för sidospår
+Regler för sidospår
+Regler för sidospår
+Regler för sidospår
+Regler för sidospår
+4  
+20 Sidospår
+5
+20 Sidospår
+Innehåll
+Inledning 7
+1 Termer 8
+1.3  SPÅR 8
+1.4  VÄXLAR OCH SPÅRSPÄRRAR 8
+1.5  SIGNALANLÄGGNINGAR, ALLMÄNT 10
+1.6  SIGNALANLÄGGNINGAR, SIGNALER 11
+1.7  SIGNALANLÄGGNINGAR PÅ DRIFTPLATSER 12
+1.8  BANAN, ÖVRIGT 12
+1.9  SPÅRFORDON, FORDONSSÄTT 13
+1.10  BROMS 14
+1.11  TRAFIKLEDINING 15
+1.12  RÖRELSEFORMER OCH HASTIGHETER 15
+1.13  TRAFIKVERKSAMHET, ALLMÄNT 17
+1.14  VÄXLING 17
+1.14  A-SKYDD 18
+2 Allmänna bestämmelser 19
+2.1  SÄKERHETSÅTGÄRDER 19
+2.2  HÖGSTA SÄKERHET GÄLLER 19
+2.3  GENOMFÖRANDE AV SÄKERHETSÅTGÄRDER 19
+2.4  INFRASTRUKTURFÖRVALTARNAS OCH JÄRNVÄGSFÖRETAGENS  
+ SÄKERHETSBESTÄMMELSER 19
+3  Signaler 20
+3.1  HANDSIGNALER OCH MUNTLIG SIGNALGIVNING 20
+3.2  PLACERINGSREGLER FÖR SIGNALER OCH TAVLOR 30
+3.3  OGILTIG SIGNAL 31
+3.4  FELAKTIG ELLER SAKNAD SIGNAL 31
+3.5  VÄXLINGSDVÄRGSIGNAL 31
+3.7 DVÄRGSIGNALSLUTTAVLA 34
+3.8  HASTIGHETSTAVLOR PÅ SIDOSPÅR 34
+3.9 SIGNALER FÖR VÄGSKYDDSANLÄGGNING 35
+3.10  SPÅRSPÄRRSKÄRM 36
+3.11  HINDERSTOPPLYKTA 36
+3.12  HINDERTAVLA 37
+3.13  HINDERPÅLE 37
+3.14  ELSPÄRRSIGNAL 37
+3.16 SPÅRNUMMERTAVLA 39
+3.17 UPPEHÅLLSTAVLA (U-TAVLA) 39
+3.17 VIT U-TAVLA MED SIFFROR 39
+3.18  LJUDSIGNALTAVLA 40
+3.19  LJUDSIGNALER 41
+3.20  SIGNALER PÅ FORDON VID VÄXLING 42
+4  Säkerhetskommunikation 44
+4.1  IDENTIFIERING OCH ANMÄLAN 44
+6  
+20 Sidospår
+5  Växling 45
+5.1  PLANERA VÄXLING 45
+5.2  ANORDNA VÄXLING 46
+5.3  GENOMFÖRA VÄXLING 48
+5.4  AVSLUTA VÄXLING 54
+6  Broms 55
+6.1  KRAV PÅ BROMS 55
+6.2  AVSTÄNGNING AV BROMS 55
+6.3  AKTIV HUVUDBROMSKONTROLLER 55
+6.4  BROMSPROV 55
+7  Säkrande av fordon 59
+7.1  PARKERINGSSPÅR 59
+7.2  UPPSTÄLLNINGSBROMS 59
+7.3  SÄKRANDE AV UPPSTÄLLDA FORDON 59
+8  A-skydd 61
+8.1  PLANERA A-SKYDD 61
+8.2  ANORDNA A-SKYDD 62
+8.3  AVSLUTA A-SKYDD 64
+7
+20 Sidospår
+Inledning
+Denna modul innehåller de bestämmelser om säkerhetskommunika-
+tion, växling, broms, säkrande av fordon och A-skydd som gäller för 
+sidospår. Modulen innehåller också bestämmelser för signaler som 
+kan vara aktuella för sidospår, förklaringar till de termer som används 
+i modulen samt allmänna bestämmelser om säkerhetsåtgärder och 
+verksamhetsutövarnas säkerhetsbestämmelser.
+8  
+20 Sidospår
+1 Termer
+Termerna är grupperade under huvudområden efter sin betydelse. 
+Även inom huvudområdena är termerna grupperade efter betydelse 
+så att termer som har samband med varandra finns placerade intill 
+varandra.
+1.1  AKTÖRER
+spårentreprenör  den som på uppdrag av infrastrukturför- 
+ valtaren bedriver arbeten i järnvägs- 
+ infrastrukturen. Med spårentreprenör  
+ avses i trafikbestämmelserna även infra- 
+ strukturförvaltare som utför arbete på 
+ egen järnvägsinfrastruktur.
+1.2  BANANS INDELNING
+banan hela spåranläggningen, inklusive ban- 
+ underbyggnad, banöverbyggnad,  
+ kontaktledningsanläggningar och  
+ signalanläggningar. Banan indelas i lin- 
+ jen och driftplatser.
+linjen banan utanför driftplatsernas gränser.
+driftplats  ett från linjen avgränsat område av  
+ banan som kan övervakas av tågklarerare 
+ mer detaljerat än vad som krävs för  
+ linjen.
+driftplatsdel avgränsad del av en driftplats. Uppdel- 
+ ningen av en driftplats i driftplatsdelar  
+ förekommer i regel bara där det finns  
+ trafiktekniska behov av att dela upp  
+ driftplatsen i flera namngivna delar.
+1.3  SPÅR
+huvudspår  spår som är avsett för säkrad rörelse.
+sidospår  annat spår än huvudspår.
+signalkontrollerat sidospår  sidospår som kan ingå i en växlingsväg.
+1.4  VÄXLAR OCH SPÅRSPÄRRAR
+växel  anordning som gör det möjligt att fram- 
+ föra spårfordon från ett spår till ett  
+ annat. Vardera änden med växeltungor i 
+ en korsningsväxel betraktas som en egen 
+ växel.
+9
+20 Sidospår
+skyddsväxel  växel som i skyddande läge hindrar spår- 
+ fordon från att komma in i ett visst spår.
+motväxel  växel betraktad i den riktning där ett  
+ spår förgrenar sig i två spår. 
+medväxel  växel betraktad i den riktning där två  
+ spår leder samman i ett spår.
+normalläge  ett på förhand bestämt läge för en växel  
+ eller spårspärr. Kallas även plusläge. 
+omlagt läge  det läge för en växel eller spårspärr som  
+ inte är normalläget. Kallas även minus- 
+ läge.
+högerläge  läge för en växel, när den i motväxelrikt- 
+ ningen leder ett spårfordon till det högra  
+ spåret. 
+vänsterläge  läge för en växel, när den i motväxelrikt- 
+ ningen leder ett spårfordon till det  
+ vänstra spåret. 
+spårspärr  anordning som med en kloss på rälen  
+ förhindrar rörelse förbi platsen 
+påläge  läge för en spårspärr, när spårspärr- 
+ klossen ligger på rälen.
+hinderfrihetspunkt  den punkt där hinderfrihet råder vid en  
+ växel eller spårkorsning. Anger hur nära  
+ växeln eller spårkorsningen ett spårfor- 
+ don får finnas utan att inkräkta på det  
+ fria rummet för det anslutande eller  
+ korsande spåret.
+avläge  läge för en spårspärr, när spårspärr- 
+ klossen ligger vid sidan av rälen.
+skyddande läge  det läge för en växel eller spårspärr som 
+ hindrar spårfordon att komma in i det  
+ spår som ska skyddas.
+växel som sluter  växel vars anliggande tunga sluter väl  
+ mot sin stödräl och vars frånliggande  
+ tunga ligger på tillräckligt avstånd från 
+ sin stödräl. För en växel som har rörlig 
+ korsningsspets krävs också att 
+ denna befinner sig i farbart läge.
+10  
+20 Sidospår
+låst växel  växel som uppfyller något av följande:  
+ • ingår i en låst normal tågväg, särskild 
+    tågväg eller växlingsväg 
+ • är i kontroll och är spärrad 
+ • är låst med en låsanordning i signalan- 
+    läggning-en eller med ett kontrollås
+ • sluter och är säkrad med en låst växel- 
+    klove  eller ett hänglås. 
+låst spårspärr  spårspärr som uppfyller något av föl- 
+ jande: 
+ • ingår i en låst normal tågväg, särskild  
+    tågväg eller växlingsväg 
+ • är låst med en låsanordning i signalan- 
+    läggning en eller med ett kontrollås.
+växel i kontroll  växel som sluter och vars läge bekräftas  
+ av signalanläggningen.
+spårspärr i kontroll  spårspärr som ligger i rätt läge och vars  
+ läge bekräftas av signalanläggningen.
+lokalfrigiven växel  lokalt omläggbar växel som för tillfället  
+ kan läggas om på plats.
+lokalfrigiven spårspärr  lokalt omläggbar spårspärr som för till- 
+ fället kan läggas om på plats.
+1.5  SIGNALANLÄGGNINGAR, ALLMÄNT
+hinderfrihetsspårledning  spårledning som kontrollerar om ett  
+ visst spåravsnitt är fritt från storfordon.
+signalställverk  signalanläggning i system E2 och E3  
+ samt för  en driftplats i system H eller  
+ system M. Signalställverket kontrollerar  
+ bl.a. växlar, huvudsignaler och tågvägar.
+vägskyddsanläggning  signalanläggning, avsedd att skydda 
+ trafiken vid en plankorsning.
+skyddsmarkering  åtgärd som vidtas av en tillsyningsman  
+ och som ska förhindra att körtillstånd 
+ ges till en färd över ett visst spåravsnitt. 
+ Åtgärden kan bestå av kortslutning av  
+ spårledning för hinderfrihetskontroll 
+ eller externmarkering.
+11
+20 Sidospår
+1.6  SIGNALANLÄGGNINGAR, SIGNALER
+signal  i trafikreglerna fastställt budskap som av 
+ trafiksäkerhetsskäl eller driftskäl över  
+ förs till en signalmottagare. Även kort 
+ form för signalbesked, signalbild, och  
+ signalinrättning.
+dagsignal  form av visuell signal som är avsedd att  
+ användas  vid dagsljus eller motsvarande  
+ goda ljusförhållanden.
+nattsignal  form av visuell signal som är avsedd att  
+ användas när dagsignal inte kan ses  tyd- 
+ ligt.
+handsignal  visuell signal som ges med händerna  
+ eller ett signalredskap som bärs eller   
+ hålls av en person.
+muntlig signal  signal som ersätter en handsignal och  
+ som ges genom att säga dess signalbe- 
+ sked.
+signalbesked  fastställd benämning på ett signalbud- 
+ skap.
+signalmedel  anordning eller medel som används för  
+ att ge signal. Indelas i visuella signal- 
+ medel och ljudsignalmedel.
+signalinrättning  fast placerat yttre signalmedel vars sig- 
+ nalbesked kan variera. Indelas i ljussig- 
+ nal, tablåsignal och mekanisk signal.
+ljussignal  signalinrättning som visar signal med ett  
+ eller flera ljussken.
+mekanisk signal  signalinrättning som förmedlar signal- 
+ besked med skärmar eller liknande i  
+ olika positioner.
+signalbild  utseendet av ett visst signalbesked från  
+ en signalinrättning och det namn på  
+ denna som anges i trafikbestämmelserna.
+signaltavla  yttre signalmedel med oföränderligt  
+ utseende och som därmed kan ge endast 
+ ett signalbudskap.  Består av en skylt eller  
+ en kombination av skyltar.
+12  
+20 Sidospår
+signalredskap  visuellt signalmedel avsett att bäras av en 
+ person som handsignallykta, signalflagga  
+ eller signalstav.
+fordonssignalmedel  fast eller flyttbart visuellt signalmedel,  
+ placerat på eller i spårfordon, i form av 
+• strålkastare, signallampa, eller skärm, 
+placerad på spårfordons utsida för att 
+ge signaler eller
+• indikeringslampa eller dylikt, för 
+överföring av signaler från förare till 
+tågpersonal eller omvänt.
+1.7  SIGNALANLÄGGNINGAR PÅ DRIFTPLATSER
+sidoskydd  skydd som ska hindra spårfordon från att 
+ komma  in i en tågväg eller växlingsväg  
+ från sidan. 
+frontskydd  skydd som ska hindra spårfordon från att  
+ komma in i en tågväg vid dess slutpunkt,  
+ eller på tågvägens skyddssträcka.
+växlingsväg  spåravsnitt på en driftplats, avsett för  
+ siktrörelse. Kontrolleras och kan låsas i 
+ signalställverket. En låst växlingsväg  
+ bekräftas genom signalbeskedet ”rörelse 
+ tillåten, fri väg” eller ”rörelse tillåten, 
+ hinder finns” från en dvärgsignal.
+växlingsvägslåsning  funktion för låsning av en växlingsväg i 
+ signalställverk. Säkerställer att alla väx 
+ lar och spårspärrar i växlingsvägen  
+ ligger rätt och är låsta.
+spärrning av växel  manöver och funktion i signalställverk.  
+ Förhindrar att växeln läggs om.
+1.8  BANAN, ÖVRIGT
+plankorsning  korsning i samma plan mellan spår på  
+ egen banvall och en väg.
+gångvägskorsning  korsning i samma plan mellan en gång- 
+ väg och spår på egen banvall, dock inte 
+ en korsning som är en plattformsöver- 
+ gång.
+13
+20 Sidospår
+nedsänkt spår  spår där rälernas överkant är nedsänkt  
+ till samma nivå som det omkringliggande 
+ markplanet. Som nedsänkt spår räknas 
+ dock inte spår vid plankorsningar, platt- 
+ formsövergångar och gångvägskors- 
+ ningar.
+1.9  SPÅRFORDON, FORDONSSÄTT
+spårfordon  järnvägsfordon som kräver godkännande  
+ av tillsynsmyndigheten. Spårfordon  
+ indelas dels i storfordon och småfordon  
+ och dels i drivfordon och vagnar. En  
+ fordonsenhet som består av fast sam- 
+ mankopplade delar betraktas som endast 
+ ett spårfordon.
+arbetsredskap  maskin eller redskap som inte är spår- 
+ fordon. Arbetsredskap kan vara spårgå- 
+ ende eller icke spårgående.
+fordon  kortform för spårfordon.
+storfordon  spårfordon som med säkerhet kortsluter  
+ spårledningar.
+småfordon  spårfordon som inte med säkerhet kort- 
+ sluter spårledningar.
+drivfordon  spårfordon som har egen framdrivnings- 
+ utrustning.
+manövervagn  storfordon som är försett med förarplats 
+ men saknar egen framdrivnings- 
+ utrustning.
+lok  drivfordon utan särskilt utrymme för 
+ resande, gods eller arbetsutrustning. 
+ Ett lok är inte fast sammankopplat med 
+ någon vagn.
+motorvagn  drivfordon med särskilt utrymme för  
+ resande, gods eller arbetsutrustning,  
+ inklusive motorvagnsenhet som består 
+ av flera fast sammankopplade delar.
+verksamt drivfordon  drivfordon som framförs med den egna  
+ framdrivningsutrustningen.
+14  
+20 Sidospår
+vagn  spårfordon som inte har egen fram- 
+ drivningsutrustning
+fordonssätt  ett eller flera sammankopplade spår- 
+ fordon.
+växlingssätt  det fordonssätt som används vid växling.
+skjuts  det växlingssätt som förflyttas genom 
+ skjutsning.
+lätt arbetsredskap  arbetsredskap som inklusive last väger  
+ högst 120 kg.
+tungt arbetsredskap arbetsredskap som inte är ett lätt arbets- 
+ redskap.
+släpp  det växlingssätt som förflyttas genom  
+ släppning.
+1.10  BROMS
+huvudbromssystem  genomgående bromssystem i ett  
+ fordonssätt Där broms tillsätts auto- 
+ matiskt om det uppstår ett brott på  
+ huvudledningen.
+normal tryckluftbroms  huvudbromssystem som utgörs av ett 
+ tryckluftsystem, styrt av en huvudluft- 
+ ledning med normaltryck 5,0 bar.
+huvudledning  genomgående ledning i ett fordonssätt  
+ för styrning av huvudbromssystemet. 
+ Utgörs av en huvudluftledning eller av 
+ en ledning för elektrisk styrning eller 
+ datakommunikation.
+huvudbromskontroller  reglage med vilket föraren manövrerar  
+ huvudbromssystemet. Vid normal tryck- 
+ luftbroms finns det en huvudbromsventil 
+ som utgör huvudbromskontrollern eller 
+ styrs av denna.
+direktbroms  bromssystem (annat än huvudbroms- 
+ systemet) som manövreras enbart av 
+ föraren och som verkar endast på driv- 
+ fordonet eller manövervagnen.
+bromsprov  funktionskontroll av huvudbroms- 
+ systemet i ett fordonssätt.
+15
+20 Sidospår
+bromsprovare person som ansvarar för ett bromsprov 
+ och deltar i dess genomförande.
+handbroms  mekanisk broms, avsedd att kunna säkra 
+ spårfordonet mot oavsiktlig rullning,  
+ men även avsedd att kunna användas av 
+ en person på fordonet för att bromsa det 
+ när det är i rörelse.
+parkeringsbroms  mekanisk broms, endast avsedd att  
+ kunna säkra spårfordonet mot oavsiktlig 
+ rullning.
+uppställningsbroms  en tillsatt handbroms eller parkerings- 
+ broms, eller annan anordning, för att  
+ kunna säkra fordon mot oavsiktlig rull- 
+ ning.
+parkeringsspår  spår där lägre krav gäller för säkrande  
+ av spårfordon mot rullning än vad som  
+ gäller på andra spår.
+1.11  TRAFIKLEDINING
+tågklarerare  person som övervakar och leder trafik- 
+ verksamheterna på huvudspår och  
+ särskilt angivna sidospår.
+lokaltågklarerare  tågklarerare som tjänstgör på den  
+ bevakade driftplats som hen är  
+ tågklarerare för.
+fjärrtågklarerare  tågklarerare som tjänstgör på en annan  
+ plats än de bevakade driftplatser och  
+ sträckor som hen är tågklarerare för.
+eldriftingenjör person som övervakar och manövrerar  
+ anordningar för elförsörjning av trafiken
+1.12  RÖRELSEFORMER OCH HASTIGHETER
+siktrörelse  rörelseform på huvudspår eller sidospår.  
+ Innebär att hastigheten måste anpassas  
+ till siktsträckan.
+färdens största tillåtna  den största tillåtna hastighet som 
+hastighet  det fordonssätt som används vid färden 
+ för tillfället får framföras med.
+fordonssättets största  den största tillåtna hastighet som 
+16  
+20 Sidospår
+tillåtna hastighet  gäller för fordonssättet. Här avses 
+ hastighetsbegränsningar som bestäms 
+ av fordonssättets sammansättning etc.
+hel siktfart  anpassad hastighet som används vid sikt- 
+ rörelse och som medger att fordonssättet 
+ kan stanna inom siktsträckan
+•  före ett stillastående spårfordon
+• före en signalinrättning eller signalt-
+avla som visar ”stopp”.
+• före annat hinder (dock inte hinder 
+som oväntat befinner sig i eller kom-
+mer in i spåret inom siktsträckan).
+ Hastigheten får inte överstiga 30  
+ km/tim.
+halv siktfart anpassad hastighet som används vid sikt- 
+ rörelse och som medger att fordonssättet 
+ kan stanna inom halva siktsträckan
+• så att kollision med ett mötande 
+spårfordon som också framförs i 
+halv siktfart kan förhindras
+• före ett stillastående spårfordon
+• före en signalinrättning eller 
+signaltavla som visar ”stopp”
+• före en medväxel i fel läge eller en 
+spårspärr i påläge.
+• före annat hinder (dock inte hinder 
+som oväntat befinner sig i eller kom-
+mer in i spåret inom siktsträckan).
+ Hastigheten får inte överstiga 30  
+ km/tim.
+krypfart  anpassad hastighet som används vid sikt- 
+ rörelse och som medger att fordonssättet 
+ kan stanna
+• som vid halv siktfart
+• före en motväxel vars växeltungor inte 
+sluter.
+ Hastigheten får inte överstiga 10  
+ km/tim.
+17
+20 Sidospår
+1.13  TRAFIKVERKSAMHET, ALLMÄNT
+trafikverksamhet trafikverksamheterna är växling och  
+ A-skydd.
+skyddsform  benämning för trafikverksamheten  
+ A-skydd.
+växling  trafikverksamhet för att förflytta spår- 
+ fordon på sidospår.
+A-skydd  trafikverksamhet för att förhindra eller 
+ begränsa rörelser med spårfordon inom 
+ ett bestämt område.
+1.14  VÄXLING
+växlingsplan  dokument som kan finnas för att  
+ beskriva planenliga växlingar på en 
+ driftplats.
+växlingsområde  område som upplåts för en växling.
+tillsyningsman  person som deltar i och ansvarar för 
+ genomförandet av en växling.
+förare  person som ansvarar för manövreringen 
+ av ett drivfordon vid en växling.
+signalgivare  person som till föraren ger eller  
+ repeterar signaler.
+starttillstånd  tillstånd från tågklareraren till till- 
+ syningsmannen att påbörja en växling.
+vägväxling  växling som sker på en låst växlingsväg
+skjutsning  växling som innebär att ett eller flera  
+ avkopplade spårfordon flyttas genom 
+ att ett drivfordon hastigt skjuter iväg 
+ dem.
+släppning  växling som innebär att ett eller flera 
+ spårfordon avsiktligt flyttas genom att 
+ de tillåts rulla av egen tyngd.
+18  
+20 Sidospår
+1.14  A-SKYDD
+arbetsplan  plan som för ett A-skydd anger en identi- 
+ fierande beteckning, tidsangivelser samt 
+ A-skyddsområde och andra behövliga 
+ uppgifter.
+A-skyddsområde  område som ett A-skydd omfattar.
+tillsyningsman  person som ansvarar för genomförandet 
+ av A-skyddet.
+starttillstånd  tillstånd från tågklareraren till tillsy- 
+ ningsmannen att påbörja ett A-skydd.
+19
+20 Sidospår
+2 Allmänna bestämmelser
+2.1  SÄKERHETSÅTGÄRDER
+Säkerhetsåtgärder ska planeras och genomföras i så god tid att tids-
+brist inte uppstår. Om det ändå uppstår tidsbrist får säkerhetsåtgär-
+derna inte åsidosättas.
+2.2  HÖGSTA SÄKERHET GÄLLER
+Om det är oklart vilken av flera regler som gäller i ett visst fall ska en 
+bestämmelse som bedöms ge högst säkerhet följas.
+2.3  GENOMFÖRANDE AV SÄKERHETSÅTGÄRDER
+Reglerna anger normalt vem som utför en åtgärd. I vissa fall anger 
+reglerna vem som ansvarar för att en åtgärd utförs men inte vem 
+som faktiskt utför åtgärden. Den som ansvarar för åtgärden ska då 
+kontrollera att åtgärden har utförts.
+I vissa fall anges endast att infrastrukturförvaltaren eller järnvägs-
+företaget ska utföra eller ansvara för en åtgärd. Vem som ska utföra 
+eller ansvara för åtgärden ska då anges i infrastrukturförvaltarnas 
+eller järnvägsföretagens säkerhetsbestämmelser.
+2.4  INFRASTRUKTURFÖRVALTARNAS OCH 
+JÄRNVÄGSFÖRETAGENS SÄKERHETSBESTÄMMELSER
+I texten förekommer det hänvisningar till infrastrukturförvaltarnas 
+och järnvägsföretagens säkerhetsbestämmelser. Med dessa avses 
+säkerhetsbestämmelser som infrastrukturförvaltaren och järnvägsfö-
+retagen ska ha enligt lagstiftning.
+20  
+20 Sidospår
+3  Signaler
+3.1  HANDSIGNALER OCH MUNTLIG SIGNALGIVNING
+Signaler ges ibland på olika sätt i ljus eller mörker. Dagsignal används 
+vid dagsljus eller motsvarande goda ljusförhållanden. Nattsignal ska 
+användas när dagsignal inte kan ses tydligt.
+Handsignaler ska ges tydligt. Det innebär att signalgivaren ger en 
+signal tills signalmottagaren börjar lyda signalen eller besvarar den. 
+Signalgivaren måste placera sig så att det klart framgår för vem sig-
+nalen gäller. Det är särskilt viktigt när det finns flera förarbemannade 
+fordon nära varandra. Den som ska ge handsignaler är ansvarig för 
+att rätt signalredskap finns till hands.
+Signalredskap får inte placeras eller bäras så att en signal ges oav-
+siktligt. I en lykta för handsignalering får färgat sken bara visas när 
+signalgivaren ska ge signal med detta sken.
+Muntlig signalgivning kan ersätta handsignaler. Detta förutsätter att 
+signalgivaren och signalmottagaren kan tala med varandra, direkt 
+eller via en dubbelriktad sluten talförbindelse.
+Signaler för att leda växling är antingen handsignaler eller signaler 
+från rangersignaler. 
+Rangersignaler är tablåsignaler som vid växling används för signale-
+ring från en signalgivare till föraren. De manövreras enligt instruk-
+tioner från järnvägsföretaget. Om rangersignalen släcks när växlings-
+sättet är i rörelse ska kontakten anses ha brutits mellan signalgivaren 
+och föraren, om inte kontakt genast kan nås på annat sätt.
+21
+20 Sidospår
+Båda armana hålls utsträckta Lykta med vitt sken förs sakta i cirkel
+Betydelse
+Motorvagnssätt ska gå åt det håll varåt dess framände är riktad.
+För andra växlingssätt gäller att drivfordonet ska dra övriga fordon. Om drivfordonet 
+är ensamt eller har fordon kopplade till båda ändar ska drivfordonet gå åt det håll 
+varåt dess framände är riktad.
+I tveksamma fall ger signalgivaren muntligt besked om i vilken riktning växlingssättet 
+ska gå.
+Dagsignal Nattsignal
+”Framåt”
+Framåt
+Signal från rangersignal
+Rangersignal 
+”framåt”
+Samma som handsignal ”framåt”.
+ Betydelse
+Framåt
+22  
+20 Sidospår
+Back
+Signal från rangersignal
+Ena armen förs sakta flera gånger 
+fram och åter i sidled
+Lykta med vitt sken förs sakta flera 
+gånger fram och åter i sidled 
+Betydelse
+Motorvagnssätt ska gå åt det håll varåt dess bakände är riktad.
+För andra växlingssätt gäller att drivfordonet ska skjuta övriga fordon. Om drivfordo-
+net är ensamt eller har fordon kopplade till båda ändar ska drivfordonet gå åt det håll 
+varåt dess bakände är riktad. (Bakänden är den ände där rött sken visas.)
+I tveksamma fall ger signalgivaren muntligt besked om i vilken riktning växlingssättet 
+ska gå.
+Dagsignal Nattsignal
+”Back”
+Back
+Rangersignal  
+”back”
+Samma som handsignal ”back”.
+ Betydelse
+23
+20 Sidospår
+Ena armen hålls uppsträckt Lykta med grönt sken hålls stilla 
+Betydelse
+Hastigheten ska minskas så länge signalen ges.
+När signaleringen med handsignal upphör ska hastigheten hållas oförändrad tills 
+nästa signal ges.
+Om ”sakta” ges muntligt gäller följande:
+Hastigheten ska minskas tills nästa signal ges. Om därefter ett muntligt besked 
+”lagom” ges ska hastigheten hållas oförändrad tills nästa signal ges.
+Signalgivaren kan efter signalbeskedet ”sakta” muntligt ange avståndet till stoppunk-
+ten. Exempel: ”Sakta ... 100 meter ... 50 meter ... 20 meter”.
+Hastigheten ska då minskas successivt i förhållande till avståndet.
+Dagsignal Nattsignal
+”Sakta”
+Sakta
+(visas växelvis med 
+”F” eller ”B”) 
+Rangersignal  
+”sakta”
+Hastigheten ska minskas. 
+När signaleringen upphör ska hastigheten hållas oföränd-
+rad tills nästa signal ges.
+ Betydelse
+Signal från rangersignal
+sakta
+24  
+20 Sidospår
+Ena armen hålls uppsträckt och andra 
+armen förs sakta flera gånger fram och 
+åter i sidled
+”sakta back
+Dagsignal
+Handsignal ”sakta framåt” och ”sakta back”
+Om hastigheten ska vara låg redan vid igångsättningen kan ”sakta 
+framåt” eller ”sakta back” ges muntligt eller med handsignal. Med 
+handsignal ges
+• ”sakta framåt” genom att signalgivaren först ger ”sakta” och 
+sedan ”framåt”
+• ”sakta back” som nattsignal genom att signalgivaren först ger 
+”sakta” och sedan ”back”
+•  ”sakta back” som dagsignal enligt figur nedan.
+”Öka hastigheten” kan inte ges med handsignal men kan ges muntligt 
+varvid följande gäller: Hastigheten ska ökas tills nästa signal ges. Om 
+därefter muntligt besked ”lagom” ges ska hastigheten hållas oföränd-
+rad tills nästa signal ges.
+(visas växelvis med 
+”F” eller ”B”) 
+Rangersignal ”öka 
+hastigheten”
+Hastigheten ska ökas. 
+När signaleringen upphör ska hastigheten hållas oföränd-
+rad tills nästa signal ges.
+ Betydelse
+Signal från rangersignal
+Öka hastigheten
+25
+20 Sidospår
+Uppsträckta armar förs flera gånger 
+fram och åter i sidled
+”stopp”
+Betydelse
+Stanna snarast möjligt.
+Dagsignal
+Rörlig stoppsignal
+En uppsträckt arm förs flera gånger 
+fram och åter i sidled av en person 
+som åker på ett fordon
+Lykta med vitt sken förs flera gånger 
+upp och ned
+Betydelse
+Stanna snarast möjligt.
+Dagsignal Nattsignal
+”Stopp”
+Rangersignal  
+”stopp”
+Stanna snarast möjligt.
+ Betydelse
+Signal från rangersignal
+Stopp
+26  
+20 Sidospår
+Kopplet
+Armarna förs mot varandra och 
+händerna slås samman flera gånger 
+över huvudet
+Omväxlande grönt och vitt sken från 
+lykta, upprepat flera gånger
+Betydelse
+Fordonens buffertar ska tryckas ihop för sammankoppling eller isärkoppling av 
+fordon.
+Dagsignal Nattsignal
+”kopplet”
+Skjuts
+Lykta med vitt sken förs hastigt snett 
+uppåt och åter
+Betydelse
+Drivfordonet ska hastigt skjuta iväg fordon som är avkopplade..
+Nattsignal
+”skjuts”
+
+27
+20 Sidospår
+Bromsa
+Ena armen förs sakta i en halvcirkel 
+utåt och uppåt, hålls sedan stilla ett 
+ögonblick och förs därefter hastigt 
+rakt nedåt
+Lykta med vitt sken förs sakta i en 
+halvcirkel utåt och uppåt, hålls sedan 
+stilla ett ögonblick och förs därefter 
+hastigt rätt nedåt
+Betydelse
+När signal ges av föraren till bromsprovaren innebär det att täthetsprovet är avslutat.
+När signalen ges av bromsprovaren ska föraren sätta till tryckluftbromsen.
+Dagsignal Nattsignal
+”bromsa”
+Signal från bromsprovningssignal
+Bromsprovnings- 
+signal ”bromsa”
+Föraren ska sätta till tryckluftbromsen.
+ Betydelse
+Framåt
+28  
+20 Sidospår
+Lossa
+  
+Ena armen hålls sträckt uppåt 
+medan handen svängs fram och 
+åter i sidled
+Lykta med vitt blinkande sken (en 
+lykta med fast vitt sken vrids hastigt 
+åt sidorna, så att ett blinkande sken 
+framträder)
+Betydelse
+Föraren ska lossa tryckluftsbromsen.
+Dagsignal Nattsignal
+”lossa”
+Signal från bromsprovningssignal
+Bromsprovnings-
+signal ”lossa”
+Föraren ska lossa tryckluftbromsen
+ Betydelse
+Lossa
+29
+20 Sidospår
+Klart
+  
+Ena armen hålls utsträckt Lykta med grönt blinkande sken (en 
+lykta med fast grönt sken vrids hastigt 
+åt sidorna, så att ett blinkande sken 
+framträder
+Betydelse
+Något av följande
+• bromsprovet är klart
+• bekräftelse på att en tidigare överenskommen uppgift är utförd
+• fråga: Är den tidgare överenskomna uppgiften utförd?
+• vägtrafikanterna har varnats
+• uppfattat.
+Dagsignal Nattsignal
+”klart”
+Signal från bromsprovningssignal
+Bromsprovnings-
+signal ”bromsprovet 
+klart”
+Bromsprovet är klart.
+ Betydelse
+Bromsprovet klart
+30  
+20 Sidospår
+Om både säkerhetssyning och bromsprov ska utföras på en plats får 
+handsignalen ”klart” inte användas som besked om att säkerhets-
+syningen eller bromsprovet är färdiga förrän båda åtgärderna har 
+avslutats.
+Lägg om växeln
+Signalen ges av den som vill ha en växel omlagd.
+3.2  PLACERINGSREGLER FÖR SIGNALER OCH TAVLOR
+Signaler och tavlor placeras normalt till vänster om spåret och gäller 
+bara ett spår. Om det bara finns ett spår kan en signal även placeras 
+till höger om spåret.
+Normala placeringsregler
+Signaler och tavlor gäller normalt bara för ett enda spår, och de är 
+normalt placerade vid sidan om det spår som de gäller för. Om det 
+bara finns ett enda spår står de i regel till vänster men kan även stå 
+till höger. Vid flera spår i bredd står de
+• till vänster om spåret längst till vänster
+• till vänster om mellanliggande spår
+• till höger om spåret längst till höger men kan även stå till  
+vänster om det spåret.
+  
+Ena armen förs snett uppåt och 
+sedan nedåt mot den växel som ska 
+läggas om
+En lykta med vitt sken förs snett uppåt 
+och sedan nedåt mot den växel som 
+ska läggas om
+Betydelse
+Växeln ska läggas om.
+Dagsignal Nattsignal
+”lägg om växeln”
+
+31
+20 Sidospår
+Avvikande placeringsregler
+Om en signal eller tavla står på motsatt sida om spåret än vad som 
+anges i de normala placeringsreglerna är den försedd med en pil-
+skylt.
+För vissa signaler och tavlor gäller att pilskylt inte används eller att 
+signalen eller tavlan kan gälla för flera spår i bredd. Det står i anslut-
+ning till betydelsen för respektive signal eller tavla.
+3.3  OGILTIG SIGNAL
+Att en signalinrättning eller signaltavla är ogiltig innebär att den ska 
+betraktas som obefintlig. Detta markeras genom att den är försedd 
+med en ogiltighetsskylt, är övertäckt eller är vriden bort från spåret.
+Pil i vit ruta
+Pilskylt
+Signalinrättningen eller signaltavlan gäller för det spår 
+som pilen pekar mot..
+ Betydelse
+Ogiltighetsskylt
+Signalinrättningen eller signaltavlan är ogiltig.
+ Betydelse
+3.4  FELAKTIG ELLER SAKNAD SIGNAL
+Den som upptäcker ett fel på en signal eller att en signal saknas ska 
+anmäla det till infrastrukturförvaltaren.
+3.5  VÄXLINGSDVÄRGSIGNAL
+Växlingsdvärgsignaler visar endast vita sken. De används för att 
+• reglera rörelser vid växling
+• utgöra sidoskydd eller frontskydd för tågvägar och växlingsvä-
+gar.
+Placering vid en växel
+En växlingsdvärgsignal kan vara placerad bredvid en medväxel,  
+mellan växelns korsning och tungspetsar. Då gäller följande: 
+• Signalen gäller för båda spåren som leder in i växeln.
+12   3 Signaler  - Gemensamma regler, A Allmänna anvisningar12  
+1.4 PLACERINGSREGLER
+Signaler placeras normalt till vänster om spåret och gäller bara ett spår. 
+Om det bara finns ett spår kan en signal även placeras till höger om 
+spåret. 
+Normala placeringsregler vid flera spår i bredd
+Vid flera spår i bredd står signaler och tavlor i regel till vänster men 
+kan även stå till höger. Vid flera spår i bredd står de
+• till vänster om spåret längst till vänster
+• till vänster om mellanliggande spår
+• till höger om spåret längst till höger men kan även stå till vänster 
+om det spåret.
+Avvikande placeringsregler vid flera spår i bredd
+Om en signal eller tavla står på motsatt sida om spåret än vad som ang-
+es i de normala placeringsreglerna är den försedd med en pilskylt.
+För vissa signaler och tavlor gäller att pilskylt inte används eller att sig-
+nalen eller tavlan kan gälla för flera spår i bredd. Det står i anslutning 
+till betydelsen för respektive signal eller tavla.
+1.5 OGILTIG SIGNAL
+Att en signalinrättning eller signaltavla är ogiltig innebär att den ska 
+betraktas som obefintlig. Detta markeras genom att den är försedd med 
+en ogiltighetsskylt, är övertäckt eller är vriden bort från spåret.
+1.6 FELAKTIG ELLER SAKNAD SIGNAL
+Den som upptäcker ett fel på en signal eller att en signal saknas ska 
+anmäla det till tågklareraren.
+Betydelse
+Signalinrättningen eller signaltavlan gäller för det 
+spår som pilen pekar mot.Pil i vit ruta
+Pilskylt
+Betydelse
+Signalinrättningen eller signaltavlan är ogiltig.
+Ogiltighetsskylt
+Ogiltighetsskylt
+32  
+20 Sidospår
+• Växelns läge kontrolleras inte i växlingsdvärgsignalen och 
+oavsett signalbild i signalen ska växeln kontrolleras av den som 
+håller uppsikt i rörelseriktningen. Om en närmast föregående 
+växlingsdvärgsignal i samma riktning visade ”rörelse tillåten, 
+fri väg” eller ”rörelse tillåten, hinder finns” är dock växeln 
+redan kontrollerad i den föregående signalen
+En växlingsdvärgsignal kan vara placerad mitt för en korsningsväxel. 
+Då gäller följande:
+• Signalen gäller för båda spåren som leder in i korsningsväxeln.
+• När signalen visar ”stopp” ska fordonssättet stannas före väx-
+eln, det vill säga före motväxeldelens tungor.
+• Medväxeldelen kontrolleras inte i växlingsdvärgsignalen, och 
+oavsett signalbild i signalen ska medväxeldelen kontrolleras 
+av den som håller uppsikt i rörelseriktningen. Om en närmast 
+föregående signal i samma riktning visade ”rörelse tillåten, fri 
+väg” eller ”rörelse tillåten, hinder finns” är dock medväxelde-
+len redan kontrollerad i den föregående signalen.
+Dvärgsignalsträcka
+En dvärgsignal som för växling visar ”rörelse tillåten, fri väg” eller 
+”rörelse tillåten, hinder finns” (signalbild ”lodrätt” respektive ”snett 
+vänster”) kontrollerar den följande dvärgsignalsträckan. Denna slu-
+tar vid den första av följande:
+• en dvärgsignal
+• en dvärgsignalsluttavla
+• en stoppbock
+Kontrollen av dvärgsignalsträckan upphör att gälla om växlingssättet 
+byter riktning eller stannar på dvärgsignalsträckan.
+Betydelse vid växling
+Växlingsdvärgsignaler har en märkskylt som är fyrkantig och vit med 
+svart text.
+vågrätt
+”stopp”
+För passage av växlingsdvärgsignal som visar ”stopp” gäl-
+ler reglerna under rubriken 5.3 Genomföra växling, Passage av 
+signal i stopp.
+ Betydelse
+33
+20 Sidospår
+Signalen får passeras.
+Växlar och spårspärrar på dvärgsignalsträckan är kontrollerade 
+och låsta.
+Dvärgsignalsträckan är hinderfri. 
+Ska flera fordonssätt framföras efter varandra, gäller signalbil-
+den endast det första fordonssättet. Efterföljande fordonssätt 
+ska avvakta tills signalen visat ”stopp” och därefter på nytt visar 
+”rörelse tillåten”.
+Signalen får passeras.
+Växlar och spårspärrar på dvärgsignalsträckan är kontrollerade 
+och låsta.
+Fordon finns på dvärgsignalsträckan, fordon finns i farlig närhet 
+på anslutande spår eller så måste särskild försiktighet iakttas av 
+något annat skäl.
+Ska flera fordonssätt framföras efter varandra, gäller signalbil-
+den endast det första fordonssättet. Efterföljande fordonssätt 
+ska avvakta tills signalen visat ”stopp” och därefter på nytt visar 
+”rörelse tillåten”.
+Signalen får passeras.
+Den som håller uppsikt måste kontrollera spåret både med 
+avseende på hinderfrihet och med avseende på växlars och 
+spårspärrars lägen. Växlar och spårspärrar bortom dvärg-      
+signalen är i regel lokalfrigivna.
+Lodrätt 
+Rörelse tillåten 
+fri väg 
+lodrätt
+”rörelse tillåten,  
+fri väg”
+snett vänster 
+”rörelse tillåten, 
+hinder finns”
+snett höger
+”rörelse tillåten,
+kontrollera växlar 
+och hinderfrihet”
+Släckt, otydlig eller felaktig dvärgsignal
+En växlingsdvärgsignal som är släckt eller som visar en otydlig eller 
+felaktig signalbild ska jämställas med en växlingsdvärgsignal som 
+visar ”stopp”.
+ Betydelse
+34  
+20 Sidospår
+3.6  SKYDDSSTOPPLYKTA
+En skyddsstopplykta är en ljussignal som kan finnas i stället för en 
+växlingsdvärgsignal för att utgöra sidoskydd eller frontskydd för 
+tågvägar och växlingsvägar.
+För passage av skyddsstopplykta som visar ”stopp” gäller reg-
+lerna under rubriken 5.3 Genomföra växling, Passage av signal i 
+”stopp”.
+Betydelse
+Skyddsstopplykta
+”stopp”
+Stopp
+Skyddsstopplyktor kan ha en liten eller en stor ljusöppning och kan 
+ha eller sakna bakgrundsskärm. En skyddsstopplykta kan vara för-
+sedd med en märkskylt som visar signalens  beteckning. Märkskylten 
+är fyrkantig och vit med svart text. 
+Tända skyddsstopplyktor gäller vid tågfärd, spärrfärd och växling. En 
+skyddsstopplykta som är släckt saknar signalbetydelse. 
+Skyddsstopplyktor fungerar på något av följande sätt:
+• • Signalen är normalt släckt och visar ”stopp” endast när den 
+ska utgöra skydd för en växlingsväg.
+• • Signalen visar normalt ”stopp” och släcks bara när växling är 
+tillåten förbi signalen.
+3.7 DVÄRGSIGNALSLUTTAVLA
+Dvärgsignalsluttavlor anger slutpunkten för en dvärgsignalsträcka. 
+Dvärgsignalsluttavla
+Dvärgsignalsluttavla
+3.8  HASTIGHETSTAVLOR PÅ SIDOSPÅR
+På sidospår anger hastighetstavlor de spåravsnitt där den största till-
+låtna hastigheten är lägre än 30 km/tim.
+Den största tillåtna hastigheten som gäller från tavlan, i 
+km/tim.
+ Betydelse
+Den största tillåtna 
+hastigheten som gäller 
+från tavlan i km/tim.
+20
+Hastighetstavla
+35
+20 Sidospår
+3.9 SIGNALER FÖR VÄGSKYDDSANLÄGGNING
+Vägskyddssignal (V-signal)
+Det finns V-signaler vid plankorsningar som har en vägskyddsan-
+läggning. V-signaler har i regel en gemensam ljusöppning för rött och 
+vitt sken.
+Det förekommer dock även V-signaler med olika ljusöppningar för 
+rött och vitt sken, placerade lodrätt eller vågrätt. V-signalerna är 
+försedda med en gul fyrkantig skylt med symbolen ”V”.
+V-signalen är placerad strax före eller omedelbart bortom plankors-
+ningen.
+Följande undantag förekommer dock:
+• På sidospår förekommer plankorsningar med vägskyddsan-
+läggningar utan V-signal, så kallad förenklad bevakning.
+• En vägskyddsanläggning vid en plankorsning som endast är 
+avsedd för gång- och cykeltrafik kan sakna V-signal.
+• En V-signal kan undantagsvis finnas vid en gångvägskorsning.
+(Det som fortsättningsvis sägs om plankorsningar gäller då 
+även gångvägskorsningar.)
+Som en avvikelse från de normala placeringsreglerna gäller att en 
+V-signal som står mellan två spår gäller för båda spåren, om inte en 
+pilskylt anger vilket av de båda spåren som signalen gäller för.
+Stopp före plankorsning
+V
+passera
+V
+V-signal
+”stopp före  
+plankorsningen”
+V-signal
+”passera”
+Vid växling ska fordonssättet stanna före plankorsningen och 
+får fortsätta först sedan reglerna under rubriken 5.3 Genomföra 
+växling har tillämpats.
+Vägskyddsanläggningen spärrar vägtrafiken. Plankorsningen får 
+passeras.
+ Betydelse
+36  
+20 Sidospår
+3.10  SPÅRSPÄRRSKÄRM
+Spårspärrskärmar kan finnas för att märka ut spårspärrar, växlar 
+som leder till urspårning och andra liknande rörliga objekt i spåret. 
+De kan också finnas för att märka ut stoppbockar eller andra fasta 
+hinder i sidospår.
+Spårspärrskärmar vid rörliga objekt är vridbara mekaniska signa-
+ler, i form av en skärm eller i form av en lykta som när nattsignaler 
+används är upplyst inifrån. Spårspärrskärmar vid fasta hinder är 
+signaltavlor.
+Spårspärrskärm
+”stopp”
+Spårspärrskärm
+”passera”
+Det objekt som spårspärrskärmen märker ut får inte passeras.
+En spårspärrskärm med vågrätt svart streck, placerad bredvid 
+spåret, gäller för spåren på båda sidor om signalen. En 
+spårspärrskärm med ett lutande svart streck gäller för det spår 
+som det svarta strecket lutar ned mot..
+Det objekt som spårspärrskärmen märker ut kan passeras..
+ Betydelse
+Spårspärrskärm
+Stopp
+Spårspärrskärm
+Passera
+3.11  HINDERSTOPPLYKTA
+Hinderstopplyktor är ljussignaler som kan finnas för att skydda 
+hinder i sidospår, till exempel en återfjädrande växel som inte sluter 
+eller en vagnhallsport.
+Hinderstopplyktor kan vara tända eller släckta. Hinderstopplyktor 
+på stoppbockar är dock i regel alltid tända. Hinderstopplyktor kan ha 
+en liten eller en stor ljusöppning och kan ha eller sakna bakgrunds-
+skärm
+Det objekt som hinderstopplyktan skyddar får bara passeras 
+enligt reglerna för växling.
+ Betydelse
+Hinderstopplykta
+”stopp”
+Stopp
+En hinderstopplykta som är släckt saknar signalbetydelse. 
+37
+20 Sidospår
+3.12  HINDERTAVLA
+En flyttbar hindertavla används bland annat för att stänga av ett 
+farbart spår eller för att skydda en arbetsplats vid A-skydd. Hinder-
+tavlan är försedd med en anordning för att sätta fast tavlan på rälen. 
+Den kan också sitta på en stolpe. Hindertavlan placeras så att tavlan 
+befinner sig mellan rälerna i det spår som den gäller för.
+En fast placerad hindertavla kan finnas för att markera fasta eller 
+rörliga hinder i sidospår, till exempel en stoppbock, vagnhallsport 
+eller grind.
+Tavlan får inte passeras. En flyttbar tavla får dock passeras om
+tillsyningsmannen för den trafikverksamhet som tavlan skyd-
+dar har medgett detta vid samråd.
+ Betydelse
+Hindertavla
+”stopp”
+Hindertavla: Stopp
+3.13  HINDERPÅLE
+En hinderpåle står mellan de sammanlöpande spåren vid en växel 
+eller spårkorsning.
+Anger var hinderfrihetspunkten mellan de sammanlöpande
+spåren är belägen.
+ Betydelse
+Hinderpåle
+Hinderpåle
+Om det finns en dvärgsignal eller skyddsstopplykta vid eller strax 
+intill hinderfrihetspunkten, finns det i regel ingen hinderpåle där. 
+Även i andra fall kan hinderpåle saknas.
+3.14  ELSPÄRRSIGNAL
+Det finns av två typer av elspärrsignal: röd elspärrsignal och gul 
+elspärrsignal.
+Elspärrsignalerna är i regel signaltavlor, men de kan även förekomma 
+om en mekanisk signal i form av en skärm som vrids undan när 
+stoppbeskedet inte ska gälla.
+Tavlan eller skärmen har urtag som kan vara lodräta eller vågräta. En 
+elspärrsignal som är placerad vid en motväxel kan vara försedd med 
+en tilläggskylt med en vågrät pil. Tavlan gäller då bara när växeln 
+leder i den angivna riktningen.
+38  
+20 Sidospår
+Röd elspärrsignal
+En röd elspärrsignal finns där kontaktledningen tar slut. Den kan 
+också finnas för att markera frånkopplade och jordade kontaktled-
+ningssektioner på sidospår.
+För fordon med uppfälld strömavtagare: Uppfälld strömavta-
+gare får inte passera signalen.
+Om det finns en tilläggsskylt gäller beskedet ”stopp” endast 
+om motväxeln ligger i det läge (vänsterläge eller högerläge) 
+som pilen anger.
+ Betydelse
+Röd elspärrsignal
+”stopp”
+Stopp
+Stopp
+Röd elspärrsignal 
+med piltavla
+”stopp”
+Gul elspärrsignal
+En gul elspärrsignal finns för att markera uppställningsområden där 
+kontaktledningen normalt är spänningslös och kan vara jordad.
+Fordon med uppfälld strömavtagare får bara passera signalen 
+om tillsyningsmannen för växlingen har fått besked om att 
+kontaktledningen är spänningssatt.
+Om det finns en tilläggsskylt gäller beskedet ”villkorligt stopp” 
+endast om motväxeln ligger i det läge (vänsterläge eller 
+högerläge) som pilen anger.
+ Betydelse
+Gul elspärrsignal
+”villkorligt stopp”
+Gul elspärrsignal 
+med piltavla
+”villkorligt stopp”
+Villkorligt 
+Stopp
+Villkorligt
+Stopp
+Tilläggsskylten är antingen vit med en svart pil eller svart med en 
+vit pil.
+Elspärrsignalen gäller endast spårfordon som framförs med upp-
+fälld strömavtagare.
+39
+20 Sidospår
+3.15 TAVLA ”GRÄNS MOT DRIFTPLATSDEL”
+Tavla ”gräns mot driftplats” finns vid gränsen för en driftplats som gränsar till en annan  driftplats 
+utan mellanliggande linje. Tavlan anger signaturen för den driftplats som är belägen  bortom tavlan.
+3.16 SPÅRNUMMERTAVLA
+En spårnummertavla kan finnas som anger vilken beteckning ett visst spår har på en driftplats.
+3.17 UPPEHÅLLSTAVLA (U-TAVLA)
+U-tavlor är försedda antingen med bokstaven U eller med siffror som anger längden i meter. Vita 
+U-tavlor kan förekomma vid sidospår som används som uppställningsspår, för att ange hur långt ett 
+fordonssätt bör dras fram.
+3.17 VIT U-TAVLA MED SIFFROR
+62   3 Signaler  - Gemensamma regler, G Övrig information
+1.3 ORIENTERINGSTAVLA FÖR SYSTEMGRÄNS
+Orienteringstavla för systemgräns kan finnas före gräns från system 
+H eller M mot system E2 eller E3, om det finns behov av att i förväg 
+orientera färder som framförs utan verksam ATC om systemgränsen.
+Tavlan är i regel placerad på 800 m avstånd från systemgränstavlan. 
+Om avståndet är något annat, anges det på en tilläggsskylt.
+Om tavlan står före en huvudspårsskiljande motväxel och gäller bara 
+i en viss riktning, är den försedd med en tilläggsskylt ”inskränkning” 
+med uppgift om riktningen.
+Betydelse vid körning utan ATC-besked, vid tågfärd och spärrfärd
+Föraren ska senast vid orienteringstavlan börja minska hastigheten till 
+högst 40 km/tim.
+Orienteringstavla för huvudsignalOrienteringstavla för huvudsignalOrienteringstavla för huvudsignal
+Orienteringstavla  
+för systemgräns
+På den nedre skylten 
+anges E2 eller E3
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”avstånd”
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”inskränkning”
+1.4 TAVLA ”GRÄNS MOT DRIFTPLATSDEL”
+Tavla ”gräns mot driftplatsdel” finns vid en driftplats som är uppdelad 
+i driftplatsdelar. Den är placerad dels vid driftplatsgränsen, dels vid 
+gränsen mellan två driftplatsdelar. Den anger signaturen för den drift-
+platsdel som är belägen bortom tavlan.
+Tavla ”gräns mot driftplatsdel”
+Abc
+dpd
+Avvikelse från normala placeringsregler
+Tavla ”gräns mot driftplatsdel” kan avse flera bredvidliggande spår 
+utan att det utmärks särskilt.
+Tavla ”gräns mot 
+driftplatsdel”
+Spårnummertavla
+3 Signaler  - Gemensamma regler, G Övrifg information 65  
+1.8 DELOMRÅDESTAVLA
+En delområdestavla kan användas för att markera gränspunkter för 
+delområden inom ett D-skydd. Tavlan är försedd med en bokstav som 
+anger gränspunkten enligt dispositionsarbetsplanen. Samma bokstav 
+får inte förekomma på mer än en tavla inom ett D-skydd.
+Betydelse
+Gräns ”A” mellan delområden enligt dispositionsarbetsplanen.
+Delområdestavla
+gräns ”A”
+A
+1.9 ORIENTERINGSTAVLA FÖR DETEKTORANLÄGGNING
+Tavlan orienterar om en följande detektoranläggning. Tavlan är 
+normalt placerad cirka 1000 m från detektoranläggningen. Avvikande 
+avstånd markeras med en tilläggsskylt ”avstånd”.
+Betydelse
+Föraren ska om möjligt undvika att bromsa eller accelerera när 
+någon del av fordonssättet befinner sig vid detektoranläggning-
+en, samt undvika att sanda när fordonssättets sandningsutrust-
+ning befinner sig där.
+Orienteringstavla för
+detektoranläggning
+Orienteringstavla för
+detektoranläggning
+med tilläggsskylt
+”avstånd”
+1.10 SPÅRNUMMERTAVLA
+En spårnummertavla kan finnas som anger vilken beteckning ett visst 
+spår har på en driftplats.
+1
+Spårnummertavla
+Vit U-tavla med siffror
+240
+40  
+20 Sidospår
+3.18  LJUDSIGNALTAVLA
+En ljudsignaltavla anger att föraren ska ge ljudsignal ”tåg kommer”.
+Den kan vara försedd med följande tilläggsskyltar:
+• tilläggsskylt ”dagtid”
+• tilläggsskylt ”V”
+• tilläggsskylt ”A”.
+Ljudsignaltavla
+Ljudsignaltavla
+med tilläggsskylt
+”dagtid”
+Ljudsignaltavla
+med tilläggsskylt
+”V”
+Ljudsignaltavla
+med tilläggsskylt
+”A”
+”Tåg kommer” ska ges vid tavlan.
+”Tåg kommer” ska ges vid tavlan mellan klockan 06.00 och 
+22.00.
+”Tåg kommer” ska ges dels vid tavlan, dels vid en punkt ungefär 
+mitt emellan ljudsignaltavlan och den följande plankorsningen.
+Är sikten nedsatt, till exempel vid dimma, snöyra, kraftigt regn, 
+ska ”tåg kommer” ges upprepade gånger fram till plankorsning-
+en.
+Finns före plankorsningar utan vägskyddsanläggning.
+”Tåg kommer” ska ges dels vid tavlan, dels upprepade gånger 
+tills den följande arbetsplatsen har uppnåtts eller tills föraren 
+bedömer att en tågvarnare har uppfattat fordonssättet.
+En ljudsignaltavla med tilläggsskylt ”A” sätts upp tillfälligt som 
+en del i skyddet för personalen vid en arbetsplats. Den får inte 
+finnas uppsatt när inget arbete pågår vid arbetsplatsen.
+ Betydelse
+Tåg Kommer
+Ljudsignaltavla m tillägg Dagtid
+Ljudsignaltavla m tillägg V
+V
+Ljudsignaltavla m tillägg A
+A
+41
+20 Sidospår
+3.19  LJUDSIGNALER
+”Tåg kommer”
+Signalen ”tåg kommer” ska ges som en varningssignal med tyfon  
+eller vissla i följande fall:
+• Vid och efter en ljudsignaltavla enligt reglerna för ljudsignal-
+tavlan.
+• När föraren bedömer att personer i eller i farlig närhet av spå-
+ret behöver varnas. När personer behöver varnas vid igångsätt-
+ning eller vid låg hastighet får signalen inskränkas till ett kort 
+ljud.
+• När ett vägfordon närmar sig en plankorsning och det ser ut 
+som om det inte kommer att stanna.
+”Uppfattat”
+Signalen ”uppfattat” ges antingen som ljudsignal med tyfon eller 
+vissla eller med strålkastarblinkningar.
+”Uppfattat” ges som bekräftelse på att en signal som inte kan eller 
+ska åtlydas genast är uppfattad.
+”Fara”
+En lång signal, cirka 3 sekunder
+”tåg kommer”
+En kort signal
+Blinkning med ett fordons strålkastare 
+två gånger till eller från helljus
+”uppfattat
+Nödbromsning behövs.
+Hjälp behövs på grund av något missöde.
+ Betydelse
+Upprepade 
+korta ljud
+”fara”
+42  
+20 Sidospår
+3.20  SIGNALER PÅ FORDON VID VÄXLING
+Framändessignal och bakändessignal vid växling
+Vid växling ska framändessignal och bakändessignal visas på 
+växlingssätt som består av motorvagnar samt på andra verksamma 
+drivfordon. Syftet är
+• att utmärka framänden och bakänden, så att man i vissa situa-
+tioner kan avgöra vad signalerna ”framåt” eller ”back” innebär
+• att fordonet ska kunna uppmärksammas i mörker.
+Framändessignal består av vita sken
+1. på vågrät linje och däröver två vita sken placerade vågrätt nära 
+varandra centralt eller ett centralt placerat vitt sken
+2. två vita sken på vågrät linje. Används om inte övre sken kan 
+visas enligt alternativ 1
+3. Ett eller flera vita sken placerade på annat sätt. Får endas 
+användas om fordonet inte är utrustat för att visa sken enligt 
+alternativ 1 eller 2 eller vid fel på en eller flera strålkastare.
+Bakändessignal består av ett eller två fasta eller blinkande röda sken 
+från en eller två fasta slutsignallyktor. Dessutom kan samtidigt två 
+vita sken visas på en vågrät linje.
+Bakändessignal
+72   3 Signaler  - Gemensamma regler, G Övrig information
+3.4 FRAMÄNDESSIGNAL OCH BAKÄNDESSIGNAL VID VÄXLING
+Vid växling ska framändessignal och bakändessignal visas på växlings-
+sätt som består av motorvagnar samt på andra verksamma drivfordon. 
+Syftet är
+• att utmärka framänden och bakänden, så att man i vissa situationer 
+kan avgöra vad signalerna ”framåt” eller ”back” innebär
+• att fordonet ska kunna uppmärksammas i mörker.
+Framändessignal består av vita sken med samma utseende som front-
+signal. Bakändessignal består av ett eller två fasta eller blinkande röda 
+sken från en eller två fasta slutsignallyktor. Dessutom kan samtidigt 
+två vita sken visas på
+en vågrät linje.
+Exempel på framändessignal vid växling
+Exempel på framändessignal Exempel på bakändessignal 
+Exempel på bakändessignal vid växling
+Om det sista fordonet inte är utrustat för att kunna visa slutsignal 
+enligt ovan, eller vid fel på utrustningen, gäller följande:
+• Slutsignal får visas med blinkande i stället för fast rött sken.
+• Slutsignal får visas från endast en fast slutsignallykta.
+• På resandetåg får slutsignal får visas enligt reglerna för andra tåg.
+• Slutsignal får visas med rött sken från flyttbara gula och röda slutsig-
+nallyktor av äldre utformning.
+• Som dagsignal får slutsignal utgöras av flyttbara slutsignalskärmar 
+som är icke reflekterande, gula och röda och av äldre utformning, 
+eller av släckta flyttbara slutsignallyktor.
+ I första hand ska flyttbara slutsignalskärmar eller slutsignallyktor 
+placeras på fordonets bakre gavel. På fordon med sidoplacerade hållare 
+ska de sättas upp i den på vardera sidan bakersta hållaren.
+Slutsignalskärm
+72   3 Signaler  - Gemensamma regler, G Övrig information
+3.4 FRAMÄNDESSIGNAL OCH BAKÄNDESSIGNAL VID VÄXLING
+Vid växling ska framändessignal och bakändessignal visas på växlings-
+sätt som består av motorvagnar samt på andra verksamma drivfordon. 
+Syftet är
+• att utmärka framänden och bakänden, så att man i vissa situationer 
+kan avgöra vad signalerna ”framåt” eller ”back” innebär
+• att fordonet ska kunna uppmärksammas i mörker.
+Framändessignal består av vita sken med samma utseende som front-
+signal. Bakändessignal består av ett eller två fasta eller blinkande röda 
+sken från en eller två fasta slutsignallyktor. Dessutom kan samtidigt 
+två vita sken visas på
+en vågrät linje.
+Exempel på framändessignal vid växling
+Exempel på framändessignal Exempel på bakändessignal 
+Exempel på bakändessignal vid växling
+Om det sista fordonet inte är utrustat för att kunna visa slutsignal 
+enligt ovan, eller vid fel på utrustningen, gäller följande:
+• Slutsignal får visas med blinkande i stället för fast rött sken.
+• Slutsignal får visas från endast en fast slutsignallykta.
+• På resandetåg får slutsignal får visas enligt reglerna för andra tåg.
+• Slutsignal får visas med rött sken från flyttbara gula och röda slutsig-
+nallyktor av äldre utformning.
+• Som dagsignal får slutsignal utgöras av flyttbara slutsignalskärmar 
+som är icke reflekterande, gula och röda och av äldre utformning, 
+eller av släckta flyttbara slutsignallyktor.
+ I första hand ska flyttbara slutsignalskärmar eller slutsignallyktor 
+placeras på fordonets bakre gavel. På fordon med sidoplacerade hållare 
+ska de sättas upp i den på vardera sidan bakersta hållaren.
+Slutsignalskärm
+Framändessignal Bakändessignal
+43
+20 Sidospår
+3.21  ÄLDRE SIGNALERINGSFORMER FÖR ANVÄNDNING  
+VID VÄXLING
+Rangersignal
+Det kan förekomma rangersignaler av äldre utformning. De är ljus-
+signaler. I infrastrukturförvaltarens säkerhetsbestämmelser anges 
+var det finns sådana rangersignaler.
+Betydelse
+Samma som för handsignal ”framåt”.
+Samma som för handsignal ”back”.
+Hastigheten ska ökas.
+När signaleringen upphör ska hastigheten hållas      
+oförändrad tills nästa signal ges.
+Stanna snarast möjligt.
+Framåt
+Back
+Back, öka hastigheten
+Stopp
+”framåt”
+”back”
+”back, öka 
+hastigheten”
+”stopp”
+3.22  TAVLA ”GRÄNS MOT DRIFTPLATSDEL”
+Tavla ”gräns mot driftplatsdel” kan förekomma i följande äldre utformning. Tavlan anger signatu-
+ren för den driftplatsdel som är belägen bortom tavlan.
+Tavla  
+”gräns mot driftplatsdel”
+Abc
+st-gräns
+Bakändessignal
+44  
+20 Sidospår
+4  Säkerhetskommunikation
+Samtal om säkerhet ska vara kortfattade och entydiga. Den som talar 
+ska använda de termer och uttryck som finns i dessa trafikbestäm-
+melser.
+Var och en ska medverka till att inga missförstånd uppstår. Den som 
+är osäker på vad någon säger eller menar ska be den andre att förtyd-
+liga sig.
+4.1  IDENTIFIERING OCH ANMÄLAN
+Varje samtal om säkerhet utom nödmeddelanden ska inledas med 
+att samtalsparterna identifierar sig och att de försäkrar sig om att de 
+har kontakt med rätt part. Om kommunikationen skulle avbrytas ska 
+parterna åter identifiera sig när de tar upp kommunikationen.
+45
+20 Sidospår
+5  Växling
+Växling används huvudsakligen för att flytta spårfordon inom trafik-
+platser. All växling ska ske som siktrörelse.
+Om ett växlingssätt innehåller småfordon, och därför inte med 
+säkerhet kortsluter spårledningen, gäller särskilda regler för vissa 
+situationer. 
+5.1  PLANERA VÄXLING
+Växling på sidospår ska planeras i en växlingsplan som godkänns av 
+trafikledningen eller infrastrukturförvaltaren. 
+På sidospår får växling genomföras utan muntlig överenskommelse 
+eller starttillstånd under förutsättning att det finns en skyddsväxel 
+eller spårspärr som skyddar intilliggande huvudspår.
+Infrastrukturförvaltarens säkerhetsbestämmelser kan dock ange 
+att muntliga överenskommelser eller starttillstånd krävs även på 
+sidospår.
+Växlingsplanen
+Växlingsplanen ska innehålla följande uppgifter:
+• växlingens beteckning
+• växlingsområdet
+• växlingens syfte
+• när växlingen ska utföras.
+Växlingsområde
+Ett växlingsområde är det sammanhängande område som upplåts för 
+en växling.
+Växlingsområdet behöver inte vara fullständigt geografiskt definie-
+rat. Vid vägväxling utgörs växlingsområdet av den låsta växlingsväg 
+som är avsedd för växlingen..
+Växlingens tillsyningsman, förare och signalgivare
+Järnvägsföretaget ska utse en tillsyningsman som ansvarar för trafik-
+säkerheten i samband med växlingen. Om inget annat har angetts så 
+är föraren tillsyningsman.
+Tillsyningsmannen ansvarar också för kontakten med den funktion 
+som infrastrukturförvaltaren har utsett och med andra tillsynings-
+män. Tillsyningsmannen ska ha tillgång till växlingsplanen där sådan 
+finns.
+Tillsyningsmannen ska normalt ha god kännedom om växlingsom-
+rådets spåranläggningar och tillräcklig geografisk kännedom för att 
+kunna avgöra att växlingsområdet stämmer överens med uppgifterna 
+46  
+20 Sidospår
+i växlingsplanen. Tillsyningsmannen ska även ha god kännedom om 
+de särskilda bestämmelser som gäller för växlingsområdet och den 
+aktuella växlingen.
+Om tillsyningsmannen saknar god kännedom om växlingsområdet 
+och de särskilda bestämmelser som gäller där ska hen kontakta sin 
+arbetsledning.
+Tillsyningsmannen ska bestämma vem som ska besluta om igång-
+sättning och vem som ska hålla uppsikt i rörelseriktningen. Det kan 
+vara tillsyningsmannen, föraren eller en av tillsyningsmannen utsedd 
+signalgivare som har dessa arbetsuppgifter. Tillsyningsmannen ska 
+instruera föraren och signalgivaren om hur växlingen ska gå till.
+Föraren ansvarar för att manövrera drivfordonet vid växlingen. Fö-
+raren och tillsyningsmannen får vara samma person om dessa båda 
+roller går att förena.
+Järnvägsföretaget kan även bestämma att en växling ska beman-
+nas med fler funktioner som har arbetsuppgifter med betydelse för 
+trafiksäkerheten. Fördelningen av arbetsuppgifterna samt villkor för 
+när flera funktioner behövs ska järnvägsföretaget bestämma.
+Grundläggande krav på fordon
+Innan växlingen får starta ska föraren förvissa sig om att rivfordonet
+• är utrustat enligt järnvägsföretagets bestämmelser
+• är utrustat med fungerande broms
+• är försett med fram- och bakändessignal samt utrustning för 
+att kunna ge ljudsignaler enligt reglerna i avsnitt 3.15 Ljudsig-
+naler och avsnitt 3.16 Signaler på fordon vid växling.
+Tillsyningsmannen ansvarar för att de fordon som följer med i 
+växlingssättet får framföras på de spår som ska användas och att 
+fordonen är i sådant skick att de kan flyttas.
+Tillsyningsmannen ansvarar även för att det finns fungerande broms 
+på andra fordon i växlingssättet om det krävs enligt reglerna under 
+rubriken 6 Broms.
+5.2  ANORDNA VÄXLING
+Om det förekommer samtidiga trafikverksamheter inom växlingsom-
+rådet ska tillsyningsmannen själv ansvara för att överenskommelser 
+om försiktighetsåtgärder och samråd genomförs med de trafikverk-
+samheter som krävs.
+På sidospår där omfattningen av trafikverksamheterna motiverar 
+det ska infrastrukturförvaltaren se till att det finns en funktion som 
+kan upplysa om vilka växlingar och A-skydd som pågår. Det ska 
+framgå av infrastrukturförvaltarens säkerhetsbestämmelser för vilka 
+sidospår infrastrukturförvaltaren har beslutat att en sådan funktion 
+47
+20 Sidospår
+finns. Vid växling på sådana sidospår ska tillsyningsmannen kontakta 
+den funktion som infrastrukturförvaltaren har utsett för att få upp-
+lysning om vilka växlingar och A-skydd som finns inom växlingsom-
+rådet samt kontaktvägar till dem. Tillsyningmannen ansvarar för att 
+kontakta berörda tillsyningsmän för överenskommelser eller samråd.
+Infrastrukturförvaltarens säkerhetsbestämmelser kan ange vem som 
+får lämna medgivande att passera en dvärgsignal som visar ”stopp”. 
+Om detta inte anges i infrastrukturförvaltarens säkerhetsbestämmel-
+ser får tillsyningsmannen själv avgöra om dvärgsignalen kan passeras 
+utan fara.
+Samtidiga trafikverksamheter
+Om växlingsområdet helt eller delvis är upplåtet för A-skydd får 
+växlingen starta först efter samråd mellan tillsyningsmannen och de 
+andra trafikverksamheternas tillsyningsmän.
+Tillsyningsmannen
+• genomför samråden
+• dokumenterar samrådens innehåll.
+Det är alltid den  
+senast tillkommande  
+tillsyningsmannen som  
+kontaktar de övriga  
+tillsyningsmännen för samråd.
+Om flera växlingssätt växlar samtidigt inom samma växlingsområde 
+och växlingssätten inte är skyddade mot varandra till exempel genom 
+växlar som är låsta i avvisande läge eller genom bromsslädar, signaler 
+eller liknande, ska tillsyningsmännen komma överens om särskilda 
+försiktighetsåtgärder. Tillsyningsmannen ska informera både föraren 
+och eventuella signalgivare om försiktighetsåtgärderna.
+Samråd
+Samråden ska klarlägga om andra trafikverksamheter kan påverka 
+växlingen och hur detta i så fall ska hanteras. Alla som deltar i ett 
+samråd ska dokumentera samrådets innehåll.
+Samråden ska omfatta
+• avstämning av trafikverksamheternas art, sluttider och positio-
+ner
+• eventuella risker för överbryggning av spänning till en kontakt-
+ledning som ska vara spänningslös, se figur 1
+• förhållanden som minskar banans farbarhet
+• hantering av vägskyddsanläggningar
+• andra faktorer som enligt tillsyningsmannens bedömning är av 
+betydelse för trafiksäkerheten.
+Om tillsyningsmannen för växlingen samtidigt är tillsyningsman för 
+ett pågående A-skydd som berör växlingen krävs dock inte att sam-
+råd genomförs och dokumenteras.
+48  
+20 Sidospår
+Figur 1. Vid arbete på eller i närheten av kontaktledningen ska denna vara frånkopplad, spänningspro-
+vad och arbetsjordad för att inte orsaka livsfara. Men en spänningslös kontaktledning kan plötsligt 
+göras spänningssatt av ett elfordon genom överbryggning.
+Starttillstånd
+På sidospår krävs starttillstånd om så anges i infrastrukturförvalta-
+rens säkerhetsbestämmelser. 
+Hur starttillstånd ges 
+På signalkontrollerat sidospår får starttillstånd till växling lämnas 
+genom signalbeskedet ”rörelse tillåten, fri väg” eller ”rörelse tillåten, 
+hinder finns” i en dvärgsignal.
+I övriga fall lämnas starttillståndet muntligt.
+5.3  GENOMFÖRA VÄXLING
+I de fall det krävs starttillstånd startar växlingen när tillsyningsman-
+nen får starttillstånd. 
+En växling som inte kräver starttillstånd startar när växlingssättet 
+sätts i rörelse.
+Växlingen ska ske med särskild försiktighet om växlingssättet medför 
+en vagn som är skadad eller vars last inte är fullt säkrad, till exempel 
+en vagn som inte är färdiglastad eller vagn med last som har kopplats 
+ur ett tåg på grund av lastförskjutning. Växling  ska också ske med 
+särskild försiktighet om växlingen medför personer eller om den går 
+mot fordon med personer.
+Tillsyningsmannens närvaro
+När växling pågår ska tillsyningsmannen befinna sig på eller intill 
+växlingssättet.
+49
+20 Sidospår
+Växlingens största tillåtna hastighet
+Växlingens största tillåtna hastighet är den lägsta av följande hastig-
+heter:
+• växlingssättets största tillåtna hastighet
+• spårets största tillåtna hastighet
+• halv eller hel siktfart, beroende på signalbesked.
+Hel siktfart får endast tillämpas om dvärgsignalen för dvärgsignal-
+sträckan visade signalbeskedet ”rörelse tillåten, fri väg”. I övrigt 
+gäller halv siktfart.
+Föraren ansvarar för att hastigheten anpassas till de förhållanden 
+som föraren känner till samt att växlingssättet inte överskrider spå-
+rets eller växlingssättets största tillåtna hastighet.
+Växling med redskap som inte är spårgående
+Vid växling med ett vägfordon eller redskap som inte går på spåret, 
+till exempel en traktor eller ett linspel, får växlingens hastighet inte 
+vara högre än vanlig gånghastighet (cirka 3 km/tim eller 1 m/s).
+Igångsättning
+Ett växlingssätt får inte sättas igång utan att den som ska besluta 
+som igångsättning har gett signal eller lämnat motsvarande muntligt 
+besked. Innan växlingssättet sätts igång ska den som beslutar om det 
+förvissa sig om att igångsättningen kan ske utan fara. Personer som 
+befinner sig i närheten av växlingen ska vid behov varnas. Kranar, 
+lastutrustning och liknande ska vara i sådant läge att de inte hin-
+drar växlingen. På fordon som medför personer ska dörrarna vara 
+stängda.
+Uppsikt i rörelseriktningen
+Uppsikt ska hållas i rörelseriktningen både på området framför 
+växlingssättet och på anslutande spår. Det finns dock undantag från 
+kravet på uppsikt i rörelseriktningen, se reglerna under rubriken 
+Växling utan uppsikt i rörelseriktningen. 
+Om föraren är främst i rörelseriktningen ska hen hålla uppsikt i 
+rörelseriktningen vid en växling. Om det inte är möjligt för föraren 
+att hålla uppsikt i rörelseriktningen trots att hen befinner sig på driv-
+fordonets främsta ände ska hen meddela detta till tillsyningsmannen. 
+Tillsyningsmannen eller en särskild signalgivare ska då hålla uppsikt 
+i rörelseriktningen.
+Den som håller uppsikt i rörelseriktningen ansvarar för att växlings-
+sättet inte överskrider halv eller hel siktfart beroende på signalbe-
+sked samt att andra hastighetsbegränsningar inte överskrids. Den 
+som håller uppsikten ansvarar även för att växlar och spårspärrar 
+kontrolleras när så krävs samt att portar, grindar och liknande inte 
+50  
+20 Sidospår
+hindrar växlingen.
+Kontakt med föraren
+Den som håller uppsikt i rörelseriktningen ska ha ständig kontakt 
+med föraren när växlingen är i rörelse. Om kontakten bryts ska föra-
+ren stanna växlingssättet. Föraren behöver dock inte stanna växlings-
+sättet om kontakten bryts kortvarigt, till exempel vid koppling, gång 
+i växelkurva eller passage av föremål som tillfälligt skymmer sikten. 
+Föraren behöver heller inte stanna växlingssättet när kontakten bryts 
+om den som håller uppsikt i rörelseriktningen har en signal- och 
+bromsapparat eller motsvarande utrustning. Kontakten kan upp-
+rätthållas med en talförbindelse. Om ett radiosystem nvänds, ska det 
+vara en sluten radioförbindelse. Kontakt anses vara upprätthållen 
+med föraren om det finns tonsignalering eller motsvarande, eller om 
+föraren hör regelbundet tal från signalgivaren.
+Växling utan uppsikt i rörelseriktningen
+Infrastrukturförvaltarens säkerhetsbestämmelser får ange att väx-
+ling utan uppsikt i rörelseriktningen får bedrivas inom ett avgränsat 
+spårområde om följande villkor är uppfyllda:
+• Inga andra fordonsrörelser kan komma in i växlingsområdet.
+• Inom växlingsområdet får det inte finnas plankorsningar, platt-
+formsövergångar, nedsänkta spår, gångvägskorsningar eller 
+något annat område dit allmänheten har tillträde.
+Passage av plankorsningar och nedsänkta spår
+Den som håller uppsikt i rörelseriktningen ansvarar för att väg-
+trafikanter och allmänhet varnas innan ett växlingssätt förs in i en 
+plankorsning. Om det finns en vägskyddsanläggning ska den spärra 
+vägtrafiken. Om den är felaktig eller om det saknas vägskyddsanlägg-
+ning ska vägtrafikanterna varnas av vakt med en röd flagga eller en 
+lampa med rött sken enligt vägmärkesordningen (2007:90).
+Vid växling på nedsänkt spår på ett område dit allmänheten har 
+tillträde ska en vakt gå kort före växlingssättet och varna vägtrafi-
+kanterna med en utvecklad röd signalflagga eller en lykta med rött 
+sken. Infrastrukturförvaltarens säkerhetsbestämmelser får ange att 
+varning med vakt som går före växlingssättet inte behövs.
+Det kan i infrastrukturförvaltarens säkerhetsbestämmelser finnas 
+bestämmelser för förenklad bevakning av en plankorsning. Något av 
+följande alternativ ska anges:
+1. Vakt bevakar 
+Plankorsningen ska bevakas av vakt. Vakten ska varna vägtra-
+fikanterna genom signal med utsträckt arm med en röd flagga 
+eller lykta med rött sken. För vissa plankorsningar kan det vara 
+51
+20 Sidospår
+föreskrivet att det ska finnas vakt på båda sidor om spåret.
+2. Stopp före 
+Rörelsen ska stanna omedelbart före plankorsningen. Den får 
+fortsätta först sedan den som svarar för uppsikten i rörelse-
+riktningen har förvissat sig om att det inte finns något hinder.
+Främsta fordonet ska vara bemannat.
+3. 10 km/tim 
+Rörelsen får inte hålla högre hastighet än 10 km/tim över plan-
+korsningen. Främsta fordonet ska vara bemannat.
+4. Vakt går före 
+Vakt ska gå kort före växlingssättet och varna vägtrafikanter 
+genom signal med utsträckt arm med en röd flagga eller lykta 
+med rött sken.
+Det kan också anges att en plankorsning med förenklad bevakning är 
+förstärkt med ljussignaler mot vägen. 
+Skjutsning och släppning
+Följande regler som gäller vid skjutsning gäller även vid släppning. 
+20  10E Växling - System E2 och E3, A Gemensamma regler
+3.7 SKJUTSNING OCH SLÄPPNING
+Följande regler som gäller vid skjutsning gäller även vid släppning.
+Innan ett spårfordon får skjutsas ska den som beslutar om igång-
+sättning förvissa sig om att skjutsningen kan genomföras utan fara 
+och att skjutsade spårfordon inte kan komma ut i en tågväg. När ett 
+spårfordon har satts i rörelse genom skjutsning behöver inte upp-
+sikt längre hållas i rörelseriktningen för detta spårfordon.
+För skjutsning på huvudspår eller ett spår som kan ansluta till ett 
+huvudspår krävs ett muntligt starttillstånd av tågklareraren, om 
+inte annat anges i infrastrukturförvaltarens säkerhetsbestämmelser.
+För skjutsning mot en dvärgsignal i stopp eller en signalpunktstavla 
+som utgör gräns för växlingsområdet krävs ett särskilt medgivande 
+av tågklareraren om vagnarna kan rulla mot och förbi signalen eller 
+signalpunktstavlan.
+Vagnar med varningsetikett 15 (se figur 2) får inte skjutsas. Av 
+hänsyn till bland annat skaderisk på fordon, last och personer får 
+följande fordonstyper inte skjutsas eller följa med vid skjuts, oav-
+sett märkning på fordon eller vagnskort:
+• personvagn
+• vagn med en last som vilar även på en annan vagn
+• fordon som är kopplade med övergångskoppel
+• vagn med last vars läge kan medföra fara eller skada på godset
+• småfordon.
+Innan skjutsning sker i riktning mot ett fordon eller en fordons-
+grupp enligt uppräkningen ovan ska den som beslutar om igång-
+sättning se till att två bromsskor eller en bromssläde är utlagda på 
+ett sådant avstånd att det inte kan uppstå några stötar.
+ 
+Ytterligare restriktioner för skjutsning kan finnas i infrastruktur-
+förvaltarens eller järnvägsföretagets säkerhetsbestämmelser.
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 2. Varningsetikett nr 15Figur 2. Varningsetikett nr 15
+Innan ett spårfordon får skjutsas ska den som beslutar om igångsätt-
+ning förvissa sig om att skjutsningen kan genomföras utan fara och 
+att skjutsade spårfordon inte kan komma ut i en tågfärdväg. När ett 
+spårfordon har satts i rörelse genom skjutsning behöver inte uppsikt 
+längre hållas i rörelseriktningen för detta spårfordon.
+Vagnar med varningsetikett 15 (se figur 2) får inte skjutsas. Av 
+hänsyn till bland annat skaderisk på fordon, last och personer får 
+52  
+20 Sidospår
+följande fordonstyper inte skjutsas eller följa med vid skjuts, oavsett 
+märkning på fordon eller vagnskort:
+• personvagn
+• vagn med en last som vilar även på en annan vagn
+10E Växling - System E2 och E3, A Gemensamma regler   21
+Försiktig skjutsning av vissa fordon
+Detta avsnitt behandlar fordon som ska skjutsas extra försiktigt. 
+Fordon med märkningen Skyddas för växlingsstötar (se figur 3) eller 
+med varningsetikett för farligt gods ska handbromsas eller stoppas 
+med två bromsskor.
+Om fordon med märkningen Får ej utsättas för stöt, Växlas försiktigt 
+(VF), Skyddas för växlingsstötar eller med varningsetikett 13 (se 
+figur 4) för farligt gods skjutsas eller medförs vid skjutsning, ska 
+både kopplen mellan de fordon som ingår i skjutsen och kopplen 
+mellan fordon i övriga växlingssättet vara väl åtdragna.
+Innan en gasvagn eller ett fordon med varningsetikett nummer 1, 
+1.4, 1.5 eller 1.6 för farligt gods skjutsas ska föregående skjuts i sin 
+helhet ha passerat skiljeväxeln till sitt destinationsspår.
+Efter skjutsning med något av dessa fordon får en ny skjutsning inte 
+göras förrän skjutsen med det farliga godset i sin helhet har pas-
+serat skiljeväxeln till destinationsspåret.
+Vagnar som ska växlas extra försiktigt
+Vagnar med märkningen Skyddas för växlingsstötar eller med var-
+ningsetikett 15 får inte växlas på ett sådant vis att de kan stöta till 
+andra fordon eller stötas till av andra fordon.
+Vagnar med varningsetikett 15 får flyttas endast med tillkopplat 
+drivfordon.
+3.8 OMLÄGGNING AV VÄXLAR OCH SPÅRSPÄRRAR
+Den som lägger om en växel ansvarar för att växeln inte läggs om 
+under ett fordonssätt och att den sluter i det nya läget. Om en växel 
+som läggs om lokalt inte kan fås att sluta i det ena eller andra läget, 
+ska tillsyningsmannen innan platsen lämnas underrätta tågklare-
+raren. Övervakas området inte av någon tågklarerare, underrät-
+tas infrastrukturförvaltaren. Kan underrättelse inte lämnas, ska 
+tillsyningsmannen ombesörja att växeln skyddas från motväxelrikt-
+ningen med en hindertavla.
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 4. Varningsetikett nr 13
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 3. Skyddas för växlingsstötarFigur 3. Skyddas för växlingsstötar.
+• fordon som är kopplade med övergångskoppel
+• vagn med last vars läge kan medföra fara eller skada på godset
+• småfordon. 
+Innan skjutsning sker i riktning mot ett fordon eller en fordonsgrupp 
+10E Växling - System E2 och E3, A Gemensamma regler   21
+Försiktig skjutsning av vissa fordon
+Detta avsnitt behandlar fordon som ska skjutsas extra försiktigt. 
+Fordon med märkningen Skyddas för växlingsstötar (se figur 3) eller 
+med varningsetikett för farligt gods ska handbromsas eller stoppas 
+med två bromsskor.
+Om fordon med märkningen Får ej utsättas för stöt, Växlas försiktigt 
+(VF), Skyddas för växlingsstötar eller med varningsetikett 13 (se 
+figur 4) för farligt gods skjutsas eller medförs vid skjutsning, ska 
+både kopplen mellan de fordon som ingår i skjutsen och kopplen 
+mellan fordon i övriga växlingssättet vara väl åtdragna.
+Innan en gasvagn eller ett fordon med varningsetikett nummer 1, 
+1.4, 1.5 eller 1.6 för farligt gods skjutsas ska föregående skjuts i sin 
+helhet ha passerat skiljeväxeln till sitt destinationsspår.
+Efter skjutsning med något av dessa fordon får en ny skjutsning inte 
+göras förrän skjutsen med det farliga godset i sin helhet har pas-
+serat skiljeväxeln till destinationsspåret.
+Vagnar som ska växlas extra försiktigt
+Vagnar med märkningen Skyddas för växlingsstötar eller med var-
+ningsetikett 15 får inte växlas på ett sådant vis att de kan stöta till 
+andra fordon eller stötas till av andra fordon.
+Vagnar med varningsetikett 15 får flyttas endast med tillkopplat 
+drivfordon.
+3.8 OMLÄGGNING AV VÄXLAR OCH SPÅRSPÄRRAR
+Den som lägger om en växel ansvarar för att växeln inte läggs om 
+under ett fordonssätt och att den sluter i det nya läget. Om en växel 
+som läggs om lokalt inte kan fås att sluta i det ena eller andra läget, 
+ska tillsyningsmannen innan platsen lämnas underrätta tågklare-
+raren. Övervakas området inte av någon tågklarerare, underrät-
+tas infrastrukturförvaltaren. Kan underrättelse inte lämnas, ska 
+tillsyningsmannen ombesörja att växeln skyddas från motväxelrikt-
+ningen med en hindertavla.
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 4. Varningsetikett nr 13
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 3. Skyddas för växlingsstötar
+Figur 4. Varningsetikett nr 13.
+enligt uppräkningen ovan ska den som beslutar om igångsättning 
+se till att två bromsskor eller en bromssläde är utlagda på ett sådant 
+avstånd att det inte kan uppstå några stötar.
+Ytterligare restriktioner för skjutsning kan finnas i infrastrukturför-
+valtarens eller järnvägsföretagets säkerhetsbestämmelser 
+Försiktig skjutsning av vissa fordon
+Detta avsnitt behandlar fordon som ska skjutsas extra försiktigt. 
+Fordon med märkningen Skyddas för växlingsstötar (se figur 3) eller 
+med varningsetikett för farligt gods ska handbromsas eller stoppas 
+med två bromsskor. 
+Om fordon med märkningen Får ej utsättas för stöt, Växlas försiktigt 
+53
+20 Sidospår
+(VF), Skyddas för växlingsstötar eller med varningsetikett 13 (se figur 
+4) för farligt gods skjutsas eller medförs vid skjutsning, ska både 
+kopplen mellan de fordon som ingår i skjutsen och kopplen mellan 
+fordon i övriga växlingssättet vara väl åtdragna.
+Innan en gasvagn eller ett fordon med varningsetikett nummer 1, 1.4, 
+1.5 eller 1.6 för farligt gods skjutsas ska föregående skjuts i sin helhet 
+ha passerat skiljeväxeln till sitt destinationsspår.
+Efter skjutsning med något av dessa fordon får en ny skjutsning inte 
+göras förrän skjutsen med det farliga godset i sin helhet har passerat 
+skiljeväxeln till destinationsspåret.
+Vagnar som ska växlas extra försiktigt
+Vagnar med märkningen Skyddas för växlingsstötar eller med 
+varningsetikett 15 får inte växlas på ett sådant vis att de kan stöta till 
+andra fordon eller stötas till av andra fordon.
+Vagnar med varningsetikett 15 får flyttas endast med tillkopplat 
+drivfordon. 
+Omläggning av växlar och spårspärrar
+Den som lägger om en växel ansvarar för att växeln inte läggs om 
+under ett fordonssätt och att den sluter i det nya läget. Om en växel 
+som läggs om lokalt inte kan fås att sluta i det ena eller andra läget, 
+ska tillsyningsmannen innan platsen lämnas underrätta infrastruk-
+turförvaltaren. Kan underrättelse inte lämnas, ska tillsyningsman-
+nen ombesörja att växeln skyddas från motväxelriktningen med en 
+hindertavla.
+Om en växling sker i närheten av en centralt omläggbar växel eller 
+spårspärr får central omläggning endast ske under någon av följande 
+förutsättningar:
+• Den som lägger om växeln eller spårspärren kan överblicka 
+området vid växeln respektive spårspärren och därigenom 
+förvissa sig om att omläggningen kan ske utan fara.
+• En annan växel ligger i avvisande läge så att spårfordon hin-
+dras att komma in i den växel eller spårspärr som läggs om.
+• En dvärgsignal före växeln har ställts till ”stopp” och tidsut-
+lösningen i ställverket har löpt ut. Om tidsutlösning saknas ska 
+dvärgsignalen ha visat ”stopp” i minst 30 sekunder.
+• Den som lägger om växeln eller spårspärren har tagit kontak 
+med tillsyningsmannen som har bekräftat att omläggning kan 
+ske utan fara.
+Tillfällig uppställning av spårfordon
+Om ett spårfordon ställs upp under pågående växling ansvarar den 
+54  
+20 Sidospår
+som ställer upp spårfordonet för att det säkras så att det inte kommer 
+i rullning.
+Växling över växlingsvall
+Infrastrukturförvaltarens och järnvägsföretagets  säkerhetsbestäm-
+melser ska innehålla särskilda regler för växling över växlingsvall.
+Passage av signaler i ”stopp”
+Infrastrukturförvaltarens säkerhetsbestämmelser kan ange vem som 
+får lämna medgivande att passera en dvärgsignal eller skyddsstopp-
+lykta som visar ”stopp”. Om detta inte anges i infrastrukturförvalta-
+rens säkerhetsbestämmelser får tillsyningsmannen själv avgöra om 
+signalen kan passeras utan fara.
+Obehörig passage av signal i stopp 
+Om en växling utan medgivande har passerat en signal som visar 
+”stopp” ska föraren omedelbart stanna växlingen. För fortsatt färd  
+gäller regler i infrastrukturförvaltarens säkerhetsbestämmelser En 
+växling avslutas genom att tillsyningsmannen utför de åtgärder som 
+anges nedan.
+5.4  AVSLUTA VÄXLING
+En växling avslutas genom att tillsyningsmannen utför de åtgärder 
+som anges nedan. Tillsyningsmannen ser till att
+• uppställda spårfordon står hinderfritt
+• uppställda spårfordon säkras mot rullning enligt reglerna 
+under rubriken 7 Säkrande av fordon. Om ett småfordon lämnas 
+på ett spår med spårledning för hinderfrihetskontroll ska tillsy-
+ningsmannen dessutom säkerställa att en sådan spårledning är 
+kortsluten, antingen med kontaktdon eller med ett storfordon.
+Avslutsanmälan
+Tillsyningsmannen ska anmäla växlingen avslutad om infrastruktur-
+förvaltarens säkerhetsbestämmelser kräver att avslutsanmälan görs.
+55
+20 Sidospår
+6  Broms
+6.1  KRAV PÅ BROMS
+Normalt ska huvudbromssystemet användas på de fordon med in-
+kopplad broms som ingår i växlingssättet.
+Växlingssättet får vara bromsat med endast drivfordonets broms, om 
+inte järnvägsföretagets säkerhetsbestämmelser anger annat.
+Infrastrukturförvaltarens säkerhetsbestämmelser kan ange krav på 
+broms vid växling.
+6.2  AVSTÄNGNING AV BROMS
+Järnvägsföretagens säkerhetsbestämmelser ska innehålla uppgifter 
+om när broms ska stängas av och hur det ska göras.
+6.3  AKTIV HUVUDBROMSKONTROLLER
+I ett huvudbromssystem får endast en huvudbromskontroller vara 
+aktiv åt gången.
+6.4  BROMSPROV
+Bromsprovets syfte
+Bromsprovet ska säkerställa att
+• huvudledningen är öppen och kan styra huvudbromssystemet 
+genom fordonssättet
+• huvudbromssystemet fungerar på varje fordon med inkopplad 
+broms.
+När bromsprov ska göras
+Bromsprov ska göras på ett växlingssätt
+• om infrastrukturförvaltarens säkerhetsbestämmelser kräver att 
+huvudbromssystemet används och
+• i de övriga fall som järnvägsföretagets säkerhetsbestämmelser 
+anger.
+Bromsprovet ska utföras som grundprov eller genomslagsprov.
+Grundprov
+Bromsprovaren ska kontrollera att bromsen fungerar på alla fordon 
+med inkopplad broms genom att bromsprova hela fordonssättet.
+Genomslagsprov
+Bromsprovaren ska kontrollera att huvudledningen är öppen genom 
+hela fordonssättet genom att bromsprova sista fordonet i fordonssät-
+tet. Om huvudbromssystemet inte omfattar hela fordonssättet, ska 
+det sista fordonet med inkopplad broms bromsprovas.
+56  
+20 Sidospår
+Förberedelser
+Innan ett bromsprov påbörjas ska bromsprovaren genomföra föl-
+jande kontroller på de fordon som ska bromsprovas:
+• Bromsar som inte är felaktiga ska vara inkopplade.
+• Parkeringsbroms eller handbroms ska vara helt loss.
+Hur bromsprov genomförs på ett växlingssätt med normal  
+tryckluftbroms
+Bromsprovet ska omfatta följande:
+• laddning
+• kontroll av att bromsen är loss före tillsättning
+• tillsättning av broms
+• kontroll av att bromsen är tillsatt
+• lossning av broms
+• kontroll av att bromsen är loss
+• besked om att bromsprovet är klart.
+Under bromsprovet ska växlingssättet stå stilla.
+Bromsprovets genomförande
+Ett grundprov och genomslagsprov med drivfordonet tillkopplat ska 
+genomföras på följande sätt.
+ Föraren
+• ser till att huvudledningen laddas till ett tryck på 5,0 bar.
+Bromsprovaren
+• kontrollerar under laddningen att huvudled-
+ningen är öppen genom hela fordonssättet när 
+ett grundprov ska utföras
+• kontrollerar att bromsen är loss på de fordon 
+som ska bromsprovas.
+• underrättar föraren om att bromsen kan tillsät-
+tas.
+ Föraren
+• tillsätter bromsen genom att sänka trycket i 
+huvudledningen med 0,5–0,6 bar. Om huvud-
+bromsventilens konstruktion kräver det, får 
+trycket sänkas med 0,6–0,7 bar.d
+Bromsprovaren
+• kontrollerar att bromsen har gått till på de for-
+don som ska bromsprovas
+• underrättar föraren om att bromsen kan lossas
+ 
+57
+20 Sidospår
+ Föraren
+• lossar bromsen genom att höja trycket i 
+huvudledningen till 5,0 bar, med huvudbroms-
+ventilen.
+Bromsprovaren
+• kontrollerar att bromsen har lossat på de fordon 
+som han tidigare kontrollerade att bromsen hade 
+gått till på
+• underrättar föraren om att bromsprovet är klart.
+Järnvägsföretaget får ha bestämmelser som innebär att bromsprovet 
+utförs på annat sätt.
+Järnvägsföretagens säkerhetsbestämmelser
+Järnvägsföretagens säkerhetsbestämmelser ska ange
+• hur man kontrollerar att bromsen på ett fordon är tillsatt och 
+loss
+• vilka åtgärder som ska vidtas vid funktionsstörningar i broms-
+systemet.
+Järnvägsföretagens säkerhetsbestämmelser får ange
+• en annan fördelning av arbetsuppgifterna vid bromsprov än 
+vad som anges ovan.
+Bromsprov på ett växlingssätt med annat huvudbromssystem
+Järnvägsföretagens säkerhetsbestämmelser ska ange hur bromsprov 
+utförs på växlingssätt med annat huvudbromssystem än normal 
+tryckluftbroms. Bestämmelserna ska säkra samma funktionalitet och 
+ska i tillämpliga delar följa reglerna under rubriken Hur bromsprov 
+genomförs på ett växlingssätt med normal tryckluftbroms.
+Bromsprov på ett växlingssätt utan huvudbromssystem
+Järnvägsföretagens säkerhetsbestämmelser ska ange hur bromsprov 
+utförs på växlingssätt som utgörs av ett ensamt spårfordon med 
+bromssystem som inte uppfyller kraven på ett huvudbromssystem.
+Förarens prov av huvudbromskontrollern och av direktbromsen
+När föraren ska använda en annan huvudbromskontroller än den 
+som har använts tidigare, ska hen prova att huvudledningen kan 
+manövreras med den nya huvudbromskontrollern. Föraren ska utföra 
+provet genom att iaktta att bromsen tillsätts och lossar på drivfordo-
+net eller manövervagnen.
+58  
+20 Sidospår
+Föraren ska kontrollera att direktbromsen fungerar
+• i samband med att fordonet funktionskontrolleras vid klargö-
+ringen
+• när en annan direktbromsventil ska börja användas, till exem-
+pel vid byte av förarplats
+• när drivfordonet har kopplats ifrån det övriga fordonssättet
+59
+20 Sidospår
+7  Säkrande av fordon
+Stillastående fordon ska säkras så att de inte rullar iväg oavsiktligt.
+7.1  PARKERINGSSPÅR
+Parkeringsspår är de delar av sidospår där lägre krav gäller för att 
+säkra uppställda fordon mot rullning än vad som gäller på andra spår.
+Parkeringsspår ska
+• vara plana eller ha en lutning upp till 2,5 promille och
+• ha skydd i form av skyddsväxel eller spårspärr som hindrar 
+fordon att rulla ut i ett huvudspår om den största tillåtna has-
+tigheten där är över 40 km/tim, eller ut på linjen.
+Parkeringsspår ska utgöras av alla sidospår, utom de sidospår som 
+infrastrukturförvaltaren har uteslutit. Infrastrukturförvaltarens 
+säkerhetsbestämmelser ska ange vilka sidospår som inte är parke-
+ringsspår.
+7.2  UPPSTÄLLNINGSBROMS
+En uppställningsbroms är en anordning som ska finnas för att säkra 
+uppställda fordon mot rullning. Den ska utgöras av något av följande:
+• en tillsatt handbroms
+• en tillsatt parkeringsbroms
+• en utlagd vagnförstängare
+• en utlagd bromssko som säkrar ett fordon i lutningsriktningen 
+på spår i tydlig lutning
+• två utlagda bromsskor som säkrar ett fordon i båda riktning-
+arna på spår som inte tydligt lutar.
+I första hand ska uppställningsbromsar tillsättas eller anordnas på 
+fordon med hög axellast.
+7.3  SÄKRANDE AV UPPSTÄLLDA FORDON
+När huvudbromssystemet vid normal tryckluftbroms används för att 
+säkra en fordonsgrupp mot rullning, ska huvudledningen tömmas. 
+En kopplingsventil lämnas öppen, om inte annat anges i järnvägsfö-
+retagets säkerhetsbestämmelser.
+Säkrande på parkeringsspår
+60  
+20 Sidospår
+På parkeringsspår ska fordonen säkras mot rullning med minst en 
+uppställningsbroms per påbörjad längd av fordonsgruppen om 300 
+meter.
+Vid uppställning i högst 1 timme kan spårfordonen i stället säkras 
+genom att man bromsar dem med huvudbromssystemet. Under på-
+gående växling på sidospår kan fordonen i stället säkras genom att de 
+ställs upp på ett sådant sätt att de inte rimligen riskerar att komma i 
+rullning.
+Fordon som ställs upp på kort avstånd från en stoppbock behöver 
+inte säkras i riktning mot stoppbocken.
+Säkrande på spår som inte är parkeringsspår
+På spår som inte är parkeringsspår ska fordonen säkras mot rullning 
+med minst en uppställningsbroms per påbörjad längd av fordons-
+gruppen om 100 meter. Om fordonsgruppen består av mer än två 
+fordon ska minst två uppställningsbromsar användas.
+Om fordonen lämnas utan tillsyn på ett spår som saknar skydd i form 
+av skyddsväxel eller spårspärr mot rullning ut i ett huvudspår där 
+den största tillåtna hastigheten är över 40 km/tim eller ut på linjen, 
+ska minst en av uppställningsbromsarna vara så beskaffad eller pla-
+cerad att en obehörig person inte utan vidare kan lossa eller ta bort 
+bromsen.
+Vid uppställning i högst 1 timme får fordonen i stället säkras genom 
+att man bromsar dem med huvudbromssystemet, under förutsätt-
+ning att det rör sig om minst två sammankopplade fordon som är 
+anslutna till huvudbromssystemet, eller ett drivfordon. Saknar spåret 
+skydd i form av skyddsväxel eller spårspärr mot rullning ut i ett hu-
+vudspår där den största tillåtna hastigheten är över 40 km/ tim eller 
+ut på linjen, får fordonen inte lämnas utan tillsyn.
+Järnvägsföretagen ska ange i sina säkerhetsbestämmelser hur fordon 
+ska säkras mot rullning när spåren lutar mer än 10 promille.
+61
+20 Sidospår
+8  A-skydd
+8.1  PLANERA A-SKYDD
+A-skydd innebär att ett område upplåts för arbete. Växling inom 
+samma område får förekomma efter samråd.
+A-skydd på sidospår ska vara planerat i förväg eller direktplaneras i 
+en arbetsplan. 
+Rörelser med spårfordon inom ett A-skyddsområde ska ske enligt 
+reglerna för växling.
+Rörelser med spårgående arbetsredskap inom ett A-skyddsområde 
+ska ske enligt infrastrukturförvaltarens säkerhetsbestämmelser.
+A-skyddets arbetsplan
+Arbetsplanen ska innehålla uppgifter om
+• A-skyddsområdets gränspunkter
+• A-skyddets starttid och sluttid.
+Om verksamhet ska bedrivas inom ett A-skyddsområde på signalkon-
+trollerade sidospår och denna kräver att växlar ska vara lokalfrigivna 
+eller låsta i ett visst läge ska arbetsplanen även innehålla uppgift om
+• vilka växlar som ska vara lokalfrigivna
+• vilka växlar som ska vara låsta och i vilket läge de ska låsas 
+samt om låsning ska ske genom åtgärder av tågklareraren eller 
+genom klovning eller med hänglås.
+Arbetsplanen ska även innehålla de uppgifter som finns om
+• tillsyningsmannens skyddsåtgärder
+• åtgärder vid vägskyddsanläggningar
+• besiktningar som ska göras innan A-skyddet får avslutas
+• planerade arbetsuppehåll, liksom de överenskommelser som 
+spårentreprenören och infrastrukturförvaltaren har träffat om 
+tillsyningsmannens närvaro.
+Om det finns ytterligare krav på trafiksäkerhetsåtgärder ansvarar 
+spårentreprenören för att även dessa krav skrivs in i arbetsplanen.
+Vägskyddsanläggningar
+Om arbetet kan komma att påverka funktionen hos en vägskyddsan-
+läggning kan den behöva kopplas ur och ersättas med tillfälliga skydd 
+för vägtrafikanterna. Arbetsplanen anger hur detta ska göras i varje 
+enskilt fall.
+62  
+20 Sidospår
+A-skyddets tillsyningsman
+Spårentreprenören ska utse en tillsyningsman som ansvarar för tra-
+fiksäkerheten inom A-skyddsområdet.
+Tillsyningsmannen ansvarar också för kontakten med den funktion 
+infrastrukturförvaltaren har utsett och med andra tillsyningsmän.
+Tillsyningsmannen ska ha god kännedom om A-skyddsområdets 
+spåranläggningar och tillräcklig geografisk kännedom för att kunna 
+avgöra att A-skyddsområdet stämmer överens med uppgifterna i 
+arbetsplanen.
+A-skyddsområdets gränspunkter
+A-skyddsområdets gränspunkter ska utgöras av signaler eller någon 
+annan tydlig punkt vid banan.
+Skyddsåtgärder
+Tillsyningsmannen ska skydda A-skyddsområdet genom att placera 
+ut hindertavlor på båda sidor om arbetsplatsen eller genom att låsa 
+växlar i avvisande läge och säkras på ett sätt som tillsyningsmannen 
+kontrollerar.
+På spår med spårledning för hinderfrihetskontroll ska tillsynings-
+mannen dessutom skyddsmarkera A-skyddsområdet genom att 
+kortsluta spårledning för hinderfrihetskontroll båda sidor om arbets-
+platsen.
+Skyddsåtgärder mot rörelser ut från A-skyddsområdet
+För rörelser med spårgående arbetsredskap inom A-skyddsområdet 
+gäller följande: Om det finns risk för otillåten rörelse utanför A-
+skyddsområdet, ut i ett trafikerat huvudspår, ska skyddsåtgärder 
+vidtas för att förhindra sådan risk. Skyddsåtgärderna kan utgöras av 
+växlar låsta i skyddande läge eller genom hindertavlor som hindrar 
+rörelser ut från området.
+Arbetsplanen ska ange vilka skyddsåtgärder som ska vidtas i detta 
+syfte.
+A-skydd för arbete på fordon
+När ett A-skydd anordnas för att skydda arbeten på spårfordon gäller 
+det som sägs om spårentreprenören istället järnvägsföretaget.
+8.2  ANORDNA A-SKYDD
+Innan A-skyddet anordnas ska
+• gränspunkterna samt A-skyddets starttid och sluttid godkän-
+nas av infrastrukturförvaltaren
+• kortslutning utföras om spåret är utrustat med spårledning för 
+hinderfrihetskontroll
+63
+20 Sidospår
+•  hindertavlor placeras ut på båda sidor om arbetsplatsen eller 
+växlar läggas och säkras i avvisande läge.
+På sidospår där omfattningen av trafikverksamheterna motiverar det 
+ska infrastrukturförvaltaren se till att det finns en funktion som kan 
+upplysa om vilka växlingar och A-skydd som pågår. Det ska framgå 
+av infrastrukturförvaltarens säkerhetsbestämmelser för vilka sido-
+spår infrastrukturförvaltaren har beslutat att en sådan funktion finns. 
+Vid A-skydd på sådana sidospår ska tillsyningsmannen kontakta den 
+funktion som infrastrukturförvaltaren har utsett för att få upplysning 
+om vilka växlingar som finns inom A-skyddsområdet samt kontakt-
+vägar till dem. Tillsyningsmannen ansvarar för att kontakta berörda 
+tillsyningsmän för samråd.
+Samtidiga trafikverksamheter
+Om det förekommer växling inom A-skyddsområdet ska tillsynings-
+mannen för A-skyddet själv ansvara för att samråd med växlingens 
+tillsyningsman genomförs.
+Samråd
+Samråden ska klarlägga om andra trafikverksamheter kan påverka 
+A-skyddet och hur detta i så fall ska hanteras. Alla som deltar i ett 
+samråd ska dokumentera samrådets innehåll.
+Samråden ska omfatta
+• avstämning av trafikverksamheternas art, sluttider och positio-
+ner
+• eventuella risker för överbryggning av spänning till en kontakt-
+ledning som ska vara spänningslös, se figur 1 (avsnitt 5.2)
+• förhållanden som minskar banans farbarhet
+• hantering av vägskyddsanläggningar
+• andra faktorer som enligt tillsyningsmannens bedömning är av 
+betydelse för trafiksäkerheten.
+Om tillsyningsmannen för A-skyddet samtidigt är tillsyningsman för 
+ett pågående växling som berör A-skyddet krävs dock inte att samråd 
+genomförs och dokumenteras.
+Starttillstånd
+På sidospår får A-skydd genomföras utan starttillstånd om inte infra-
+strukturförvaltarens säkerhetsbestämmelser kräver starttillstånd.
+64  
+20 Sidospår
+8.3  GENOMFÖRA A-SKYDD
+I de fall det krävs starttillstånd startar A-skyddet när tillsyningsman-
+nen får starttillstånd. 
+En A-skydd som inte kräver starttillstånd startar när arbetet påbör-
+jas.
+De skyddsåtgärder som vidtagits för A-skyddet ska upprätthållas 
+utan avbrott till dess att A-skyddet avslutas.
+8.3  AVSLUTA A-SKYDD
+När A-skyddet avslutas ska spårområdet återlämnas i farbart skick. 
+Tillsyningsmannen ska
+• kontrollera att föreskrivna besiktningar och åtgärder efter 
+arbetet är utförda
+• kontrollera att inga föremål som kan hindra eller orsaka fara 
+för trafiken finns kvar inom A-skyddsområdet
+• kontrollera att vägskyddsanläggningar har återställts
+• se till att alla skyddsåtgärder har upphävts.
+Tillsyningsmannen ska därefter göra en avslutsanmälan till den 
+funktion som infrastrukturförvaltaren har utsett.
+65
+20 Sidospår
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

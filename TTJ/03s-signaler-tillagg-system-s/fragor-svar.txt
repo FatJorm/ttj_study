@@ -1,0 +1,22 @@
+Modul 3S – Signaler, tillägg för system S (fil: 03s-signaler-tillagg-system-s.pdf; giltig från 1 juni 2022)
+
+	1. Hur ska signalreglerna för system S läsas?
+		a. Modul 3S är ett tillägg till modul 3, Signaler – Gemensamma regler, och modul 3HMS, Signaler – System H, M och S.
+	2. Var kan utfartssignaler finnas i system S?
+		a. På driftplatser som gränsar mot system S, vid eller strax innanför driftplatsgränsen mot linjen.
+		b. Om system S-linjen ansluter till ett sidospår på driftplatsen saknas utfartssignal.
+	3. Kontrollbekräftas växlar vid linjeplatser i system S av någon huvudsignal?
+		a. Nej. Modul 3S anger att sådana växlar inte är kontrollbekräftade i någon huvudsignal.
+	4. Vad gäller för utfartssignaler mot linje i system S?
+		a. De följs av en huvudsignaltavla som inte är försignalerad.
+	5. När ersätter en huvudsignaltavla en infarts- eller linjeplatssignal i system S?
+		a. När linjen ansluter till ett sidospår på driftplats kan infartssignalen ersättas av en huvudsignaltavla.
+		b. Huvudsignaltavla finns också på linjen för att skydda en linjeplats utan huvudspår.
+	6. Vad innebär huvudsignaltavla med medgivandetavla för spärrfärd?
+		a. Spärrfärdssättet ska stanna vid huvudsignaltavlan och får sedan passera enligt reglerna i modul 9S, Spärrfärd – System S.
+	7. Vad innebär förenklad bevakning vid plankorsning i system S?
+		a. En vägskyddsanläggning kan förekomma utan V-signal.
+	8. Vad ska spärrfärdssättet göra vid orienteringstavla ”stopp vid plankorsning”?
+		a. Vara berett att stanna före plankorsningen eftersom V-signalen kan behöva tid att växla till ”passera”.
+	9. Vad gäller om tavlan ”stopp för vut och A-fordon” förekommer i stället för huvudsignaltavla?
+		a. Den har samma betydelse som en huvudsignaltavla kompletterad med medgivandetavla.

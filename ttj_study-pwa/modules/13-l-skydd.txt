@@ -1,0 +1,21 @@
+Modul 13 – L-skydd – gemensamma regler för system E2, H, M och S – giltig från 1 juni 2025
+
+1. Vad kännetecknar ett L-skydd?
+	a. Ett område på en bevakningssträcka upplåts för arbete med lätta arbetsredskap som medföljande personal snabbt kan flytta undan. Tågfärder får inte gå över arbetsplatsen.
+2. Vilket område får ett L-skydd omfatta?
+	a. Endast en bevakningssträcka eller en del av den. Arbetet ska bedrivas inom det avspärrade området.
+3. Vilka uppgifter ska finnas i arbetsplanen?
+	a. Berörd bevakningssträcka och spår, L-skyddsområdets gränspunkter samt start- och sluttid. Uppgifterna godkänns av infrastrukturförvaltaren, som också tilldelar skyddet en unik beteckning.
+4. Vem leder trafiksäkerheten inom L-skyddet?
+	a. Spårentreprenören utser en tillsyningsman som ansvarar för trafiksäkerheten och kontakten med tågklareraren och andra tillsyningsmän.
+5. Vad gäller för L-skyddets gränspunkter?
+	a. De ska vara entydigt definierade. Arbetsplanen ska ange vilket spår på bevakningssträckan som omfattas.
+6. När får L-skydd anordnas samtidigt med annan trafikverksamhet?
+	a. Inte om en tågfärd pågår inom området. Om spärrfärd berör området krävs samråd mellan tillsyningsmännen; annan trafikverksamhet kan i övrigt helt eller delvis upplåta området.
+7. Vad ska samråden och avstämningen säkerställa?
+	a. Att arbetsplanerna stämmer och att risker från andra trafikverksamheter, kontaktledning, farbarhet och vägskydd hanteras. Samrådet dokumenteras av deltagarna.
+8. Vad krävs för att L-skyddet ska få börja?
+	a. Tågklareraren ska först avspärra området. Omedelbart före start begär tillsyningsmannen starttillstånd. Finns spårledning ska den kortslutas tillfälligt enligt modulens bestämmelser.
+9. Hur avslutas L-skyddet?
+	a. Tillsyningsmannen kontrollerar att inga hinder finns kvar och anmäler avslut. Banan ska återlämnas farbar; kvarstående brister ska utredas innan skyddet kan avslutas.
+	b. Båda dokumenterar sluttiden. Tågklareraren häver avspärrningen endast om inga andra trafikverksamheter pågår inom området.

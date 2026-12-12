@@ -1,0 +1,23 @@
+Modul 17HMS – Trafikledning – system H, M och S – giltig från 1 juni 2025
+
+1. Vilka driftlägen för bevakning förekommer i H respektive M?
+	a. I system H är driftplatser bevakade eller stängda; en bevakad driftplats kan vara fjärr- eller lokalbevakad.
+	b. I system M kan driftplatser vara bevakade, obevakade eller stängda.
+2. Vad kontrollerar ett fullständigt signalställverk när en normal tågväg reserveras?
+	a. Hinderfrihet och sidoskydd, skyddssträcka, växlars och spårspärrars lägen, frånvaro av otillåtna låsta tågvägar, låsning av tågvägen och nödvändig aktivering av vägskydd.
+3. Vilka kontroller ingår enligt modulen för en förenklad tågväg?
+	a. Att andra otillåtna tågvägar inte är låsta och att den aktuella tågvägen reserveras och låses.
+4. Vad ska tillträdande tågklarerare göra vid avlösning?
+	a. Ta del av muntligt överlämnade uppgifter och dokumentationen, sätta sig in i läget samt kontrollera att spärr- och påminnelseåtgärder har utförts.
+5. Vad ansvarar en kontakttågklarerare för vid stängd driftplats?
+	a. Dokumenterar pågående trafik och överenskommelser, är larmmottagare och tar emot, dokumenterar och vidarebefordrar avslutsanmälningar.
+	b. Kan också ge spärrfärd medgivande att passera de signaler som driftplatsens tågklarerare angav innan stängningen.
+6. Vad krävs normalt för att ta upp bevakningen av en obevakad driftplats i system M?
+	a. De omgivande driftplatserna ska normalt vara bevakade och bevakningssträckan fri från trafikverksamheter och avspärrning. Tågklareraren kontrollerar detta, ställer signalerna till stopp och anmäler ändringen.
+7. Vilka villkor gäller innan en bevakad driftplats i M lämnas obevakad?
+	a. Högst ett tåg får finnas på den omgivande bevakningssträckan och det ska i så fall ha passerat driftplatsen. Driftplatsen får inte vara gräns för D-skydd.
+	b. Eventuella stängda angränsande driftplatser ska känna till ändringen; vid trafik på sträckan ska båda ändarna vara bevakade.
+8. Vad gör tågklareraren innan driftplatsen i M ställs för obevakad drift?
+	a. Kontrollerar att den avsedda tågvägen är fri, skyddar mot att uppställda fordon kommer ut i den och ställer om ställverket enligt dess instruktion.
+9. Hur fördelas säkerhetsorder mellan ordergivnings- och kontrolldriftplats?
+	a. Ordergivningsdriftplatsens tågklarerare delger ordern till berörda förare. Kontrolldriftplatsens tågklarerare kontrollerar att förare eller spärrfärdens tillsyningsman tagit emot den innan färden når det berörda området.

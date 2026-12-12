@@ -1,0 +1,51 @@
+Modul 9HMS – Spärrfärd – System H, M och S
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad är gemensam syfte och omfattning för spärrfärd i HMS?
+	a. Att flytta stor- och småfordon i valfri riktning på den upplåtna sträckan.
+	b. Sträckan får högst omfatta en bevakningssträcka.
+	c. I spärrfärden ingår också rörelser på driftplats och upp-/nedförande från linjen.
+2. När krävs körplan?
+	a. Järnvägsföretaget ska planera i förväg och få trafikledningens godkännande.
+	b. Akut planering kan ske som direktplanerad spärrfärd.
+3. Vilka extra uppgifter behövs i körplanen i HMS?
+	a. Om en gränsdriftplats eller en stängd driftplats berörs.
+	b. Om flera eller enbart småfordon ingår.
+	c. Om tillsyningsmannen är förare.
+	d. Om resande medföljer.
+	e. Kontakttågklarare om båda gränsdriftplatserna är stängda eller en spärrfärd ska in till stängd driftplats.
+4. Vilka tidsreserver ska ingå i planeringen?
+	a. Minst 1 minut per kilometer vid säkrad rörelse.
+	b. Minst 2 minuter per kilometer vid siktrörelse.
+5. När kan arbete bedrivas utan A-skydd?
+	a. Om arbetet bedrivs intill spärrfärdssättet, på samma spår och tillsyningsmannen kan överblicka arbetsområdet.
+6. Vilken roll har tillsyningsmannen?
+	a. Ansvar för trafiksäkerheten och kontakt med tågklareraren samt andra tillsyningsmän.
+	b. God kännedom om sträckan och uppgifter i körplanen.
+7. När får föraren vara tillsyningsman?
+	a. Om föraren har uppsikt i rörelseriktningen.
+	b. Annars ska järnvägsföretaget utse separata roller enligt säkerhetsbestämmelserna.
+8. Vilka gränspunkter är tillåtna för spärrfärdssträckan?
+	a. Intilliggande driftplatsers infartssignaler eller linjeplatser på bevakningssträckan.
+	b. Om linjeplats är gränspunkt ingår den i spärrfärdssträckan.
+9. Vad ska tillsyningsmannen kontrollera på fordonssättet?
+	a. Löpduglighet.
+	b. Sammansättning.
+	c. Bromsfunktion.
+	d. Ljud- och ljussignaler enligt modul 3.
+10. Vad ska föraren kontrollera före start?
+	a. Drivfordonet får gå på sträckan.
+	b. Tågskyddssystemet är verksamt på främsta fordonet och rätt inställt om detta manövreras och är utrustat.
+	c. Bromsen fungerar.
+	d. Vid start i ATC-arbetsområde ska systemet vara avstängt tills området lämnas eller tåget stannar vid tavla ”starta ATC”.
+11. Hur fastställs hastigheten i system HMS?
+	a. Högst 70 km/tim.
+	b. Minsta värdet av 70 km/tim, drivfordon, långsammaste fordon, bromsförmåga, axellast och säkerhetsordervärde.
+12. Hur anordnas spärrfärden mot mötande trafik?
+	a. Tågklareraren avspärrar bevakningssträckan så att tåg inte får körsignal in mot den.
+	b. Om spärrfärdssättet består enbart av småfordon gäller särskilda regler i vissa situationer.
+13. Vad gäller vid uppställning/uppdelning och växling på linjen?
+	a. Detta ska ske enligt körplanens och tågklarerarens beslut.
+	b. På linje får växling hanteras enligt systemets särskilda regler och den anvisade växlingen.
+14. Hur avslutas spärrfärd på driftplats respektive linje?
+	a. På driftplats enligt anvisad avslutsrut.
+	b. På linjen ska samtliga fordon tas bort från huvudspår och säkras; därefter görs avslutsanmälan enligt modulens regler.

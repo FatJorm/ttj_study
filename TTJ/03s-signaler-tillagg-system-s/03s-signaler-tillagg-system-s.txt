@@ -1,0 +1,122 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309 
+Giltig från och med 1 juni 2022
+Modul 3S
+Signaler - Tillägg system S
+   3S Signaler - Tillägg för system S
+  3  32  
+TDOK 2019:0056 - Modul 3S Signaler - Tillägg system S, version 2
+   3S Signaler - Tillägg för system S
+  3  33S Signaler - Tillägg för system S   
+Innehåll
+Inledning 5
+B Tillåta och styra rörelser 7
+1  Huvudsignal och försignalering av huvudsignal 8
+1.2 OLIKA KATEGORIER AV HUVUDSIGNALER 8
+1.3 KONTROLLBEKRÄFTELSE AV LINJEPLATS 8
+1.4 HUVUDLJUSSIGNAL 8
+1.6 MÄRKSKYLT 8
+1.8 HUVUDSIGNALTAVLA I STÄLLET FÖR INFARTSSIGNAL ELLER LINJEPLATSSIGNAL 8
+D Skydd av punkter på banan 11
+1  Signaler för vägskyddsanläggning 12
+1.1 VÄGSKYDDSSIGNAL (V-SIGNAL) 12
+1.4 ORIENTERINGSTAVLA FÖR VÄGSKYDDSANLÄGGNING 12
+H Äldre signaleringsformer 13
+1  Äldre signaleringsformer för att tillåta och styra rörelser 14
+1.16 TAVLA ”STOPP FÖR VUT OCH A-FORDON” I STÄLLET FÖR HUVUDSIGNALTAVLA 14 
+  54    5 3S Signaler - Tillägg för system S4  
+  5  53S Signaler - Tillägg för system S  
+Inledning
+Denna modul utgör tillägg till modul 3 Signaler - Gemensamma regler och till 
+modul 3 HMS Signaler - System H, M och S. 
+Den innehåller bestämmelser för signaler i system S.
+  76    7 3S Signaler - Tillägg för system S
+  7  73S Signaler - Tillägg för system S, B Tillåta och styra rörelser  
+B Tillåta och styra rörelser
+  98    9 3S Signaler - Tillägg för system S, B Tillåta och styra rörelser
+1  Huvudsignal och  
+försignalering av 
+huvudsignal
+1.2 OLIKA KATEGORIER AV HUVUDSIGNALER
+Utfartssignaler kan finnas på driftplatser som gränsar mot system S, 
+placerade vid eller strax innanför driftplatsgränsen mot linjen. De 
+reglerar rörelser från driftplatsen ut på linjen. Om linjen i system S 
+ansluter till ett sidospår på driftplatsen saknas utfartssignal.
+1.3 KONTROLLBEKRÄFTELSE AV LINJEPLATS
+I system S är växlar vid linjeplatser inte kontrollbekräftade i någon 
+huvudsignal.
+1.4 HUVUDLJUSSIGNAL
+Utfartssignaler mot linjen i system S följs av en huvudsignaltavla som 
+inte är försignalerad.
+1.6 MÄRKSKYLT
+Finns på utfartssignaler mot linje som tillhör system S.Fyrkantig märkskylt Hoa A 1/2 
+Fyrkantig 
+märkskylt
+1.8 HUVUDSIGNALTAVLA I STÄLLET FÖR INFARTSSIGNAL ELLER 
+LINJEPLATSSIGNAL
+När linjen ansluter till ett sidospår på en driftplats är infartssignalen 
+ersatt av en huvudsignaltavla. Tavlan kan vara kompletterad med en 
+medgivandetavla eller medgivandedvärgsignal. Huvudsignaltavlor 
+finns dessutom på linjen i system S för att skydda en linjeplats utan 
+huvudspår. Tavlan står vid gränsen mellan huvudspår och sidospår och 
+är kompletterad med en medgivandetavla.
+  9  93S Signaler - Tillägg för system S, B Tillåta och styra rörelser  
+Spärrfärdssättet ska stanna vid tavlan.
+Betydelse
+Huvudsignaltavla
+”stopp”
+Huvudsignaltavla 
+med medgivande-
+tavla 
+”stopp”
+Medgivandetavla
+Spärrfärdssättet ska stanna vid tavlan. Den får sedan passeras 
+enligt reglerna i modul 9 S Spärrfärd – System S.
+  1110    11 3S Signaler - Tillägg för system S, B Tillåta och styra rörelser
+  11  113S Signaler - Tillägg för system S, D Skydd av punkter på banan  
+D Skydd av punkter på banan
+  1312    13 3S Signaler - Tillägg för system S, D Skydd av punkter på banan
+1  Signaler för vägskydds- 
+anläggning
+1.1 VÄGSKYDDSSIGNAL (V-SIGNAL)
+Vid plankorsningar i system S förekommer plankorsningar med väg- 
+skyddsanläggningar utan V-signal, så kallad förenklad bevakning.
+1.4 ORIENTERINGSTAVLA FÖR VÄGSKYDDSANLÄGGNING
+I system S kan det i vissa fall förekomma en orienteringstavla ”stopp 
+vid plankorsning” i stället för en orienteringstavla för vägskyddsan-
+läggning. En sådan tavla finns då på huvudspår där den största tillåtna 
+hastigheten är 40km/tim eller lägre och är placerad cirka 300 meter 
+före en plankorsning vars vägskyddsanläggning sätts igång så sent att 
+V-signalen riskerar att inte gå om till ”passera” i tid.
+Orienterings-
+tavla  
+  ”stopp vid 
+plankorsning”
+Spärrfärdssättet måste eventuellt stanna före plankorsningen, 
+innan V-signalen växlar till ”passera”.
+Betydelse
+Stopp vid plankorsning
+Stopp vid
+plankorsning
+  13  133S Signaler - Tillägg för system S, H Äldre signaleringsformer  
+H Äldre signaleringsformer
+  1514    15 3S Signaler - Tillägg för system S, H Äldre signaleringsformer
+1  Äldre signaleringsformer 
+för att tillåta och styra  
+rörelser
+1.16 TAVLA ”STOPP FÖR VUT OCH A-FORDON” I STÄLLET FÖR 
+HUVUDSIGNALTAVLA
+I system S och på driftplatser som gränsar till linjen i system S kan 
+tavla ”stopp för vut och A-fordon” förekomma. Den finns i stället för en 
+huvudsignaltavla som ersätter en infartssignal eller en linjeplatssignal.
+Betydelse
+Tavla ”stopp för 
+vut och 
+A-fordon”
+Samma som för en huvudsignaltavla kompletterad med            
+ en medgivandetavla.Stopp för vut och   
+A-fordon
+  15  153S Signaler - Tillägg för system S  
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

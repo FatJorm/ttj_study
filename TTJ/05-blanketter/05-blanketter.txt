@@ -1,0 +1,114 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+Modul 5
+Blanketter
+2    3
+ 5 Blanketter
+TDOK 2016:0043 - 5 Blanketter, version 8
+  3
+ 5 Blanketter 5 Blanketter
+Innehåll
+Inledning 5
+Blankett 21 - Passage av signal i ”stopp” 6
+Blankett 22 - Säkerhetsorder, begäran om hjälpfordon och körplan (framsida) 7
+Blankett 22 - Säkerhetsorder, begäran om hjälpfordon och körplan (baksida) 8
+Blankett 26 - Uppgift till förare (ej resandetåg) (framsida) 9
+Blankett 26 - Uppgift till förare (ej resandetåg) (baksida) 10
+Blankett 27 - Uppgift till förare (resandetåg) 11
+Blankett 28 - Checklista vid evakuering av tåg 12
+Blankett 29 - Körplan för spärrfärd (framsida) 13
+Blankett 29 - Körplan för spärrfärd (baksida) 14
+Blankett 30 - Arbetsplan (framsida) 15
+Blankett 30 - Arbetsplan (baksida) 16
+Blankett 31 - Dispositionsplan (framsida) 17
+Blankett 31 - Dispositionsplan (baksida) 18
+ETCS samlingsblankett
+1 Stoppassagemedgivande - Tillstånd att passera EOA 19
+2 Tillstånd att fortsätta efter driftläge ”Nödstopp” 19
+3 Order om att stå stilla 19
+4 Upphävande av order 20
+5 Order om att köra med nedsatt hastighet 20
+7 Tillstånd att starta i driftläge ”särskilt ansvar” efter aktivering 20
+4    5
+ 5 Blanketter
+  5
+ 5 Blanketter 5 Blanketter
+ 
+Inledning
+Detta är modul 5 Blanketter. Den innehåller blanketter som kan användas till 
+skriftliga meddelanden. 
+Blanketternas innehåll är obligatoriskt. Sättet att presentera innehållet är inte 
+obligatoriskt.
+Hel tid respektive delad tid
+I blanketterna 29 - 31 används begreppet hel tid och delad tid. Nedanstående 
+exempel beskriver innebörden av dessa begrepp.
+Exempel 1 
+Datum fr o m 2011-03-14 t o m 2011-03 18 Kl 22.00-05.00  
+Dagalternativ måndag - fredag
+Exempel 1 innebär att skyddet eller spärrfärden ska pågå från kl 22.00 på mån-
+dag till kl 05.00 på fredag
+Exempel 2
+Datum fr o m 2011-03-14 t o m 2011-03 18 Kl 22.00-05.00  
+Dagalternativ måndag - fredag
+Exempel 2 innebär att skyddet eller spärrfärden ska pågå från kl 22.00 på mån-
+dag till kl 05.00 på tisdag, från kl 22.00 på tisdag till kl 05.00 på onsdag och så 
+vidare.
+Hel tid
+Delad tid
+X
+X
+6    7
+ 5 Blanketter
+
+  7
+ 5 Blanketter 5 Blanketter
+
+8    9
+ 5 Blanketter
+
+  9
+ 5 Blanketter 5 Blanketter
+
+10    11
+ 5 Blanketter
+
+  11
+ 5 Blanketter 5 Blanketter
+
+12    13
+ 5 Blanketter
+
+  13
+ 5 Blanketter 5 Blanketter
+
+14    15
+ 5 Blanketter
+
+  15
+ 5 Blanketter 5 Blanketter
+
+16    17
+ 5 Blanketter
+
+  17
+ 5 Blanketter 5 Blanketter
+
+18    19
+ 5 Blanketter
+
+  19
+ 5 Blanketter 5 Blanketter
+
+20    21
+ 5 Blanketter
+
+  21
+ 5 Blanketter 5 Blanketter
+22    23
+ 5 Blanketter
+  23
+ 5 Blanketter 5 Blanketter
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

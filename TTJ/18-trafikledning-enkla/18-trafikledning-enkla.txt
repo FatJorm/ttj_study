@@ -1,0 +1,216 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2023
+Modul 18M
+Trafikledning 
+Enkla signalställverk - System M
+2    18M Trafikledning - Enkla signalställverk
+TDOK 2016:0059 - 18M Trafikledning - Enkla signalställverk - System M, version 4
+  318M Trafikledning - Enkla signalställverk 
+Innehåll
+Inledning 5
+1 Reservera tågfärdväg 6
+2  Kontrollera hinderfrihet 7
+2.1  PÅGÅENDE VÄXLING PÅ ANSLUTANDE SPÅR 7
+2.2  SPÅRAVSNITT FRAMFÖR STILLASTÅENDE TÅG 7
+2.3  HINDERFRIHETSSPÅRLEDNINGAR FINNS FÖR TÅGFÄRDVÄGEN 7
+2.4  HINDERFRIHETSSPÅRLEDNINGAR SAKNAS FÖR TÅGFÄRDVÄGEN 8
+2.5  SKYDDSSTRÄCKA 8
+2.6  FÖRENKLAD HINDERFRIHETSKONTROLL 8
+3  Kontrollera växlars lägen och låsning 9
+3.1  KONTROLL AV OLÅSTA VÄXLAR 9
+4  Nästa bevakningssträcka är inte reserverad 10
+4.1  TÅG MED UPPEHÅLL 10
+4.2  GENOMFARTSTÅG 10
+5 Särfall 11
+5.1  SIGNAL SOM INTE AUTOMATISKT GÅR TILL ”STOPP” 11
+5.2  STÄLLVERK SOM TILLÅTER ”KÖR” I SIGNAL TROTS HINDER 11
+  18M Trafikledning - Enkla signalställverk
+  18M Trafikledning - Enkla signalställverk
+  518M Trafikledning - Enkla signalställverk 
+Inledning
+Denna modul anger hur tågklareraren på ett säkert sätt ska utföra kontroller 
+och åtgärder på driftplatser med enkla signalställverk. Reglerna komplet-
+terar reglerna i modul 17 Trafikledning - System H, M och S, som utgår från att 
+driftplatser har fullständiga signalställverk.
+En driftplats med ett enkelt signalställverk utmärks av en eller flera av föl-
+jande egenskaper:
+• Den saknar hinderfrihetsspårledning i huvudspår eller del av huvud-
+spår.
+• Den saknar funktion för att kontrollera att skyddssträckorna är hinder-
+fria.
+• Den saknar utfartssignal.
+• Infrastrukturförvaltarens säkerhetsbestämmelser anger att körtillstån-
+det ska ges med handsignal körtillstånd.
+• Det saknas huvudsignal för startande tåg för en eller flera tågfärdvägar.
+Vad som sägs i denna modul om tågfärd, tågfärdväg och körtillstånd gäller 
+även för spärrfärd, spärrfärdens väg och starttillstånd för en spärrfärd.
+1 Reservera tågfärdväg
+Innan tågklareraren ger körtillstånd till ett tåg på en driftplats 
+ska tågklareraren reservera en tågfärdväg för tåget. Tågklareraren 
+behöver då information om de särskilda förhållanden som gäller för 
+driftplatsen. I infrastrukturförvaltarens säkerhetsbestämmelser för 
+driftplatsen ska följande uppgifter finnas:
+• lägena för de växlar och spårspärrar som skapar och skydda 
+respektive tågfärdväg
+• vilka vägskyddsanläggningar som ska manövreras manuellt
+• om låsningen av tågfärdvägen görs på annat sätt än med en 
+K15-nyckel
+• skyddssträckor för huvudspåren.
+Tågklareraren ska reservera en tågfärdväg genom att utföra följande 
+åtgärder:
+1. kontrollera att tågklarerardokumentationen visar att inga 
+trafikverksamheter pågår i tågfärdvägen eller på dess skydds-
+sträcka
+2. kontrollera att ingen växling pågår eller kommer att påbörjas i 
+tågfärdvägen, på tågfärdvägens skyddssträcka eller på anslu-
+tande spår som saknar skydd
+3. kontrollera att tågfärdvägen och dess skyddssträcka är hinder-
+fria
+4. lägga växlar och spårspärrar i de lägen som skapar och skyddar 
+tågfärdvägen och förvissa sig om att växlar och spårspärrar 
+intar de avsedda lägena
+5. aktivera de icke-automatiska vägskyddsanläggningar i tågfärd-
+vägen som måste vara aktiverade för att huvudsignalen ska 
+kunna ställas till ”kör”
+6. reservera tågfärdvägen genom att låsa motsvarande tågväg 
+med en K15-nyckel.
+Vissa av ovanstående åtgärder beskrivs mer detaljerat under rubri-
+kerna 2 Kontrollera hinderfrihet och 3 Kontrollera växlars lägen och 
+låsning.
+6    18M Trafikledning - Enkla signalställverk
+  718M Trafikledning - Enkla signalställverk 
+2  Kontrollera hinderfrihet
+Att en tågfärdväg är hinderfri kontrolleras på olika sätt beroende 
+på i vilken omfattning driftplatsen är utrustad med signaltekniska 
+hjälpmedel.
+Om driftplatsen inte är fullt utrustad med hinderfrihetsspårledning-
+ar ska infrastrukturförvaltarens säkerhetsbestämmelser ange vilka 
+tågfärdvägar som helt eller delvis saknar hinderfrihetsspårledningar.
+2.1  PÅGÅENDE VÄXLING PÅ ANSLUTANDE SPÅR
+Tågfärdvägen anses vara skyddad mot en växling om växlingen skiljs 
+från tågfärdvägen med något av följande:
+• en låst skyddsväxel
+• en låst spårspärr
+• en växlingsdvärgsignal i stopp
+• en huvudsignal i stopp.
+Om en växling pågår eller kommer att påbörjas på spår som ansluter 
+ill tågfärdvägen och om tågfärdvägen inte är skyddad mot växlingen, 
+ska tågklareraren kontakta växlingens tillsyningsman och förvissa sig 
+om att växlingen har avslutats.
+2.2  SPÅRAVSNITT FRAMFÖR STILLASTÅENDE TÅG
+Om det har förekommit växling på ett spåravsnitt framför ett stilla-
+stående tåg någonstans på sträckan fram till den närmaste växlings-
+dvärgsignalen, huvudsignalen eller huvudspårsskiljande växeln ska 
+tågklareraren förvissa sig om att spåravsnittet är hinderfritt. Tågkla-
+reraren ska antingen själv se efter att spåravsnittet är hinderfritt eller 
+ta emot uppgift från växlingens tillsyningsman om det.
+2.3  HINDERFRIHETSSPÅRLEDNINGAR FINNS FÖR 
+TÅGFÄRDVÄGEN
+Om en tågfärdväg är utrustad med hinderfrihetsspårledningar ska 
+tågklareraren kontrollera att tågfärdvägen är hinderfri genom att 
+iaktta att indikeringslampan ”fri spårledning” på ställverket är tänd. 
+Om indikeringen för fri spårledning presenteras på något annat sätt 
+ska det beskrivas i infrastrukturförvaltarens säkerhetsbestämmelser.
+8    18M Trafikledning - Enkla signalställverk
+2.4  HINDERFRIHETSSPÅRLEDNINGAR SAKNAS FÖR 
+TÅGFÄRDVÄGEN
+Om en tågfärdväg helt eller delvis saknar hinderfrihetsspårledningar 
+ska tågklareraren kontrollera att tågfärdvägen är hinderfri genom att 
+utföra följande åtgärder:
+1. Tågklareraren ska ha tagit emot anmälan om att en eventuell 
+växling i den planerade tågfärdvägen har avslutats.
+2. Tågklareraren ska på plats kontrollera att de berörda spårav-
+snitten är fria från hinder.
+3. Tågklareraren ska på plats kontrollera att de anslutande spår-
+avsnitten fram till den skyddsväxel, spårspärr eller signal som 
+utgör sidoskyddet för tågfärdvägen är fria från hinder. Om det 
+saknas sidoskydd ska tågklareraren kontrollera hinderfriheten 
+enligt infrastrukturförvaltarens säkerhetsbestämmelser.
+Om ett tåg ska möta eller gå förbi fordon på driftplatsen ska tågklare-
+raren kontrollera att fordonen står stilla och inte riskerar att komma 
+i vägen för tåget.
+2.5  SKYDDSSTRÄCKA
+Om ett tåg är i rörelse på en bevakad driftplats ska det finnas en 
+skyddssträcka bortom tågfärdvägens slutpunkt.
+Om signalställverket saknar en funktion för att kontrollera att en 
+tillräcklig skyddssträcka upprätthålls ska tågklareraren upprätthålla 
+skyddssträckan enligt infrastrukturförvaltarens säkerhetsbestäm-
+melser. Tågklareraren ska hålla skyddssträckan fri från hinder tills 
+tåget har stannat. Ett och samma spåravsnitt kan samtidigt vara 
+skyddssträcka för flera tågfärdvägar.
+2.6  FÖRENKLAD HINDERFRIHETSKONTROLL
+Infrastrukturförvaltarens säkerhetsbestämmelser får medge förenk-
+lad hinderfrihetskontroll mellan driftplatsgränsen och den yttersta-
+huvudspårsskiljande växeln.
+  918M Trafikledning - Enkla signalställverk 
+3  Kontrollera växlars lägen 
+och låsning
+Växlars lägen och låsning kontrolleras på skilda sätt beroende på den 
+tekniska utformningen av växlarnas kontrollanordningar. 
+För de växlar som låses med en K12-nyckel eller ett hänglås ska tåg-
+klareraren på plats kontrollera växelns läge och låsning.
+För de växlar som kontrolleras från ställverket ska tågklareraren kon-
+trollera växellägena genom att utföra någon av följande två åtgärder:
+• granska indikeringar för växellägen
+• granska var i ställverket nycklar till kontrollåsta växlar är pla-
+cerade samt vilka positioner nycklarna har och med ledning av 
+ställverksinstruktionen fastställa växellägena.
+Om dessa kontroller inte kan utföras ska tågklareraren på annat sätt 
+förvissa sig om att växlarna ligger rätt.
+3.1  KONTROLL AV OLÅSTA VÄXLAR
+Uppgifter om olåsta växlar och hur dessa ska kontrolleras ska finnas i 
+infrastrukturförvaltarens säkerhetsbestämmelser.
+10    18M Trafikledning - Enkla signalställverk
+4  Nästa bevakningssträcka 
+är inte reserverad
+Om en tågfärd inte får lämna driftplatsen därför att nästa bevak-
+ningssträcka inte är reserverad för tåget ska tågklareraren utföra  
+åtgärder för att hindra att tåget lämnar driftplatsen. Åtgärderna skil-
+jer sig åt beroende på om tåget har uppehåll på driftplatsen eller inte.
+4.1  TÅG MED UPPEHÅLL
+Om tågklareraren avser att ta in ett tåg med uppehåll på driftplatsen 
+då nästa bevakningssträcka inte är reserverad ska han förvissa sig om 
+att utfartssignalen visar stopp innan han ger tåget körtillstånd in till 
+driftplatsen.
+Om tågklareraren avser att ta in tåget på driftplatsens normalhuvud-
+spår ska tåget stoppas vid infartssignalen i följande fall:
+• Den aktuella tågfärdvägen saknar utfartssignal och driftplatsen 
+är utrustad för att kunna lämnas obevakad.
+• Infrastrukturförvaltarens säkerhetsbestämmelser anger att tåg 
+ska stoppas vid infartssignalen om nästa bevakningssträcka 
+inte är reserverad.
+Infrastrukturförvaltarens säkerhetsbestämmelser får ange att tåget 
+ska stoppas vid infartssignalen om driftplatsens utfartssignal inte 
+är försignalerad i den föregående huvudsignalen och inte syns från 
+tågets normala stopplats.
+När tåget har stannat vid infartssignalen ska tågklareraren under-
+rätta föraren om att nästa bevakningssträcka inte är reserverad. 
+Därefter får tågklareraren ställa infartssignalen till ”kör”.
+4.2  GENOMFARTSTÅG
+Om ett tåg utan uppehåll närmar sig driftplatsen och nästa bevak-
+ningssträcka inte är reserverad ska tågklareraren stoppa tåget vid 
+infartssignalen.
+Om tåget ska tas in på driftplatsen innan nästa bevakningssträcka 
+är reserverad ska tågklareraren orderge föraren om uppehåll på 
+driftplatsen och underrätta föraren om att nästa bevakningssträcka 
+inte är reserverad. Därefter får tågklareraren ställa infartssignalen 
+till ”kör”.
+  1118M Trafikledning - Enkla signalställverk 
+5 Särfall
+5.1  SIGNAL SOM INTE AUTOMATISKT GÅR TILL ”STOPP”
+Om det på en driftplats finns signaler som inte automatiskt går till 
+stopp när ett fordon passerar ska infrastrukturförvaltarens säker-
+hetsbestämmelser ange vilka dessa signaler är och hur dessa ska 
+hanteras.
+5.2  STÄLLVERK SOM TILLÅTER ”KÖR” I SIGNAL TROTS 
+HINDER
+Vissa signalställverk tillåter att infartssignalen eller en mellansig-
+nal visar ”kör” trots att det finns hinder i tågfärdvägen eller på dess 
+skyddssträcka. Om det finns hinder i tågfärdvägen eller dess skydds-
+sträcka och tåg ändå måste tas in mot detta hinder, får tågklareraren 
+inte ställa signalen till ”kör”, utan ska tillämpa reglerna i  kapitel F 
+Signal i stopp i modul 17 Trafikledning - System H, M och S.
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

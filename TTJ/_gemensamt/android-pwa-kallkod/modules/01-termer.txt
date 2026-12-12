@@ -1,0 +1,221 @@
+Modul 1 – Termer (fil: 01-termer.pdf; giltig från 1 juni 2025)
+
+	1. Vad omfattar begreppet bana?
+		a. Hela spåranläggningen, inklusive banunderbyggnad, banöverbyggnad, kontaktledningsanläggningar och signalanläggningar. Banan delas in i linjen och driftplatser.
+	2. Vad skiljer en driftplats, en linjeplats och en hållplats åt?
+		a. En driftplats är ett område avskilt från linjen och kan övervakas mer detaljerat av tågklarerare.
+		b. En linjeplats ligger på linjen och har minst en växel eller rörlig bro i huvudspåret.
+		c. En hållplats ligger på linjen för av- och påstigning, men saknar växel och rörlig bro i huvudspåret.
+	3. Vad är ett huvudspår respektive ett sidospår?
+		a. Huvudspår är avsett för säkrad rörelse. Sidospår är ett annat spår än huvudspår.
+	4. Vad menas med motväxel och medväxel?
+		a. En motväxel betraktas i riktningen där ett spår förgrenar sig i två.
+		b. En medväxel betraktas i riktningen där två spår går samman till ett.
+	5. Vilka roller har tågklarerare och tågledare?
+		a. Tågklareraren övervakar och leder trafikverksamheter på huvudspår och särskilt angivna sidospår.
+		b. Tågledaren övervakar trafikverksamheterna på huvudspår på en övergripande nivå.
+	6. Vad skiljer säkrad rörelse från siktrörelse?
+		a. Säkrad rörelse används vid tågfärd eller spärrfärd på huvudspår och förutsätter att färdvägen är iordningställd samt fri från trafikverksamheter och hinder.
+		b. Vid siktrörelse anpassas hastigheten efter siktsträckan så att fordonssättet kan stanna inom den sträcka som sikten medger.
+	7. Vad är hel siktfart och halv siktfart i huvudsak avsedda att säkerställa?
+		a. Hel siktfart ska medge stopp inom siktsträckan, bland annat före stillastående fordon eller en stoppsignal.
+		b. Halv siktfart ska medge stopp inom halva siktsträckan, bland annat så att möte med ett fordon i halv siktfart kan undvikas.
+	8. Vad är skillnaden mellan tågfärd och spärrfärd?
+		a. Tågfärd används för att framföra storfordon från en driftplats eller driftplatsdel till en annan.
+		b. Spärrfärd är rörelse med spårfordon i valfri riktning på en avspärrad bevakningssträcka; utfart från och infart till angränsande driftplatser ingår också.
+	9. Vad är en säkerhetsorder och vem kan få den?
+		a. Det är ett säkerhetsmeddelande från tågklareraren till föraren på ett tåg eller till en tillsyningsman. Den anger avvikelser från körplan eller linjebok och andra trafiksäkerhetsrelaterade förhållanden.
+	10. Vad ansvarar en tillsyningsman för vid växling, spärrfärd och skyddsformer?
+		a. Tillsyningsmannen ansvarar för genomförandet av växlingen eller spärrfärden.
+		b. Vid A-, E-, L- och S-skydd ansvarar tillsyningsmannen för genomförandet; vid D-skydd samordnar och trafikleder huvudtillsyningsmannen de ingående verksamheterna och ansvarar gentemot tågklareraren.
+	11. Vad menas med spårentreprenör och trafikledningen?
+		a. En spårentreprenör bedriver arbeten i järnvägsinfrastrukturen på uppdrag av infrastrukturförvaltaren; i TTJ avses även infrastrukturförvaltaren när den arbetar på egen infrastruktur.
+		b. Trafikledningen är den utpekade funktion hos infrastrukturförvaltaren som ansvarar för den operativa trafikledningen.
+	12. Vad är en trafikplats, ett hållställe, en driftplatsdel och en driftplatsgräns?
+		a. Trafikplats är samlingsnamn för driftplats, driftplatsdel, linjeplats, hållplats och hållställe; varje trafikplats har ett fastställt namn i linjeboken.
+		b. Ett hållställe är en namngiven plats inom en driftplats för av- och påstigning.
+		c. En driftplatsdel är en avgränsad del av en driftplats; driftplatsgränsen skiljer driftplatsen från linjen eller från en angränsande driftplats.
+	13. Vad är en blocksträcka och var förekommer den?
+		a. En del av huvudspåret på linjen i system H, E2 eller E3 som avgränsas av två efterföljande huvudsignaler eller signalpunktstavlor.
+		b. Den kan omfatta en del av driftplatsens huvudspår om den börjar vid en utfartsblocksignal eller utfartstavla innanför driftplatsgränsen; indelningen kan skilja mellan riktningarna.
+	14. Vad skiljer normalhuvudspår och avvikande huvudspår, och vad betyder enkel-, dubbel- och flerspår?
+		a. Normalhuvudspåret leder från driftplatsgränsen genom växlar i normalläge; avvikande huvudspår är ett annat huvudspår på driftplatsen.
+		b. Enkelspår har ett huvudspår på linjen mellan driftplatser, dubbelspår har två och flerspår har tre eller flera.
+	15. Hur definieras nedspår, uppspår och spår på en sträcka med flera spår?
+		a. Vid dubbelspår är nedspåret det vänstra spåret i riktningen för tåg med udda nummer och uppspåret det vänstra i riktningen för tåg med jämna nummer.
+		b. På flerspår betecknas spåren, till exempel första och andra nedspåret eller uppspåret, enligt linjeboken.
+	16. Vad är en växel, huvudspårsskiljande växel och skyddsväxel?
+		a. En växel gör det möjligt att föra spårfordon från ett spår till ett annat; i en korsningsväxel räknas vardera änden med växeltungor som en egen växel.
+		b. En huvudspårsskiljande växel skiljer eller förenar två huvudspår; en skyddsväxel hindrar i skyddande läge spårfordon från att komma in i ett spår.
+	17. Hur skiljer sig normalläge och omlagt läge från högerläge och vänsterläge?
+		a. Normalläge är växelns eller spårspärrens förutbestämda läge, även kallat plusläge; omlagt läge är ett annat läge, även kallat minusläge.
+		b. Höger- respektive vänsterläge beskriver vilket spår en växel leder till när den betraktas i motväxelriktningen.
+	18. Vad är en spårspärr och vad betyder påläge och avläge?
+		a. En spårspärr hindrar rörelse förbi platsen med en kloss på rälen.
+		b. Påläge betyder att klossen ligger på rälen; avläge betyder att den ligger vid sidan av rälen.
+	19. Vad är hinderfrihetspunkt, hinderfrihetsspårledning och signalkontrollerat sidospår?
+		a. Hinderfrihetspunkten visar hur nära en växel eller spårkorsning ett fordon får stå utan att inkräkta på det anslutande eller korsande spårets fria rum.
+		b. En hinderfrihetsspårledning kontrollerar om ett spåravsnitt är fritt från storfordon; ett signalkontrollerat sidospår kan ingå i en växlingsväg.
+	20. När är en växel låst, bevakad, i kontroll eller lokalfrigiven?
+		a. En låst växel ingår exempelvis i en låst tåg- eller växlingsväg, är spärrad i kontroll eller är säkrad med låsanordning, växelklove eller hänglås.
+		b. En bevakad växel sluter och övervakas mot obehörig omläggning; en växel i kontroll bekräftas i rätt läge av signalanläggningen.
+		c. En lokalfrigiven växel kan för tillfället läggas om på plats.
+	21. Vad innebär att en växel sluter, och vad betyder kontrollbekräftad växel?
+		a. Växeln sluter när den anliggande tungan ligger väl mot stödrälen och den frånliggande tungan har tillräckligt avstånd; rörlig korsningsspets ska också vara i farbart läge.
+		b. En kontrollbekräftad växel har rätt läge och låsning bekräftad för föraren genom körbesked eller tekniskt körbesked.
+	22. Vad kontrollerar signalställverk, linjeblockering och vägskyddsanläggning?
+		a. Signalställverket kontrollerar bland annat växlar, huvudsignaler och tågvägar på driftplatsen.
+		b. Linjeblockering är signalanläggning för linjen i system H, baserad på hinderfrihetsspårledningar; vägskyddsanläggningen skyddar trafiken vid en plankorsning.
+		c. En FK-låda är en särskild frånkopplingsanordning för vägskyddsanläggningar.
+	23. Vad är radioblockcentral, avregistrering och lokalreservering i E2/E3?
+		a. Radioblockcentralen är den del av signalanläggningen som övervakar en viss sträcka.
+		b. Avregistrering tar bort en färd från radioblockcentralen; lokalreservering reserverar ett valt område för växling eller spärrfärd.
+	24. Vad skiljer automatmarkering, externmarkering och separatmarkering i system E3?
+		a. Automatmarkering markerar automatiskt ett upptaget spåravsnitt genom positionsrapport från en färd.
+		b. Externmarkering görs med särskild utrustning av någon annan än tågklareraren; separatmarkering görs av tågklareraren.
+	25. Vad är en signalpunkt och vad menas med backningsområde och skyddsmarkering?
+		a. En signalpunkt avgränsar signalsträckor i E2/E3 och markeras med signalpunktstavla eller huvudsignal.
+		b. Backningsområde är ett spåravsnitt i E2 där rörelse kan ske i driftläge nödbackning.
+		c. Skyddsmarkering är en tillsyningsmans åtgärd som hindrar att körtillstånd ges över ett visst spåravsnitt.
+	26. Vad är signal, signalbesked, signalbild och signalmedel?
+		a. En signal är ett fastställt budskap av trafik- eller driftskäl; signalbesked är den fastställda benämningen på budskapet.
+		b. Signalbild är utseendet på ett signalbesked från en signalinrättning; signalmedel är en anordning eller ett medel som används för att ge signal.
+	27. Vad skiljer dagsignal, nattsignal, handsignal, muntlig signal, yttre signalering och hyttsignalering åt?
+		a. Dagsignal är avsedd för goda ljusförhållanden och nattsignal när dagsignal inte kan ses tydligt.
+		b. Handsignal ges med händer eller signalredskap; muntlig signal ersätter en handsignal med ett talat besked.
+		c. Yttre signalering finns längs banan; hyttsignalering förmedlas via förarhyttens panel från tågskyddssystemet.
+	28. Vad är signalinrättning, signaltavla, signalredskap och fordonssignalmedel?
+		a. En signalinrättning är ett fast placerat yttre signalmedel med varierande besked; den kan vara ljus-, tablå- eller mekanisk signal.
+		b. En signaltavla har oföränderligt utseende och ger ett budskap; signalredskap bärs av en person och fordonssignalmedel finns på eller i spårfordon.
+	29. Vad är tågväg, normal tågväg, särskild tågväg, förenklad tågväg och backningstågväg?
+		a. Tågväg är samlingsnamn för dessa färdvägar och har en början- och slutpunkt; signalställverket kan kontrollera och låsa den.
+		b. Normal tågväg används för vanlig signalerad färd; särskild tågväg i E2/E3 används utan verksamt tågskyddssystem.
+		c. Förenklad tågväg medger färd förbi stopp eller signalpunktstavla utan tekniskt körbesked; backningstågväg i E3 används för backning vid tågfärd.
+	30. Vad är skyddssträcka, sidoskydd och frontskydd vid en tågväg?
+		a. Skyddssträckan är sträckan närmast efter tågvägens slutpunkt och ska vara hinderfri för ett fordon som inte kan stanna vid slutpunkten.
+		b. Sidoskydd hindrar fordon från att komma in i tågvägen från sidan; frontskydd hindrar intrång vid slutpunkten eller på skyddssträckan.
+	31. Vad innebär växlingsväg, magasinering och upplåsningsspärrad tågväg?
+		a. Växlingsväg är ett kontrollerat spåravsnitt på en driftplats avsett för siktrörelse; den kan låsas och bekräftas med besked från dvärgsignal.
+		b. Magasinering köar kommandon tills villkoren för att verkställa dem är uppfyllda; upplåsningsspärr hindrar att tågväg låses upp utan särskild manöver.
+	32. Vad gör olika spärrningar i ett signalställverk?
+		a. Spärrning av huvudsignal hindrar kör; spärrning av signalpunkt hindrar tekniskt körbesked förbi punkten.
+		b. Spärrning av spåravsnitt hindrar kör eller tekniskt körbesked för tågväg som omfattar avsnittet; spärrning av växel hindrar omläggning.
+		c. Spärrning av linjeblock hindrar berörda utfartsblocksignaler och i vissa fall mellanblocksignaler från att visa kör.
+	33. Vad är ATC, ETCS, STM, balis och balisgrupp?
+		a. ATC och ETCS är tågskyddssystem med utrustning både i banan och ombord.
+		b. En balis sänder information till passerande fordon; en balisgrupp består av minst två baliser och en repeterbalisgrupp uppdaterar tidigare lämnad ATC-information.
+		c. ETCS-STM är ETCS-ombordutrustning kompletterad med en enhet som läser och översätter information från ATC-baliser.
+	34. Vad skiljer ETCS-område, ATC-område, ATC-arbetsområde och område utan ATC åt?
+		a. ETCS-område är utrustat med ETCS-balisgrupper; ATC-område har ATC-baliser vid vissa signaler och tavlor på huvudspår.
+		b. ATC-arbetsområde är en del av ATC-område där systemet av tekniska skäl inte ska behandla mottagen ATC-information; område utan ATC saknar ATC-utrustning.
+	35. Vad menas med tillslaget och verksamt tågskyddssystem, tågdata och tågegenskap?
+		a. Tågskyddssystemet är tillslaget när starttestet är genomfört; det är verksamt när systemet dessutom har tågdata inmatade.
+		b. Tågdata beskriver tågsättet eller spärrfärdssättet; tågegenskap är en sådan egenskap som matas in som tågdata.
+	36. Vad visar förarpanel, förindikator och huvudindikator?
+		a. Förarpanelen lämnar information och används för att ställa in tågdata i tågskyddssystemet.
+		b. Förindikatorn och huvudindikatorn är panelindikatorer i ATC- eller ETCS-STM-utrustning som kan visa ATC-besked.
+	37. Vad övervakas vid tågövervakning, delövervakning och fullständig övervakning?
+		a. Tågövervakning kontrollerar inmatade tågdata.
+		b. Delövervakning kontrollerar även ATC-information från huvudsignaler; fullständig övervakning omfattar dessutom fullständig ATC-information från hastighetstavlor.
+	38. Vad betyder ATC-besked, ETCS-besked, tekniskt körbesked och EOA?
+		a. ATC-besked anger en kommande eller gällande största tillåtna hastighet; ETCS-besked kan visa bland annat systemnivå, driftläge, tillåten hastighet och målavstånd.
+		b. Tekniskt körbesked visar att fordonssättet har ett körbesked i full övervakning eller på sikt med hastighet över noll; EOA är slutpunkten där målhastigheten är noll.
+	39. Vad är en plankorsning, plattformsövergång och gångvägskorsning?
+		a. Plankorsning är korsning i samma plan mellan spår på egen banvall och väg.
+		b. Plattformsövergång är en gångvägskorsning vid eller intill plattform; gångvägskorsning är korsning mellan gångväg och spår som inte är en plattformsövergång.
+	40. Vad är nedsänkt spår och vad innehåller linjeboken?
+		a. Nedsänkt spår har rälernas överkant i nivå med marken; spår vid plankorsning, plattformsövergång och gångvägskorsning räknas inte hit.
+		b. Linjeboken samlar allmänna trafikförutsättningar, lutningar och linjebeskrivning, bland annat banans indelning, största tillåtna hastighet och placering av vissa signaler och tavlor.
+	41. Vad skiljer spårfordon, arbetsredskap, storfordon och småfordon åt?
+		a. Spårfordon är järnvägsfordon som kräver godkännande; arbetsredskap är maskin eller redskap som inte är spårfordon och kan vara spårgående eller inte.
+		b. Storfordon kortsluter säkert spårledningar; småfordon gör det inte säkert.
+	42. Vad är drivfordon, lok, motorvagn, manövervagn och vagn?
+		a. Drivfordon har egen framdrivningsutrustning; lok saknar särskilt utrymme för resande, gods eller arbetsutrustning.
+		b. Motorvagn har sådant utrymme; manövervagn har förarplats men saknar egen framdrivning; vagn saknar egen framdrivningsutrustning.
+	43. Vad skiljer fordonssätt, tågsätt, spärrfärdssätt och växlingssätt?
+		a. Fordonssätt är ett eller flera sammankopplade spårfordon; tågsätt används vid tågfärd, spärrfärdssätt vid spärrfärd och växlingssätt vid växling.
+		b. Loktåg drivs av ett eller flera lok; motorvagnståg består av en eller flera motorvagnar och till dem särskilt avpassade vagnar.
+		c. Skjuts flyttas genom att ett drivfordon hastigt skjuter iväg avkopplade fordon; släpp flyttas genom att fordon rullar av egen tyngd.
+	44. Vad menas med lätt och tungt arbetsredskap samt löpdugligt fordon?
+		a. Lätt arbetsredskap väger inklusive last högst 120 kg; ett tyngre arbetsredskap är tungt.
+		b. Ett löpdugligt fordon kan tillåtas rulla på egna hjul utan fara för trafiksäkerheten.
+	45. Hur beräknas tågvikt, vagnvikt, bromsvikt och bromsprocent?
+		a. Tågvikt är fordonssättets sammanlagda vikt; vagnvikt är tågvikten minus vikten av verksamma drivfordon.
+		b. Bromsvikt anger bromsverkan; bromsprocent är bromsvikten uttryckt i procent av tågvikten.
+		c. Dynamisk vikt används för drivfordon vid beräkning av bromsprocent i stället för drivfordonets verkliga vikt.
+	46. Vad är bromskategori, bromsgrupp, huvudbromssystem och huvudledning?
+		a. Bromskategori beskriver huvudbromsens tillsättnings- och lossningstider samt bromskraft; bromsgrupp anger vilka blandningar av bromskategorier som är tillåtna i ett fordonssätt.
+		b. Huvudbromssystemet är genomgående och bromsar automatiskt vid brott på huvudledningen; huvudledningen styr systemet genom fordonssättet.
+	47. Vad skiljer drift-, full-, snabb-, nöd- och systembromsning?
+		a. Drift- och fullbromsning görs med huvudbromskontrollern i respektive driftbromsläge; snabbromsning görs i snabbromsläget.
+		b. Nödbromsning utlöses med nödbromsanordning; systembromsning och systemnödbromsning åstadkoms av tågskyddssystemet med motsvarande bromsverkan.
+		c. Tillsatsbroms är ett annat bromssystem som under vissa förhållanden får räknas med; direktbroms manövreras av föraren och verkar endast på drivfordon eller manövervagn.
+	48. Vad är bromsprov, bromsprovare, retardationskontroll och uppställningsbroms?
+		a. Bromsprov är funktionskontroll av huvudbromssystemet; bromsprovaren ansvarar för och deltar i provet.
+		b. Retardationskontroll bedömer under färd om verklig bromsförmåga motsvarar beräknad bromsprocent.
+		c. Handbroms, parkeringsbroms eller annan anordning kan användas som uppställningsbroms för att hindra oavsiktlig rullning.
+	49. Vad är bevakningssträcka och vilka slags driftplatser kan förekomma?
+		a. Bevakningssträckan går mellan gränserna för bevakade eller stängda driftplatser och kan omfatta normalhuvudspår på mellanliggande obevakade driftplatser.
+		b. Bevakad driftplats leds av tågklarerare; den kan vara lokalbevakad eller fjärrbevakad beroende på var tågklareraren tjänstgör.
+		c. Stängd driftplats trafikeras inte av tåg; obevakad driftplats saknar tillfällig tågklarerarövervakning men kan trafikeras av tåg.
+	50. Vilka roller och begrepp används för trafikledning, säkerhetsmeddelanden och anmälningar?
+		a. Tågledaren övervakar övergripande; tågklareraren leder och övervakar trafikverksamheter. Lokaltågklarerare, fjärrtågklarerare, distanstågklarerare och kontakttågklarerare är särskilda funktioner.
+		b. Säkerhetsmeddelande vägleder funktionärer i säkerhetstjänst; säkerhetsorder är tågklarerarens meddelande om avvikelser eller andra trafiksäkerhetsförhållanden. Tågorder, sträckorder och dygnsorder sammanställer order för olika omfattning eller giltighet.
+		c. Tåganmälan mellan tågklarerare säkrar tågfärd på bevakningssträcka; ankomstanmälan meddelar att ett tåg kommit in eller passerat enligt reglerna.
+	51. Vad skiljer trafikeringssystem E2, E3, H, M, S och R åt?
+		a. E2 och E3 använder ETCS nivå 2 respektive nivå 3 med signalställverk och radioblockcentral; i E2 används inte spårledningar för fordonspositionering.
+		b. H har signalställverk på driftplatser och linjeblockering; M övervakas av två tågklarerare utan linje- eller radioblockering.
+		c. S övervakas manuellt av en tågklarerare och rörelser på linjen sker som spärrfärd; R använder radioblockering och driftplatserna är bevakade eller stängda.
+	52. Vad är färdens största tillåtna hastighet, fordonssättets största tillåtna hastighet och banans största tillåtna hastighet?
+		a. Färdens hastighet är den högsta hastighet fordonssättet för tillfället får framföras med; fordonssättets hastighet begränsas av dess sammansättning och egenskaper.
+		b. Banans största tillåtna hastighet gäller ett spåravsnitt och anges i linjeboken; för sidospår gäller 30 km/tim om infrastrukturförvaltaren inte anger annat.
+	53. Vad skiljer hel siktfart, halv siktfart och krypfart?
+		a. Hel siktfart ska medge stopp inom siktsträckan; halv siktfart ska medge stopp inom halva siktsträckan och före bland annat mötande fordon i halv siktfart.
+		b. Krypfart medger stopp som halv siktfart och dessutom före en motväxel vars tungor inte sluter; hastigheten får inte överstiga 10 km/tim.
+	54. Vad är permanent hastighetsbegränsning, hastighetsnedsättning och teknisk hastighetsnedsättning?
+		a. Permanent hastighetsbegränsning är en varaktig banteknisk begränsning för vissa fordonssätt och anges i linjeboken.
+		b. Hastighetsnedsättning är en tillfällig banteknisk begränsning för alla eller vissa fordonssätt och anges inte i linjeboken.
+		c. Teknisk hastighetsnedsättning finns i system E2/E3 och övervakas av ETCS.
+	55. Vad är en trafikverksamhet, färd och skyddsform?
+		a. Trafikverksamhet disponerar banan för spårfordon eller för ett ändamål som hindrar eller begränsar rörelser.
+		b. Färd är samlingsnamn för växling, tågfärd och spärrfärd; skyddsform omfattar A-, E-, L-, D- och S-skydd.
+	56. Vad skiljer A-skydd, E-skydd, L-skydd, D-skydd och S-skydd åt?
+		a. A-skydd begränsar rörelser inom ett område; E-skydd skyddar kontaktledningsarbete mot spårfordon med uppfälld strömavtagare.
+		b. L-skydd begränsar rörelser där endast lätta arbetsredskap används; D-skydd samordnar omfattande arbeten med flera verksamheter.
+		c. S-skydd används för säkerhetspåverkande arbete i signalanläggning när arbetet inte kräver A-skydd.
+	57. Vad är växlingsområde, växlingsgräns och växlingsplan?
+		a. Växlingsområdet är området som upplåts för växlingen; växlingsgränsen är gränsen på driftplatsens huvudspår utanför vilken växling bara undantagsvis får ske efter särskilt tillstånd.
+		b. Växlingsplan kan beskriva planerade växlingar på en driftplats.
+	58. Vilka roller och tillstånd används vid växling?
+		a. Tillsyningsmannen deltar i och ansvarar för växlingens genomförande; föraren ansvarar för manövrering av drivfordon och signalgivaren ger eller repeterar signaler.
+		b. Starttillstånd från tågklareraren krävs för att börja; vid vissa underordnade växlingar ges det av tågfärdens förare eller spärrfärdens tillsyningsman, och inom D-skydd av huvudtillsyningsmannen.
+	59. Vad är vägväxling, tågvägsväxling, skjutsning och släppning?
+		a. Vägväxling sker på låst växlingsväg; tågvägsväxling sker på låst normal tågväg med tekniskt körbesked i E2/E3.
+		b. Skjutsning innebär att avkopplade fordon hastigt skjuts iväg; vid släppning tillåts fordon rulla av egen tyngd.
+	60. Vad skiljer ordinarie tåg, extratåg, resandetåg och genomfartståg?
+		a. Ordinarie tåg följer planenlig körplan utan särskild order; extratåg anordnas på särskild order enligt planenlig eller tillfällig körplan.
+		b. Resandetåg är upplåtet för resande; genomfartståg har inget uppehåll vid trafikplatsen.
+	61. Vad är körplan, planenlig körplan och tillfällig körplan?
+		a. Körplan anger tågets beteckning, sträcka, tider och andra behövliga uppgifter.
+		b. Planenlig körplan är fastställd i förväg för en planeringsperiod; tillfällig körplan är inte en sådan planenlig körplan.
+	62. Vilka roller ansvarar för tågfärd och trafikutbyte?
+		a. Föraren ansvarar för tågfärdens genomförande; ombordansvarig har övergripande ansvar för resande på resandetåg.
+		b. Avgångssignaleraren kontrollerar att trafikutbytet är avslutat och ger avgångssignal; tågsättsklargöraren ansvarar för kontroll av fordonssättets iordningställande.
+	63. Vad är körtillstånd, muntligt körtillstånd och skriftligt körtillstånd?
+		a. Körtillstånd från tågklareraren ger föraren tillstånd att sätta tåget i rörelse eller fortsätta enligt körplan och signalbesked.
+		b. Muntligt körtillstånd behöver inte skrivas ned; skriftligt körtillstånd ska skrivas ned av föraren och kan utgöras av skriftligt stoppassagemedgivande.
+	64. Vad skiljer uppehåll för trafikutbyte och tekniskt uppehåll?
+		a. Uppehåll för trafikutbyte görs för järnvägsföretagets behov, exempelvis på- och avstigning eller fordonsarbete; tekniskt uppehåll är ett annat uppehåll.
+	65. Vad innebär kontrollmöte och vad är tågfärdväg?
+		a. Vid kontrollmöte i system M kontrollerar föraren att ett mötande tåg kommit fram innan tåget får lämna driftplatsen mot sträckan.
+		b. Tågfärdvägen är de delar av driftplatsens huvudspår som tåget ska använda och som ställs i ordning; den slutar vid den första tillämpliga slutpunkten enligt reglerna.
+	66. Vad är skyddssträcka för tågfärdväg?
+		a. Ett spåravsnitt som ska hållas hinderfritt omedelbart bortom tågfärdvägens slutpunkt.
+	67. Vad är en spärrfärdssträcka och vad innebär spärrfärd efter tåg?
+		a. Spärrfärdssträckan är hela eller en del av en bevakningssträcka; på dubbel- och flerspår anges också vilket spår som används.
+		b. Spärrfärd efter tåg börjar sedan ett tåg passerat och medan tåget fortfarande finns kvar på bevakningssträckan.
+	68. Vad är arbetsplan och dispositionsarbetsplan?
+		a. Arbetsplan anger uppgifter för A-, E-, L- eller S-skydd, bland annat tider och skyddsområde eller berörda objekt.
+		b. Dispositionsarbetsplan anger identifiering, tider och D-skyddsområde för D-skydd.
+	69. Vad är A-skyddsområde, E-skyddsområde och L-skyddsområde?
+		a. De är de områden som respektive A-skydd, E-skydd eller L-skydd omfattar.

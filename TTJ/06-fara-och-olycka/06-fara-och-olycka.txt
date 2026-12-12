@@ -1,0 +1,373 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+Modul 6
+Fara och olycka
+2    3
+ 6 Fara och Olycka
+TDOK 2016:0044 - Modul 6 Fara och olycka, version 7
+  3
+ 6 Fara och Olycka 6 Fara och olycka
+Innehåll
+1  Fara 6
+1.1  SPÄNNINGSLÖS KONTAKTLEDNING 6
+1.2  HJULSKADOR OCH FÖREMÅL PÅ BANAN 6
+1.3  FÖRAREN ELLER TILLSYNINGSMANNEN UPPTÄCKER ETT FEL PÅ BANAN 7
+1.4  EGENSKYDD VID KONTROLL AV FORDON VID DETEKTORLARM  OCH 
+ FORDONSFEL I TRAFIKERINGSSYSTEM H OCH E2 9
+2 Olycka 11
+3 Evakuering 12
+3.1 ORGANISERAD EVAKUERING 12
+3.2 NEDRIVEN KONTAKTLEDNING 13
+3.3 SPONTANEVAKUERING 14
+4    5
+ 6 Fara och Olycka
+  5
+ 6 Fara och Olycka 6 Fara och olycka
+ Inledning
+Denna modul innehåller bestämmelser om hur den som 
+upptäcker en fara eller en olycka ska agera. Den innehåller 
+även bestämmelser om hur föraren och tågklareraren ska 
+agera vid en evakuering.
+Med fara avses i modulen en uppmärksammad risk för en 
+händelse som kan leda till skada på människor, miljö eller 
+egendom. Med olycka avses i modulen en inträffad händel-
+se som skadar människor, miljö eller egendom. Evakuering 
+innebär att resande måste lämna tåget oplanerat på en an-
+nan plats än vid en plattform.
+I infrastrukturförvaltarens och järnvägsföretagens säker-
+hetsbestämmelser kan det finnas kompletterande regler för 
+att hantera fara, olycka och evakuering.
+Med föraren eller tillsynsmannen menas i den här modulen 
+föraren vid en tågfärd och tillsyningsmannen vid en spärr-
+färd eller växling. Föraren vid en spärrfärd eller växling ska 
+hjälpa tillsyningsmannen med dennes uppgifter så långt det 
+är möjligt.
+6    7
+ 6 Fara och Olycka
+1  Fara
+Vid en fara ska trafiken stoppas så snart som möjligt. Den som upp-
+täcker en överhängande livsfara, en risk för allvarliga personskador 
+eller en risk för omfattande egendomsskador får utföra de åtgärder 
+som hen bedömer som ofrånkomliga för att förhindra att en olycka 
+inträffar, även om de strider mot trafikbestämmelserna. 
+Nödstoppskommando får inte återtas förrän orsaken till nödstoppet är 
+borta.
+1.1  SPÄNNINGSLÖS KONTAKTLEDNING
+Om kontaktledningen blir spänningslös och spänningen inte återkom-
+mer inom kort ska föraren eller tillsyningsmannen sänka hastigheten 
+till halv siktfart och därefter stanna färden på en lämplig plats. Om det 
+är möjligt ska föraren stanna färden på en plats där ingen plankors-
+ning spärras och där eventuella resande kan evakueras. Föraren ska 
+kontakta tågklareraren för att få besked om vad som har orsakat att 
+kontaktledningen är spänningslös och om vidare åtgärder.
+1.2  HJULSKADOR OCH FÖREMÅL PÅ BANAN
+Den som upptäcker en hjulskada eller ett främmande föremål på 
+banan som kan leda till fara ska kontakta tågklareraren. Om tågklare-
+raren har fått besked om att en färd har hårda slag från hjul eller något 
+annat fel som kan medföra att till exempel växlar skadas ska tågklare-
+raren agera enligt infrastrukturförvaltarens säkerhetsbestämmelser.
+Den som upptäcker en fara
+• stoppar om möjligt trafiken 
+•  kontaktar tågklareraren
+Tågklareraren
+• stoppar om möjligt trafiken genom att till 
+exempel
+− använda nödstoppskommando i system E2 
+och E3
+− ställa signalerna till stopp
+− se till att kontaktledningen blir spänningslös
+− kontakta föraren, och försäkrar sig om att 
+färden har stoppats
+• underrättar föraren om anledningen till att färden 
+har stoppats.
+  7
+ 6 Fara och Olycka 6 Fara och olycka
+Infrastrukturförvaltaren ska ha kompletterande säkerhetsbestäm-
+melser om hanteringen av hjulskador vid tåg- och spärrfärd.
+Säkerhetsbestämmelserna ska minst omfatta
+• vilka gränsvärden som gäller för hjulskador som kräver åtgärder,
+• vilka gränsvärden som gäller för när ett larm från en hjulskade 
+detektor kräver åtgärder, och
+• vilka åtgärder som ska vidtas om ett gränsvärde överskrids.
+Järnvägsföretaget ska ha kompletterande säkerhetsbestämmelser om 
+hanteringen av hjulskador vid tåg- och spärrfärd. Säkerhetsbestäm-
+melserna ska minst omfatta vilka åtgärder som ska vidtas
+• om en hjulskada överskrider ett gällande gränsvärde, eller
+• om ett larm från en hjulskadedetektor överskrider ett gällande 
+gränsvärde.
+Infrastrukturförvaltaren ska avsyna banan om
+• det kan finnas ett större föremål på spåret,
+• ett fordon med hjulringsbrott har gått på sträckan, eller
+• det krävs enligt infrastrukturförvaltarens säkerhetsbestämmel-
+ser.
+Om banan ska avsynas ska tågklareraren orderge samtliga berörda 
+färder om att den största tillåtna hastigheten på sträckan är 40 km/
+tim, till dess att banan har avsynats.
+Om det är möjligt ska tågklareraren även aktivera en teknisk hastig-
+hetsnedsättning.
+1.3  FÖRAREN ELLER TILLSYNINGSMANNEN UPPTÄCKER 
+ETT FEL PÅ BANAN
+Om föraren eller tillsyningsmannen upptäcker ett fel eller ett hinder 
+på banan som kan orsaka en olycka ska hen omedelbart stanna färden. 
+Den som upptäcker en fara
+• stoppar om möjligt trafiken 
+• utför följande åtgärder om felet eller hindret kan 
+utgöra fara för intilliggande spår:
+− sänder nödmeddelande
+− tänder om möjligt blinkande frontljus
+− kortsluter spårledningen på intilliggande spår
+• larmar tågklareraren
+• ansvarar för att det sätts upp hindertavlor cirka 
+400 meter framför och bakom det aktuella områ-
+det.
+Föraren eller tillsynings-
+mannen ska utföra dessa 
+åtgärder så snart hen 
+upptäcker felet.
+8    9
+ 6 Fara och Olycka
+Tågklareraren
+• avspärrar berörda spår
+• underrättar infrastrukturförvaltaren om felet eller 
+hindret.
+Föraren eller tillsyningsmannen upptäcker fel på spår 
+Om föraren eller tillsyningsmannen upptäcker fel på ett spår som krä-
+ver hastighetsnedsättning ska hen omedelbart kontakta tågklareraren.
+Om föraren eller tillsyningsmannen har meddelat tågklareraren att 
+det felaktiga stället kan passeras med 40 km/tim eller högre hastighet 
+ska tågklareraren delge alla berörda färder en order om att den största 
+tillåtna hastigheten är 40 km/tim. Om det är möjligt ska tågklareraren 
+även aktivera en teknisk hastighetsnedsättning. Därefter ska tågklare-
+raren meddela infrastrukturförvaltaren.
+Om föraren eller tillsyningsmannen har meddelat tågklareraren att det 
+felaktiga stället inte bedöms kunna passeras i 40 km/tim ska tågklare-
+raren stoppa trafiken och avspärra spåret. Därefter ska tågklareraren 
+meddela infrastrukturförvaltaren.
+Kontroll och åtgärder
+Infrastrukturförvaltaren ska kontrollera spåranläggningen. Om in-
+frastrukturförvaltaren konstaterar att spåranläggningen omedelbart 
+behöver åtgärdas ska infrastrukturförvaltaren se till att ett A-skydd 
+eller en spärrfärd anordnas på platsen för att avhjälpa felet.
+Om infrastrukturförvaltaren konstaterar att det i stället behövs en 
+hastighetsnedsättning ska infrastrukturförvaltaren och tågklareraren 
+vidta åtgärder för ordergivning om hastighetsnedsättning.
+Om det är möjligt ska tågklareraren även aktivera en teknisk hastig-
+hetsnedsättning. 
+Tågklareraren ska därefter orderge om hastighetsnedsättningen. Om 
+infrastrukturförvaltaren konstaterar att varken avspärrning eller 
+hastighetsnedsättning behövs ska infrastrukturförvaltaren meddela 
+tågklareraren detta.
+  9
+ 6 Fara och Olycka 6 Fara och olycka
+1.4  EGENSKYDD VID KONTROLL AV FORDON 
+VID DETEKTORLARM  OCH FORDONSFEL I 
+TRAFIKERINGSSYSTEM H OCH E2
+Om det oplanerat uppkommer behov av utvändig kontroll eller andra 
+åtgärder på fordonssättets utsida och detta endast kan utföras genom 
+att föraren eller tillsyningsmannen vistas inom säkerhetszonen för ett 
+annat trafikerat huvudspår, ska föraren eller tillsyningsmannen vidta 
+åtgärder (egenskydd) med hjälp av tågklareraren för att skydda den 
+egna förflyttningen i säkerhetszonen.
+Det oplanerade behovet kan vara misstänkt varmgång, tjuvbroms, 
+hjulskada, fel på strömavtagare eller annat fordonsrelaterat fel. Åt-
+gärderna vidtas endast för huvudspår närmast fordonssättet och kan 
+begränsas till den sida varifrån åtgärderna ska utföras.
+Vid behov av egenskydd ska föraren eller tillsyningsmannen kontakta 
+tågklareraren innan fordonet lämnas. Föraren eller tillsyningsman-
+nen och tågklareraren beslutar gemensamt vilket eller vilka spår som 
+berörs genom att ange om egenskyddet ska vara på vänster, höger eller 
+båda sidor sett till färdriktningen. För spärrfärd på linjen kan upp-  
+eller nedspår också anges.
+Reglerna för egenskydd kan endast tillämpas av tågfärd och spärrfärd i 
+trafikeringssystem H och E2.
+Föraren eller tillsyningsmannen
+• kontaktar tågklareraren om behovet av egenskydd 
+och de beslutar gemensamt om vilka spår som ska 
+omfattas av egenskyddet.
+Tågklareraren
+• avspärrar ett område som innefattar egenskyddet 
+och meddelar föraren eller tillsyningsmannen att 
+så har skett
+• antecknar i tågklarerardokumentationen att av-
+spärrning är utförd.
+Föraren eller tillsyningsmannen
+• ansvarar för att spårledningen kortsluts på de spår 
+egenskyddet omfattar.
+• meddelar tågklareraren att så har skett.
+10    11
+ 6 Fara och Olycka
+• 
+Tågklareraren
+• kontrollerar om kortslutningen har skett på rätt 
+spår
+•  meddelar föraren eller tillsyningsmannen att 
+egenskydd kan påbörjas
+Åtgärderna för egenskydd avslutas på följande sätt.
+Om föraren eller tillsyningsmannen efter vidtagna åtgärder bedömer 
+att spårfordon inte kan föras från platsen, ska åtgärderna för egenskyd-
+det avslutas innan hjälpfordon begärs eller evakuering påbörjas.
+Föraren eller tillsyningsmannen
+• utför nödvändiga åtgärder vid tågsättets utsida
+Föraren eller tillsyningsmannen
+• tar bort kontaktdonen.
+• kontaktar tågklareraren och anmäler att egenskyd-
+det är avslutat.
+Tågklareraren
+• antecknar i tågklarerardokumentationen att egen-
+skyddet är avslutat och häver avspärrningen.
+  11
+ 6 Fara och Olycka 6 Fara och olycka
+2 Olycka
+Den som upptäcker en olycka ska omedelbart larma tågklareraren. 
+Föraren eller tillsyningsmannen ska även vidta åtgärder för att 
+förhindra ytterligare olyckor. Infrastrukturförvaltaren ska se till att 
+ett A-skydd anordnas i den utsträckning det behövs.
+Bestämmelser om farligt gods finns i RID/RID-S.
+Föraren eller tillsyningsmannen
+• utför följande åtgärder om olyckan kan utgöra 
+fara för intil-liggande spår:
+− sänder nödmeddelande
+− tänder om möjligt blinkande frontljus
+− kortsluter spårledningen på intilliggande 
+spår
+• larmar tågklareraren
+• sätter upp hindertavlor cirka 400 meter framför 
+och bakom det aktuella området
+• ser till att skada på grund av skadad elledning 
+förebyggs
+• underrättar tågklareraren närmare om olyckan.
+Om ett fordon brinner och det finns risk för att elden sprider sig ska 
+brinnande fordon om möjligt skiljas från övriga fordon och säkras 
+mot rullning.
+Om en person har blivit påkörd eller om det finns skäl att anta att 
+en person har blivit påkörd, ska den berörda färden omgående stop-
+pas. Alla andra färder förbi den aktuella platsen ska också stoppas 
+tills undersökning och eventuella åtgärder är utförda.
+Tågklareraren
+• avspärrar alla huvudspår på den berörda  
+bevakningssträckan eller de berörda huvudspåren 
+på den driftplats som anmälan gäller
+• underrättar samhällets räddningstjänst vid behov.
+12    13
+ 6 Fara och Olycka
+3 Evakuering
+Evakuering innebär att resande måste lämna tåget oplanerat på en 
+annan plats än vid en plattform.
+Föraren är övergripande ansvarig vid en evakuering. Järnvägs- 
+företagets säkerhetsbestämmelser ska ange hur evakuering ska 
+genomföras. Bestämmelserna kan även ange att en annan funktion 
+än föraren är ansvarig för vissa uppgifter. 
+3.1 ORGANISERAD EVAKUERING
+Organiserad evakuering innebär att resande lämnar tåget efter 
+beslut av föraren. 
+Inför en organiserad evakuering ska föraren kontakta tågklareraren 
+för att samråda om evakueringen och få medgivande till den. Som 
+stöd vid ett sådant samråd ska föraren och tågklareraren använda 
+sig av checklista Evakuering i modul 5.
+Efter samrådet beslutar föraren om att evakuering ska ske. 
+Om föraren inte får kontakt med tågklareraren får tåget endast 
+evakueras vid akut fara. Föraren ska göra upprepade försök att nå 
+tågklareraren. 
+Föraren
+• samråder med tågklareraren om var, när och hur 
+tågsättet  ska evakueras.
+Tågklareraren
+• avspärrar de spår där resande kan komma att 
+vistas eller passera
+• samråder med eldriftingenjören i de fall kontakt-
+ledningen är nedriven, se vidare under rubriken 
+3.2 Nedriven kontaktledning
+• meddelar föraren att evakueringen kan börja.
+  13
+ 6 Fara och Olycka 6 Fara och olycka
+En evakuering ska avslutas på följande sätt: 
+Om evakueringen ska ske till ett annat tåg får evakueringen inte 
+börja förrän det andra tåget har stannat vid platsen.
+Om föraren bedömer att trafik är möjlig på spår som inte berörs av 
+evakueringen ska tågklareraren orderge berörd trafik om en största 
+tillåten hastighet på 40 km/tim.
+Om det är möjligt ska tågklareraren även aktivera en teknisk hastig-
+hetsnedsättning.
+3.2 NEDRIVEN KONTAKTLEDNING
+Om kontaktledningen är nedriven ska tågklareraren innan hen 
+medger evakuering samråda med eldriftingenjören och få klar-
+tecken att eldrift i samråd med föraren har gjort bedömningen att 
+evakueringen kan utföras säkert.
+Föraren
+• ser till att tunnelbelysningen är tänd om evaku-
+eringen sker  i en tunnel
+• ansvarar för att de resande meddelas om hur eva-
+kueringen ska gå till
+• ser till att skada på grund av skadad elledning 
+förebyggs
+• utför följande åtgärder om det finns risk för att 
+resande vistas på intilliggande spår:
+- kortsluter i första hand spårledningen på de 
+spår som de resande korsar
+- kortsluter om möjligt spårledningen på de 
+spår där de resande av andra skäl kan vistas
+- ansvarar för att de resande meddelas om 
+risken för att det kan komma tåg på intillig-
+gande spår.
+Föraren
+•  förvissar sig om att alla resande har lämnat spårområdet
+•  ansvarar för att kortslutningen upphävs på berörda spår
+•  meddelar tågklareraren att evakueringen är avslutad.
+Tågklareraren
+• antecknar att evakueringen är avslutad och häver 
+avspärrningen.
+14    15
+ 6 Fara och Olycka
+Föraren och eldriftingenjören ska göra följande:
+• Frånkoppling av kontaktledningen ska bekräftas av eldriftin-
+genjören till föraren. Föraren får inte lämna fordonet innan 
+eldriftingenjören gett klartecken till detta.
+• Föraren ska från förarplatsen kontrollera kontaktledningens 
+läge såväl framåt som bakåt.
+• Om kontaktledningsskadans början och slut inte befinner sig 
+i fordonets omedelbara närhet ska föraren gå ut och göra en 
+lägesbedömning.
+• Eventuell vindpåverkan av kontaktledningen ska kontrolleras 
+av föraren i samråd med eldriftingenjören.
+• Evakueringsvägen ska väljas bort från nedfallsplatsen.
+En nedriven kontaktledning ska anses vara spänningsförande och 
+ett säkerhetsavstånd på 4 meter ska hållas, tills en arbetsjordning är 
+utförd.
+3.3 SPONTANEVAKUERING
+Spontanevakuering innebär att resande lämnar tåget och går ut i 
+spårområdet utan medgivande från föraren. Spontanevakuering 
+innebär stora risker. Föraren ska därför försöka förhindra sponta-
+nevakuering genom att vidta följande åtgärder: 
+• uppmana de resande att stanna kvar i tåget och upplysa om 
+att det är livsfarligt att gå ut på spåret
+• informera upprepade gånger om varför tåget står stilla
+• informera upprepade gånger om varför det är livsfarligt att 
+spontant lämna tåget.
+Om det ändå uppstår en spontanevakuering ska följande åtgärder 
+vidtas: 
+Föraren
+• ser till att tunnelbelysningen tänds om evakueringen sker i en 
+tunnel
+• kontaktar tågklareraren
+• kontaktar trafikledningen eller samhällets räddningstjänst om 
+hen inte får kontakt med tågklareraren
+• ser till att skada på grund av skadad elledning förebyggs 
+• utför följande åtgärder om det finns risk för att resande vistas på 
+intilliggande spår:
+- tänder om möjligt blinkande frontljus
+- kortsluter om möjligt spårledningen på de spår som de 
+resande korsar
+- kortsluter om möjligt spårledningen på de spår där de 
+resande av andra skäl kan vistas.
+ 
+  15
+ 6 Fara och Olycka 6 Fara och olycka
+En spontanevakuering avslutas på samma sätt som en organiserad 
+evakuering. 
+Tågklareraren
+• avspärrar de spår där resande kan komma att vistas eller passera
+• meddelar föraren att avspärrningen har utförts.
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

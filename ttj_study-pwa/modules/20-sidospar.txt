@@ -1,0 +1,23 @@
+Modul 20 – Sidospår – giltig från 1 juni 2025
+
+1. Hur definieras sidospår i modulen?
+	a. Ett annat spår än huvudspår. Ett signalkontrollerat sidospår kan ingå i en växlingsväg.
+2. Hur ska säkerhetssamtal genomföras?
+	a. Kortfattat och entydigt med TTJ:s termer. Parterna identifierar sig och kontrollerar att de nått rätt person; efter avbrott identifierar de sig på nytt.
+3. Vad ska en växlingsplan för sidospår ange?
+	a. Växlingens beteckning, växlingsområde, syfte och när den ska utföras. Planen godkänns av trafikledningen eller infrastrukturförvaltaren.
+4. När kan växling på sidospår ske utan muntlig överenskommelse eller starttillstånd?
+	a. När en skyddsväxel eller spårspärr skyddar intilliggande huvudspår. Infrastrukturförvaltarens säkerhetsbestämmelser kan ändå kräva överenskommelse eller tillstånd.
+5. Vem ansvarar för trafiksäkerheten vid växling?
+	a. Järnvägsföretaget utser en tillsyningsman; om inget annat anges är föraren tillsyningsman.
+6. Hur hanteras växling som sammanfaller med annan trafikverksamhet?
+	a. Tillsyningsmannen ordnar nödvändiga överenskommelser och samråd. När en särskilt utsedd funktion finns ska tillsyningsmannen inhämta uppgifter om pågående växlingar och A-skydd samt kontakta berörda tillsyningsmän.
+7. När får hel siktfart användas vid växling?
+	a. Endast när dvärgsignalen för sträckan visar ”rörelse tillåten, fri väg”. I övrigt gäller halv siktfart, med hänsyn också till växlingssättets och spårets hastighetsgränser.
+8. Vad ska kontrolleras när växling avslutas?
+	a. Uppställda fordon ska stå hinderfritt och vara säkrade mot rullning. Småfordon som lämnas på spår med hinderfrihetsspårledning kräver dessutom kortslutning enligt reglerna.
+	b. Avslutsanmälan görs när infrastrukturförvaltarens säkerhetsbestämmelser kräver den.
+9. Vad är syftet med bromsprov på ett växlingssätt?
+	a. Att säkerställa att huvudledningen är öppen genom fordonssättet och att huvudbromssystemet fungerar på varje fordon med inkopplad broms.
+10. Vilka skydd krävs för A-skydd på sidospår?
+	a. Planen anger gränspunkter, tider och skyddsåtgärder. Tillsyningsmannen skyddar området med hindertavlor eller växlar låsta i avvisande läge; där hinderfrihetsspårledning finns kortsluts den på båda sidor om arbetsplatsen.

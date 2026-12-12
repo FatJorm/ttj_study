@@ -1,0 +1,377 @@
+Trafikbestämmelser för järnväg
+Modul 15
+S-skydd
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+2  15 S-skydd
+TDOK 2016:0056 - Modul 15 S-skydd, version 6
+315 S-skydd
+Innehåll
+Inledning 5
+A Gemensamma regler för system H, M och S 7
+1 Planera S-skydd 8
+1.1  S-SKYDDETS ARBETSPLAN 8
+1.2  S-SKYDDETS TILLSYNINGSMAN 8
+1.3  S-SKYDDETS OMFATTNING 9
+1.4 SKYDDSÅTGÄRDER 9
+2 Anordna S-skydd 10
+2.1  SAMTIDIGA TRAFIKVERKSAMHETER 10
+2.2  AVSTÄMNING 10
+2.3  STARTTILLSTÅND 11
+3 Genomföra S-skydd 12
+3.1  FORDONSRÖRELSER 12
+3.2  TILLSYNINGSMANNENS NÄRVARO 12
+3.3  BYTE AV TILLSYNINGSMAN 12
+4 Avsluta S-skydd 13
+4.1  AVSLUTA S-SKYDD PÅ STÄNGD DRIFTPLATS 13
+5 Särfall 14
+5.1 DIREKTPLANERA S-SKYDD 14
+5.2  PROVNING AV HUVUDSIGNAL 15
+5.3  ÖVERGÅNG FRÅN A-SKYDD TILL S-SKYDD 15
+D Tillägg för system H 16
+4  15 E-skydd
+5 Särfall 17
+5.4 MANÖVRERING MED HJÄLP AV STÄLLVERKSVAKT 17
+E Tillägg för system M 18
+1 Planera S-skydd 19
+4 Avsluta S-skydd 20
+5 Särfall 21
+5.1  DIREKTPLANERA S-SKYDD 21
+F Tillägg för system S 22
+1 Planera S-skydd 23
+1.3  S-SKYDDETS OMFATTNING 23
+515 S-skydd
+Inledning
+Ett S-skydd används när ett arbete i en signalanläggning kan utföras utan att 
+spåret är avstängt.
+Trafiksäkerheten under ett S-skydd upprätthålls genom åtgärder som tillsy-
+ningsmannen utför och åtgärder som tågklareraren utför på tillsyningsmannens 
+uppmaning. Vanliga åtgärder är ordergivning eller att manövreringen av vissa 
+signaler och växlar förhindras.
+Först i modulen kommer de regler som gäller för S-skydd samtliga trafikerings-
+system. I slutet av modulen finns tillägg för respektive trafikeringssystem i egna 
+avsnitt.
+S-skydd förekommer inte i system E2 och E3.
+6  14 S-skydd
+714 S-skydd, A Gemensamma regler
+A Gemensamma regler 
+för system H, M och S
+8  15 S-skydd, A Gemensamma regler
+1 Planera S-skydd
+Spårentreprenören ska planera S-skyddet i förväg och göra en arbetsplan 
+som ska godkännas av infrastrukturförvaltaren. Vid akuta situationer får 
+S-skyddet direktplaneras enligt reglerna under  rubriken 5.1 Direktplanera 
+S-skydd.
+1.1  S-SKYDDETS ARBETSPLAN
+Arbetsplanen ska innehålla uppgifter om:
+• Vilken driftplats eller vilken bevakningssträcka samt vilket eller vilka 
+spår på bevakningssträckan som berörs av S-skyddet
+• vilka signaler, växlar och vägskyddsanläggningar som omfattas av s-
+skyddet
+• S-skyddets starttid och sluttid.
+Dessa uppgifter ska godkännas av infrastrukturförvaltaren. Infrastrukturför-
+valtaren ska också ge S-skyddet en unik beteckning och  meddela denna till 
+spårentreprenören.
+Arbetsplanen ska även innehålla de uppgifter som finns om
+•  tillsyningsmannens skyddsåtgärder
+•  åtgärder vid vägskyddsanläggningar
+• kontroller och besiktningar som ska göras innan S-skyddet får avslutas
+• planerade arbetsuppehåll, liksom de överenskommelser som spåren-
+treprenören och trafikledningen har träffat om tillsyningsmannens 
+närvaro
+• tågklarerarens ordergivning och skyddsåtgärder enligt tillsyningsman-
+nens anvisningar
+• eventuell kontakttågklarerare
+• eventuell ställverksvakt.
+1.2  S-SKYDDETS TILLSYNINGSMAN
+Spårentreprenören ska utse en tillsyningsman som ansvarar för trafiksäker-
+hetsåtgärderna vid S-skyddet. Tillsyningsmannen ansvarar också för kontak-
+ten med tågklareraren.
+Tillsyningsmannen ska ha god kännedom om de anläggningar som berörs 
+av S-skyddet och tillräcklig geografisk kännedom för att kunna avgöra att de 
+planerade åtgärderna stämmer överens med uppgifterna i arbetsplanen.
+Föremålen för S-skyddet ska vara entydigt definierade och det ska klart 
+framgå av arbetsplanen vilket spår på bevakningssträckan som omfattas av 
+S-skyddet.
+915 S-skydd, A Gemensamma regler
+1.3  S-SKYDDETS OMFATTNING
+På en driftplats ska S-skyddet endast omfatta endast en eller flera  av  
+följande:
+• huvudsignal
+• dvärgsignal
+• växel
+• vägskyddsanläggning.
+På en bevakningssträcka ska S-skyddet omfatta endast någon av  följande:
+• fristående försignal
+• vägskyddsanläggning.
+De anläggningar som berörs ska specificeras med beteckning samt  bevak-
+ningssträcka eller driftplats.
+1.4 SKYDDSÅTGÄRDER
+Trafiksäkerheten vid ett S-skydd upprätthålls dels genom de åtgärder som 
+tågklareraren utför på tillsyningsmannens uppmaning, dels genom de 
+skyddsåtgärder som tillsyningsmannen utför.
+Tågklareraren ska på tillsyningsmannens uppmaning orderge tåg och spärr-
+färder om felaktiga huvudsignaler, fristående försignaler eller vägskyddsan-
+läggningar.
+Tågklareraren ska på tillsyningsmannens uppmaning vidta skyddsåtgärder 
+för att förhindra att trafikverksamheter felaktigt ges körsignal. De skyddsåt-
+gärder som får förekomma är
+•  lokalfrigivning av växel
+• spärrning av växel i avvisande läge
+• spärrning av spåravsnitt
+• spärrning av huvudsignal eller dvärgsignal
+• någon annan åtgärd som infrastrukturförvaltaren har fastställt.
+Om signalanläggningen inte medger lokalfrigivning eller spärrning i sig-
+nalanläggningen får tillsyningsmannen förbjuda tågklareraren att utan 
+tillsyningsmannens tillstånd manövrera den aktuella signalen eller växeln. 
+Tågklareraren ansvarar därefter för att otillåten manövrering inte sker.
+10  15 S-skydd, A Gemensamma regler
+2 Anordna S-skydd
+Innan S-skyddet anordnas ska tillsyningsmannen och tågklareraren kontrol-
+lera att de har samstämmiga uppgifter i sina arbetsplaner.
+2.1  SAMTIDIGA TRAFIKVERKSAMHETER
+S-skyddet får anordnas på ett område som helt eller delvis är upplåtet för 
+andra trafikverksamheter.
+2.2  AVSTÄMNING
+Tillsyningsmannen ska kontakta tågklareraren för en avstämning av  rbets-
+planen strax innan S-skyddet beräknas starta.
+Starttider och sluttider får ändras efter överenskommelse. Övriga uppgifter 
+får inte ändras. En ny planering måste då göras
+ 
+Tillsyningsmannen
+• kontaktar efter sin ankomst till arbetsplatsen tågkla-
+reraren och meddelar sin funktion, sitt namn och sitt 
+telefonnummer
+Tågklareraren
+• repeterar och antecknar tillsyningsmannens namn 
+och telefonnummer.
+Tillsyningsmannen
+• uppger
+ − S-skyddets beteckning
+ − berörd driftplats eller bevakningssträcka samt berörda 
+spår
+ − berörda anläggningar: signaler, växlar eller vägskydds-
+anläggningar
+ − S-skyddets starttid och sluttid
+Tågklareraren
+•  kontrollerar att tillsyningsmannens uppgifter stäm-
+mer överens med tågklarerarens uppgifter
+• påtalar eventuella avvikelser och kommer överens 
+med tillsyningsmannen om vad som ska gälla
+• undersöker om S-skyddet kan anordnas.
+1115 S-skydd, A Gemensamma regler
+2.3  STARTTILLSTÅND
+Omedelbart innan S-skyddet startar ska tillsyningsmannen begära starttill-
+stånd från tågklareraren.
+Tillsyningsmannen ska utföra de skyddsåtgärder som arbetsplanen anger och 
+tågklareraren ska genomföra de skyddsåtgärder och ansvara för den order-
+givning som tillsyningsmannen begär
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren och begär starttillstånd för 
+S-skyddet
+• ger tågklareraren anvisningar om de skyddsåtgärder 
+och den ordergivning som tågklareraren ska genom-
+föra
+• meddelar tågklareraren om en ställverksvakt kommer 
+att manövrera signalanläggningen
+Tågklareraren
+•  repeterar tillsyningsmannens anvisningar
+• stämmer av att inga tåg eller spärrfärder befinner 
+sig så nära den berörda anläggningen att tågen eller 
+spärrfärderna inte säkert hinner orderges innan de 
+når fram
+• genomför begärda skyddsåtgärder
+• ger starttillstånd: 
+ S-skydd xx får starta
+• dokumenterar starttillståndet
+Tillsyningsmannen
+• repeterar och dokumenterar starttillståndet
+• utför de skyddsåtgärder som arbetsplanen anger
+Tågklareraren
+• orderger tåg och spärrfärder om fel i fristående för-
+signaler, huvudsignaler och vägskyddsanläggningar.
+Regler för ställverks-
+vaktens  manövrering 
+finns under rubriken 5.4 
+Manövrering med hjälp av 
+ställverksvakt
+xx är S-skyddets beteckning
+12  15 S-skydd, A Gemensamma regler
+3 Genomföra S-skydd
+S-skyddet startar när tillsyningsmannen får starttillstånd av tågklareraren.
+De skyddsåtgärder som anges i arbetsplanen ska upprätthållas utan avbrott 
+tills S-skyddet avslutas. Tågklareraren får endast efter tillstånd från tillsy-
+ningsmannen utföra manövrer som kan påverka de delar av signalanlägg-
+ningen som omfattas av S-skyddet.
+3.1  FORDONSRÖRELSER
+Tågklareraren får medge fordonsrörelser förbi signaler som berörs av S-
+skyddet. Medgivandet ges enligt reglerna för passage av signal i ”stopp” för 
+respektive trafikverksamhet. Varje berörd växel ska anses vara ur kontroll 
+om inte tillsyningsmannen har meddelat att växeln är låst. Tågklareraren ska 
+underrätta tillsyningsmannen för en växling när växlar är ur kontroll.
+3.2  TILLSYNINGSMANNENS NÄRVARO
+När ett arbete pågår ska tillsyningsmannen närvara om inte arbetsplanen 
+anger att spårentreprenören och infrastrukturförvaltaren har beslutat något 
+annat.
+Tillsyningsmannen ska vara anträffbar så länge S-skyddet är anordnat, oav-
+sett om arbete i signalanläggningen pågår eller inte. 
+Undantag får bara medges efter överenskommelse med tågklareraren, och då 
+vid planerade arbetsuppehåll vars starttider och sluttider ska vara angivna i 
+arbetsplanen.
+3.3  BYTE AV TILLSYNINGSMAN
+Vid byte av tillsyningsman ska den frånträdande tillsyningsmannen infor-
+mera den tillträdande om innehållet i arbetsplanen. Båda tillsyningsmännen 
+ska anteckna tidpunkten för avlösningen.
+Den tillträdande tillsyningsmannen ska informera tågklareraren om bytet
+ 
+Tillsyningsmannen
+• kontaktar vid sitt tillträde tågklareraren, uppger S-skyd-
+dets beteckning och meddelar att avlösning har skett
+•  uppger sin funktion, sitt namn och sitt telefonnummer.
+Tågklareraren
+•  repeterar och antecknar den tillträdande tillsynings-
+mannens namn och telefonnummer
+1315 S-skydd, A Gemensamma regler
+4 Avsluta S-skydd
+S-skyddet avslutas genom att tillsyningsmannen gör en avslutsanmälan till 
+tågklareraren.
+När S-skyddet avslutas ska banan återlämnas i farbart skick.
+Om brister kvarstår får S-skyddet inte avslutas, utan tillsyningsmannen ska 
+kontakta infrastrukturförvaltaren för att få besked om  vilka åtgärder som ska 
+utföras.
+Om signalanläggningarna under tiden för S-skyddet har påverkats  så att de 
+avviker från linjeboken ska tillsyningsmannen meddela  tågklareraren detta. 
+Det gäller inte om infrastrukturförvaltaren  redan vid arbetets planering har 
+meddelat förändrade förhållanden  när signalanläggningarna åter tas i bruk.
+ 
+Tillsyningsmannen
+ −  ansvarar för att
+ −  de kontroller och besiktningar som anges i arbets-
+planen är genomförda
+ −  alla egna skyddsåtgärder har upphävts
+ −  - vägskyddsanläggningar har återställts
+• kontaktar tågklareraren och anmäler:  
+   S-skydd xx har avslutats klockan...
+Tågklareraren
+• repeterar tillsyningsmannens avslutsanmälan
+• häver skyddsåtgärderna
+• dokumenterar vid vilken tidpunkt S-skyddet har 
+avslutats.
+Tillsyningsmannen
+• dokumenterar vid vilken tidpunkt S-skyddet har avslutats.
+xx är S-skyddets beteckning.
+Om skyddsåtgärderna måste upphävas för att det ska gå att prova anläggning-
+en ska tillsyningsmannen och tågklareraren vara överens  om det. Se reglerna 
+under rubriken 5.3 Provning av huvudsignal.
+4.1  AVSLUTA S-SKYDD PÅ STÄNGD DRIFTPLATS
+Om S-skyddet omfattar en driftplats som har stängts under pågående arbete 
+görs avslutsanmälan när driftplatsen åter är bevakad. Om  så har planerats får 
+tillsyningsmannen dock göra avslutsanmälan till en kontakttågklarerare som 
+är angiven i arbetsplanen.
+14  15 S-skydd, A Gemensamma regler
+5 Särfall
+5.1 DIREKTPLANERA S-SKYDD
+Om ett S-skydd behöver anordnas med kort varsel och därför inte kan förpla-
+neras får det direktplaneras. Direktplaneringen ska  föregås av att tillsynings-
+mannen gör en arbetsplan enligt ordinarie  regler.
+Arbetsplanens uppgifter om vilka signaler, växlar eller vägskyddsanlägg-
+ningar som omfattas av S-skyddet samt starttid och sluttid bestäms i samtal 
+mellan tillsyningsmannen och tågklareraren.
+Tågklareraren ska ge det direktplanerade S-skyddet en unik beteckning och 
+meddela tillsyningsmannen den.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren och meddelar sin funktion, 
+sitt namn och sitt telefonnummer.
+Tågklareraren
+• repeterar tillsyningsmannens namn och 
+ telefonnummer
+• antecknar tillsyningsmannens namn och 
+ telefonnummer.
+Tillsyningsmannen
+• begär direktplanering av S-skydd
+• uppger
+ − berörd driftplats eller bevakningssträckor samt 
+berörda spår
+ − berörda anläggningar signal, växel eller  väg-
+skyddsanläggning
+ − önskemål om S-skyddets starttid och sluttid
+Tågklareraren
+• repeterar de uppgifter som tillsyningsmannen har 
+uppgett
+• undersöker om och när S-skyddet kan anordnas
+• meddelar S-skyddets beteckning samt starttid och 
+sluttid
+• dokumenterar uppgifterna.
+Det direktplanerade S-skyddet följer i övrigt de ordinarie reglerna  för S-
+skydd, med starttillstånd som nästa moment.
+1515 S-skydd, A Gemensamma regler
+5.2  PROVNING AV HUVUDSIGNAL
+När en huvudsignal ska provas kan det krävas att tillsyningsmannen upphä-
+ver någon skyddsåtgärd. Om S-skyddet inte kan skyddas genom lokalfrigiv-
+ning eller spärrning får huvudsignalen ställas till ”kör” endast om tågklarera-
+ren har tillåtit det.
+Tåg eller spärrfärd står vid huvudsignal
+Provning av en huvudsignal bör om möjligt undvikas när ett tåg  eller en 
+spärrfärd står vid huvudsignalen. Om provning ändå måste  ske då ska tågkla-
+reraren meddela föraren av tåget eller tillsyningsmannen för spärrfärden att 
+ett prov pågår och att ”kör” i huvudsignalen inte gäller.
+Tåg eller spärrfärd är på väg mot huvudsignal
+Tågklareraren ska se till att tillsyningsmannen avbryter provet senast 10 mi-
+nuter innan ett tåg eller en spärrfärd väntas komma fram till huvudsignalen.
+ 
+Tillsyningsmannen
+• repeterar de uppgifter som tågklareraren har uppgett
+• dokumenterar dessa uppgifter i arbetsplanen
+Tågklareraren
+• bekräftar de repeterade uppgifterna.
+5.3  ÖVERGÅNG FRÅN A-SKYDD TILL S-SKYDD
+Om arbetet i signalanläggningen utförs med ett A-skydd får det fortsätta som 
+ett S-skydd när A-skyddet har avslutats. S-skyddet ska då få sitt starttillstånd 
+omedelbart innan tillsyningsmannen för A-skyddet gör sin avslutsanmälan
+16  15 S-skydd, D Tillägg för system H
+D Tillägg för system H
+1715 S-skydd, D Tillägg för system H
+5 Särfall
+5.4 MANÖVRERING MED HJÄLP AV STÄLLVERKSVAKT
+För driftplatser får tillsyningsmannen utse en ställverksvakt för lokal ma-
+növrering av signalanläggningen. Den automatiska tågvägsläggningen ska då 
+vara frånkopplad.
+Ställverksvakten får manövrera växlar, signaler eller en vägskyddsanläggning 
+som ingår i S-skyddet endast efter medgivande från tillsyningsmannen. Ställ-
+verksvakten får manövrera huvudsignaler endast efter att ha fått tillstånd 
+från tågklareraren och medgivande från tillsyningsmannen.
+18  15 S-skydd, E Tillägg för system M
+E Tillägg för system M
+1915 S-skydd, E Tillägg för system M
+1 Planera S-skydd
+En driftplats kan vara obevakad i system M. En obevakad driftplats ingår i 
+bevakningssträckan. För S-skydd på en obevakad driftplats gäller regler som 
+motsvarar reglerna för S-skydd på en bevakningssträcka.
+20  15 S-skydd, E Tillägg för system M
+4 Avsluta S-skydd
+4.2  AVSLUTA NÄR BEVAKNINGSSTRÄCKANS BÅDA DRIFTPLATSER ÄR 
+STÄNGDA
+Om S-skyddet finns på linjen och bevakningssträckans båda driftplatser har 
+stängts under pågående arbete görs en avslutsanmälan  när en av driftplat-
+serna åter är bevakad. Om så har planerats får tillsyningsmannen dock göra 
+avslutsanmälan till en kontakttågklarerare som är angiven i arbetsplanen.
+2115 S-skydd, E Tillägg för system M
+5 Särfall
+5.1  DIREKTPLANERA S-SKYDD
+Tågklareraren ska samråda med tågklareraren för bevakningssträckans 
+gränsdriftplats innan hen godkänner arbetsplanen
+22  15 S-skydd, E Tillägg för system S
+F Tillägg för system S
+2315 S-skydd, E Tillägg för system S
+1 Planera S-skydd
+1.3  S-SKYDDETS OMFATTNING
+ I system S finns det inga driftplatser. Varje bana i system S utgör en bevak-
+ningssträcka. I system S kan därför S-skydd bara omfatta en vägskyddsan-
+läggning eller en fristående försignal som försignalerar en infartssignal till en 
+driftplats i ett angränsande trafikeringssystem.
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

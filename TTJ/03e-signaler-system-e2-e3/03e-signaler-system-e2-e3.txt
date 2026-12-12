@@ -1,0 +1,751 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+Modul 3E
+Signaler - System E2 och E3  
+2    3
+   3E Signaler - System E2 och E3
+TDOK 2019:0054 - Modul 3E Signaler - System E2 och E3, version 5
+  3
+   3E Signaler - System E2 och E3 3E Signaler - System E2 och E3   
+Innehåll
+Inledning 5
+B  Tillåta och styra rörelser 7
+1  Signalpunkt 9
+1.4  SIGNALPUNKTSTAVLA 9
+1.6  MÄRKSKYLT 9
+2  Signaler som kompletterar signalpunktstavlor 10
+2.1  TÅGVÄGSSIGNAL 10
+4  Dvärgsignal 11
+4.1  VÄXLINGSDVÄRGSIGNAL 11
+4.2  MEDGIVANDEDVÄRGSIGNAL 11
+4.5  DVÄRGSIGNALSTRÄCKA 12
+4.6  BETYDELSE VID VÄXLING 13
+4.7  BETYDELSE VID TÅGFÄRD OCH SPÄRRFÄRD 14
+4.8  SLÄCKT, OTYDLIG ELLER FELAKTIG DVÄRGSIGNAL 15
+5  Signaltavlor som ersätter eller kompletterar dvärgsignaler 16
+5.2  DVÄRGSIGNALSLUTTAVLA 16
+5.4  TAVLA ”GRÄNS FÖR VÄXLING” 16
+6  Signaltavlor för tillåten hastighet 17
+6.3  HASTIGHETSTAVLA 17
+C  Hyttsignalering 19
+4 Förarpanelen, allmänt 20
+5 Systemnivå 21
+5.1 FÖRVARNING 21
+5.2 NIVÅSTATUS 22
+6 Hastighetsinformation 23
+6.1 HUVUDBESKED 23
+6.2 FÖRBESKED 24
+6.3 ÖVERSKRIDEN HASTIGHET 25
+6.5 FRISLÄPPNINGSHASTIGHET 26
+7 Driftlägen 27
+7.1 SÄRSKILDA REGLER FÖR VISSA DRIFTLÄGEN 29
+8  Övriga besked 31
+9 Felmeddelande 33
+G  Övrig information 35
+9  Information om radiosignalering 36
+9.1  RADIOSIGNALERINGSTAVLA 36
+9.2  ORIENTERINGSTAVLA FÖR RADIOSIGNALERING 36
+4    5
+   3E Signaler - System E2 och E3
+  5
+   3E Signaler - System E2 och E3 3E Signaler - System E2 och E3   
+Inledning
+Denna modul utgör tillägg till modul 3 Signaler - Gemensamma 
+regler och innehåller bestämmelser för signaler i system E2 och E3.
+  76    7 3E Signaler - System E2 och E3
+  7  73E Signaler - System E2 och E3, B Tillåta och styra rörelser
+B  Tillåta och styra rörelser
+I detta kapitel beskrivs de yttre signaler som ges till trafikverk-
+samheter från infrastrukturförvaltaren och trafikledningen i 
+syfte att tillåta och styra rörelser.
+  98    9 3E Signaler - System E2 och E3, B Tillåta och styra rörelser
+  9  93E Signaler - System E2 och E3, B Tillåta och styra rörelser
+1  Signalpunkt
+En signalpunkt utgör gräns för en signalsträcka. För att få passera 
+en signalpunkt måste färden ha fått ett tekniskt körbesked eller ett 
+stoppassagemedgivande.
+1.4  SIGNALPUNKTSTAVLA
+En signalpunktstavla kan markera en infartssignalpunkt eller mel-
+lansignalpunkt på en driftplats och har då en kvadratisk märkskylt. 
+En signalpunktstavla kan också markera en utfartssignalpunkt eller 
+linjesignalpunkt och har då en rund märkskylt.
+En tavla som markerar en infartssignalpunkt kallas infartstavla. En 
+tavla som markerar en mellansignalpunkt kallas mellantavla. En 
+tavla som markerar en utfartssignalpunkt kallas utfartstavla. En 
+tavla som markerar en linjesignalpunkt kallas linjetavla.
+Infartstavlan finns vid driftplatsgränsen från linjen. Om driftplatser 
+gränsar till varandra utan mellanliggande linje, markeras driftplats-
+gränsen av en mellantavla.
+Signalpunktstavla
+För färd med tekniskt körbesked. Ingen signalbetydelse.
+För färd utan tekniskt körbesked: Stopp, tavlan får inte passeras 
+utan att färden har fått ett stoppassagemedgivande.
+Betydelse 
+Beträffande signalpunktstavlans betydelse i samband med en tågvägs-
+signal, se under rubriken 2.1 Tågvägssignal. 
+Avvikelse från de normala placeringsreglerna
+Pilskylt för avvikande sidoplacering används inte. Pilspetsen på signal-
+punktstavlan pekar på det spår som tavlan gäller för.
+1.6 MÄRKSKYLT
+Signalpunktstavlorna är försedda med en gul märkskylt som visar 
+signalpunktens beteckning.
+Fyrkantig 
+märkskylt
+Rund märkskylt
+Finns på infartstavlor och mellantavlor.
+Finns på utfartstavlor och linjetavlor.
+Fyrkantig märkskylt Hoa 31
+Rund märkskylt Gdö L4
+  1110    11 3E Signaler - System E2 och E3, B Tillåta och styra rörelser
+2  Signaler som kompletterar 
+signalpunktstavlor
+2.1  TÅGVÄGSSIGNAL
+En tågvägssignal är en ljussignal som kan finnas vid en signalpunkt-
+stavla, i system E2 vid gränsen från sidospår till huvudspår eller vid en 
+systemgräns mot system E2. 
+Tågvägssignalen har endast en ljusöppning som kan visa vitt sken eller 
+vara släckt.
+Tågvägssignal
+”tågväg är  
+reserverad”
+Tågväg som ger tekniskt körbesked med driftläge ”full övervak-
+ning” är reserverad från signalpunktstavlan.
+Om tågskyddssystemet är i nivå 0 och driftläge ”outrustat”, eller 
+i nivå NTC och driftläge ”nationellt system”, gäller följande: Sig-
+nalpunktstavlan får passeras även om färden ännu inte har fått 
+tekniskt körbesked.
+Betydelse 
+En tågvägssignal som är släckt saknar signalbetydelse.
+  11  113E Signaler - System E2 och E3, B Tillåta och styra rörelser
+4  Dvärgsignal
+Det finns två typer av dvärgsignaler: växlingsdvärgsignaler och med- 
+givandedvärgsignaler.
+4.1  VÄXLINGSDVÄRGSIGNAL
+Växlingsdvärgsignaler visar endast vita sken och är inte placerade invid 
+någon signalpunktstavla. De används för att
+• reglera rörelser vid växling
+• utgöra sidoskydd eller frontskydd för tågvägar och växlingsvägar.
+Av växlingsdvärgsignaler finns det två möjliga konstruktioner. Den ena 
+typen är ständigt tänd och den andra är normalt släckt längs en tågväg 
+och visar vita sken övriga fall.
+4.2  MEDGIVANDEDVÄRGSIGNAL
+Medgivandedvärgsignaler visar endast vita sken och är placerade invid 
+en signalpunktstavla. De används för att
+• vid växling upphäva signalbeskedet ”stopp” från den signal-
+punktstavla invid vilken den är placerad
+• reglera rörelser vid växling.
+Av medgivandedvärgsignaler finns det tre möjliga konstruktioner.  En 
+typ innebär att signalen är ständigt tänd. En annan typ innebär att 
+signalen är normalt släckt då tågväg är lagd från signalpunktstavlan 
+och visar vita sken i övriga fall. En tredje typ innebär att signalen är 
+normalt släckt och visar vita sken endast då ”rörelse tillåten, kontroll-
+era växlar och hinderfrihet” ska visas.
+4.4  PLACERING AV EN DVÄRGSIGNAL
+Placering invid en signalpunktstavla
+När en medgivandedvärgsignal sägs vara placerad invid en signal-
+punktstavla eller omvänt innebär det att dvärgsignalen är placerad 
+enligt något av följande alternativ:
+• vid, över eller under signalpunktstavlan, i normalfallet
+• i höjd med signalpunktstavlan på andra sidan spåret, det vill 
+säga till vänster om spåret när signalpunktstavlan är placerad till 
+höger eller omvänt.
+Placering vid en växel
+En växlingsdvärgsignal kan vara placerad bredvid en medväxel, mellan 
+växelns korsning och tungspetsar. Då gäller följande:
+•  Dvärgsignalen gäller för båda spåren som leder in i växeln.
+  1312    13 3E Signaler - System E2 och E3, B Tillåta och styra rörelser
+•  Växelns läge kontrolleras inte i dvärgsignalen, och oavsett sig-
+nalbild i dvärgsignalen ska växeln kontrolleras av den som håller 
+uppsikt i rörelseriktningen. Om en närmast föregående signal 
+i samma riktning visade ”rörelse tillåten, fri väg” eller ”rörelse 
+tillåten, hinder finns”, eller om färden framförs med tekniskt 
+körbesked, är dock växeln redan kontrollerad i den föregående 
+signalen respektive i det tekniska körbeskedet. 
+En växlingsdvärgsignal kan vara placerad mitt för en korsningsväxel. 
+Då gäller följande:
+• Dvärgsignalen gäller för båda spåren som leder in i korsnings-
+växeln.
+• När dvärgsignalen visar ”stopp” ska fordonssättet stannas före 
+växeln, det vill säga före motväxeldelens tungor.
+•  Medväxeldelen kontrolleras inte i dvärgsignalen, och oavsett 
+signalbild i dvärgsignalen ska medväxeldelen kontrolleras av den 
+som håller uppsikt i rörelseriktningen. Om en närmast föregåen-
+de signal i samma riktning visade ”rörelse tillåten, fri väg” eller 
+”rörelse tillåten, hinder finns”, eller om färden framförs med 
+tekniskt körbesked, är dock medväxeldelen redan kontrollerad i 
+den föregående signalen respektive i det tekniska körbeskedet
+4.5  DVÄRGSIGNALSTRÄCKA
+En dvärgsignal som för växling visar ”rörelse tillåten, fri väg” eller 
+”rörelse tillåten, hinder finns” (signalbild ”lodrätt” respektive ”snett 
+vänster”) kontrollerar den följande dvärgsignalsträckan. Denna slutar 
+vid den första av följande:
+• en dvärgsignal
+• en signalpunktstavla
+• en dvärgsignalsluttavla
+• en stoppbock
+• en tavla ”gräns för växling”
+• driftplatsgränsen mot linjen.
+Kontrollen av dvärgsignalsträckan upphör att gälla om växlingssättet 
+byter riktning eller stannar på dvärgsignalsträckan.
+  13  133E Signaler - System E2 och E3, B Tillåta och styra rörelser
+Signalen får passeras.
+Växlar och spårspärrar på dvärgsignalsträckan är  kontrollerade 
+och låsta.
+Dvärgsignalsträckan är hinderfri. 
+Ska flera fordonssätt framföras efter varandra, gäller signalbil-
+den endast det första fordonssättet. Efterföljande fordonssätt 
+ska avvakta tills signalen visat ”stopp” och därefter på nytt visar 
+”rörelse tillåten”.
+Signalen får passeras.
+Växlar och spårspärrar på dvärgsignalsträckan är  kontrollerade 
+och låsta.
+Fordon finns på dvärgsignalsträckan, fordon finns i farlig närhet 
+på anslutande spår eller så måste särskild försiktighet iakttas av 
+något annat skäl.
+Ska flera fordonssätt framföras efter varandra, gäller signalbil-
+den endast det första fordonssättet. Efterföljande fordonssätt 
+ska avvakta tills signalen visat ”stopp” och därefter på nytt visar 
+”rörlese tillåten”.
+Signalen får passeras.
+Den som håller uppsikt måste kontrollera spåret både med 
+avseende på hinderfrihet och med avseende på växlars och 
+spårspärrars lägen. Växlar och spårspärrar bortom dvärg-      
+signalen är i regel lokalfrigivna.
+snett vänster 
+”rörelse tillåten,  
+hinder finns”
+snett höger
+”rörelse tillåten, 
+kontrollera växlar 
+och hinderfrihet”
+Om en medgivandedvärgsignal visar ”rörelse tillåten” upphävs ”stopp” 
+för växling från den signalpunktstavla som är placerad invid dvärgsig-
+nalen.
+Växlingsdvärgsignaler och medgivandedvärgsignaler har en märkskylt 
+som är fyrkantig och vit med svart text. Vissa medgivandedvärgsignaler 
+saknar dock egen märkskylt. Då gäller den beteckning som finns på 
+signalpunktstavlans märkskylt.”.
+Lodrätt 
+Rörelse tillåten 
+fri väg 
+lodrätt
+”rörelse tillåten,  
+fri väg”
+Betydelse
+vågrätt
+”stopp”
+Signalen får inte passeras utan särskilt medgivande av tåg-
+klareraren enligt reglerna för växling.
+Vissa medgivandedvärgsignaler visar inte ”stopp”, utan är i stäl-
+let släckta. Då gäller  signalpunktstavlans betydelse ”stopp” för 
+färd som inte har tekniskt körbesked  förbi tavlan
+4.6  BETYDELSE VID VÄXLING
+  1514    15 3E Signaler - System E2 och E3, B Tillåta och styra rörelser
+4.7  BETYDELSE VID TÅGFÄRD OCH SPÄRRFÄRD
+Betydelse för färd med tekniskt körbesked
+Betydelse
+Signalen får inte passeras utan särskilt medgivande av tåg-
+klareraren enligt reglerna för respektive färd.
+Signalen får passeras.
+vågrätt
+”stopp”
+Lodrätt 
+Rörelse tillåten 
+fri väg 
+lodrätt
+”rörelse tillåten, 
+fri väg”
+Vid färd med tekniskt körbesked i driftläge ”full övervakning” kan 
+föraren räkna med att medgivandedvärgsignaler och växlingsdvärgsig-
+naler kan visa signalbild ”lodrätt” eller vara släckta. I driftläge ”på sikt” 
+kan föraren räkna med att de är släckta.
+Signalen får passeras med driftläge ”på sikt” och i övrigt efter 
+särskilt medgivande av tågklareraren enligt reglerna för respek-
+tive färd
+Signalen får inte passeras utan särskilt medgivande av tåg- 
+klareraren enligt reglerna för respektive färd.
+snett vänster
+blinkande snett höger
+”villkorligt stopp”
+Signalen får inte passeras av drivfordon. Vagnar får passera 
+signalen.
+Betydelse
+villkorligt stopp 
+blinkande snett höger
+Signalbilder och signalbesked från växlingsdvärgsignal som skyddar 
+rangerbromsar 
+En växlingsdvärgsignal som skyddar rangerbromsar kan även visa 
+villkorligt stopp.
+  15  153E Signaler - System E2 och E3, B Tillåta och styra rörelser
+Betydelse  vid färd utan tekniskt körbesked
+Vid tågfärd och spärrfärd utan tekniskt körbeskedär växlingsdvärgsig-
+nalernas och medgivandedvärgsignalernas signalbesked och betydelse 
+desamma som vid växling. Följande undantag gäller dock: ”Rörelse 
+tillåten” i en medgivandedvärgsignal innebär inte att ”stopp” för 
+tågfärd och spärrfärd från den signalpunktstavla som är placerad invid 
+dvärgsignalen upphävs.
+4.8  SLÄCKT, OTYDLIG ELLER FELAKTIG DVÄRGSIGNAL
+Vid färd utan tekniskt körbesked ska en dvärgsignal som är släckt eller 
+som visar en otydlig eller felaktig signalbild jämställas med en dvärg-
+signal som visar ”stopp”. Vid färd med tekniskt körbesked saknar en 
+sådan dvärgsignal signalbetydelse.
+Släckt, otydlig eller felaktig medgivandedvärgsignal
+En medgivandedvärgsignal som är släckt eller som visar en otydlig 
+eller felaktig signalbild saknar signalbetydelse.
+  1716    17 3E Signaler - System E2 och E3, B Tillåta och styra rörelser
+5.2  DVÄRGSIGNALSLUTTAVLA
+Dvärgsignalsluttavlor anger slutpunkten för en dvärgsignalsträcka.
+Dvärgsignalsluttavla
+Dvärgsignalsluttavla
+5.4  TAVLA ”GRÄNS FÖR VÄXLING”
+Tavla ”gräns för växling” kan finnas för att märka ut växlingsgränsen, 
+det vill säga den gräns utanför vilken växling inte får äga rum utan att 
+tågklareraren har lämnat ett särskilt medgivande.
+Tavla ”gräns för växling” 
+Tavla gräns för växling
+Tavlan har ingen signalbetydelse vid tågfärd eller spärrfärd.
+5  Signaltavlor som ersätter 
+eller kompletterar  
+dvärgsignaler
+  17  173E Signaler - System E2 och E3, B Tillåta och styra rörelser
+6  Signaltavlor för tillåten 
+hastighet
+På huvudspår finns det hastighetstavlor där den största tillåtna has-
+tigheten är lägre än 40 km/tim. De finns där en hastighetsnedsättning 
+börjar eller slutar, där banans största tillåtna hastighet ändras samt i 
+vissa fall där en permanent hastighetsbegränsning för vissa typer av 
+fordonssätt börjar och slutar.
+En hastighetstavla kan också finnas för att upprepa hastighetsbeske-
+det för ett fordonssätt som kommer från anslutande spår eller som är 
+startande tåg.
+På sidospår anger hastighetstavlor de spåravsnitt där den största tillåt-
+na hastigheten är lägre än 30 km/tim.
+Om tågklareraren har aktiverat en teknisk hastighetsnedsättning till 
+40 km/tim på grund av ett akut behov, sätts inga hastighetstavlor ut 
+som visar den lägre hastigheten. Hastighetsnedsättning orderges dock 
+enligt normala rutiner. Det innebär att reglerna i Modul 4 Dialog och 
+ordergivning under rubriken Hastighetsnedsättning utan signalering 
+inte behöver tillämpas.
+6.3  HASTIGHETSTAVLA
+Hastighetstavla med siffror och tilläggsskylt ”V” kan finnas före en 
+plankorsning på sidospår. Tavlan står högst 100 meter före plankors-
+ningen.
+Hastighetstavla
+Den största tillåtna hastigheten som gäller från tavlan, i km/tim.
+Den största tillåtna hastigheten som gäller från tavlan, i km/tim. 
+Hastighetstavlan gäller bara för det slags fordonssätt som  fram-
+går av tilläggsskylten.
+Betydelse 
+Den största tillåtna 
+hastigheten som gäller 
+från tavlan i km/tim.
+20
+Lok-
+tåg
+Tilläggstavla till högsta tillåtna hastighet
+Den största tillåtna 
+hastigheten som gäller 
+från tavlan i km/tim.
+20
+Hastighetstavla 
+med tilläggsskylt 
+”inskränkning”
+  19  1918   3E Signaler - System E2 och E3, B Tillåta och styra rörelser
+Anger den största tillåtna hastigheten som gäller från tavlan till 
+plankorsningen, i km/tim.
+När det främsta fordonet har nått fram till plankorsningen, gäller 
+åter den hastighet som gällde omedelbart före hastighetstavlan.
+Största tillåtna hastighet skyltad med hastighetstavla upphör. 
+Hastighetstavla 
+”skyltad hastighets-
+nedsättning upphör”
+Hastighetstavla 
+upphör
+Den största tillåtna 
+hastigheten som gäller 
+från tavlan till plan-
+korsning
+10
+V
+Hastighetstavla 
+med tilläggsskylt 
+”V”
+  19  193E Signaler - System E2 och E3, C Hyttsignalering 3E Signaler - System E2 och E3, B Tillåta och styra rörelser
+C  Hyttsignalering
+I detta kapitel beskrivs hyttsignalering ifrån infrastrukturför-
+valtaren och trafikledningen till trafikverksamheter i system E2 
+och E3.
+  2120    213E Signaler - System E2 och E3, C Hyttsignalering
+4 Förarpanelen, allmänt
+Största tillåten
+hastighet
+Aktuell hastighet
+Målavstånd
+Målhastighet
+Systemnivå
+Banvillkor
+Driftläge
+300
+400
+  21  21 3E Signaler - System E2 och E3, C Hyttsignalering
+5 Systemnivå
+5.1 FÖRVARNING
+Förvarning om en ny systemnivå visas med grå indikering. Gul blinkande 
+indikering anger att föraren ska kvittera informationen.
+Förvarning om 
+nivå 0
+’Färden närmar sig en punkt där omställning till nivå 0 sker. 
+Färden närmar sig en punkt där omställning till nivå 1 sker. 
+Färden närmar sig en punkt där omställning till nivå 2 sker
+Färden närmar sig en punkt där omställning till nivå 3 sker. 
+’Färden närmar sig en punkt där omställning till nivå NTC sker. 
+Betydelse 
+Förvarning om 
+nivå 2
+(Symbolen kan vara 
+ATC2 eller  
+ATC SE/NO)
+Förvarning om  
+nivå NTC
+Indikeringen  
+visar typ av tåg- 
+skyddssystem
+Förvarning om 
+nivå 3
+Förvarning om 
+nivå 1
+ATC
+  2322    233E Signaler - System E2 och E3, C Hyttsignalering
+5.2 NIVÅSTATUS
+Nivåstatus visas med en fast grå indikering. Normalt ska färden ha den nivå 
+som motsvarar det  trafikeringssystem som den befinner sig i.
+Nivå 0
+Tågskyddssystemet befinner sig i nivå 0.
+Tågskyddssystemet befinner sig i nivå 1. 
+Tågskyddssystemet befinner sig i nivå 2.
+Tågskyddssystemet befinner sig i nivå 3.
+Tågskyddssystemet befinner sig i nivå NTC.
+Betydelse 
+Nivå 2
+(Symbolen kan vara 
+ATC2 eller  
+ATC SE/NO)
+ Nivå NTC
+Indikeringen  
+visar typ av tåg- 
+skyddssystem
+Nivå 3
+Nivå 1
+ATC
+  23  23 3E Signaler - System E2 och E3, C Hyttsignalering
+6 Hastighetsinformation
+6.1 HUVUDBESKED
+Vid en färd med tekniskt körbesked visas den största tillåtna hastigheten  
+med en fylld cirkelbåge i hastighetsmätarens ytterkant. Aktuell hastighet 
+visas analogt med visare och digitalt med siffror i hastighetsmätarens mitt.
+I detta fall är 
+• största tillåtna hastighet är 
+   80 km/tim
+• aktuell hastighet 57 km/tim.
+Föraren får inte överskrida den störs-
+ta tillåtna hastigheten.
+Betydelse
+  2524    253E Signaler - System E2 och E3, C Hyttsignalering
+I detta fall är 
+• största tillåtna hastighet
+   140 km/tim
+• aktuell hastighet 133 km/tim
+• målhastigheten 80 km/tim.
+Föraren får inte överskrida den 
+största tillåtna hastigheten och ska 
+minska hastigheten så att hastighe-
+ten vid målpunkten inte överstiger 
+målhastigheten.
+Betydelse
+Första varningsintervallet
+Andra varningsintervallet
+6.2 FÖRBESKED
+Ett förbesked visar målhastigheten, det vill säga den största tillåtna hastighet 
+som gäller från en målpunkt längre fram. I första varningsintervallet visas 
+målhastigheten med ljusgrå cirkelbåge, i andra varningsintervallet med gul 
+cirkelbåge.
+  25  25 3E Signaler - System E2 och E3, C Hyttsignalering
+6.3 ÖVERSKRIDEN HASTIGHET
+Om den största tillåtna hastigheten överskrids visas överskriden hastighet 
+och aktuell hastighet med orange färg.
+6.4 BROMSINGREPP
+Bromsingrepp indikeras med röd färg.
+I detta fall är 
+• största tillåtna hastighet
+   80 km/tim
+• aktuell hastighet 91 km/tim
+• målhastigheten 40 km/tim
+• målavståndet 660 meter.
+Föraren ska minska hastigheten till 
+under den största tillåtna hastig-
+heten.
+Betydelse
+I detta fall är 
+• största tillåtna hastighet
+   110 km/tim
+• aktuell hastighet 140 km/tim
+• målhastigheten 80 km/tim
+• målavståndet 560 meter.
+Föraren ska minska hastigheten till 
+under den största tillåtna hastig-
+heten.
+Betydelse
+300
+400
+  2726    273E Signaler - System E2 och E3, C Hyttsignalering
+6.5 FRISLÄPPNINGSHASTIGHET
+Frisläppningshastigheten är den hastighet under vilken tågskyddssystemet 
+inte gör något bromsingrepp när färden närmar sig slutpunkten för det teknis-
+ka körbeskedet.
+I detta fall är 
+• största tillåtna hastighet 50 km/tim
+• aktuell hastighet 20 km/tim
+• frisläppningshastigheten 40 km/tim
+• målhastigheten 0 km/tim.
+Frisläppningshastigheten indikeras med 
+grå cirkelbåge samt grå siffror i nedre 
+vänstra hörnet.
+Föraren får inte överskrida den största 
+tillåtna hastigheten och ska minska 
+hastigheten så att fordonssättet kan 
+stanna vid den signal, signalpunktstavla 
+eller stoppbock som är slutpunkt för det 
+tekniska körbeskedet.
+ 
+Den indikerade största tillåtna has-
+tigheten får dock överskridas, och 
+frisläppningshastigheten utnyttjas  för 
+att nå slutpunkten för det tekniska kör-
+beskedet.
+Betydelse
+40
+  27  27 3E Signaler - System E2 och E3, C Hyttsignalering
+7 Driftlägen
+ETCS tågskyddsystem kan inta de driftlägen som finns i tabellen nedan. När 
+symbolen blinkar med gult sken innebär det att föraren kan kvittera övergång 
+till aktuellt driftläge. 
+Assisterande 
+Non Leading (NL) 
+Driftläge som ska användas för ett drivfordon som inte ska gå 
+främst i ett tåg eller en spärrfärd och som enbart är mekaniskt 
+sammankopplat med andra fordon i fordonssättet och som ska 
+manövreras av en annan förare än tågets eller spärrfärdens fö-
+rare.
+Driftläge som tillslaget tågskyddsystem intar i väntan på annan 
+åtgärd.
+Driftläge som innebär tekniskt körbesked om tillåten hastighet är 
+högre än 0 km/tim, för tågfärd och spärrfärd i säkrad rörelse.
+Driftläge där utrustningen är förbikopplad all annan utrustning 
+ombord.
+Driftläge efter att föraren har kvitterat nödstopp.
+Driftläge som möjliggör backning.
+Driftläge som systemnödbromsar rörelse.
+Förklaring 
+Beredskap 
+Stand By (SB)
+Full övervakning 
+Full Supervision 
+(FS) 
+Förbikopplat 
+Isolation (IS) 
+Kvitterat nödstopp 
+Post Trip (PT) 
+Nödbackning 
+Reversing (RV) 
+Nödstopp 
+Trip (TR)
+ 
+
+  2928    293E Signaler - System E2 och E3, C Hyttsignalering
+Driftläge som används endast i nivå 0 och enligt infrastrukturför-
+valtarens säkerhetsbestämmelser.
+Driftläge som en icke aktiv hytt i en färd intar under körning.
+Driftläge som en icke aktiv hytt kan inta vid körning i driftläge 
+skiftning.
+Driftläge som innebär tekniskt körbesked för siktrörelse om tillå-
+ten hastighet är högre än 0 km/tim.
+Driftläge som medger rörelse i valfri riktning.
+Driftläge vid körning på banor med nationellt tågskyddssystem.
+Driftläge när ombordutrustningen inte är strömförsörjd.
+Driftläge som utrustningen intar vid fel som kan vara säkerhets-
+farligt.
+Förklaring 
+Outrustat 
+Unfitted (UN) 
+Passiv 
+Sleeping (SL) 
+Passiv skiftning 
+Passive Shunting 
+(PS) 
+På sikt 
+On Sight (OS) 
+Skiftning 
+Shunting (SH) 
+Nationellt system 
+National System 
+(SN)
+Systemfel 
+System Failure (SF) 
+Strömlöst 
+No Power (NP) 
+  29  29 3E Signaler - System E2 och E3, C Hyttsignalering
+Driftläge som möjliggör körning på villkor enligt reglerna för
+respektive färd.
+Driftläge ”särskilt ansvar” kan antingen delas ut av radioblock-
+centralen och kvitteras av föraren (SR authorisation) eller 
+erhållas genom att föraren använder ”passera stopp”  
+(override).
+Förklaring 
+Särskilt ansvar  
+Staff Responsible  
+(SR) 
+7.1 SÄRSKILDA REGLER FÖR VISSA DRIFTLÄGEN
+Följande särskilda regler gäller för vissa driftlägen.
+Full övervakning
+• Tågfärd och spärrfärd går som säkrad rörelse.
+•  Föraren får inte överskida angiven största tillåten hastighet.
+•  Föraren ska anpassa hastigheten efter angiven målhastighet och  
+målavstånd.
+•  Texten ”Ingång till full övervakning” (”Entry in FS”) innebär att hastig-
+hetsbeskedet i tågskyddssystemet inte gäller förrän hela fordonssättet 
+passserat signalpunktstavlan.
+På sikt 
+• Färden går som siktrörelse.
+•  Föraren får köra med hel siktfart.
+•  Föraren ska anpassa hastigheten efter angiven målhastighet och målav-
+stånd.
+Skiftning 
+• Spärrfärd får framföras som siktrörelse efter att tågklareraren har lämnat 
+starttillstånd. Föraren får föra fordonet i valfri riktning med de begräns-
+ningar som tågklareraren har meddelat i samband med starttillståndet.
+•  Växling får pågå inom växlingsområdet enligt reglerna för växling. Föra-
+ren får föra fordonet efter besked från dvärgsignaler eller i valfri riktning 
+inom växlingsområdet.
+Betydelse 
+Spåret 
+hinderfritt
+Föraren får kvittera ”Spåret hinderfitt” (”Track ahead 
+free” ) när hen kan konstatera att sträckan fram till 
+närmastre signalpunkten är fri från hinder och däref-
+ter fortsätta som säkrad rörelse.
+  3130    313E Signaler - System E2 och E3, C Hyttsignalering
+Särskilt ansvar
+• Tågfärd och spärrfärd:
+ −  Färden ska ha muntligt körtillstånd av tågklareraren och går därefter 
+som siktrörelse. 
+ −  Föraren får köra med den hastighet som gäller enligt reglerna för 
+färden.
+ − Föraren ska iaktta restriktioner som meddelats i samband med till-
+ståndet.
+•  Växling får pågå inom växlingsområdet enligt reglerna för växling. 
+Nödstopp
+• Systemet har intagit driftläge ”nödstopp”. Föraren ska vara beredd på 
+fara och vidta åtgärder för att förhindra olycka.
+Kvitterat nödstopp
+• För att fortsätta ska föraren ha ett tillstånd enligt Samlingsblankett E2 
+och E3, Avd. 02 Tillstånd att fortsätta efter driftläge ”nödstopp”.  
+Nödbackning
+ 
+• Vid tågfärd får backning ske först efter tillstånd från tågklareraren, 
+enligt reglerna för backning vid tågfärd i modul 8E Tågfärd – System E2 
+och E3.
+• Vid spärrfärd får driftläge ”nödbackning” användas för att flytta spärr-
+färdssättet enligt de ordinarie reglerna för spärrfärd.
+Det är möjligt att övergå till driftläge ”nödbackning”.
+I system E2 visas symbolen om en färd som framförs med tek-
+niskt körbesked stannar inom ett backningsområde.
+I system E3 visas symbolen sedan tågklareraren har lagt en back-
+ningstågväg för färden.
+Sedan fordonet har övergått till driftläge ”nödbackning” medger 
+ombordutrustningen att fordonssättet förs i riktning motsatt den 
+som gällde för det tekniska körbeskedet.
+Betydelse 
+Nödbackning  
+möjlig
+Betydelse 
+  31  31 3E Signaler - System E2 och E3, C Hyttsignalering
+Betydelse 
+Föraren ska bromsa för att om möjligt kunna stanna före plan-
+korsningen.
+Föraren ska slå ifrån drivmotorströmmen.
+Föraren ska låta drivmotorströmmen vara frånslagen.
+Förvarning om 
+skyddssektion
+Skyddssektion
+Stopp före 
+plankorsningen
+8  Övriga besked
+När samtliga strömavtagare har passerat skyddssektionen får 
+föraren åter slå till drivmotorströmmen. 
+Förararen ska ge ljudsignal ”tåg kommer” upprepade gånger.
+Ge signal  
+”tåg kommer”
+Skyddsektion slutar
+  3332    333E Signaler - System E2 och E3, C Hyttsignalering
+Tågskyddssystemets funktion ”passera stopp” är aktiverad.
+Förvarning om att kontaktledningen tar slut på huvudspår.
+Grå symbol innebär att övergång till annat traktionssystem än
+kontaktledningsdrift sker automatiskt.
+Gul symbol anger att föraren ska koppla om till annat traktions-
+system än kontaktledningsdrift.
+Symbolerna visas bara i driftlägena ”full över-vakning” och ”på
+sikt” och bara på vissa typer av fordon.
+Betydelse 
+”Passera stopp” är 
+aktiverad
+Automatisk över-
+gång till annat
+traktionssystem
+Manuell övergång
+till annat
+traktionssystem
+  33  33 3E Signaler - System E2 och E3, C Hyttsignalering
+Föraren eller tillsyningsmannen ska kontakta tågklareraren och 
+informera om att  radiokommunikationen är bruten.
+När färden har stannat får den fortsätta enligt reglerna för res-
+pektvie färd.
+Betydelse 
+Bruten radio-
+kommunikation
+9 Felmeddelande
+  3534    353E Signaler - System E2 och E3, C Hyttsignalering
+  35  35 3E Signaler - System E2 och E3, G Övrig information
+G  Övrig information
+I detta kapitel beskrivs yttre signaler med övrig information. 
+Det utgör tillägg till kapitel G i modul 3 Signaler  
+- Gemensamma regler.
+  3736    37 3E Signaler - System E2 och E3, G Övrig information
+9  Information om  
+radiosignalering
+9.1 RADIOSIGNALERINGSTAVLA
+Radiosignaleringstavlan gäller för färder som ska framföras med tek-
+niskt körbesked efter systemgränsen och anger den punkt där radio-
+uppkopplingen ska vara utförd.
+9.2 ORIENTERINGSTAVLA FÖR RADIOSIGNALERING
+Orienteringstavla för radiosignalering finns för att orientera om att 
+radiouppkoppling ska ske för att möjliggöra mottagning av tekniskt 
+körbesked. Tavlan står på sådant avstånd att färden ska kunna stannas 
+före den plats där radiosignaleringstavlan står.
+Betydelse
+Om radiouppkoppling inte har genomförts ska färden stannas 
+före tavlan.
+Radiosignalerings-
+tavla
+Betydelse
+Om ingen radiouppkoppling har skett ska föraren stanna färden 
+före radiosignaleringstavlan.
+Orienteringstavla  
+för radiosignalering
+Orienteringstavla för radiouppkoppling
+  37  373E Signaler - System E2 och E3, G Övrig information
+  3938    39 3E Signaler - System E2 och E3
+  39  393E Signaler - System E2 och E3
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

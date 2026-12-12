@@ -1,0 +1,21 @@
+Modul 19M – Trafikledning – obevakade vänddriftplatser – system M – giltig från 1 juni 2023
+
+1. Vad är en obevakad vänddriftplats?
+	a. En driftplats i system M där tågfärd får avslutas och en ny tågfärd med samma tågsätt påbörjas tillbaka, om infrastrukturförvaltarens säkerhetsbestämmelser medger det.
+2. Vilka två trafikupplägg skiljer modulen mellan?
+	a. En bevakad driftplats och en obevakad vänddriftplats vid banans slut.
+	b. Två bevakade driftplatser som avgränsar sträckan, med en obevakad vänddriftplats mellan dem.
+3. Vem övervakar sträckan när vänddriftplatsen ligger vid banans slut?
+	a. Tågklareraren vid den bevakade gränsdriftplatsen och distanstågklareraren för vänddriftplatsen gemensamt. Distanstågklareraren dokumenterar för vänddriftplatsen och den berörda sträckan.
+4. Vad krävs innan tågklareraren får ge körtillstånd för färd till vänddriftplatsen?
+	a. En klartanmälan från den ansvariga tågklareraren efter kontroll att sträckan är fri från tåg och inte avspärrad.
+5. Vad ska utanmälan innehålla?
+	a. Tågets beteckning och avgångstid samt, om tillämpligt, uppgift om utlämnad K16-nyckel.
+6. Vad gör tågklareraren när föraren begär körtillstånd tillbaka från vänddriftplatsen?
+	a. Kontrollerar i dokumentationen att sträckan fortfarande är reserverad för det återgående tåget, lämnar körtillstånd och dokumenterar det.
+7. Vad gäller när vänddriftplatsen ligger mellan två bevakade driftplatser?
+	a. Båda gränsdriftplatserna är bevakade och övervakar sträckan gemensamt. Vänddriftplatsen förblir obevakad så länge tågfärden finns på sträckan.
+8. När görs inanmälan efter fram-och-åter-färden?
+	a. När tåget har återkommit till utgångsdriftplatsen; den ansvariga tågklareraren anmäler snarast beteckning och tid, samt eventuell återlämnad K16-nyckel.
+9. Får spärrfärd eller skyddsform pågå när sträckan är reserverad för tåget?
+	a. Normalt inte. Undantag finns för spärrfärd med hjälpfordon och A-skydd till följd av olycka, enligt modulens regler.

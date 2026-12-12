@@ -1,0 +1,1586 @@
+Trafikbestämmelser för järnväg
+Modul 9E
+Spärrfärd – System E2 och E3
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+2  
+9E Spärrfärd – System E2 och E3
+TDOK 2016:0068  - Modul 9E Spärrfärd – System E2 och E3, version 7
+39E Spärrfärd – System E2 och E3
+Innehåll
+A Gemensamma regler för system E2 och E3 7
+1 Planera spärrfärd 8
+1.1 SPÄRRFÄRDENS KÖRPLAN 8
+1.2 SPÄRRFÄRDENS TILLSYNINGSMAN OCH FÖRARE 9
+1.3 SPÄRRFÄRDSSTRÄCKA 9
+1.4 GRUNDLÄGGANDE KRAV PÅ FORDON 10
+1.5 SPÄRRFÄRDSSÄTTETS FORDON OCH LAST 10
+1.6 SPÄRRFÄRDSSÄTTETS IORDNINGSTÄLLANDE OCH KONTROLL 10
+1.7 FASTSTÄLLA HASTIGHET 11
+1.8 FÄRDDOKUMENTATION 11
+2 Anordna spärrfärd 12
+2.1 SAMTIDIGA TRAFIKVERKSAMHETER 12
+2.2 AVSTÄMNING 13
+2.3 SAMRÅD 14
+2.4 STARTTILLSTÅND 16
+3 Genomföra spärrfärd 19
+3.1 SPÄRRFÄRDENS STÖRSTA TILLÅTNA HASTIGHET 19
+3.2 UPPSIKT I RÖRELSERIKTNINGEN OCH HASTIGHETSRESTRIKTIONER 19
+3.3 PÅ DRIFTPLATS 20
+3.4 PASSAGE AV PLANKORSNINGAR 21
+3.5 ÄNDRING AV TÅGDATA 21
+3.6 BYTE AV TILLSYNINGSMAN 21
+3.7 UPPSTÄLLNING OCH UPPDELNING AV SPÄRRFÄRDSSÄTT 22
+3.8 PASSAGE AV SYSTEMGRÄNS  22
+4 Avsluta spärrfärd 23
+4.1 AVSLUTA SPÄRRFÄRD PÅ DRIFTPLATS 23
+4.2 AVSLUTA SPÄRRFÄRD PÅ LINJEN 23
+4.3 AVSLUTSANMÄLAN 24
+4.4 ÅTGÄRDER EFTER AVSLUTAD SPÄRRFÄRD MED ENBART SMÅFORDON 24
+5 Särfall 25
+5.1 DIREKTPLANERA SPÄRRFÄRD 25
+5.2 ÅTERTA TEKNISKT KÖRBESKED, ORDER OM ATT STÅ STILLA 26
+5.3 UPPHÄVA TÅGVÄGSLÅSNINGEN FÖR EN SPÄRRFÄRD 27
+5.4 SPÄRRFÄRDEN FÅR STOPPBESKED 27
+5.5 ANMÄLAN VID STOPPBESKED  28
+5.6 TEKNISKT KÖRBESKED SAKNAS 28
+5.7 VÄXLINGSDVÄRGSIGNAL SOM VISAR ”STOPP” 36
+5.8 SKREDVARNINGSSTOPPLYKTA SOM VISAR ”STOPP” 36
+5.9 OBEHÖRIG PASSAGE AV SIGNALPUNKTSTAVLA 37
+4  9E Spärrfärd – System E2 och E3
+5.10 OBEHÖRIG PASSAGE AV VÄXLINGSDVÄRGSIGNAL ELLER  
+ SKREDVARNINGSSTOPPLYKTA SOM VISAR ”STOPP” 37
+5.11 OBEHÖRIG PASSAGE AV VÄXLINGSDVÄRGSIGNAL SOM VISAR ”STOPP” 37
+5.12 PLANKORSNING 38
+5.13 SPÄRRFÄRDEN KAN INTE TA EMOT TEKNISKT KÖRBESKED 38
+5.14 FEL PÅ TÅGSKYDDSSYSTEMET  39
+5.15 FEL PÅ FORDON 39
+5.16 OPLANERAD RÖRELSE UTAN UPPSIKT 40
+5.18 MEDGIVANDE ATT RESANDE FÅR MEDFÖLJA VID SPÄRRFÄRD 42
+5.19 SPÄRRFÄRD INOM D-SKYDD 42
+5.20 SPÄRRFÄRD UTAN TÅGSKYDDSSYSTEM 44
+B Tillägg för system E3 45
+1 Planera spärrfärd  46
+1.1 SPÄRRFÄRDENS KÖRPLAN 46
+2 Anordna spärrfärd 47
+2.2 AVSTÄMNING  47
+2.4 STARTTILLSTÅND  47
+3 Genomföra spärrfärd 48
+3.3 PÅ DRIFTPLATS 48
+3.4 PASSAGE AV PLANKORSNINGAR 48
+3.8 PASSAGE AV SYSTEMGRÄNS 48
+4 Avsluta spärrfärd 49
+4.3 AVSLUTSANMÄLAN 49
+4.4 ÅTGÄRDER EFTER AVSLUTAD SPÄRRFÄRD MED ENBART SMÅFORDON  49
+5 Särfall 50
+5.6 TEKNISKT KÖRBESKED SAKNAS 50
+5.10 PLANKORSNING 50
+5.16 MEDGIVANDE ATT RESANDE FÅR MEDFÖLJA VID SPÄRRFÄRD 51
+5.18 SPÄRRFÄRD UTAN TÅGSKYDDSSYSTEM 51
+5.19 START MED OKÄND POSITION I DRIFTLÄGE ”SKIFTNING” 52
+59E Spärrfärd – System E2 och E3
+Inledning
+Spärrfärd är en trafikverksamhet som möjliggör rörelser med spårfordon i valfri 
+riktning på den sträcka som har upplåtits för spärrfärden. De spårfordon som 
+ingår i spärrfärdssättet kan vara både storfordon och småfordon.
+Spärrfärd anordnas genom åtgärder som ska förhindra att tåg får körtillstånd in 
+mot den bevakningssträcka där spärrfärden befinner sig. Tågklareraren anord-
+nar spärrfärden genom att avspärra bevakningssträckan. Om ett spärrfärdssätt 
+består av enbart småfordon, och därför inte med säkerhet kortsluter spårled-
+ningen, gäller särskilda regler i vissa situationer.
+Spärrfärd används främst för transporter i samband med arbeten, transporter 
+från en driftplats till en plats på linjen och sedan tillbaka till driftplatsen samt vid 
+transporter som ska börja eller sluta på linjen. I samband med en spärrfärd får 
+även vissa arbeten bedrivas på spärrfärdssträckan.
+De regler som gäller för både spärrfärd i system E2 och E3 kommer först i 
+regelmodulen. I slutet av  regelmodulen finns tillägg och ändringar för spärrfärd i 
+system E3 i ett eget kapitel..
+6  9E Spärrfärd – System E2 och E3
+79E Spärrfärd – System E2 och E3, A Gemensamma regler
+A Gemensamma regler  
+för system E2 och E3
+8  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+1 Planera spärrfärd
+Järnvägsföretaget ska planera spärrfärden i förväg och göra en kör-plan som 
+ska godkännas av trafikledningen. Vid akuta situationer kan spärrfärden få 
+direktplaneras enligt reglerna under rubriken  5.1 Direktplanera spärrfärd.
+En spärrfärdssträcka får omfatta högst en bevakningssträcka. I spärrfärden 
+ingår också spärrfärdssättets rörelser på en driftplats, från den plats där 
+spärrfärden ska börja ut till spärrfärdssträckan och från spärrfärdssträckan 
+in till den plats där spärrfärden ska sluta.
+En spärrfärd framförs antingen med tekniskt körbesked eller i driftläge 
+”skiftning”. Om en spärrfärd ska framföras med tekniskt körbesked, får den 
+inte föras i valfri riktning på spärrfärdssträckan utan måste föras i den aktu-
+ella tågvägens riktning.
+Resande får normalt inte medfölja vid en spärrfärd. Undantag får medges av 
+infrastrukturförvaltaren om villkoren under rubriken 5.16 Medgivande att 
+resande får medfölja vid spärrfärd är uppfyllda.
+Infrastrukturförvaltaren kan medge att en spärrfärd  får framföras med for-
+don som saknar tågskyddssystem. Se reglerna under rubriken 5.18 Spärrfärd 
+utan tågskyddssystem.
+1.1 SPÄRRFÄRDENS KÖRPLAN
+Körplanen ska innehålla uppgifter om
+• vilken bevakningssträcka och vilket spår på bevakningssträckan som 
+berörs av spärrfärden
+• spärrfärdssträckans gränspunkter
+• plats där spärrfärden ska börja
+• plats där spärrfärden ska sluta
+• spärrfärdens starttid och sluttid.
+Körplanen ska även ange om
+• ett eller flera småfordon ingår i spärrfärdssättet
+• spärrfärdssättet består av enbart småfordon
+• tillsyningsmannen även är förare
+• resande ska medfölja.
+Samtliga ovanstående uppgifter ska godkännas av trafikledningen i förväg. 
+Trafikledningen ska också ge spärrfärden en unik beteckning och meddela 
+denna till järnvägsföretaget.
+Vid planeringen av starttid och sluttid ska man räkna med att en spärrfärd 
+behöver minst en minut per kilometer körsträcka vid säkrad rörelse. Om 
+spärrfärden måste framföras som siktrörelse ska man räkna med att den 
+behöver minst två minuter per kilometer körsträcka.
+99E Spärrfärd – System E2 och E3, A Gemensamma regler
+Arbete i samband med spärrfärd
+A-skydd behöver inte anordnas för arbete i samband med en spärrfärd, 
+förutsatt att arbetet bedrivs intill spärrfärdssättet och på samma spår som 
+spärrfärdssättet. Spärrfärdens tillsyningsman ska också kunna överblicka 
+arbetsområdet.
+Om arbete kommer att bedrivas i samband med spärrfärden ska körplanen 
+även innehålla uppgifter om
+• åtgärder vid vägskyddsanläggningar
+• besiktningar som ska göras innan spärrfärden får avslutas.
+Om det finns ytterligare krav på trafiksäkerhetsåtgärder ansvarar järnvägsfö-
+retaget för att även dessa krav skrivs in i körplanen.
+1.2 SPÄRRFÄRDENS TILLSYNINGSMAN OCH FÖRARE
+Järnvägsföretaget ska utse en tillsyningsman som ansvarar för trafiksäkerhe-
+ten i samband med spärrfärden.
+Tillsyningsmannen ansvarar också för kontakten med tågklareraren och med 
+andra tillsyningsmän.
+Tillsyningsmannen ska ha god kännedom om spärrfärdssträckans spår-
+anläggningar och tillräcklig geografisk kännedom för att kunna avgöra att 
+spärrfärdssträckan stämmer överens med uppgifterna i körplanen.
+Föraren ansvarar för att framföra spärrfärdssättet. Föraren får vara tillsy-
+ningsman om hen har uppsikt i rörelseriktningen.
+I den förarhytt som spärrfärdssättet manövreras från får ingen annan än 
+spärrfärdens personal befinna sig utan järnvägsföretagets medgivande.
+1.3 SPÄRRFÄRDSSTRÄCKA
+Spärrfärdssträckans gränspunkter ska vara entydigt definierade, och det 
+ska framgå av körplanen vilket spår på bevakningssträckan som omfattas av 
+spärrfärden.
+Gränspunkterna får endast utgöras av intilliggande driftplatsers infartstavlor 
+på bevakningssträckan. Gränspunkterna får anges med hjälp av de omgivan-
+de driftplatsernas namn.
+Om en spärrfärd ska börja på linjen genom att spärrfärdssättet förs upp från 
+sidan ska tillsyningsmannen samråda med tågklareraren om vid vilken punkt 
+detta ska ske. Punkten ska vara en plats som lätt kan identifieras av båda 
+parter, till exempel en  plankorsning eller en signalpunkt.
+10  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+1.4 GRUNDLÄGGANDE KRAV PÅ FORDON
+Tillsyningsmannen ansvarar för att
+• fordonen som ingår i spärrfärdssättet är löpdugliga
+• spärrfärdssättet är sammansatt enligt järnvägsföretagets regler
+• bromsen fungerar som avsett
+• spärrfärdssättet är försett med de ljud- och ljussignaler som föreskrivs 
+i modul 3 Signaler - Gemensamma regler.
+Föraren ska förvissa sig om att
+• drivfordonet får gå på den sträcka som spärrfärden enligt körplanen 
+ska gå
+• radiokommunikation är etablerad med radioblockcentralen 
+• tågskyddssystemet är tillslaget och försett med rätta värden 
+• bromsen kan manövreras från förarplatsen och fungerar som avsett.
+1.5 SPÄRRFÄRDSSÄTTETS FORDON OCH LAST
+Spärrfärdssättet ska vara sammansatt med hänsyn till de begränsningar som 
+gäller för banan enligt linjeboken.
+Det krävs tillstånd för specialtransport från infrastrukturförvaltaren för att få 
+framföra fordon som överskrider den lastprofil, tilllåten axellast eller hastig-
+hetsbegränsning med hänsyn tagen till axellast som gäller för den sträcka där 
+spärrfärdssättet ska gå.
+1.6 SPÄRRFÄRDSSÄTTETS IORDNINGSTÄLLANDE OCH KONTROLL
+Ett spärrfärdssätt ska vara iordningställt enligt järnvägsföretagets säkerhets-
+bestämmelser samt kontrolleras före start.
+Tillsyningsmannen ska kontrollera att
+• spärrfärdssättet är rätt sammansatt
+• draginrättningar och andra förbindelser är rätt kopplade
+• fordon och laster är kontrollerade
+• spärrfärdssättet har slutsignal när nattsignaler används
+• uppgifter om spärrfärdssättet har upprättats.
+Bromsprov ska vara utfört enligt reglerna i modul 11 Broms.
+119E Spärrfärd – System E2 och E3, A Gemensamma regler
+1.7 FASTSTÄLLA HASTIGHET
+Spärrfärdssättets största tillåtna hastighet är den hastighet som föraren ska 
+mata in i tågskyddssystemet när systemet kräver det. 
+Spärrfärdssättets största tillåtna hastighet
+Spärrfärdssättets största tillåtna hastighet är den lägsta av följande hastighe-
+ter:
+• 70 km/tim
+• drivfordonets största tillåtna hastighet, om det finns någon särskild 
+begränsning för den aktuella sträckan enligt uppgift i linjeboken
+• största tillåtna hastighet för det långsammaste fordonet
+• tillåten hastighet för den aktuella sträckan med hänsyn till spärrfärds-
+sättets bromsförmåga enligt reglerna i modul 11 Broms
+• tillåten hastighet med hänsyn till spärrfärdssättets axellast
+• hastighet enligt säkerhetsorder om hastighetsnedsättning utan signa-
+lering. 
+Spärrfärdssättets största tillåtna hastighet ska matas in i tågskyddssystemet 
+innan spärrfärden påbörjas och vid varje tillfälle som någon av förutsättning-
+arna ändras, när spärrfärden framförs med verksamt tågskyddssystem.
+1.8 FÄRDDOKUMENTATION
+Tillsyningsmannen ska ha tillgång till aktuella uppgifter om spärrfärdssättets 
+längd, vikt och bromsegenskaper, axellast för vagnar som har högre axellast 
+än 20 ton samt största tillåtna hastighet för det långsammaste fordonet som 
+ingår i spärrfärdssättet.
+Tillsyningsmannen ska ha giltiga säkerhetsorder. Dessa ska alltid finnas 
+framme så att tillsyningsmannen omedelbart kan läsa dem. Tillsyningsman-
+nen ska även ha körplanen för spärrfärden framme så att hen omedelbart kan 
+läsa den. Tillsyningsmannen meddelar föraren dessa uppgifter.
+Tillsyningsmannen ska även ha tillgång till
+• blanketter för att ta emot säkerhetsorder
+• linjebok
+• en klocka som visar rätt tid.
+Ifyllda blanketter för att ta emot säkerhetsorder ska arkiveras enligt  järn-
+vägsföretagets säkerhetsbestämmelser.
+12  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+2 Anordna spärrfärd
+Innan spärrfärden anordnas ska tillsyningsmannen och tågklareraren kon-
+trollera att de har samstämmiga uppgifter i sina körplaner. 
+2.1 SAMTIDIGA TRAFIKVERKSAMHETER
+Om en tågfärd pågår på den aktuella bevakningssträckan får en spärrfärd inte 
+starta på linjen. En spärrfärd som ska framföras med tekniskt körbesked får 
+dock starta från en driftplats medan ett tåg fortfarande befinner sig på den 
+aktuella bevakningssträckan, förutsatt att tåget färdas i riktning från drift-
+platsen och har hunnit lämna första blocksträckan.
+Om spärrfärdssträckan är upplåten för ett A-skydd, L-skydd, E-skydd eller 
+om en annan spärrfärd pågår på spärrfärdssträckan får  spärrfärden starta 
+först efter samråd mellan spärrfärdens tillsyningsman och de andra tra-
+fikverksamheternas tillsyningsmän.
+Om A-skydd eller E-skydd pågår på det spåravsnitt som spärrfärden  ska 
+föras in på för att avslutas, krävs samråd mellan spärrfärdens tillsyningsman 
+och de andra trafikverksamheternas tillsyningsmän.
+139E Spärrfärd – System E2 och E3, A Gemensamma regler
+2.2 AVSTÄMNING
+Tillsyningsmannen ska kontakta tågklareraren för en avstämning av körpla-
+nen strax innan spärrfärden beräknas starta.
+Gränspunkterna får inte ändras. Om andra gränspunkter ska användas måste 
+en ny planering göras. Övriga uppgifter som har godkänts av trafikledningen 
+får ändras efter överenskommelse. 
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren och meddelar sin 
+ funktion, sitt namn och sitt telefonnummer.
+Tågklareraren
+• repeterar och antecknar tillsyningsman-
+nens namn och telefonnummer.
+Tillsyningsmannen
+• uppger
+ − spärrfärdens beteckning
+ − berörd bevakningssträcka och vilket spår 
+på bevakningssträckan som berörs av 
+spärrfärden
+ − spärrfärdssträckans gränspunkter
+ − plats där spärrfärden ska börja och sluta
+ − spärrfärdens starttid och sluttid
+ − om tekniskt körbesked eller driftläge 
+”skiftning” ska användas.
+• uppger i förekommande fall
+ − om ett eller flera småfordon ingår i spärr-
+färdssättet
+ − om spärrfärdssättet består av enbart små-
+fordon
+ − om tillsyningsmannen även är förare
+ − om resande medföljer spärrfärden.
+14  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+Tågklareraren
+• kontrollerar att tillsyningsmannens upp-
+gifter stämmer överens med tågklarera-
+rens uppgifter
+• påtalar eventuella avvikelser och kom-
+mer överens med tillsyningsmannen om 
+vad som ska gälla
+• undersöker om spärrfärdssträckan kan 
+upplåtas för spärrfärden.
+2.3 SAMRÅD
+Samråden ska klarlägga om andra trafikverksamheter kan påverka spärrfärden och hur detta i så 
+fall ska hanteras. Alla som deltar i ett samråd ska dokumentera samrådets innehåll.
+Samråden ska omfatta
+• avstämning av trafikverksamheternas art, sluttider och uppgift om var arbete pågår och var 
+fordon finns 
+• eventuella risker för överbryggning av spänning till en kontaktledning som ska vara spän-
+ningslös, se figur 1
+• förhållanden som minskar banans farbarhet
+• hantering av vägskyddsanläggningar
+• andra faktorer som enligt tillsyningsmannens bedömning är av betydelse för trafiksäkerhe-
+ten.
+159E Spärrfärd – System E2 och E3, A Gemensamma regler
+Om tillsyningsmannen för spärrfärden samtidigt är tillsyningsman för ett 
+pågående A-skydd eller E-skydd som berör spärrfärden krävs dock inte att 
+samråd genomförs och dokumenteras.
+Figur 1.  Vid arbete på eller i närheten av kontaktledningen ska denna vara frånkopp-
+lad, spännings provad och arbetsjordad för att inte orsaka livsfara. Men en spän-
+ningslös kontaktledning kan plötsligt göras spänningssatt av ett elfordon genom 
+överbryggning.
+Tågklareraren
+• uppmanar tillsyningsmannen till samråd
+• uppger de berörda tillsyningsmännens 
+namn och telefonnummer.
+Tillsyningsmannen
+• genomför samråden
+• dokumenterar samrådens innehåll.
+Det är alltid den senast 
+tillkommande tillsynings-
+mannen som kontaktar de 
+övriga tillsyningsmännen för 
+samråd.  
+16  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+ 
+2.4 STARTTILLSTÅND
+Omedelbart innan spärrfärden startar ska tillsyningsmannen  begära start-
+tillstånd från tågklareraren. 
+För att en spärrfärd ska få passera en signalpunktstavla krävs förutom ett 
+starttillstånd även ett tekniskt körbesked. Om en spärrfärd saknar tekniskt 
+körbesked ska den ha ett skriftligt tillstånd enligt reglerna under rubriken 5.6 
+Tekniskt körbesked saknas.
+Tillsyningsmannen
+• kontaktar tågklareraren, meddelar vilka samråd 
+som har hållits och begär starttillstånd för 
+spärrfärden.
+Tågklareraren
+• stämmer av och dokumenterar att samtliga 
+begärda samråd har hållits
+• stämmer av att spärrfärden har aktuella säker-
+hetsorder
+• kontrollerar, då spärrfärden ska framföras utan 
+tekniskt körbesked eller då spärrfärden ska 
+starta på linjen, att bevakningssträckan är fri 
+från tåg
+• kontrollerar då spärrfärden ska starta från en 
+driftplats med ett tekniskt körbesked
+ −  att första blocksträckan är fri från tåg 
+ − att inget tåg på bevakningssträckan är på 
+väg i riktning mot driftplatsen
+• avspärrar om fordon ska föras upp på linjen  
+från sidan
+• uppmanar då fordon ska föras upp på linjen 
+från sidan tillsyningsmannen att kortsluta  
+spårledningen.
+Tillsyningsmannen
+• ansvarar för att spårledningen kortsluts om 
+fordon ska föras upp på linjen från sidan
+• meddelar tågklareraren när så har skett.
+179E Spärrfärd – System E2 och E3, A Gemensamma regler
+Tågklareraren
+• reserverar om möjligt en tågväg som ger spärr-
+färden ett tekniskt körbesked. Om det inte är 
+möjligt gäller reglerna för skriftligt tillstånd
+• ger starttillstånd:  
+Spärrfärd xx får starta*
+• dokumenterar starttillståndet.
+*xx är spärrfärdens beteckning.
+Tågklareraren
+• avspärrar bevakningssträckan om det inte 
+redan är gjort.
+Tillsyningsmannen
+• repeterar och dokumenterar starttillståndet
+• utför de åtgärder som har överenskommits i 
+samråden
+• meddelar föraren att spärrfärden fått start-
+tillstånd
+• kontrollerar med föraren att spärrfärden har 
+fått ett tekniskt körbesked eller att föraren har 
+valt driftläge ”skiftning”
+• begär ett skriftligt tillstånd innan spärrfärden 
+passerar en signalpunktstavla om spärrfärden 
+ska framföras i driftläge ”skiftning” eller om 
+spärrfärden av någon annan anledning inte får 
+ett tekniskt körbesked
+• anmäler i de fall spärrfärdssättet endast består 
+av småfordon eller framförs utan tekniskt 
+körbesked omedelbart till tågklareraren när 
+spärrfärdssättet har passerat utfartstavlan.
+18  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+Om en upplåsningsspärrad tågväg inte kan användas som spärråtgärd för en 
+spärrfärd som startar med tekniskt körbesked, ska tågklareraren spärra ut-
+fartssignalpunkten omedelbart efter att spärrfärdssättet har passerat denna.
+Driftläge ”skiftning” kan inte väljas 
+Om föraren vid start av en spärrfärd som ska framföras i driftläge ”skiftning” 
+inte kan välja driftläget ska hen meddela tillsyningsmannen detta. Därefter 
+får föraren aktivera funktionen ”passera stopp”, under förutsättning av spärr-
+färden fått starttillstånd och ett skriftligt tillstånd att passera den närmaste 
+signalpunktstavlan. Spärrfärden får då framföras i driftläge ”särskilt ansvar” 
+som längst till den därefter följande signalpunktstavlan.
+Villkorat starttillstånd
+Om ett spärrfärdssätt ska föras ut från en driftplats med tekniskt körbesked 
+får tågklareraren lämna ett villkorat starttillstånd med frasen: Spärrfärd xx 
+får starta när tågskyddssystemet ger tekniskt körbesked.
+199E Spärrfärd – System E2 och E3, A Gemensamma regler
+3 Genomföra spärrfärd
+Spärrfärden startar när tillsyningsmannen får starttillstånd av tågklareraren.
+Om starttillståndet är villkorat startar spärrfärden när villkoret är uppfyllt.
+Avspärrningen och de skyddsåtgärder som anges i körplanen ska upprätthål-
+las utan avbrott tills spärrfärden avslutas.
+3.1 SPÄRRFÄRDENS STÖRSTA TILLÅTNA HASTIGHET
+Spärrfärdens största tillåtna hastighet är den lägsta av följande hastigheter:
+• spärrfärdssättets största tillåtna hastighet
+• hastighet enligt besked från tågskyddssystemet
+• 40 km/tim om spärrfärdssättet framförs utan tekniskt körbesked
+• hastighet enligt besked från en hastighetstavla
+• hastighet enligt reglerna för respektive driftläge
+• halv siktfart på den del av spärrfärdssträckan som är gemensam med 
+spärrfärdssträckan för en annan spärrfärd. Detta gäller även vid en 
+linjeplats som utgör gemensam gränspunkt för en annan spärrfärd.
+• hel siktfart på en sträcka som också är upplåten för ett A-skydd eller 
+L-skydd
+• 40 km/tim om det saknas fungerande säkerhetsgrepp eller föraröver-
+vakning och järnvägsföretaget inte har medgett något annat
+• 40 km/tim om inte första och sista fordonet bromsas automatiskt vid 
+självavkoppling
+• 40 eller 20 km/tim vid de begränsningar i tillsyningsmannens och föra-
+rens uppsikt i rörelseriktningen som anges under rubriken 3.2 Uppsikt i 
+rörelseriktningen och hastighetsrestriktioner 
+• 30 km/tim om någon del av spärrfärdssättet befinner sig på sidospår.
+Spärrfärdens största tillåtna hastighet kan också bestämmas av hastighets-
+nedsättningar och andra restriktioner.
+3.2 UPPSIKT I RÖRELSERIKTNINGEN OCH  
+HASTIGHETSRESTRIKTIONER
+Det är i första hand spärrfärdens förare som ska hålla uppsikt i rörelserikt-
+ningen. 
+Vid besvärliga siktförhållanden vid körning med tekniskt körbesked i has-
+tigheter över 40 km/tim behöver föraren inte ta hänsyn till att signaler eller 
+tavlor inte syns på tillräckligt avstånd. 
+För att spärrfärdens största tillåtna hastighet ska få vara högre än 40 km/tim 
+ska föraren ha tillräcklig uppsikt i rörelseriktningen, vilket innebär att något 
+av följande villkor ska vara uppfyllt:
+20  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+• Föraren befinner sig på det främsta fordonet och har fri sikt i rörelse-
+riktningen.
+• Föraren befinner sig i det främsta fordonets förarhytt och har fri sikt i 
+rörelseriktningen längs fordonets ena sida, samtidigt som en signalkun-
+nig person i samma förarhytt har fri sikt längs fordonets andra sida. 
+Exempel: fordon med förarhytt bara i den ena änden.
+Om föraren inte har tillräcklig uppsikt i rörelseriktningen ska tillsynings-
+mannen ansvara för uppsikten. Spärrfärdens största tillåtna hastighet är då 
+högst 40 km/tim, förutsatt att tillsyningsmannen har tillräcklig uppsikt i 
+rörelseriktningen och befinner sig på det främsta eller näst främsta fordonet. 
+Dessutom ska något av följande gälla:
+• Tillsyningsmannen använder signal- och bromsapparat.
+• Tillsyningsmannen har kontakt med föraren genom radioutrustning 
+eller någon annan talförbindelse.
+• Tillsyningsmannen ger handsignaler, eventuellt via medhjälpare som 
+repeterar signalerna. I detta fall ska tillsyningsmannen och föraren ha 
+kommit överens om hur tillsyningsmannen ska meddela föraren när 
+ljudsignalen ”tåg kommer” behöver ges.
+Om föraren inte har tillräcklig uppsikt i rörelseriktningen och tillsynings-
+mannen inte kan befinna sig på det främsta eller näst främsta fordonet, får 
+tillsyningsmannen åka längre bak i spärrfärdssättet eller tillsammans med fö-
+raren i förarhytten. Detta förutsätter dock att tillsyningsmannen och föraren 
+i samråd bedömer att det går att hålla godtagbar uppsikt i rörelseriktningen 
+samt att hastigheten begränsas till 20 km/tim.
+3.3 PÅ DRIFTPLATS
+När ett spärrfärdssätt som framförs utan tekniskt körbesked inne på en 
+driftplats är på väg till eller från spärrfärdssträckan ska tillsyningsmannen 
+kontrollera växellägen och att spåret är fritt från hinder enligt reglerna för 
+växling. Ett spärrfärdssätt får inte byta färdriktning på en driftplats utan 
+tågklarerarens medgivande.
+Om spärrfärdssättet ska passera en plattformsövergång och det inte fram-
+förs med ett tekniskt körbesked, ansvarar den som håller uppsikt för att 
+övergången om möjligt är avspärrad eller bevakad innan rörelsen förs över 
+övergången. Om det inte är möjligt ska rörelsen stanna omedelbart före 
+övergången och får fortsätta sedan den som håller uppsikt har kontrollerat 
+att inget hindrar fortsatt rörelse. 
+Infrastrukturförvaltarens säkerhetsbestämmelser kan ange platser och kors-
+ningar där allmänheten inte behöver varnas vid pågående växling. Det kan 
+också i infrastrukturförvaltarens säkerhetsbestämmelser finnas bestämmel-
+ser för förenklad bevakning på vissa platser. Se reglerna under rubriken 3.4 
+Passage av plankorsningar, plattformsövergångar och nedsänkta spår i modul 
+10E Växling  System E2 och E3.
+219E Spärrfärd – System E2 och E3, A Gemensamma regler
+Om småfordon ingår i spärrfärdssättet ska tågklareraren koppla ur automa-
+tiserad läggning av tåg- och växlingsvägar samt se till att inga tåg- eller väx-
+lingsvägar är magasinerade. Tågklareraren ska också reservera spåravsnittet 
+för spärrfärden. Om tågklareraren reserverar en normal tågväg ska den vara 
+upplåsningsspärrad. Om det inte är möjligt att reservera spåravsnittet ska 
+tågklareraren i stället avspärra spåravsnittet.
+Om ett spärrfärdssätt med enbart småfordon stannar på en driftplats och inte 
+omedelbart ska föras vidare ska tillsyningsmannen kortsluta spårledningen. 
+Kortslutningen får hävas strax innan spärrfärdssättet ska föras vidare.
+Om spärrfärdssättet har förts in på en driftplats får spärrfärdssättet inte föras 
+ut på spärrfärdssträckan igen utan medgivande från tågklareraren. Detta gäl-
+ler även om spärrfärden inte har anmälts avslutad.
+3.4 PASSAGE AV PLANKORSNINGAR
+Ett spärrfärdssätt som framförs utan tekniskt körbesked ska kunna stanna 
+före en plankorsning med vägskyddsanläggning om V-signalen inte visar 
+”passera”. Detsamma gäller om det finns en tavla ”vägskyddsanläggning” vid 
+plankorsningen.
+3.5 ÄNDRING AV TÅGDATA
+Om tågdata ändras ska föraren mata in rätta värden i tågskyddssystemet 
+innan spärrfärden får fortsätta.
+3.6 BYTE AV TILLSYNINGSMAN
+Vid byte av tillsyningsman för en spärrfärd ska den frånträdande tillsynings-
+mannen informera den tillträdande om innehållet i körplanen och de samråd 
+som har genomförts och som fortfarande är aktuella samt överlämna sådana 
+säkerhetsorder som fortfarande gäller. Den tillträdande tillsyningsmannen 
+ska dokumentera samrådens innehåll eller överta gällande dokumentation 
+samt kvittera mottagna säkerhetsorder. Båda tillsyningsmännen ska anteckna 
+tidpunkten för avlösningen.
+Den tillträdande tillsyningsmannen ska informera tågklareraren om bytet.
+Om den frånträdande tillsyningsmannen för spärrfärden samtidigt är tillsy-
+ningsman för ett A-skydd eller E-skydd som hen ska fortsätta vara tillsy-
+ningsman för, gäller dessutom följande: Den tillträdande tillsyningsmannen 
+för spärrfärden och den som ska fortsätta vara tillsyningsman för A-skyddet 
+eller E-skyddet ska samråda med varandra, enligt reglerna under rubriken 
+2.3 Samråd. Den tillträdande tillsyningsmannen ska meddela tågklareraren 
+att samrådet har genomförts.
+22  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+3.7 UPPSTÄLLNING OCH UPPDELNING AV SPÄRRFÄRDSSÄTT
+Om fordon kopplas av från spärrfärdssättet och ställs upp på huvudspår på 
+linjen ansvarar tillsyningsmannen för att fordonen säkras mot rullning enligt 
+reglerna i modul 11 Broms. Under förutsättning att reglerna i modul 11 Broms 
+inte hindrar det, behöver tillsyningsmannen inte närvara under den tid då 
+fordonen står stilla på linjen. 
+Om fordon ställs upp i närheten av en vägskyddsanläggning ansvarar tillsy-
+ningsmannen för att åtgärder vidtas så att vägskyddsanläggningen inte spär-
+rar vägtrafiken under längre tid än nödvändigt.
+Om spärrfärdssättet delas i flera fordonsgrupper får grupperna vara i rörelse 
+var för sig under följande förutsättningar:
+• Alla fordon ska vara hopkopplade i ett och samma spärrfärdssätt när de 
+förs ut från eller in till en driftplats.
+• Spärrfärdssättet får inte delas upp i mer än fyra fordonsgrupper.
+• Två fordonsgrupper intill varandra får inte befinna sig mer än 500 
+meter från varandra.
+• Varje fordonsgrupp får framföras i högst halv siktfart.
+• Varje fordonsgrupp ska ha en förare.
+• Varje fordonsgrupp ska vid behov ha en signalgivare som övertar tillsy-
+ningsmannens ansvar för uppsikt i rörelseriktningen och fordonsgrup-
+pens hastighet.
+3.8 PASSAGE AV SYSTEMGRÄNS 
+Om en spärrfärd ska passera gränsen från ett annat trafikeringssystem in 
+till system E2, ska spärrfärden senast vid radiosignaleringstavlan ha upprät-
+tat radiokontakt med radioblockcentralen om spärrfärden framförs med 
+verksamt tågskyddssystem. För att spärrfärden ska få fortsätta och passera 
+signalpunkten vid systemgränstavla ”E2”, ska spärrfärden ha ett tekniskt kör-
+besked. Om spärrfärden inte kan upprätta någon radiokontakt eller av någon 
+annan anledning inte kan få något tekniskt körbesked, ska tillsyningsman-
+nen ha ett skriftligt tillstånd av tågklareraren. Se reglerna under rubriken 5.6 
+Tekniskt körbesked saknas.
+ 
+Tillsyningsmannen
+• kontaktar vid sitt tillträde tågklareraren, uppger spärr-
+färdens beteckning och meddelar att avlösning har skett
+• uppger sin funktion, sitt namn och sitt telefonnummer
+• meddelar i förekommande fall att samråd har genom-
+förts.
+Tågklareraren
+• repeterar och antecknar
+ − den tillträdande tillsyningsmannens 
+namn och telefonnummer
+ − uppgift om eventuellt samråd som har 
+genomförts.
+239E Spärrfärd – System E2 och E3, A Gemensamma regler
+4 Avsluta spärrfärd
+Spärrfärden avslutas genom att tillsyningsmannen gör en avslutsanmälan till 
+tågklareraren.
+Om spärrfärden har framförts i driftläge ”skiftning” ska spärrfärden lämna 
+detta driftläge innan  tillsyningsmannen gör avslutsamälan.
+När spärrfärden avslutas ska, om arbete har utförts, banan återlämnas i 
+farbart skick.
+Om arbete har utförts i samband med spärrfärden och banan har påverkats så 
+att den avviker från linjebokens beskrivning, ska tillsyningsmannen meddela 
+tågklareraren detta. Det gäller inte om infrastrukturförvaltaren redan vid 
+spärrfärdens planering har föreskrivit förändringar när banan åter tas i bruk.
+Om brister kvarstår får spärrfärden inte avslutas, utan tillsyningsmannen ska 
+kontakta infrastrukturförvaltaren för att få besked om vilka åtgärder som ska 
+utföras och hur spärrfärden kan avslutas.
+Om spärrfärden måste avslutas på någon annan plats än vad som anges i kör-
+planen ska tillsyningsmannen snarast meddela detta till tågklareraren.
+4.1 AVSLUTA SPÄRRFÄRD PÅ DRIFTPLATS
+Innan en spärrfärd får avslutas på en driftplats ska tillsyningsmannen se 
+till att alla fordon i spärrfärdssättet har förts bort från bevakningssträckans 
+huvudspår. 
+4.2 AVSLUTA SPÄRRFÄRD PÅ LINJEN
+Innan en spärrfärd får avslutas på linjen ska tillsyningsmannen se till att alla 
+fordon i spärrfärdssättet har förts bort från bevakningssträckans huvudspår. 
+Fordonen ska stå hinderfritt vid sidan av huvudspåret. Fordonen ska vara 
+säkrade mot rullning enligt reglerna i modul 11 Broms.
+Om en spärrfärd ska övergå i en ny spärrfärd behöver inte fordonen föras 
+bort från huvudspåret om tillsyningsmannen har fått starttillstånd för den 
+nya spärrfärden innan den gamla har avslutats.
+Avsluta genom att sammankoppla spärrfärdssätt på linjen
+Om två skilda spärrfärdssätt sammankopplas på linjen ska den ena  spärr-
+färden avslutas när de är sammankopplade. Tillsyningsmannen för den avslu-
+tade spärrfärden ska göra avslutsanmälan till tågklareraren.
+24  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+ 
+4.3 AVSLUTSANMÄLAN
+Tillsyningsmannen
+• ansvarar för att
+ − de besiktningar som anges i körplanen 
+är genomförda
+ − inga fordon eller föremål som kan hin-
+dra eller orsaka fara för trafiken finns 
+kvar på spärrfärdssträckan
+ − vägskyddsanläggningar har återställts
+• kontaktar tågklareraren och anmäler: Spärr-
+färden xx har avslutats klockan...
+Tågklareraren
+• repeterar tillsyningsmannens avslutsanmälan
+• återtar reserverat spåravsnitt om detta inte sker 
+automatiskt
+• häver avspärrningen om inga andra trafikverksam-
+heter pågår inom det avspärrade området 
+• dokumenterar vid vilken tidpunkt spärrfärden har 
+avslutats.
+Tillsyningsmannen
+• dokumenterar vid vilken tidpunkt spärrfärden 
+har avslutats.
+4.4 ÅTGÄRDER EFTER AVSLUTAD SPÄRRFÄRD MED ENBART 
+SMÅFORDON
+Om en spärrfärd med enbart småfordon avslutas på en driftplats och spärr-
+färdssättet inte omedelbart förs undan från huvudspår ska tillsyningsmannen 
+se till att spårledningen omedelbart kortsluts. Kortslutningen får inte hävas 
+förrän omedelbart innan spärrfärdssättet ska föras undan eller starta som en 
+ny spärrfärd.
+xx är spärrfärdens  
+beteckning
+259E Spärrfärd – System E2 och E3, A Gemensamma regler
+ 
+5 Särfall
+5.1 DIREKTPLANERA SPÄRRFÄRD
+Om en spärrfärd behöver anordnas med kort varsel och därför inte kan för-
+planeras får den direktplaneras. Spärrfärder för tillfälliga researrangemang 
+får dock inte direktplaneras. Direktplaneringen ska föregås av att tillsynings-
+mannen gör en körplan enligt ordinarie regler. De uppgifter i körplanen som 
+ska godkännas av trafikledningen vid en förplanerad spärrfärd bestäms i 
+samtal mellan tillsyningsmannen och tågklareraren. 
+Tågklareraren ska ge den direktplanerade spärrfärden en unik beteckning 
+och meddela tillsyningsmannen den.
+Tillsyningsmannen
+• kontaktar tågklareraren och meddelar sin 
+ funktion, sitt namn och sitt telefonnummer.
+Tågklareraren
+• repeterar och antecknar tillsynings-
+mannens namn och telefonnummer.
+Tillsyningsmannen
+• begär direktplanering av spärrfärden
+• uppger
+ − berörd bevakningssträcka och vilket spår på 
+ bevakningssträckan som berörs av spärrfärden
+ − spärrfärdssträckans gränspunkter
+ − plats där spärrfärden ska börja och sluta
+ − Önskemål om spärrfärdens starttid och sluttid
+ − om tekniskt körbesked eller driftläge  ”skiftning” 
+ska användas.
+ − om ett eller flera småfordon ingår i spärrfärds-
+sättet
+ − om spärrfärdssättet består av enbart  småfordon
+ − om tillsyningsmannen även är förare
+ − om resande medföljer spärrfärden.
+26  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+Tågklareraren
+• repeterar de uppgifter som tillsynings-
+mannen har uppgett
+• undersöker om och när spärrfärdssträck-
+an kan upplåtas för spärrfärden
+• meddelar spärrfärdens beteckning samt 
+starttid och sluttid
+• dokumenterar uppgifterna.
+Tillsyningsmannen
+• repeterar de uppgifter som tågklareraren har 
+uppgett
+• dokumenterar dessa uppgifter i körplanen.
+Tågklareraren
+• bekräftar de repeterade uppgifterna.
+Den direktplanerade spärrfärden följer i övrigt de ordinarie reglerna för 
+spärrfärd, med samråd och starttillstånd som nästa moment.
+5.2 ÅTERTA TEKNISKT KÖRBESKED, ORDER OM ATT STÅ STILLA
+Om tågklareraren behöver få stopp på en spärrfärd som framförs med tek-
+niskt körbesked ska hen i första hand återta det tekniska körbeskedet.
+Om det inte är möjligt att återta det tekniska körbeskedet och det är frågan 
+om en nödsituation, kan tågklareraren stoppa spärrfärden genom att nöd-
+stoppa den
+Om det inte är möjligt att återta det tekniska körbeskedet, kan tågklareraren 
+stoppa spärrfärden genom att kontakta tillsyningsmannen och ge order om 
+att spärrfärden ska stå stilla, enligt Samlingsblankett E2 och E3, Avd. Order 
+om att stå stilla. Spärrfärden får sedan inte fortsätta förrän det fått ett skrift-
+ligt tillstånd enligt Samlingsblankett E2 och E3, Avd. 04 Upphävande av order.
+279E Spärrfärd – System E2 och E3, A Gemensamma regler
+ 
+Tågklareraren
+• fyller i Samlingsblankett E2 och E3, Avd. 03
+• tar kontakt med tillsyningsmannen
+• förvissar sig om att spärrfärden står stilla
+• uppmanar tillsyningsmannen att ta fram 
+Samlingsblankett E2 och E3, Avd. 03
+• ger order om att spärrfärden ska stå stilla, 
+enligt formuleringarna på blanketten.
+Tillsyningsmannen
+• noterar på Samlingsblankett E2 och E3, Avd. 03
+• repeterar ordern.
+Tågklareraren
+• bekräftar att ordern är rätt uppfattad.
+Tillsyningsmannen
+• ansvarar för att spärrfärdssättet står kvar på platsen 
+tills tågklareraren ger ett skriftligt tillstånd enligt 
+Samlingsblankett E2 och E3, Avd. 04 Upphävande av 
+order
+5.3 UPPHÄVA TÅGVÄGSLÅSNINGEN FÖR EN SPÄRRFÄRD
+Tågklareraren får inte upphäva en tågvägslåsning för en spärrfärd förrän hen 
+har återtagit det tekniska körbeskedet eller gett order om att stå stilla enligt 
+Samlingsblankett E2 och E3, Avd. 03 Order om att stå stilla sedan tågklarera-
+ren och förvissat sig om  att spärrfärdssättet har stannat. När tillsyningsman-
+nen efter start på en driftplats har anmält att spärrfärdssättet har passerat 
+utfartstavlan får dock tågklareraren upphäva tågvägslåsningen på den del av 
+tågvägen som spärrfärden använt på driftplatsen.
+5.4 SPÄRRFÄRDEN FÅR STOPPBESKED
+Om ”stopp” signaleras med blinkande frontljus eller rörlig stoppsignal ska 
+tillsyningsmannen genast stoppa spärrfärdssättet och undersöka förhållan-
+dena. Samma sak gäller om det tekniska körbeskedet försvinner. Om ”stopp” 
+signaleras på något annat sätt får spärrfärdssättet fortsätta fram till signalen. 
+Skulle spärrfärden oväntat få stoppbesked vid säkrad rörelse ska spärrfärds-
+sättet om möjligt stannas före stoppsignalen och annars snarast möjligt 
+därefter. 
+28  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+ 
+Vid siktrörelse ska spärrfärdssättet kunna stannas före en signalinrättning el-
+ler signaltavla som ger ett stoppbesked. Om signalbeskedet ändras till ”stopp” 
+när spärrfärdssättet är så nära att det inte är möjligt att stanna före stoppsig-
+nalen ska det stannas snarast möjligt därefter. För fortsatt rörelse gäller då 
+samma regler som om spärrfärdssättet hade stannats före stoppsignalen.
+Om spärrfärden får driftläge ”nödstopp” gäller reglerna under rubriken 5.6 
+Tekniskt körbesked saknas, Start efter driftläge ”nödstopp”.
+5.5 ANMÄLAN VID STOPPBESKED 
+När ett spärrfärdssätt har stannat för att ett tekniskt körbesked saknas eller 
+vid en signal som visar ”stopp” ska tillsyningsmannen anmäla detta till tåg-
+klareraren. Om orsaken till stoppbeskedet är uppenbar för tillsyningsmannen 
+får hen avvakta med anmälan.
+Tillsyningsmannen
+• kontaktar tågklareraren när spärrfärdssättet 
+står stilla och anmäler: Spärrfärd xx har stannat 
+vid  yy på grund av stoppbesked.
+Tågklareraren
+• utför en av följande åtgärder:
+ − ger besked om att avvakta
+ − uppmanar tillsyningsmannen att ta fram 
+blankett för att lämna skriftligt tillstånd.
+xx är spärrfärdens beteckning.
+yy är signalpunktens beteckning eller 
+ spärrfärdens position
+5.6 TEKNISKT KÖRBESKED SAKNAS
+Om en spärrfärd inte har ett tekniskt körbesked, ska den ha ett skriftligt 
+tillstånd. Tågklareraren ska se till att villkoren i kapitlet Åtgärder vid tillstånd 
+och medgivanden i modul 17E Trafikledning – System E2 och E3 är uppfyllda 
+innan hen lämnar ett skriftligt tillstånd. 
+Tillsyningsmannen ska vid körning utan tekniskt körbesked känna till var 
+nästa signalpunktstavla finns. Vid behov ska hen kontrollera detta i linjebo-
+ken. 
+I vissa fall ska tågklareraren lämna besked om växlar är i kontroll eller inte 
+samt vilka lägen växlarna ska inta. Tågklareraren behöver inte lämna dessa 
+uppgifter om tillståndet eller medgivandet enbart avser ett spåravsnitt på 
+linjen.
+299E Spärrfärd – System E2 och E3, A Gemensamma regler
+ 
+Start med okänd position
+Om spärrfärden saknar ett tekniskt körbesked enbart på grund av att positio-
+nen för spärrfärdssättet är okänd och under förutsättning att spärrfärden står 
+vid en signalpunktstavla, får tågklareraren lämna skriftligt tillstånd enligt 
+Samlingsblankett E2 och E3, Avd. 07 Tillstånd att starta i driftläge ”särskilt 
+ansvar” efter aktivering. Tillståndet lämnas först sedan spärrfärden fått start-
+tillstånd. Det ges för att spärrfärden ska få framföras i  driftläge ”särskilt an-
+svar” fram till signalpunktstavlan för att spärrfärden ska kunna få ett tekniskt 
+körbesked. Tillståndet kan vid behov också innehålla ett stoppassagemedgi-
+vande för den närmaste signalpunktstavlan. 
+Tillsyningsmannen ska kontakta tågklareraren för att få ett skriftligt tillstånd 
+och ange spärrfärdssättets position genom att ange beteckningen på den 
+närmaste signalpunktstavlan. Tågklareraren ska sedan reservera en normal 
+tågväg för spärrfärden. Under förutsättning att spärrfärden har fått ett start-
+tillstånd får tågklareraren ge spärrfärden ett skriftligt tillstånd.
+Tillsyningsmannen
+• tar kontakt med tågklareraren 
+• anmäler: Spärrfärd xx befinner sig vid signal-
+punktstavla yy och har okänd position.
+xx är spärrfärdens beteckning.
+yy är signalpunktens  
+beteckning.
+Tågklareraren
+• kontrollerar att den uppgivna  positionen är 
+rimlig
+• matar in den angivna positionen
+• reserverar en normal tågväg 
+• fyller i Samlingsblankett E2 och E3, Avd. 07 
+• uppmanar föraren att ta fram Samlingsblankett 
+E2 och E3, Avd. 07
+• lämnar tillstånd och vid behov ett stoppas-
+sagemedgivande enligt formuleringarna på 
+Samlingsblankett E2 och E3, Avd. 07
+• meddelar tillsyningsmannen:  
+Växlarna ligger rätt.
+Tillsyningsmannen
+• fyller i Samlingsblankett E2 och E3, Avd. 07 
+• repeterar meddelandet.
+Tågklareraren
+• bekräftar att meddelandet är rätt 
+ uppfattat.
+30  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+Tillsyningsmannen
+• uppmanar föraren att 
+ − kvittera när tågskyddssystemet indikerar att åtgärden ska kvitteras
+ − köra med halv siktfart efter att tågskyddssystemet visar driftläge 
+”särskilt ansvar” fram tills färden har fått ett tekniskt körbesked. 
+Den närmaste signalpunktstavlan får passeras bara om tågklarera-
+ren har gett ett stoppassagemedgivande.
+Om spärrfärden inte står vid en signalpunktstavla eller om tågklareraren inte 
+kan reservera en normal tågväg för spärrfärden ska reglerna under rubriken 
+Start med skriftligt tillstånd i andra situationer tillämpas.
+Start efter driftläge ”nödstopp”
+Om spärrfärden har fått driftläge ”nödstopp” får föraren inte trycka på 
+”start” eller välja driftläge ”skiftning” utan att ha fått ett skriftligt tillstånd 
+enligt Samlingsblankett E2 och E3, Avd. 02 Tillstånd att fortsätta efter drift-
+läge ”nödstopp”. Tillståndet får ges för färd fram  till den närmaste signal-
+punktstavlan för att spärrfärden ska kunna få ett tekniskt körbesked eller för 
+att spärrfärden ska få välja driftläge ”skiftning”.
+Tillsyningsmannen
+• kontaktar tågklareraren när spärrfärdssättet 
+står stilla och anmäler:  
+Spärrfärd xx har stannat vid yy efter att ha fått 
+driftläge ”nödstopp”.
+xx är spärrfärdens beteck-
+ning.
+yy är signalpunktens be-
+teckning eller  spärrfärdens 
+position.
+Tågklareraren
+• kontrollerar att det inte finns något som hindrar spärrfärden att 
+fortsätta
+• om normal tågväg för spärrfärden inte ligger kvar för spärrfärd som 
+ska framföras med tekniskt körbesked: reserverar spåravsnittet fram 
+till den närmaste signalpunkten
+• om spåravsnittet inte är reserverat för spärrfärd som ska framföras 
+i driftläge ”skiftning”: lokalreserverar spåravsnittet eller lägger en 
+ växlingsväg 
+• fyller i Samlingsblankett E2 och E3, Avd. 02
+• uppmanar föraren att ta fram Samlingsblankett E2 och E3, Avd. 02
+• lämnar tillstånd enligt uppgifterna på blankett ETCS 02
+• meddelar tillsyningsmannen: 
+ − Kontrollera växlarna, om växlarna inte är i kontroll 
+ − Växlarna ligger rätt, om växlarna ligger rätt och är i kontroll 
+ − Tågvägen ligger kvar, om så är fallet.
+ 
+319E Spärrfärd – System E2 och E3, A Gemensamma regler
+Tillsyningsmannen
+• repeterar tillståndet och dokumenterar på Samlingsblankett 
+E2 och E3, Avd. 02 
+Tågklareraren
+• bekräftar att meddelandet är rätt uppfattat.
+Tillsyningsmannen
+• uppmanar föraren att trycka på ”start” om tågvägen ligger kvar för 
+färden 
+• uppmanar föraren att aktivera funktionen ”passera stopp”, om tåg-
+vägen inte ligger kvar för spärrfärd som ska framföras med tekniskt 
+körbesked
+• uppmanar föraren för en spärrfärd som ska framföras i driftläge 
+”skiftning” att välja  driftläge ”skiftning” 
+• ansvarar för att spärrfärden framförs 
+ − i hel siktfart, om tillsyningsmannen har fått beskedet Växlarna 
+ligger rätt
+ − i halv siktfart på spåravsnitt där tillsyningsmannen med säker-
+het kan konstatera att det varken finns växlar eller spårspärrar, 
+om hen har fått beskedet Kontrollera växlarna
+ − i krypfart genom växlar och förbi spårspärrar, om tillsynings-
+mannen har fått beskedet Kontrollera växlarna
+• kontrollerar från plats på marken att varje motväxel sluter i rätt läge 
+innan fordonssättet förs in i växeln, om tillsyningsmannen har fått 
+beskedet Kontrollera växlarna 
+• kontrollerar från plats på marken att varje medväxel ligger i rätt läge, 
+om tillsyningsmannen har fått beskedet Kontrollera växlarna.
+32  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+Tillstånd enligt Samlingsblankett E2 och E3, Avd. 02 innebär samtidigt att 
+spärrfärden har stoppassagemedgivande för en signalpunktstavla som det 
+eventuellt har passerat obehörigt med driftläge ”nödstopp”. 
+Om järnvägsföretagets säkerhetsbestämmelser och siktförhållandena medger 
+det, får kontrollen av att en motväxel sluter ske från förarhytten sedan spärr-
+färdssättet har stannats omedelbart före motväxeln.
+Om järnvägsföretagets säkerhetsbestämmelser och siktförhållandena medger 
+det, får kontrollen av att en medväxel ligger rätt ske från förarhytten. Järn-
+vägsföretagets säkerhetsbestämmelser anger om kontrollen ska ske sedan 
+spärrfärdssättet har stannats omedelbart före medväxeln eller om kontrollen 
+får ske under gång.
+Om en dvärgsignal visar signalbilden ”lodrätt” eller ”snett vänster” behövs 
+inte någon kontroll av växlar eller spårspärrar på dvärgsignalsträckan, även 
+om tågklareraren har meddelat Kontrollera växlarna. Hastigheten får vara hel 
+siktfart bortom signalbilden ”lodrätt” och halv siktfart bortom signalbilden 
+”snett vänster”.
+Hastighetsrestriktionen gäller fram tills spärrfärden får ett tekniskt körbe-
+sked. Om spärrfärden inte får något tekniskt körbesked innan den kommer 
+fram till den närmaste signalpunktstavlan, ska den ha ett stoppassagemed-
+givande enligt Samlingsblankett E2 och E3, Avd. 01 Stoppassagemedgivande 
+innan den får passera signalpunktstavlan.
+Om spärrfärdssättet inte ska flyttas efter att det fått driftläge ”nödstopp”, 
+ska, tågklararen ange ”får inte flyttas” under ”ytterligare instruktioner” på 
+Samlingsblankett E2 och E3, Avd. 02 Tillstånd att fortsätta efter ”nödstopp”. 
+Denna order innebär att föraren får välja ”start” för att kunna avaktivera 
+förarplatsen.
+Start efter order om att stå stilla
+Om tågklareraren tidigare gett order enligt Samlingsblankett E2 och E3, Avd. 
+03 Order om att stå stilla får spärrfärden inte fortsätta utan att tågklareraren 
+har gett order enligt Samlingsblankett E2 och E3, Avd. 04 Upphävande av 
+order. Tågklareraren får ge ordern utan ytterligare kontroller när orsaken till 
+att ordern på Samlingsblankett E2 och E3, Avd.  03 gavs är borta. Ordern på 
+Samlingsblankett E2 och E3, Avd. 04 innebär att spärrfärden får fortsätta med 
+tekniskt körbesked.
+339E Spärrfärd – System E2 och E3, A Gemensamma regler
+ 
+Tågklareraren
+• konstaterar att orsaken till ordern om att 
+stå stilla är borta
+• fyller i Samlingsblankett E2 och E3, Avd. 04
+• uppmanar föraren att ta fram Samlingsblan-
+kett E2 och E3, Avd. 04
+• ger ordern enligt uppgifterna på Samlings-
+blankett E2 och E3, Avd. 04.
+Tillsyningsmannen
+• repeterar ordern och dokumenterar på Samlingsblankett E2 och 
+E3, Avd. 04
+• uppmanar föraren att vid behov trycka på ”start”
+• kör enligt besked från tågskyddssystemet.
+Om spärrfärden inte får något tekniskt körbesked ska den också ha ett 
+skriftligt tillstånd enligt Samlingsblankett E2 och E3, Avd. 01 Stoppassagemed-
+givande, enligt reglerna under rubriken Start med skriftligt tillstånd i andra 
+situationer.
+Start med skriftligt tillstånd i andra situationer
+Detta avsnitt gäller i andra situationer än dem som behandlas under rub-
+rikerna Start med okänd position, Start efter driftläge ”nödstopp” och Start 
+efter order om att stå stilla.
+Om spärrfärden inte har ett tekniskt körbesked får tågklareraren lämna ett 
+skriftligt tillstånd enligt Samlingsblankett E2 och E3, Avd. 01 Stoppassage-
+medgivande. Stoppassagemedgivandet får bara ges för en signalpunktstavla i 
+taget. Tillståndet kan vid behov även användas utan något stoppassagemed-
+givande för den närmaste signalpunktstavlan.
+Om tågklareraren vet att växlarna ligger rätt och är i kontroll samt att deras 
+läge inte oavsiktligt kan ändras får tillståndet kombineras med beskedet Väx-
+larna ligger rätt. Detta besked lämnas även när växlar saknas. I annat fall ska 
+tågklareraren ge beskedet Kontrollera växlarna.
+I infrastrukturförvaltarens säkerhetsbestämmelser kan det för vissa typer 
+av växlar anges att medgivande får lämnas bara om villkoren för beskedet 
+växlarna ligger rätt är uppfyllda.
+På en driftplats får tågklareraren kombinera ett skriftligt tillstånd på Sam-
+lingsblankett E2 och E3, Avd. 01 med stoppassagemedgivandeför en eller flera 
+växlingsdvärgsignaler.
+34  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren när spärrfärdssättet står stilla och 
+anmäler:  Spärrfärd xx har stannat vid yy och saknar tekniskt 
+körbesked.
+Tågklareraren
+• kontrollerar att det inte finns något som hindrar 
+spärrfärdssättet att framföras utan tekniskt körbe-
+sked  på ett säkert sätt
+• fyller i Samlingsblankett E2 och E3, Avd. 01
+• stämmer av och dokumenterar att samtliga begärda 
+samråd har hållits
+• uppmanar föraren att ta fram Samlingsblankett E2 
+och E3, Avd. 01
+• ger tillsyningsmannen tillstånd och stoppassage-
+medgivande enligt uppgifterna på Samlingsblankett 
+E2 och E3, Avd. 01
+• meddelar tillsyningsmannen:
+ − Växlarna ligger rätt, om växlarna ligger rätt 
+och är i kontroll 
+ − Kontrollera växlarna, om växlarna inte är i 
+kontroll
+• meddelar i förekommande fall vilka lägen respek-
+tive motväxel ska inta. Om det pågår ett A-skydd, E-
+skydd eller D-skydd meddelas i stället Enligt besked 
+från tsm/htsm om växlars läge på Samlingsblankett 
+E2 och E3, Avd. 01
+• ger i förekommande fall stoppassagemedgivande 
+för dvärgsignaler: x växlingsdvärgsignaler får pas-
+seras i ”stopp”.
+xx är spärrfärdens  
+beteckning.
+yy är signalpunktens  
+beteckning eller 
+  spärrfärdens position.
+Tillsyningsmannen
+• repeterar tillståndet och stoppassagemedgivandet och doku-
+menterar på  Samlingsblankett E2 och E3, Avd. 01 
+• repeterar och dokumenterar på blanketten de växellägen som 
+tågklareraren eventuellt har angett.
+Om det vid  
+signalpunktstavlan finns en 
+medgivandedvärgsignal  
+krävs det inget särskilt  
+medgivande för att få  
+passera  
+medgivandedvärg signalen
+Tågklareraren
+• bekräftar att tillståndet, stoppassagemedgivandet 
+och eventuella växellägen är rätt uppfattade.
+x är antalet växlings-
+dvärgsignaler.
+359E Spärrfärd – System E2 och E3, A Gemensamma regler
+Tillsyningsmannen
+• uppmanar föraren att välja driftläge ”skiftning” eller aktivera 
+ funktionen ”passera stopp”, beroende på förutsättningarna för 
+spärrfärden
+• kontrollerar före passage av signalpunktstavla att märkskylten har 
+den angivna beteckningen
+• ansvarar för att spärrfärden framförs i
+ − hel siktfart, om tillsyningsmannen har fått beskedet växlarna lig-
+ger rätt
+ − halv siktfart på spåravsnitt där tillsyningsmannen med säkerhet 
+kan konstatera att det varken finns växlar eller spårspärrar, om 
+hen har fått beskedet kontrollera växlarna
+ − krypfart genom växlar och förbi spårspärrar, om tillsyningsman-
+nen har fått beskedet kontrollera växlarna
+• kontrollerar från plats på marken att varje motväxel sluter i rätt läge 
+innan fordonssättet förs in i växeln, om tillsyningsmannen har fått 
+beskedet kontrollera växlarna 
+• kontrollerar från plats på marken att varje medväxel ligger i rätt 
+läge, om tillsyningsmannen har fått beskedet kontrollera växlarna.
+Hastighetsrestriktionen gäller fram till att spärrfärden får ett tekniskt körbe-
+sked. Om järnvägsföretagets säkerhetsbestämmelser och siktförhållandena 
+medger det, får kontrollen av att en motväxel sluter ske kontrolleras från 
+förarhytten sedan spärrfärdssättet har stannats omedelbart före motväxeln.
+Om järnvägsföretagets säkerhetsbestämmelser och siktförhållandena medger 
+det, får kontrollen av att en medväxel ligger rätt ske från förarhytten. Järn-
+vägsföretagets säkerhetsbestämmelser anger om kontrollen ska ske sedan 
+spärrfärdssättet har stannats omedelbart före medväxeln eller om kontrollen 
+får ske under gång.
+Om en dvärgsignal visar signalbilden ”lodrätt” eller ”snett vänster” behövs 
+inte någon kontroll av växlar eller spårspärrar på dvärgsignalsträckan, även 
+om tågklareraren har lämnat beskedet Kontrollera växlarna.  Hastigheten 
+får vara hel siktfart bortom signalbilden ”lodrätt” och halv siktfart bortom 
+signalbilden ”snett vänster”.
+Om tillståndet gäller fram till den närmaste signalpunktstavlan men inte 
+förbi denna, ska tågklararen ange Får tillstånd och får gå fram till signal-
+punktstavla yy, där yy är signalpunktstavlans beteckning.
+36  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+5.7 VÄXLINGSDVÄRGSIGNAL SOM VISAR ”STOPP”
+Om en växlingsdvärgsignal visar ”stopp” och det saknas ett stoppassagemed-
+givande för signalen, ska föraren stanna spärrfärdssättet. Tillsyningsmannen 
+ska därefter kontakta tågklareraren och anmäla att signalen visar ”stopp”. 
+Tågklareraren får då lämna stoppassagemedgivande för växlingsdvärgsig-
+nalen enligt de regler som gäller för signalpunktstavlor under rubrik 5.6 
+Tekniskt körbesked saknas, Start med skriftligt tillstånd i andra situationer. 
+Medgivandet får avse flera växlingsdvärgsignaler.
+5.8 SKREDVARNINGSSTOPPLYKTA SOM VISAR ”STOPP”
+En skredvarningsstopplykta som visar ”stopp, skredvarning” får inte passeras 
+utan tågklarerarens medgivande. Tågklarerarens medgivande förutsätter att 
+infrastrukturförvaltaren gett tillstånd enligt infrastrukturförvaltarens säker-
+hetsbestämmelser.
+För tågklareraren finns ytterligare regler i infrastrukturförvaltarens säker-
+hetsbestämmelser.
+ 
+Tillsyningsmannen
+•  stoppar spärrfärdssättet
+• kontaktar tågklareraren och anmäler: 
+Spärrfärd xx står vid skredvarningsstopplykta yy som visar ”stopp”.
+Tågklareraren
+• kontaktar infrastrukturförvaltaren, och inhämtar 
+tillstånd för att sträckan ska få passeras
+• fyller i blankett 21
+• uppmanar tillsyningsmannen att ta fram blankett 
+21
+• meddelar tillsyningsmannen: 
+Spärrfärd xx får passera skredvarningsstopplykta 
+yy.
+Tillsyningsmannen
+•  repeterar och dokumenterar medgivandet på blankett 21
+• uppger sitt namn.
+Tågklareraren
+•  bekräftar att medgivandet är rätt uppfattat
+• dokumenterar förarens namn
+• uppger sitt namn. 
+xx är spärrfärdens 
+beteckning.
+yy är signalpunktens 
+beteckning eller 
+spärrfärdens position
+Tillsyningsmannen
+• dokumenterar tågklarerarens namn
+• meddelar föraren att spärrfärden kan fortsätta
+379E Spärrfärd – System E2 och E3, A Gemensamma regler
+5.9 OBEHÖRIG PASSAGE AV SIGNALPUNKTSTAVLA
+Om ett spärrfärdssätt obehörigt har passerat en signalpunktstavla ska föraren 
+omedelbart stanna spärrfärden. Därefter ska tillsyningsmannen meddela tåg-
+klareraren:  Spärrfärd xx har passerat signalpunktstavla yy utan tillstånd, där 
+xx är spärrfärdens beteckning och yy är signalpunkstavlans beteckning. Om 
+tillsyningsmannen inte säkert vet signalpunktstavlans beteckning ska hen så 
+noggrant som möjligt ange vilken signalpunktstavla det gäller.
+För att spärrfärden ska få fortsätta ska den ha ett skriftligt tillstånd enligt 
+reglerna under rubriken 5.6 Tekniskt körbesked saknas, Start med skriftligt 
+tillstånd i andra situationer. Reglerna tillämpas på samma sätt som om spärr-
+färdsättet hade stått vid den signalpunktstavla som passerades obehörigt.  
+Om spärrfärden har fått driftläge ”nödstopp” gäller istället reglerna under 
+rubriken 5.6 Tekniskt körbesked saknas, Start efter driftläge ”nödstopp”.
+5.10 OBEHÖRIG PASSAGE AV VÄXLINGSDVÄRGSIGNAL ELLER 
+SKREDVARNINGSSTOPPLYKTA SOM VISAR ”STOPP”
+Om ett spärrfärdssätt utan medgivande har passerat en växlingsdvärgsignal 
+som visar ”stopp” eller en skredvarningsstopplykta som visar ”stopp, skred-
+varning”, ska föraren omedelbart stanna spärrfärden. Därefter ska tillsy-
+ningsmannen meddela tågklareraren: Spärrfärd xx har passerat signal yy som 
+visade ”stopp”, där xx är spärrfärdens beteckning och signal yy är signalens  
+typ och beteckning. Om tillsyningsmannen inte säkert vet signalens beteck-
+ning  ska hen så noggrant som möjligt ange vilken signal det gäller.
+För att spärrfärden ska få fortsätta ska det ha stoppassagemedgivande, enligt  
+nedan.
+Om en växlingsdvärgssignal har passerats obehörigt ska spärrfärden få ett  
+stopppassagemedgivande enligt reglerna under rubriken 5.6 Tekniskt körbe-
+sked saknas, Start med skriftligt körtillstånd i andra situationer.
+Reglerna får tillämpas på samma sätt som om spärrfärden hade stått vid den 
+signal som passerades obehörigt.
+Start med skriftligt körtillstånd i andra situationer. 
+Om en skredvarningsstopplykta har passerats obehörigt ska tåget få ett  
+stopppassagemedgivande enligt reglerna under rubriken 5.8 Skredvarnings-
+stopplykta som visar ”stopp”. 
+Reglerna får tillämpas på samma sätt som om spärrfärden hade stått vid den 
+signal som passerades obehörigt.
+5.11 OBEHÖRIG PASSAGE AV VÄXLINGSDVÄRGSIGNAL SOM VISAR 
+”STOPP”
+Om ett spärrfärdssätt utan medgivande har passerat en växlingsdvärgsig-
+nal som visar ”stopp” ska föraren omedelbart stanna spärrfärden. Därefter 
+ska tillsyningsmannen meddela tågklareraren: Spärrfärd xx har passerat 
+växlingsdvärgsignal yy som visade ”stopp”, där xx är spärrfärdens beteckning 
+38  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+och yy är signalens beteckning. Om tillsyningsmannen inte säkert vet signa-
+lens beteckning ska hen så noggrant som möjligt ange vilken signal det gäller.
+För att spärrfärden ska få fortsätta ska den ha stoppassagemedgivande enligt 
+reglerna för under rubriken 5.6 Tekniskt körbesked saknas, Start med skrift-
+ligt tillstånd i andra situationer. Reglerna tillämpas på samma sätt som om 
+spärrfärdssättet hade stått vid den signal som passerades obehörigt.
+5.12 PLANKORSNING
+Signal visar ”stopp före plankorsningen”
+Om hyttsignaleringen visar ”stopp före plankorsningen” eller om en has-
+tighetsnedsättning till 20 km/tim signaleras utan att det finns angivet i en 
+säkerhetsorder eller linjeboken ska föraren genast börja bromsa och ge ljud-
+signalen ”tåg kommer” upprepade gånger. ”Tåg kommer” behöver inte ges 
+om föraren är säker på att spärrfärden kan stanna före plankorsningen.
+Om föraren på en spärrfärd som framförs utan tekniskt körbesked ser att en 
+V-signal visar ”stopp före plankorsningen” ska föraren stanna spärrfärdssät-
+tet före plankorsningen. Detsamma gäller om det finns en tavla ”vägskydds-
+anläggning” vid plankorsningen. 
+När spärrfärdssättet har stannat får det fortsätta förbi plankorsningen när 
+föraren har förvissat sig om att detta kan ske utan fara. Ljudsignalen ”tåg 
+kommer” ska ges upprepade gånger från igångsättningen tills spärrfärdssät-
+tet har kommit fram till plankorsningen. 
+Tillsyningsmannen ska snarast anmäla fel på vägskyddsanläggningens funk-
+tion till tågklareraren.
+Spärrfärden har fått säkerhetsorder om att en vägskyddsanläggning är felaktig
+Om spärrfärden har fått en säkerhetsorder om fel på en vägskyddsanläggning 
+ska föraren stanna spärrfärdsättet omedelbart före plankorsningen. Därefter 
+får färden fortsätta, sedan föraren har förvissat sig om att inget hinder finns. 
+”Tåg kommer” ska ges upprepade gånger. Om en säkerhetsorder innehål-
+ler besked om att det finns en vägvakt vid plankorsningen får spärrfärden 
+fortsätta utan att stanna när föraren ser att vägvakten har varnat vägtrafiken. 
+Hastigheten får i samtliga fall vara högst 40/km/tim när det främsta fordonet 
+passerar korsningen.
+5.13 SPÄRRFÄRDEN KAN INTE TA EMOT TEKNISKT KÖRBESKED
+Om föraren vid körning med tekniskt körbesked upptäcker att det blir fel 
+på tågskyddssystemet i fordonet så att det inte kan ta emot något tekniskt 
+körbesked, ska föraren meddela tillsyningsmannen. Därefter ska tillsynings-
+mannen kontakta tågklareraren. För fortsatt körning gäller reglerna under 
+rubriken 5.6 Tekniskt körbesked saknas, Start med skriftligt tillstånd i andra 
+situationer. Spärrfärden får inte köras längre än till en plats där ett annat 
+drivfordon med fungerande tågskyddssystem kan kopplas till och som längst 
+till den närmaste driftplatsen.
+399E Spärrfärd – System E2 och E3, A Gemensamma regler
+Om en spärrfärd inte kan ta emot något tekniskt körbesked på grund av 
+bruten radiokommunikation, ska föraren stanna spärrfärden och informera 
+tågklareraren om förhållandet. För att få fortsätta ska spärrfärden antingen 
+åter ha fått radiokontakt och ett tekniskt körbesked eller ha fått ett skriftligt 
+tillstånd av tågklareraren. Tågklareraren får i detta fall inte lämna  något 
+skriftligt tillstånd förrän tillsyningsmannen och tågklareraren konstaterat att 
+det inte går att upprätta radiokontakt.
+5.14 FEL PÅ TÅGSKYDDSSYSTEMET 
+Balisläsningsfel
+Om föraren av en spärrfärd som framförs med tekniskt körbesked får ett 
+textmeddelande om balisläsningsfel samtidigt som färden systembromsas 
+gäller följande.
+Om spärrfärden inte får ett nytt tekniskt körbesked ska föraren meddela 
+tillsyningsmannen detta. Tillsyningsmannen ska därefter kontakta tågklare-
+raren. För fortsatt färd gäller reglerna under rubriken 5.6 Tekniskt körbesked 
+saknas, Start med skriftligt tillstånd i andra situationer.
+Om spärrfärden får ett nytt tekniskt körbesked får den fortsätta utan restrik-
+tioner.
+Ett balisläsningsfel som inträffar vid en spärrfärd som framförs i driftläge 
+”skiftning” medför inga särskilda restriktioner för den fortsatta färden.
+Fel vid driftläge ”skiftning”
+Om föraren under pågående spärrfärd i driftläge ”skiftning” upptäcker 
+att det blir fel på tågskyddssystemet i fordonet ska hen stanna färden och 
+meddela tillsyningsmannen detta. Därefter ska tillsyningsmannen kontakta 
+tågklareraren.
+Efter att tillsyningsmannen meddelat tågklareraren får spärrfärden fortsätta 
+inom det område som framgår av körplanen.
+Järnvägsföretaget ska se till att felavhjälpning eller fordonsbyte sker snarast 
+möjligt. 
+5.15 FEL PÅ FORDON
+Hjulskada
+Om tågklareraren får reda på att ett spärrfärdssätt har hårda slag från hjul 
+ska tågklareraren kontakta tillsyningsmannen för att se till att spärrfärden 
+stoppas innan den kommer till en driftplats. Tågklareraren ska ge tillsynings-
+mannen en säkerhetsorder om att spärrfärden ska föras in till driftplatsen 
+med högst 10 km/tim. På driftplatsen ska föraren undersöka spärrfärdssättets 
+hjul.
+Se även reglerna under rubriken 1.2 Hjulskador och föremål på banan i modul 
+6 Fara och olycka.
+40  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+Felaktig tyfon eller vissla
+Om det är fel på tyfonen eller visslan får spärrfärdens hastighet inte över-
+skrida hel siktfart. Vid de plankorsningar som föregås av en ljudsignaltavla 
+får hastigheten inte överstiga 10 km/tim när spärrfärdssättets främsta fordon 
+passerar.
+Avsaknad av frontsignal
+Om det blir fel på frontsignal så att inget ljus avges, ska tillsyningsmannen 
+underrätta tågklareraren. För den fortsatta färden gäller följande.
+• Vid god sikt får spärrfärden fortsätta.
+• I mörker eller vid dålig sikt ska spärrfärden snarast avslutas, såvida inte 
+en ersättande belysning kan visas från fordonet. Hastigheten får inte 
+överstiga 40 km/tim.
+I båda fallen ska ”tåg kommer” ges före varje känd plankorsning utan väg-
+skyddsanläggning eller gångvägskorsning, och dessutom med jämna mel-
+lanrum för att varna personal som kan förekomma i eller i närheten av spåret.
+Avsaknad av slutsignal
+Den som upptäcker att slutsignal helt saknas på ett spärrfärdssätt när natt-
+signaler används, ska anmäla det till tågklareraren.
+Tågklareraren ska snarast underrätta tillsyningsmannen, som ska reparera 
+eller ersätta slutsignalen, eller ersätta den med annan befintlig belysning 
+såsom t.ex. frontsignal.
+Om det inte är möjligt att reparera eller ersätta slutsignal som ska finnas, 
+gäller följande:
+Spärrfärden ska snarast avslutas. Spärrfärden behöver dock inte avslutas om 
+tågklareraren med en säkerhetsorder medger att spärrfärden får fortsätta 
+utan slutsignal. För det gäller följande:
+• Det får inte finnas några andra spärrfärder på bevakningssträckan.
+• Medgivandet ges av tågklareraren för den sträcka eller driftplats där 
+spärrfärden befinner sig.
+5.16 OPLANERAD RÖRELSE UTAN UPPSIKT
+Om ett spärrfärdssätt där föraren också är tillsyningsman oplanerat måste 
+byta riktning får det framföras utan uppsikt i rörelseriktningen om följande 
+villkor uppfylls:
+• Inga andra trafikverksamheter pågår på spärrfärdssträckan
+• Spärrfärdssättet får inte föras över en plankorsning med vägskyddsan-
+läggning. 
+• Spärrfärdssättet får inte föras förbi en signalpunktstavla utan skriftligt 
+tillstånd  från tågklareraren.
+Hastigheten får inte överstiga 10 km/tim. 
+419E Spärrfärd – System E2 och E3, A Gemensamma regler
+Ljudsignalen ”tåg kommer” ska ges omedelbart före start och sedan uppre-
+pade gånger under rörelsen. 
+5.17 SPÄRRFÄRD MED HJÄLPFORDON
+Spärrfärd med hjälpfordon får anordnas när:
+• ett tågs förare har begärt hjälpfordon och tåget befinner sig på linjen
+• en olycka har inträffat och åtgärder krävs för att återställa banan för att 
+tåg som befinner sig på linjen ska kunna fortsätta sin färd.
+Spärrfärd med hjälpfordon ska anordnas och framföras enligt de ordinarie 
+reglerna för spärrfärd med nedanstående skillnader.
+En spärrfärd med hjälpfordon får starta
+• från en driftplats även om ett tåg befinner sig på den första block-
+sträckan efter driftplatsen
+• från en driftplats även om de tåg som befinner sig på bevaknings-
+sträckan har färdriktning mot driftplatsen
+• på linjen även om tåg befinner sig på samma bevakningssträcka.
+Vid spärrfärd med hjälpfordon till hjälpbehövande tåg ska körplanen 
+innehålla uppgifter om vilken bevakningssträcka som det hjälpbehövande 
+tåget befinner sig på samt om det finns andra tåg på bevakningssträckan. 
+Vid spärrfärd med hjälpfordon på grund av olycka ska körplanen innehålla 
+motsvarande uppgifter om det tåg som spärrfärdssättet först kan nå. Tågens 
+exakta position får inte i något av fallen uppges med större noggrannhet än 
+så.  Hjälpfordonets tillsyningsman får inte använda sig av, eller själv försöka 
+att få fram, närmare besked om tågens position.
+Planering av spärrfärd med hjälpfordon bestäms i samtal mellan tillsynings-
+mannen och tågklareraren. 
+Innan starttillstånd ges för spärrfärden ska tågklareraren återkalla körtill-
+ståndet för tåg som befinner sig på bevakningssträckan.
+Fortsatt färd efter hjälpinsatsen
+När spärrfärden har kommit till det hjälpbehövande tågsättet eller banan har 
+återställts ska spärrfärden och tåg på bevakningssträckan, efter överenskom-
+melse med tågklareraren, föras undan på något av följande sätt:
+• Det hjälpbehövande tågsättet och spärrfärdssättet kopplas ihop och 
+spärrfärden avslutas. Det hjälpbehövande tåget och övriga tåg fortsät-
+ter efter att ha fått körtillstånd av tågklareraren. Inga fordon får lämnas 
+kvar på bevakningssträckan.
+• Det hjälpbehövande tågsättet och spärrfärdssättet kopplas samman 
+och förs från bevakningssträckan som spärrfärd. Sedan spärrfärden har 
+avslutats fortsätter övriga tåg efter att ha fått körtillstånd av tågklare-
+raren. 
+42  9E Spärrfärd – System E2 och E3, A Gemensamma regler
+• Spärrfärden förs från bevakningssträckan som spärrfärd. Sedan spärr-
+färden har avslutats fortsätter övriga tåg efter att ha fått körtillstånd av 
+tågklareraren.
+Om spärrfärdssättet kopplas ihop med det hjälpbehövande tågsättet och fort-
+sätter som spärrfärd med hjälpfordon ska tillsyningsmannen särskilt anmäla 
+till tågklareraren när det hjälpbehövande tågsättet helt har förts undan från 
+bevakningssträckan.
+5.18 MEDGIVANDE ATT RESANDE FÅR MEDFÖLJA VID SPÄRRFÄRD
+Resande får medfölja vid en spärrfärd endast i följande fall:
+• vid spärrfärd med hjälpfordon
+• vid spärrfärd för resandeutväxling på en bevakningssträcka där hjälp-
+fordon har begärts
+• vid spärrfärd i samband med tillfälliga researrangemang.
+Att resande får medfölja ska anges i körplanen.
+Tillfälliga researrangemang
+Infrastrukturförvaltaren får medge att resande följer med spärrfärd vid 
+tillfälliga researrangemang. Vid tillfälliga researrangemang gäller följande 
+villkor:
+• Då spärrfärden framförs ska föraren befinna sig främst i spärrfärdssät-
+tet.
+• Det första och sista fordonet i spärrfärdssättet ska bromsas automatiskt 
+vid självavkoppling.
+• A-skydd, L-skydd, E-skydd eller andra spärrfärder får inte finnas på 
+bevakningssträckan. Spärrfärd för att undsätta en spärrfärd med re-
+sande får dock finnas.
+• Spärrfärden ska planeras så att tågskyddssystemet kan användas.
+• Spärrfärden får inte direktplaneras.
+5.19 SPÄRRFÄRD INOM D-SKYDD
+Ett D-skydd innebär att ett område på huvudspår upplåts för flera skyddsfor-
+mer och färder och att det inte får förekomma några tågfärder i området. Ett 
+D-skydd planeras av spårentreprenören i en dispositionsarbetsplan som ska 
+godkännas av trafikledningen.
+När ett D-skydd har anordnats tar en huvudtillsyningsman över trafikled-
+ningen och beslutar med ledning av arbetsplanering och planeringssamtal 
+vilka trafikverksamheter som får genomföras inom D-skyddet.
+D-skyddsområdet får vara indelat i flera delområden. Delområdenas gräns-
+punkter ska framgå av dispositionsarbetsplanen.
+En spärrfärd får anordnas inom ett D-skydd. Spärrfärden trafikleds då av D-
+skyddets huvudtillsyningsman, som övertar tågklarerarens roll i de ordinarie 
+439E Spärrfärd – System E2 och E3, A Gemensamma regler
+reglerna för spärrfärd. I övrigt gäller de ordinarie reglerna för spärrfärd med 
+nedanstående tillägg och ändringar.
+Spärrfärdssträcka
+En spärrfärdssträcka inom ett D-skydd får omfatta ett eller flera delområden. 
+En spärrfärd som omfattar flera delområden får anmälas avslutad för varje 
+delområde för sig.
+Spärrfärdens största tillåtna hastighet
+En spärrfärd inom ett D-skydd får inte framföras med högre hastighet än 40 
+km/tim.
+Färddokumentation
+Tillsyningsmannen ska medföra dispositionsarbetsplanen. Om det har skett 
+ändringar i den ska huvudtillsyningsmannen orderge tillsyningsmannen om 
+dessa ändringar. Huvudtillsyningsmannen ska inte ge någon särskild säker-
+hetsorder om vägskyddsanläggningar som inte fungerar eller om ändringar 
+av signaler.
+Starttillstånd
+Huvudtillsyningsmannen kan ge spärrfärden starttillstånd för ett delområde 
+i taget eller för flera delområden på samma gång.
+Driftläge för spärrfärd inom ett D-skyddsområde
+Vid spärrfärd inom ett D-skyddsområde ska driftläge ”förbikopplat” använ-
+das.
+För spärrfärd till och från D-skyddsområdet gäller ordinarie regler.
+Passera gräns in till D-skyddsområdet
+Innan ett spärrfärdssätt ska föras in till ett D-skydd ska tillsyningsmannen 
+ha fått starttillstånd av huvudtillsyningsmannen. Efter att spärrfärdssättet i 
+sin helhet har förts in i D-skyddsområdet ska tillsyningsmannen anmäla till 
+tågklareraren att färden fram till D-skyddsområdet är avslutad.
+Om gränspunkten utgörs av en signalpunktstavla som gäller för rörelse ut 
+från D-skyddsområdet, får tågklareraren inte medge rörelse förbi den signal-
+punktstavla som finns närmast före gränspunkten förrän tillsyningsmannen 
+har bekräftat att hen har fått starttillstånd för spärrfärden av huvudtillsy-
+ningsmannen.
+Passera gräns ut från D-skyddsområdet
+Innan spärrfärdssättet förs ut ur D-skyddsområdet ska tillsyningsmannen 
+ha fått starttillstånd från tågklareraren för den fortsatta färden utanför D-
+skyddsområdet. När spärrfärdssättet i sin helhet har förts ut ur D-skydds-
+området ska tillsyningsmannen anmäla spärrfärden avslutad till huvudtillsy-
+ningsmannen.
+44  9E Spärrfärd – System E2 och E3
+Passera signaler inom ett delområde
+Signalpunktstavlor som inte utgör gräns för ett delområde får passeras. Det-
+samma gäller för dvärgsignaler oavsett signalbild.
+5.20 SPÄRRFÄRD UTAN TÅGSKYDDSSYSTEM
+Infrastrukturförvaltaren kan om särskilda skäl finns ge dispens att framföra 
+en spärrfärd med fordon som saknar tågskyddssystem eller inte har det till-
+slaget. Detta förhållande ska framgå av körplanen eller i direktplaneringen. I 
+övrigt gäller de ordinarie reglerna för spärrfärd.
+459E Spärrfärd – System E2 och E3, B Tillägg för system E3
+B Tillägg för system E3
+46  9E Spärrfärd – System E2 och E3, B Tillägg för system E3
+1 Planera spärrfärd 
+1.1 SPÄRRFÄRDENS KÖRPLAN
+Körplanen behöver inte innehålla uppgift om att småfordon medförs eller att 
+spärrfärdssättet enbart består av småfordon.
+479E Spärrfärd – System E2 och E3, B Tillägg för system E3
+2 Anordna spärrfärd
+2.2 AVSTÄMNING 
+I system E3 behöver tillsyningsmannen vid avstämningen inte uppge om 
+småfordon medförs eller om spärrfärdssättet enbart består av småfordon.
+2.4 STARTTILLSTÅND 
+I system E3 gäller även följande regler när ett starttillstånd ska lämnas till en 
+spärrfärd.
+Om fordon ska föras upp på linjen från sidan ska tågklareraren avspärra be-
+vakningssträckan och därefter ska tillsyningsmannen externmarkera spärr-
+färdssträckan. Externmarkeringen ska utföras av tillsyningsmannen genom 
+personlig registrering. En externmarkering får inte tas bort av någon annan 
+än den tillsyningsman som har etablerat den.
+Om spärrfärden ska framföras i driftläge ”skiftning” ska tågklareraren i stäl-
+let för att reservera en tågväg lokalreservera spärrfärdssträckan.
+Driftläge ”skiftning” kan inte väljas
+I system E3 gäller även följande regel.
+Om föraren inte kan välja driftläge ”skiftning” i tågskyddssystemet på grund 
+av att positionen är okänd gäller reglerna under rubriken 5.19 Start med 
+okänd position i driftläge skiftning.
+48  9E Spärrfärd – System E2 och E3, B Tillägg för system E3
+3 Genomföra spärrfärd
+3.3 PÅ DRIFTPLATS
+Regeln om att tillsyningsmannen ska kortsluta spårledningen när spärrfärds-
+sätt med enbart småfordon stannar på en driftplats gäller i system E3 bara 
+på de driftplatser som enligt uppgift i linjeboken har hinderfrihetsspårled-
+ningar.
+Innan en spärrfärd startar från en driftplats ska tillsyningsmannen anmäla 
+till tågklareraren om fordon lämnas kvar på huvudspår eller inte enligt något 
+av följande exempel:
+Inga fordon lämnas kvar efter spärrfärd xx på spår 1 i A-stad.
+Fordon lämnas kvar hinderfritt på spår 1 i A-stad.
+Fordon lämnas kvar på spår 1 och 2 i A-stad.
+Tågklareraren ska dokumentera anmälan. Det sista exemplet avser när for-
+don inte står hinderfritt och anmälan därför ska göras för samtliga spår för 
+vilka fordon hindrar trafik. 
+Anmälan ska avse hela det spår där spärrfärdssättet står, oavsett om de 
+fordon som står kvar har ingått i det egna spärrfärdssättet eller inte. Om tåg-
+klareraren inte får någon anmälan ska hen förutsätta att fordon har lämnats 
+kvar på det spåravsnitt där spärrfärden stod före starten.
+Tågklareraren ska separatmarkera det spåravsnitt där fordon har lämnats 
+kvar eller där tågklareraren ska förutsätta att fordon har lämnats kvar.
+3.4 PASSAGE AV PLANKORSNINGAR
+I system E3 ska ett spärrfärdssätt kunna stanna före en plankorsning med 
+vägskyddsanläggning om V-signalen inte visar ”passera”.
+3.8 PASSAGE AV SYSTEMGRÄNS
+Om en spärrfärd ska passera gränsen från ett annat trafikeringssystem in 
+till system E3 gäller motsvarande regler som för att passera en gräns in till 
+system E2. 
+499E Spärrfärd – System E2 och E3, B Tillägg för system E3
+4 Avsluta spärrfärd
+4.3 AVSLUTSANMÄLAN
+Utöver reglerna för avslutsanmälan i system E2 gäller följande regler i system 
+E3.
+När spärrfärden avslutas på en driftplats ska tillsyningsmannen utöver 
+avslutsanmälan också anmäla om fordon har lämnats på huvudspår eller inte 
+enligt något av följande exempel:
+Inga fordon lämnas kvar på huvudspår i A-stad.
+Fordon lämnas kvar hinderfritt på spår 1 i A-stad.
+Fordon lämnas kvar på spår 1 och 2 i A-stad.
+Det sista exemplet avser när fordon inte står hinderfritt och anmälan därför 
+ska göras för samtliga spår för vilka fordon hindrar trafik. 
+Tågklareraren ska separatmarkera det spåravsnitt där fordon har lämnats Om 
+tågklareraren inte har fått någon anmälan ska hen förutsätta att fordon har 
+lämnats och separatmarkera spåravsnittet.
+Om ett småfordon lämnas på ett spår med spårledning för hinderfrihetskon-
+troll ska tillsyningsmannen dessutom säkerställa att en sådan spårledning är 
+kortsluten, antingen med kontaktdon eller med ett storfordon.
+4.4 ÅTGÄRDER EFTER AVSLUTAD SPÄRRFÄRD MED ENBART 
+SMÅFORDON 
+Regeln om att tillsyningsmannen ska kortsluta spårledningen när spärrfär-
+den avslutas på en driftplats och spärrfärdssättet inte kan föras undan från 
+huvudspår, gäller i system E3 bara på de driftplatser som enligt uppgift i 
+linjeboken har hinderfrihetsspårledningar.
+50  9E Spärrfärd – System E2 och E3, B Tillägg för system E3
+5 Särfall
+5.6 TEKNISKT KÖRBESKED SAKNAS
+Start med skriftligt tillstånd i andra situationer
+Stoppassagemedgivande till spärrfärd som ska framföras i driftläge ”skiftning”
+I system E3 får tågklareraren lämna ett stoppassagemedgivande som får om-
+fatta mer än en signalpunkt åt gången, enligt nedanstående regler.
+När en spärrfärd ska föras till eller från spärrfärdssträckan kan tågklarera-
+ren i samma stoppassagemedgivande lämna stoppassagemedgivande för de 
+signalpunkter som får passeras på vägen till eller från spärrfärdssträckan.
+Stoppassagemedgivandet gäller endast för en passage av de angivna signal-
+punkterna och endast i en riktning. Tågklareraren får lämna detta medgivan-
+de under förutsättning att spärrfärdssträckan är lokalreserverad och att den 
+väg som spärrfärden använder på driftplatsen är lokalreserverad.
+Tågklareraren får i samma stoppassagemedgivande även lämna stoppassa-
+gemedgivande till spärrfärden att passera samtliga linjetavlor på spärrfärds-
+sträckan. Detta är endast tillåtet då spärrfärdssträckan är lokalreserverad och 
+spärrfärden framförs i driftläge ”skiftning”.
+Stoppassagemedgivandet lämnas på Samlingsblankett E2 och E3, Avd. 01 
+Stoppassgemedgivande. På blankettens avdelning 6 anges: Spärrfärd xx på 
+sträckan A-stad – B-stad får passera mellantavla yy och utfartstavla zz och 
+dessutom samtliga linjetavlor på spärrfärdssträckan, där xx är spärrfärdens 
+beteckning och yy, zz är signalpunkternas beteckning.
+Stoppassagemedgivandet innebär att spärrfärden får passera de angivna 
+signalpunktstavlorna på driftplatsen en gång och linjetavlorna flera gånger så 
+länge spärrfärden pågår. 
+I övrigt gäller reglerna under rubriken 5.6 Tekniskt körbesked saknas, Skrift-
+ligt tillstånd i andra situationer i kapitel A .
+5.10 PLANKORSNING
+I stället för bestämmelserna i avsnitt 5.10 Plankorsning i kapitel A  gäller 
+följande för system E3.
+Signal visar ”stopp före plankorsningen”
+Om föraren ser att en V-försignal eller en V-signal visar ”stopp före plan-
+korsningen” när spärrfärdssättet har passerat en orienteringstavla för en 
+vägskyddsanläggning, ska föraren genast börja bromsa och ge ljudsignalen 
+”tåg kommer” upprepade gånger. Samma sak gäller om hyttsignaleringen 
+visar ”stopp före plankorsningen” eller om hastighetsnedsättning till 20 km/
+tim signaleras utan att det finns angivet i order eller linjeboken.
+519E Spärrfärd – System E2 och E3, B Tillägg för system E3
+Om föraren ser att V-signalen har växlat till ”passera” får bromsningen hävas, 
+ljudsignaleringen upphöra och färden fortsätta.
+Om en V-signal visar ”stopp före plankorsningen” ska föraren stanna spärr-
+färdssättet före plankorsningen. När spärrfärdssättet har stannat får det 
+fortsätta förbi plankorsningen när föraren har förvissat sig som att detta kan 
+ske utan fara. Ljudsignalen ”tåg kommer” ska ges upprepade gånger från 
+igångsättningen tills spärrfärdssättet har kommit fram till plankorsningen.
+Föraren ska snarast anmäla fel på vägskyddsanläggningens funktion till 
+tågklareraren.
+Spärrfärden har fått säkerhetsorder om att en vägskyddsanläggning är felaktig
+Om spärrfärden har fått en säkerhetsorder om fel på en vägskyddsanläggning 
+ska föraren stanna spärrfärdssättet omedelbart före plankorsningen. Därefter 
+får färden fortsätta, sedan föraren har förvissat sig om att inget hinder finns. 
+”Tåg kommer” ska ges upprepade gånger. Om en säkerhetsorder innehåller 
+besked om att det finns en vägvakt vid plankorsningen, får spärrfärden fort-
+sätta utan att stanna när föraren ser att vägvakten har varnat vägtrafiken. 
+Hastigheten får i samtliga fall vara högst 40 km/tim när det främsta fordonet 
+passerar korsningen.
+Om tillsyningsmannen har fått en säkerhetsorder om fel på en V-försignal, 
+ska hen se till att föraren anpassar körningen så att hen kan stanna tåget 
+omedelbart före plankorsningen om V-signalen visar ”stopp före plankors-
+ningen”.
+Om spärrfärden har fått en säkerhetsorder om fel på en V-signal får spärr-
+färden fortsätta utan att stanna om föraren ser att V-signalen visar ”passera” 
+och att anläggningen varnar vägtrafikanter.
+5.16 MEDGIVANDE ATT RESANDE FÅR MEDFÖLJA VID SPÄRRFÄRD
+Tillfälliga researrangemang
+Vid tillfälliga researrangemang i system E3 ska spärrfärden planeras så att 
+den kan framföras med tekniskt körbesked.
+5.17  SPÄRRFÄRD INOM D-SKYDD
+Driftläge för spärrfärd inom ett D-skyddsområde
+Vid spärrfärd inom ett D-skyddsområde ska driftläge ”skiftning”” användas.
+För spärrfärd till och från D-skyddsområdet gäller ordinarie regler.
+5.18 SPÄRRFÄRD UTAN TÅGSKYDDSSYSTEM
+Infrastrukturförvaltaren kan även i system E3 medge att en spärrfärd fram-
+förs med fordon som saknar tågskyddssystem. Detta förhållande ska framgå 
+av körplanen eller i direktplaneringen. I system E3 gäller i övrigt de särskilda 
+regler som infrastrukturförvaltaren föreskriver i detta fall.
+52  9E Spärrfärd – System E2 och E3, B Tillägg för system E3
+ 
+5.19 START MED OKÄND POSITION I DRIFTLÄGE ”SKIFTNING”
+I system E3 gäller följande regler för start med okänd position när driftläge 
+”skiftning” ska användas:
+Om spärrfärden inte kan välja driftläge ”skiftning” genom tågskyddssystemet 
+ska tillsyningsmannen kontakta tågklareraren för att få ett medgivande att 
+välja driftläge ”skiftning” och ange spärrfärdens position med hjälp av den 
+signalpunkt som hen först ska passera.
+Under förutsättning att spärrfärdens väg har lokalreserverats och att spärr-
+färden har fått ett starttillstånd får tågklareraren mata in den angivna posi-
+tionen och därefter ge medgivande till att spärrfärden får starta i driftläge 
+”skiftning”.
+Tillsyningsmannen
+• tar kontakt med tågklareraren
+• anmäler: Spärrfärd xx befinner sig vid signalpunktstavla yy och begär 
+medgivande till att få starta spärrfärden i driftläge ”skiftning”.
+Tågklareraren
+• kontrollerar om spärrfärden kan medges start i 
+driftläge ”skiftning”
+• matar in den angivna positionen för spärrfärden
+• meddelar tillsyningsmannen: Spärrfärd xx får 
+starta i driftläge ”skiftning”.
+Tillsyningsmannen
+•  repeterar meddelandet.
+Tågklareraren
+• bekräftar att meddelandet är rätt uppfattat.
+xx är spärrfärdens 
+beteckning.
+yy är signalpunktens 
+beteckning eller 
+spärrfärdens position
+539E Spärrfärd – System E2 och E3
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

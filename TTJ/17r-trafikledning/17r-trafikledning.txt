@@ -1,0 +1,450 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2020
+Modul 17R
+Trafikledning  - System R
+2    3
+ 17R Trafikledning - System R
+TDOK 2020:0096 - Modul 17R Trafikledning - system R, version 1
+  3
+ 17R Trafikledning - System R 17R Trafikledning - System R 
+Innehåll
+Inledning 5
+F Signal i "stopp" 7
+5 Signalpunkt i ”stopp” 8
+5.1 INFARTSSIGNAL OCH MELLANSIGNAL 8
+5.2 UTFARTSBLOCKSIGNAL 8
+5.3 MELLANBLOCKSIGNAL 8
+6 Åtgärder när en fjäderväxel inte sluter 9
+6.1 ÅTGÄRDER FÖR ATT FÅ EN VÄXEL ATT SLUTA I NORMALLÄGE 9
+6.2 ÅTGÄRDER FÖR ATT FÅ EN VÄXEL ATT SLUTA BARA I OMLAGT LÄGE 9
+G Ställverk – indikeringar, manövrering och systemstopp 11
+3 Systemstopp 12
+3.1 MEDGIVANDE OCH TILLSTÅND 12
+3.2 SYSTEMUPPSTART 12
+3.3 PLANERAT SYSTEMSTOPP 13
+4 Restriktivt läge 14
+4.1  SÄKERHETSORDER 14
+5 Manöverkommandon 15
+5.1 RESERVERA TÅGVÄG 15
+5.2 SEPARATMARKERING 16
+5.3 MANUELL AVMARKERING 17
+5.4 LOKALRESERVERING 18
+5.5 MANUELL UTSKRIVNING 18
+5.6 SPÄRRNING 19
+L Anvisningar till tågklarerardokumentationen 21
+1 Anteckningar  22
+1.1 FÖR TÅG MED VERKSAM RATC 22
+1.2 FÖR TÅG UTAN RATC 22
+1.3   ÖVRIGT 22
+1.4 HJÄLPBLANKETT 23
+4    5
+ 17R Trafikledning - System R
+  5
+ 17R Trafikledning - System R 17R Trafikledning - System R 
+Inledning
+Reglerna för trafikledning i system R baseras på de regler som gäller 
+i system H. Denna modul innehåller de tillägg och ändringar som 
+tillämpas i system R. Om inget annat sägs i denna modul innebär det 
+att bestämmelserna i modul 17HMS Trafikledning – System H, M och S 
+gäller i tillämpliga delar även i system R.
+  76    7 17R Trafikledning - System R
+  7  717R Trafikledning - System R, F Signal i "stopp" 
+F Signal i "stopp"
+I system R gäller följande tillägg till kapitel F Signal i ”stopp” i modul 
+17HMS Trafikledning– system H, M och S.
+  98    9 17R Trafikledning - System R, F Signal i "stopp"
+5 Signalpunkt i ”stopp”
+Följande gäller som tillägg till reglerna i avsnitt 2 Reservera spårav-
+snitt i kapitel F i modul 17HMS.
+5.1 INFARTSSIGNAL OCH MELLANSIGNAL
+Tågklareraren ska också om möjligt reservera en normal tågväg för 
+tåg med verksam RATC eller en särskild tågväg för spärrfärd eller tåg 
+utan RATC och separatmarkera det sista vägavsnittet vid infart till 
+driftplatsen, innan hen lämnar stoppassagemedgivande för signal-
+punkten. Om tågklareraren inte kan reservera någon tågväg, ska hen 
+separatmarkera samtliga vägavsnitt i tågvägen utom vägavsnittet 
+mellan infartssignal och motriktad utfartsblocksignal.
+5.2 UTFARTSBLOCKSIGNAL
+Tågklareraren får inte lämna stoppassagemedgivande för en utfarts-
+blocksignal till ett tåg med verksam RATC. Om tåget ska föras vidare, 
+ska det ske enligt reglerna för tåg utan RATC.
+Om tågklareraren ska lämna stoppassagemedgivande för en utfarts-
+blocksignal till ett tåg utan RATC, ska hen först ha reserverat en 
+särskild tågväg för tåget, och föraren ska ha externmarkerat bevak-
+ningssträckan. 
+Om tågklareraren ska lämna stoppassagemedgivande för en utfarts-
+blocksignal till en spärrfärd, ska hen först ha avspärrat bevaknings-
+sträckan, och tillsyningsmannen ska ha externmarkerat den.
+5.3 MELLANBLOCKSIGNAL
+Om tågklareraren ska lämna stoppassagemedgivande för en mel-
+lanblocksignal till ett tåg, skall hen dessutom ha sett till att normal 
+tågväg om möjligt är reserverad för tåget. Om det inte är möjligt ska 
+tågklareraren kontrollera att bevakningssträckan inte är upplåten för 
+tåg i motsatt riktning och att närmast föregående tåg i samma rikt-
+ning har lämnat bevakningssträckan.
+Om tågklareraren inte har kunnat reservera en normal tågväg, ska 
+hen separatmarkera alla vägavsnitt på nästa blocksträcka innan hen 
+lämnar stoppassagemedgivandet till tåget för mellanblocksignalen. 
+  9  917R Trafikledning - System R, F Signal i "stopp" 
+6 Åtgärder när en fjäderväxel 
+inte sluter
+6.1 ÅTGÄRDER FÖR ATT FÅ EN VÄXEL ATT SLUTA I 
+NORMALLÄGE
+Tågklareraren ska se till att det inte finns något tåg som är på väg in 
+till driftplatsen i motsatt riktning och därefter uppmana föraren att
+• låsa upp K13-låset och hämta K-nyckeln till fjäderväxeln
+• låsa upp växelns K-lås och försöka lägga om växeln i omlagt läge
+• försöka avlägsna det som hindrade att växeln slöt i normalläge
+• om möjligt lägga tillbaka växeln i normalläge så att den sluter och 
+därefter låsa växeln.
+Om föraren meddelar att växeln sluter i normalläge kan tågkla-
+reraren ge tåget körtillstånd för vidare färd. Tågklareraren ska 
+uppmana föraren att låsa K13-låset och placera K13-nyckeln på sin 
+förvaringsplats. 
+Föraren ska ha bekräftat att K13-nyckeln finns på plats innan tåg-
+klareraren får ge tåget körtillstånd för vidare färd från driftplatsen.
+6.2 ÅTGÄRDER FÖR ATT FÅ EN VÄXEL ATT SLUTA BARA I 
+OMLAGT LÄGE
+Om föraren meddelar att hen bara kan få växeln att sluta i omlagt 
+läge, ska tågklareraren separatmarkera det vägavsnitt dit växeln le-
+der i omlagt läge. Därefter ska tågklareraren ge tillstånd till föraren 
+att föra tåget vidare genom växeln i omlagt läge. Skulle vägavsnittet 
+där vara upptaget, ska rutinen för hinder i tågvägen tillämpas.
+Efter att tåget har passerat växeln ska tågklareraren uppmana 
+föraren att låsa växeln i normalläge, låsa K13-låset och placera K13-
+nyckeln på sin förvaringsplats.
+Föraren ska ha bekräftat för tågklareraren att K13-nyckeln finns på 
+sin förvaringsplats innan tågklareraren får ge tåget körtillstånd för 
+vidare färd från driftplatsen.
+  1110    11 17R Trafikledning - System R, F Signal i "stopp"
+  11  1117R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp 
+G Ställverk – indikeringar, 
+ manövrering och  
+ systemstopp
+I system R gäller följande tillägg till kapitel G Ställverksindikeringar i modul 
+17HMS Trafikledning– system H, M och S
+  1312    13 17R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp
+3 Systemstopp
+I stället för reglerna i avsnitt 3 Omstart av datorställverk i kapitel G 
+i modul 17HMS gäller följande i system R.
+När det blir ett systemstopp i radioblockcentralen, ska tågklarera-
+ren genast anteckna följande
+• vilka tåg som finns på den sträcka som berörs av systemstoppet 
+och på vilken driftplats eller bevakningssträcka som varje tåg 
+finns
+• vilka bevakningssträckor eller vägavsnitt på en driftplats som är 
+avspärrade, och orsaken till det
+• vilka bevakningssträckor som var externmarkerade, och orsaken 
+till det
+• vilka driftplatser som var lokalreserverade
+• vilka vägavsnitt på driftplats som var separatmarkerade på grund 
+av uppställda fordon.
+3.1 MEDGIVANDE OCH TILLSTÅND
+Under tiden som det är systemstopp får tågklareraren inte ge till-
+stånd till något som kräver någon manöver i radioblockcentralen. 
+Tågklareraren får dock lämna stoppassagemedgivande till tåg med 
+verksam RATC för mellanblocksignal och infartssignal, samt till tåg 
+utan RATC eller spärrfärd för infartssignal.
+3.2 SYSTEMUPPSTART
+När radioblockcentralen åter fungerar efter ett systemstopp ska 
+tågklareraren med ledning av anteckningarna snarast vidta följande 
+åtgärder:
+• identifiera var varje tåg på berörd sträcka befinner sig och dess-
+utom om möjligt göra en manuell inskrivning av varje tåg om 
+inte vägavsnittet blir automatmarkerat av tåget. Om inte något av 
+detta gäller, ska tågklareraren separatmarkera vägavsnittet
+• spärra och lokalreservera de bevakningssträckor och vägavsnitt 
+som enligt reglerna ska vara det
+• kontakta de förare på tåg utan RATC och tillsyningsmän på spärr-
+färder som hade externmarkerat och uppmana dem att extern-
+markera på nytt. Om någon av dem inte kan nås, ska tågklarera-
+ren spärra samtliga vägavsnitt på berörda bevakningssträckor
+• lokalreservera de driftplatser som var lokalreserverade före sys-
+temstoppet
+• separatmarkera de vägavsnitt som var separatmarkerade före 
+systemstoppet samt de vägavsnitt dit tåg eller spärrfärd har gått 
+efter medgivande.  
+  13  1317R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp 
+Först när dessa åtgärder har gjorts, får tågklareraren utföra manö-
+ver ”uppstartsåterställning”.   
+3.3 PLANERAT SYSTEMSTOPP
+Tågklareraren får inte medge ett planerat systemstopp om det 
+pågår en tågfärd, en spärrfärd, ett A-skydd eller ett D-skydd på be-
+rörd sträcka. Innan tågklareraren medger ett systemstopp ska hen 
+anteckna vilka vägavsnitt som är separatmarkerade för att det finns 
+uppställda fordon på dem.
+Under systemstoppet får tågklareraren inte ge några tillstånd eller 
+medgivanden som kräver någon manöver i radioblockcentralen.
+Tågklareraren ska vara i tjänst när radioblockcentralen åter sätts i 
+funktion efter ett planerat systemstopp. När radioblockcentralen 
+åter är i funktion ska tågklareraren med ledning av sina anteckning-
+ar genast separatmarkera de vägavsnitt som var separatmarkerade 
+vid systemstoppet. Först när detta är gjort får tågklareraren ge till-
+stånd till sådant som kräver någon manöver i radioblockcentralen.
+  1514    15 17R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp
+4 Restriktivt läge
+4.1  SÄKERHETSORDER
+Om något vägavsnitt är i restriktivt läge ska tågklareraren ge säker-
+hetsorder till tåg utan RATC och till spärrfärder om hastighetsned-
+sättning till 40 km/tim på den bevakningssträcka där det aktuella 
+vägavsnittet finns.
+Tågklareraren ska ange Restriktivt läge som orsak till hastighets-
+nedsättningen.
+  15  1517R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp 
+5 Manöverkommandon
+5.1 RESERVERA TÅGVÄG
+Normal tågvägsreservering
+Innan tågklareraren gör en normal tågvägsreservering på en drift-
+plats ska hen kontrollera att hen har anmälan om att K13-nyckeln 
+finns på sin förvaringsplats och att vägavsnitt inte är eller ska vara 
+markerade, lokalreserverade eller spärrade.
+Föraren kontrollerar växelläge och hinderfrihet genom att iaktta 
+växelsignaler eller kontrollsignaler. I de fall som växelläge eller hin-
+derfriheten inte är kontrollerad av någon signal, ska föraren själv 
+kontrollera växelläget eller hinderfriheten. Hinderfriheten kontrol-
+leras då genom att färden framförs i hel siktfart.
+Förberedande tågvägsreservering
+Tågklareraren ska göra en förberedande tågvägsreservering i sam-
+band med att ett tåg med RATC väntas in till system R. Detta görs i 
+samband med klartanmälan när anslutande sträcka tillhör system 
+M eller i samband med att tågklareraren lämnar besked om att tåg 
+kan tas emot från en driftplats i system H.
+Tågklareraren ska genast annullera en förberedande tågvägsreser-
+vering om klart-anmälan måste återkallas eller tågföljden ändras 
+på en bevakningssträcka som gränsar till driftplats i system H så att 
+nästa tåg ska gå i motsatt riktning.
+Särskild tågvägsreservering
+Tågklareraren ska göra en särskild tågvägsreservering för tåg som 
+går utan RATC och för spärrfärd, för vägavsnitt på en driftplats.
+Prov
+Tågklareraren får medge eller utföra provning av normal tågvägsre-
+servering bara om inget inskrivet  tåg med verksam RATC står vid 
+eller är på väg mot den aktuella signalpunkten.
+Manuell annullering
+En särskild tågvägsreservering får annulleras genom en manuell 
+annullering i följande fall.
+• När ett tåg utan RATC eller en spärrfärd går från en driftplats 
+ut på linjen, får tågklareraren annullera tågvägsreserveringen 
+efter att föraren har anmält att tåget eller tillsyningsmannen 
+har anmält att spärrfärden i sin helhet har kommit ut på linjen. 
+Tågvägen för tåget får då annulleras till den första mellanblock-
+signalen.
+• När ett tåg går från en infartssignal in på en driftplats, får tåg-
+klareraren annullera tågvägsreserveringen efter att föraren har 
+lämnat ankomstanmälan och hinderfrihetsanmälan och tågklare-
+raren har separatmarkerat de vägavsnitt där tåget kan befinna sig.
+  1716    17 17R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp
+• När en spärrfärd går från en infartssignal in på en driftplats, 
+får tågklareraren annullera tågvägsreserveringen efter att 
+tillsyningsmannen har anmält att spärrfärden är avslutad och 
+tågklareraren har separatmarkerat de vägavsnitt som är belagda 
+av fordon.
+• När en särskild tågväg har reserverats och tåget eller spärrfärden 
+inte ska gå omedelbart, får tågklareraren annullera tågvägsre-
+serveringen om hen inte har lämnat körtillstånd till tåget. Om 
+tågklareraren har lämnat körtillstånd, måste körtillståndet först 
+återkallas innan tågklareraren annullerar tågvägsreserveringen.
+5.2 SEPARATMARKERING
+Tågklareraren ska separatmarkera vägavsnitt i de fall som beskrivs 
+nedan.
+Vägavsnitt på en driftplats där det finns fordon
+Tågklareraren ska separatmarkera vägavsnitt på en driftplats där 
+det finns fordon, i följande fall:
+• när tågklareraren har tagit emot en anmälan om att en växling 
+är avslutad eller att ett A-skydd eller D-skydd är avslutat, för de 
+vägavsnitt för vilka tillsyningsmannen meddelar att det finns 
+uppställda fordon
+• när tågklareraren har tagit emot en ankomstanmälan och hinder-
+frihetsanmälan från förare på tåg utan RATC
+• när tågklareraren har tagit emot en anmälan om att en spärrfärd 
+är avslutad, för de vägavsnitt där det enligt tillsyningsmannens 
+anmälan finns fordon
+• när när en förare på ett tåg eller en tillsyningsman för en spärr-
+färd anmäler att fordon lämnas kvar på en driftplats.
+En separatmarkering kan förekomma samtidigt med en automat-
+markering på ett vägavsnitt. På varje vägavsnitt kan det dock bara 
+finnas en separatmarkering och en automatmarkering.
+Vägavsnitt på en driftplats till vilket det ska föras fordon
+Tågklareraren ska separatmarkera vägavsnitt på en driftplats till 
+vilket det ska föras fordon, i följande fall:
+• innan tågklareraren lämnar stoppassagemedgivande för en signal-
+punkt. Om tågklareraren kan reservera en tågväg, behöver bara 
+det sista vägavsnittet separatmarkeras. I annat fall ska tågklarera-
+ren separatmarkera alla vägavsnitt där färden ska gå.
+• innan tågklareraren lämnar medgivande till ett tåg att backa in på 
+en driftplats
+• innan tågklareraren lämnar ett tåg eller en spärrfärd tillstånd att 
+gå igenom en fjäderväxel som är en motväxel i omlagt läge.
+  17  1717R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp 
+Vägavsnitt på linjen där det finns fordon
+Tågklareraren ska separatmarkera vägavsnitt på linjen där det finns 
+fordon, i följande fall:
+• när en förare på tåg anmäler att fordon lämnas kvar på linjen
+• när tågklareraren får reda på att det finns fordon på huvudspår
+• innan tågklareraren ska göra en manuell utskrivning. Detta gäller 
+oavsett om tågklareraren kan anta att spåret är fritt eller ej.
+Vägavsnitt på linjen dit fordon ska föras efter medgivande
+Tågklareraren ska separatmarkera vägavsnitt på linjen dit fordon 
+ska föras efter medgivande, i följande fall:
+• innan tågklareraren lämnar stoppassagemedgivande för en mel-
+lanblocksignal och normal tågväg inte finns reserverad
+• innan tågklareraren lämnar medgivande till tåg att backa.
+5.3 MANUELL AVMARKERING
+För vägavsnitt på en driftplats där det finns fordon
+Tågklareraren får avmarkera en separatmarkering manuellt för 
+vägavsnitt på en driftplats där det finns fordon, i följande fall:
+• när tågklareraren har gjort en manuell inskrivning för ett RATC-
+tåg och föraren har anmält att inga fordon kommer att vara kvar.
+För vägavsnitt på en driftplats som är fritt
+Tågklareraren får avmarkera en separatmarkering manuellt för 
+vägavsnitt på en driftplats som är fria, i följande fall:
+• när föraren på ett avgående tåg utan RATC har anmält att tåget 
+har kommit helt utanför driftplatsen. Om växling har skett med 
+tågsättet på driftplatsen eller om driftplatsen var utgångsplats 
+för tåget, krävs dessutom att föraren har anmält att det inte finns 
+några fordon kvar på huvudspår.
+• när tillsyningsmannen för en spärrfärd som har lämnat drift-
+platsen har anmält att spärrfärdssättet har kommit helt utanför 
+driftplatsgränsen,  såvida inte tillsyningsmannen har anmält att 
+fordon har lämnats kvar på driftplatsens huvudspår.     
+För vägavsnitt på linjen som är fritt
+Tågklareraren får avmarkera en separatmarkering manuellt för 
+vägavsnitt på linjen som är fria, i följande fall:
+• när tillsyningsmannen för en spärrfärd med hjälpfordon i sam-
+band med att hen anmält att spärrfärden avslutad också har an-
+mält att det hjälpbehövande tågsättet i sin helhet har förts undan 
+från bevakningssträckan
+• när ett tåg med verksam RATC har fått ett stoppassagemedgi-
+vande för en mellanblocksignal och föraren på tåget har lämnat 
+ankomstanmälan från nästa driftplats
+• när ett tåg som fått tillstånd att backa i sin helhet har kommit in 
+på den bakomvarande driftplatsen
+  1918    19 17R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp
+• när ett tåg har backat så dess främre del finns vid en mellanblock-
+signal och tågklareraren har gjort en manuell inskrivning vid 
+denna
+• om en person med behörighet som tillsyningsman eller förare 
+har avsynat banan och anmält att vägavsnitt är fria från fordon. 
+Anmälan måste innehålla beteckningen på de signalpunkter som 
+begränsar vägavsnittet. Exempel: Jag har avsynat sträckan. Mel-
+lan A-stad 21 och A-stad L2 är det fritt från fordon.
+5.4 LOKALRESERVERING
+Lokalreservering ska ske i följande fall:
+• innan starttillstånd lämnas för växling
+• innan starttillstånd lämnas till A-skydd eller D-skydd på en drift-
+plats, som en del av avspärrningen.
+Återta lokalreservering
+Lokalreservering får återtas i följande fall:
+• när tillsyningsmannen har anmält att växlingen är avslutad och 
+att K13-nyckeln finns på plats
+• när tillsyningsmannen har anmält att A-skydd på en driftplats är 
+avslutat och att K13-nyckeln finns på plats.
+Tågklareraren ska separatmarkera de vägavsnitt där det enligt an-
+mälan finns fordon innan hen återtar en lokalreservering.
+Om det inte pågår någon verksamhet på en driftplats och en person 
+med behörighet som tillsyningsman eller förare konstaterar att 
+alla huvudspår är fria från fordon och att K13-nyckeln finns på sin 
+förvaringsplats, får tågklareraren också återta lokalreserveringen.
+5.5 MANUELL UTSKRIVNING
+Tågklareraren ska göra en manuell utskrivning i de fall som be-
+skrivs nedan.
+Det sista vägavsnittet där tågfärden ska sluta
+Tågklareraren ska göra en manuell utskrivning när tåget har kom-
+mit till sin slutpunkt. Detta får dock göras först när automatisk 
+avmarkering så långt det är möjligt har skett för bakomvarande 
+vägavsnitt. Tågklareraren ska inte göra någon manuell utskrivning 
+om hen ska lokalreservera på driftplatsen.
+Vägavsnitt på driftplats är automatmarkerat trots att tåget inte är 
+där
+Tågklareraren får göra en manuell utskrivning om en person som 
+har behörighet som förare eller tillsyningsman har konstaterat att 
+vägavsnittet är fritt.
+  19  1917R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp 
+Vägavsnitt på linjen är automatmarkerat trots att tåget inte är där
+Tågklareraren får göra en manuell utskrivning bara om något av 
+följande villkor är uppfyllda:
+• när föraren har lämnat en ankomstanmälan för en driftplats efter 
+aktuell bevakningssträcka
+• när en tågklarerare för en driftplats i ett angränsande trafike-
+ringssystem har bekräftat att tåget har kommit in där
+• när tåget i sin helhet har backat in på bakomvarande driftplatsen 
+och föraren har anmält detta till tågklareraren
+• när tåget har backat så att dess främre del finns vid en mellan-
+blocksignal och tågklareraren har gjort en manuell inskrivning 
+vid denna
+• när ett hjälpbehövande tågsätt helt har förts undan från bevak-
+ningssträckan och tillsyningsmannen för hjälpfordonet särskilt 
+har anmält detta
+• när en nödfallsannullering av en normal tågvägsreservering har 
+lett till att ett vägavsnitt bortom den närmaste signalpunkten 
+framför tåget har blivit automatmarkerat. Tåget ska då stå vid 
+signalpunkten och föraren ska bekräfta tågets position för tågkla-
+reraren.
+Tågklareraren ska separatmarkera aktuellt vägavsnitt innan hen gör 
+en manuell utskrivning.
+5.6 SPÄRRNING
+Spärra ett vägavsnitt
+Tågklareraren ska spärra vägavsnitt i följande fall:
+• när tågklareraren ska ge starttillstånd för en spärrfärd med hjälp-
+fordon som inte använder externmarkering; samtliga vägavsnitt 
+på berörd bevakningssträcka ska då spärras
+• när tågklareraren får underrättelse om att ett spår på en driftplats 
+inte är i farbart skick.
+Spärra en signalpunkt
+Tågklareraren ska spärra en signalpunkt i följande fall:
+• när tågklareraren ska avspärra en bevakningssträcka; utfarts-
+blocksignalerna på bevakningssträckans båda gränsdriftplatser 
+ska då spärras
+• när tågklareraren ska avspärra för ett A-skydd som omfattar en 
+driftplats; samtliga infartssignaler ska då spärras.
+Avspärra en hel driftplats
+Om tågklareraren ska avspärra en hel driftplats gör hen detta ge-
+nom att spärra infartssignalerna och lokalreservera driftplatsen.
+  2120    21 17R Trafikledning - System R, G Ställverk – indikeringar, manövrering och systemstopp
+  21  2117R Trafikledning - System R, L Anvisningar till tågklarerardokumentationen 
+L Anvisningar till  
+ tågklarerar- 
+ dokumentationen
+  2322    23 17R Trafikledning - System R, L Anvisningar till tågklarerardokumentationen
+1 Anteckningar 
+Tågklareraren ska föra anteckningar i tågklarerardokumentationen 
+som i system H med de tillägg som beskrivs nedan.
+Tågklareraren ska anteckna sådant som inte markeras automatiskt 
+i radioblockcentralen bland annat för att hålla reda på uppställda 
+fordon och för att kunna återskapa läget efter ett systemstopp.
+1.1 FÖR TÅG MED VERKSAM RATC
+För tåg med verksam RATC ska tågklareraren anteckna  följande på 
+grafiskt upplägg:
+• när tågklareraren lämnar klartanmälan till en angränsande tågkla-
+rerare i system M samt vid förberedande tågvägsreservering
+• när tågklareraren gör en manuell inskrivning innan ett tåg startar 
+från utgångsplatsen
+• när ett tåg lämnar system R
+• när tågklareraren gör en manuell utskrivning vid slutplatsen för 
+en tågfärd.
+1.2 FÖR TÅG UTAN RATC
+För tåg utan RATC ska tågklareraren anteckna följande på grafiskt 
+upplägg:
+• att ett tåg är ett tåg utan RATC
+• när tågklareraren har lämnat klartanmälan till en angränsande 
+tågklarerare i system M
+• när föraren har lämnat ankomstanmälan.
+1.3   ÖVRIGT
+Tågklareraren ska anteckna följande i tågklarerardokumentationen:
+• lokalreservering
+• separatmarkering på driftplats, vilka vägavsnitt som är separat-
+markerade och när separatmarkering återtas
+• växling på en driftplats, och när växlingen avslutas. 
+  23  2317R Trafikledning - System R, L Anvisningar till tågklarerardokumentationen 
+1.4 HJÄLPBLANKETT
+Om det inträffar ett systemstopp ska tågklareraren använda en sär-
+skild hjälpblankett och på denna genast anteckna följande:
+• samtliga tåg på berörd sträcka och på vilken driftplats eller bevak-
+ningssträcka som de finns
+• vilka vägavsnitt på driftplats som är avspärrade
+• lokalreserveringar
+• separatmarkeringar.
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

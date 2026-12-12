@@ -1,0 +1,28 @@
+Modul 3E – Signaler (system E2 och E3; fil: 03e-signaler-system-e2-e3.pdf; giltig från 1 juni 2025)
+
+	1. Vad är en signalpunkt och vad krävs för att passera den?
+		a. Den utgör gräns för en signalsträcka. Färden behöver tekniskt körbesked eller stoppassagemedgivande för att passera.
+	2. Vad visar en signalpunktstavla för färd med respektive utan tekniskt körbesked?
+		a. Med tekniskt körbesked har tavlan ingen signalbetydelse.
+		b. Utan tekniskt körbesked betyder den stopp och får inte passeras utan stoppassagemedgivande.
+	3. Hur identifieras signalpunktstavlorna för olika signalpunkter?
+		a. Infarts- och mellantavlor har kvadratisk märkskylt; utfarts- och linjetavlor har rund märkskylt. Märkskylten visar signalpunktens beteckning.
+	4. Vilka är de två typerna av dvärgsignaler och vad är deras huvudsakliga uppgifter?
+		a. Växlingsdvärgsignaler reglerar växling och kan utgöra sido- eller frontskydd.
+		b. Medgivandedvärgsignaler sitter vid signalpunktstavla och kan vid växling upphäva dess stoppbesked samt reglera växlingsrörelser.
+	5. Vad anger ”rörelse tillåten, kontrollera växlar och hinderfrihet”?
+		a. Signalen får passeras, men den som håller uppsikt ska själv kontrollera både spåret och växlars och spårspärrars lägen.
+	6. När upphör en dvärgsignalsträckas kontroll att gälla?
+		a. Sträckan slutar vid den första av bland annat nästa dvärgsignal, signalpunktstavla, dvärgsignalsluttavla, stoppbock, växlingsgräns eller driftplatsgräns mot linjen.
+		b. Kontrollen upphör också om växlingssättet byter riktning eller stannar på sträckan.
+	7. Hur ska en släckt, otydlig eller felaktig dvärgsignal hanteras?
+		a. Vid färd utan tekniskt körbesked jämställs den med stopp.
+		b. Vid färd med tekniskt körbesked saknar den signalbetydelse. För medgivandedvärgsignal saknar sådan signalbild signalbetydelse.
+	8. Vad markerar tavlan ”gräns för växling”?
+		a. Växlingsgränsen. Växling får inte ske utanför den utan särskilt medgivande av tågklareraren; tavlan har ingen signalbetydelse vid tågfärd eller spärrfärd.
+	9. Vad visar hyttpanelens huvudbesked och förbesked?
+		a. Huvudbeskedet visar den största tillåtna hastigheten; förbeskedet visar målhastigheten vid en målpunkt längre fram.
+		b. Föraren får inte överskrida största tillåtna hastighet och ska anpassa hastigheten så att målhastigheten hålls vid målpunkten.
+	10. Vad gäller vid driftlägena ”nödstopp” och ”särskilt ansvar”?
+		a. Vid nödstopp ska föraren vara beredd på fara och vidta åtgärder för att förhindra olycka. Fortsättning efter kvitterat nödstopp kräver tillstånd enligt den angivna ETCS-samlingsblanketten.
+		b. Vid särskilt ansvar krävs muntligt körtillstånd från tågklareraren för tågfärd eller spärrfärd; därefter sker färden som siktrörelse med de villkor som gäller för färden och de restriktioner som meddelats.

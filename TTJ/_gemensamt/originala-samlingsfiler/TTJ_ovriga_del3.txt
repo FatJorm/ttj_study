@@ -1,0 +1,284 @@
+Studieutskrift – inte ett tillstånd eller en instruktion att bedriva trafik.
+Kontrollera alltid mot aktuell TTJ-version och arbetsgivarens säkerhetsbestämmelser.
+
+Modul 12 – A-skydd – system E2, E3, H, M och S – giltig från 1 juni 2023
+
+1. Vad innebär A-skydd?
+	a. Ett område upplåts för arbete där tågfärder inte får ske över arbetsplatsen. Spärrfärd och växling kan förekomma efter samråd.
+2. Hur stort får ett A-skyddsområde vara?
+	a. Högst en bevakningssträcka och en intilliggande driftplats, eller två driftplatser som gränsar till varandra. Området ska vara sammanhängande och rymmas inom samma tågklarerares övervakningsområde och trafikeringssystem; annars anordnas flera A-skydd.
+3. Vad ska A-skyddets arbetsplan ange?
+	a. Berörda driftplatser, bevakningssträckor och spår; gränspunkter samt start- och sluttid.
+	b. Där det behövs även växellägen och låsning, skyddsåtgärder, vägskydd, besiktningar, arbetsuppehåll och kontaktvägar.
+4. Vem ansvarar för säkerheten inom A-skyddsområdet?
+	a. Spårentreprenören utser en tillsyningsman. Tillsyningsmannen ansvarar för trafiksäkerheten inom området och kontakterna med tågklareraren och andra tillsyningsmän.
+5. Hur skyddas området mot tågfärder?
+	a. Tågklareraren avspärrar området och tillsyningsmannen skyddsmarkerar det. Arbetsplatsen ska ligga innanför gränspunkterna, som i sin tur ska ligga inom det avspärrade området.
+6. Hur ska spårfordon röra sig inom A-skyddet?
+	a. På driftplats och sidospår enligt reglerna för växling; på linjen enligt reglerna för spärrfärd. Spårgående arbetsredskap hanteras enligt infrastrukturförvaltarens säkerhetsbestämmelser.
+7. Vad ska samråden ta upp?
+	a. Andra trafikverksamheters art, position och sluttid, risk för spänningsöverbryggning, banans farbarhet, vägskyddsanläggningar och andra trafiksäkerhetsrisker.
+	b. Deltagarna dokumenterar samrådet; tillsyningsmannen genomför samråden.
+8. Vad krävs innan arbetet får starta?
+	a. Tillsyningsmannen och tågklareraren stämmer av uppgifterna och området. A-skyddet får starta först efter starttillstånd från tågklareraren.
+9. Vad måste vara klart innan A-skyddet avslutas?
+	a. Angivna besiktningar ska vara gjorda, hinder och farliga föremål borttagna, vägskydd återställt och skyddsåtgärder upphävda.
+	b. Tillsyningsmannen gör avslutsanmälan. Banan ska återlämnas farbar; kvarstående brister innebär att skyddet inte får avslutas.
+
+Modul 13 – L-skydd – gemensamma regler för system E2, H, M och S – giltig från 1 juni 2025
+
+1. Vad kännetecknar ett L-skydd?
+	a. Ett område på en bevakningssträcka upplåts för arbete med lätta arbetsredskap som medföljande personal snabbt kan flytta undan. Tågfärder får inte gå över arbetsplatsen.
+2. Vilket område får ett L-skydd omfatta?
+	a. Endast en bevakningssträcka eller en del av den. Arbetet ska bedrivas inom det avspärrade området.
+3. Vilka uppgifter ska finnas i arbetsplanen?
+	a. Berörd bevakningssträcka och spår, L-skyddsområdets gränspunkter samt start- och sluttid. Uppgifterna godkänns av infrastrukturförvaltaren, som också tilldelar skyddet en unik beteckning.
+4. Vem leder trafiksäkerheten inom L-skyddet?
+	a. Spårentreprenören utser en tillsyningsman som ansvarar för trafiksäkerheten och kontakten med tågklareraren och andra tillsyningsmän.
+5. Vad gäller för L-skyddets gränspunkter?
+	a. De ska vara entydigt definierade. Arbetsplanen ska ange vilket spår på bevakningssträckan som omfattas.
+6. När får L-skydd anordnas samtidigt med annan trafikverksamhet?
+	a. Inte om en tågfärd pågår inom området. Om spärrfärd berör området krävs samråd mellan tillsyningsmännen; annan trafikverksamhet kan i övrigt helt eller delvis upplåta området.
+7. Vad ska samråden och avstämningen säkerställa?
+	a. Att arbetsplanerna stämmer och att risker från andra trafikverksamheter, kontaktledning, farbarhet och vägskydd hanteras. Samrådet dokumenteras av deltagarna.
+8. Vad krävs för att L-skyddet ska få börja?
+	a. Tågklareraren ska först avspärra området. Omedelbart före start begär tillsyningsmannen starttillstånd. Finns spårledning ska den kortslutas tillfälligt enligt modulens bestämmelser.
+9. Hur avslutas L-skyddet?
+	a. Tillsyningsmannen kontrollerar att inga hinder finns kvar och anmäler avslut. Banan ska återlämnas farbar; kvarstående brister ska utredas innan skyddet kan avslutas.
+	b. Båda dokumenterar sluttiden. Tågklareraren häver avspärrningen endast om inga andra trafikverksamheter pågår inom området.
+
+Modul 14 – E-skydd – system E2, H, M och S – giltig från 1 juni 2023
+
+1. Vad är syftet med E-skydd?
+	a. Att hindra spårfordon med uppfälld strömavtagare från att leda spänning till en kontaktledningssektion där arbete pågår. E-skydd förekommer inte i system E3.
+2. Vilka rörelser får inte förekomma inom E-skyddsområdet?
+	a. Tågfärder får inte förekomma. Spärrfärd eller växling kan förekomma efter samråd.
+3. Vilket spår får omfattas och vad ska arbetsplanen ange?
+	a. Endast huvudspår. Planen anger berörda driftplatser, bevakningssträckor och spår, gränspunkter samt start- och sluttid.
+	b. I förekommande fall anges kopplingsledare, driftorder, planerade arbetsuppehåll och kontakttågklarerare.
+4. Vilket ansvar har tillsyningsmannen?
+	a. Ansvarar för trafiksäkerheten och samordnar den med kopplingsledarens elsäkerhetsåtgärder samt sköter kontakterna med tågklareraren, kopplingsledaren och andra tillsyningsmän.
+5. Vad ska samråden särskilt hantera?
+	a. Trafikverksamheternas art, position och sluttid, risk för spänningsöverbryggning, farbarhet, vägskydd och andra trafiksäkerhetsfrågor. Samrådet dokumenteras.
+6. Vad stämmer tillsyningsmannen av med tågklareraren före start?
+	a. Att arbetsplanerna överensstämmer, berörda spår och gränspunkter är entydiga och området kan upplåtas. Gränspunkter får inte ändras utan ny planering.
+7. När får E-skyddet starta?
+	a. Omedelbart före start begär tillsyningsmannen starttillstånd. Om en växling eller spärrfärd berör området krävs samråd innan E-skyddet anordnas.
+8. Vilket besked krävs från kopplingsledaren före avslut?
+	a. Tillsyningsmannen ska ha fått och dokumenterat besked om att fordon med uppfälld strömavtagare får köras på de berörda spåren.
+9. Hur avslutas E-skyddet?
+	a. Tillsyningsmannen gör avslutsanmälan. Tågklareraren repeterar och dokumenterar den och häver avspärrningen om ingen annan trafikverksamhet pågår. Kvarstående brister hindrar avslut.
+
+Modul 15 – S-skydd – system H, M och S – giltig från 1 juni 2025
+
+1. När används S-skydd?
+	a. För arbete i en signalanläggning som kan utföras utan att spåret stängs. S-skydd förekommer inte i system E2 eller E3.
+2. Vilka objekt kan omfattas på en driftplats respektive bevakningssträcka?
+	a. På driftplats: huvudsignal, dvärgsignal, växel eller vägskyddsanläggning.
+	b. På bevakningssträcka: fristående försignal eller vägskyddsanläggning.
+3. Vad ska arbetsplanen beskriva?
+	a. Berörd driftplats eller bevakningssträcka och spår, berörda signaler, växlar och vägskyddsanläggningar samt start- och sluttid.
+	b. Planen anger även skyddsåtgärder, ordergivning, kontroller före avslut och eventuell ställverksvakt.
+4. Vem ansvarar för trafiksäkerhetsåtgärderna?
+	a. Spårentreprenören utser en tillsyningsman med kännedom om berörda anläggningar. Tillsyningsmannen ansvarar för åtgärder och kontakt med tågklareraren.
+5. Vilka skyddsåtgärder kan tågklareraren utföra på tillsyningsmannens uppmaning?
+	a. Exempelvis lokalfrigivning av växel, spärrning av växel i avvisande läge, spåravsnitt, huvudsignal eller dvärgsignal, samt andra åtgärder som infrastrukturförvaltaren fastställt.
+6. Kan S-skydd finnas samtidigt med annan trafikverksamhet?
+	a. Ja, området kan helt eller delvis vara upplåtet för andra trafikverksamheter. Tågklareraren ska dock kontrollera att berörda tåg eller spärrfärder hinner få nödvändig order innan de når anläggningen.
+7. Hur går startförfarandet till?
+	a. Tillsyningsmannen begär starttillstånd, anger vilka skyddsåtgärder och vilken ordergivning som behövs, och upplyser om eventuell ställverksvakt.
+	b. Tågklareraren repeterar anvisningarna, utför skyddsåtgärderna, ger och dokumenterar starttillståndet; tillsyningsmannen repeterar och dokumenterar det.
+8. Vad gäller under arbetet?
+	a. Tillsyningsmannen utför de egna skyddsåtgärderna. Tågklareraren orderger tåg och spärrfärder när det behövs på grund av felaktiga huvudsignaler, fristående försignaler eller vägskydd.
+9. Vad ska vara återställt innan S-skyddet avslutas?
+	a. Planerade kontroller och besiktningar ska vara utförda, egna skyddsåtgärder upphävda och vägskydd återställt. Tillsyningsmannen anmäler avslut; tågklareraren häver sina skyddsåtgärder och båda dokumenterar tiden.
+
+Modul 16 – D-skydd – system E2, E3, H, M och S – giltig från 1 juni 2025
+
+1. Vad innebär ett D-skydd?
+	a. Ett område på huvudspår upplåts för flera skyddsformer och färder; tågfärder får inte förekomma. Huvudtillsyningsmannen övertar samordningen av trafikverksamheterna när skyddet anordnats.
+2. Vilket område kan omfattas av D-skydd?
+	a. Ett sammanhängande område inom en tågklarerares övervakningsområde och ett trafikeringssystem. Det får omfatta bevakningssträckor och driftplatser eller delar av driftplatser.
+3. Vad ska dispositionsarbetsplanen ange?
+	a. Berörda spår och platser, yttre gränspunkter, start- och sluttid, växlar som ska låsas samt platser för hindertavlor.
+	b. Den anger även delområden, vägskydd, skydd mot felaktig växling eller signalering och eventuella fordonsbegränsningar.
+4. Vad ansvarar huvudtillsyningsmannen för?
+	a. Trafiksäkerhet och samordning inom området samt kontakter med tågklareraren och trafikverksamheternas tillsyningsmän.
+5. Var får de yttre gränspunkterna ligga?
+	a. Endast på bevakade eller stängda driftplatser. Om en driftplats är stängd när skyddet anordnas får ingen del av den ingå, men dess infartssignal får utgöra yttre gränspunkt.
+6. Hur används delområden?
+	a. Om det underlättar samordningen kan området delas in. En trafikverksamhet kan omfatta ett eller flera delområden.
+7. Vilka trafikverksamheter får pågå när D-skyddet anordnas?
+	a. Inga, förutom ett A-skydd som överförs enligt modulens särskilda regler.
+8. Vad krävs före starttillstånd?
+	a. Tågklareraren kontrollerar att området är fritt från andra trafikverksamheter och avspärrar det. Huvudtillsyningsmannen repeterar och dokumenterar tillståndet, sätter ut planerade hindertavlor och ser till att växlar låses enligt planen.
+9. Vem beslutar vilka verksamheter som får bedrivas inom D-skyddet?
+	a. Huvudtillsyningsmannen, efter planering enligt reglerna för respektive trafikverksamhet. Avspärrning och planerade skyddsåtgärder ska upprätthållas utan avbrott.
+10. Vad ska kontrolleras före avslutsanmälan?
+	a. Alla trafikverksamheter ska vara avslutade, hindertavlor borttagna och låsta växlar återställda. Huvudtillsyningsmannen uppger eventuella avvikelser från linjeboken och om fordon står kvar.
+	b. Om berörd driftplats är stängd görs anmälan när den åter är bevakad, eller till i förväg angiven kontakttågklarerare.
+
+Modul 17E – Trafikledning – system E2 och E3 – giltig från 1 juni 2025
+
+1. Vilka trafikledningsfunktioner riktar sig modulen till?
+	a. Tågledare och tågklarerare. Den beskriver bland annat kontroller vid avspärrning och innan en färd får framföras utan tekniskt körbesked.
+2. Vad kontrollerar ett fullständigt signalställverk vid normal tågväg med full övervakning?
+	a. Hinderfrihet, sidoskydd och skyddssträcka, växlar och spårspärrar i rätt läge och kontroll samt att andra otillåtna tågvägar inte är låsta.
+	b. Det låser tågvägen och aktiverar nödvändiga vägskyddsanläggningar.
+3. Vad skiljer normal tågväg med driftläge ”på sikt” från ”full övervakning” i den automatiska kontrollen?
+	a. Kontrollerna är desamma förutom kontroll av hinderfrihet i tågvägen och eventuellt skyddssträckan.
+4. Vad gör ställverket vid förenklad tågväg?
+	a. Kontrollerar att andra otillåtna tågvägar inte är låsta och låser den reserverade tågvägen. Detta är inte samma uppsättning automatiska kontroller som för normal tågväg.
+5. Hur behandlas magasinering och automatiserad tågvägsläggning för en tågfärd?
+	a. De jämställs med att lämna körtillstånd. Magasinering kan ändå tillåtas när hindret enbart är att tågvägen eller nästa blocksträcka inte är fri från storfordon eller att en annan reserverad väg delar spåravsnitt.
+6. Vad ska tågklareraren säkerställa före avspärrning om området måste vara fritt?
+	a. Att spårområdet är fritt från tåg och andra trafikverksamheter genom kontroll av tågklarerardokumentation och eventuella ställverksindikeringar.
+7. Vad består en avspärrning av?
+	a. Dokumentation av vilket område eller spår som spärras och varför, samt spärråtgärder som förhindrar tekniskt körbesked eller signalbilden ”lodrätt” in mot området.
+8. Hur ska uppgifter hanteras vid avlösning av tågklarerare?
+	a. Säkerhetskritiska uppgifter överlämnas muntligt och genom dokumentationen. Om muntlig överlämning inte går ska uppgifterna vara skriftliga; tillträdande tågklarerare sätter sig in i läget och kontrollerar spärråtgärder.
+9. Vad gäller för dokumentation vid överlämning?
+	a. Uppgifter dokumenteras med tidpunkt och signatur. Avlösning ska dokumenteras av båda parter.
+
+Modul 17HMS – Trafikledning – system H, M och S – giltig från 1 juni 2025
+
+1. Vilka driftlägen för bevakning förekommer i H respektive M?
+	a. I system H är driftplatser bevakade eller stängda; en bevakad driftplats kan vara fjärr- eller lokalbevakad.
+	b. I system M kan driftplatser vara bevakade, obevakade eller stängda.
+2. Vad kontrollerar ett fullständigt signalställverk när en normal tågväg reserveras?
+	a. Hinderfrihet och sidoskydd, skyddssträcka, växlars och spårspärrars lägen, frånvaro av otillåtna låsta tågvägar, låsning av tågvägen och nödvändig aktivering av vägskydd.
+3. Vilka kontroller ingår enligt modulen för en förenklad tågväg?
+	a. Att andra otillåtna tågvägar inte är låsta och att den aktuella tågvägen reserveras och låses.
+4. Vad ska tillträdande tågklarerare göra vid avlösning?
+	a. Ta del av muntligt överlämnade uppgifter och dokumentationen, sätta sig in i läget samt kontrollera att spärr- och påminnelseåtgärder har utförts.
+5. Vad ansvarar en kontakttågklarerare för vid stängd driftplats?
+	a. Dokumenterar pågående trafik och överenskommelser, är larmmottagare och tar emot, dokumenterar och vidarebefordrar avslutsanmälningar.
+	b. Kan också ge spärrfärd medgivande att passera de signaler som driftplatsens tågklarerare angav innan stängningen.
+6. Vad krävs normalt för att ta upp bevakningen av en obevakad driftplats i system M?
+	a. De omgivande driftplatserna ska normalt vara bevakade och bevakningssträckan fri från trafikverksamheter och avspärrning. Tågklareraren kontrollerar detta, ställer signalerna till stopp och anmäler ändringen.
+7. Vilka villkor gäller innan en bevakad driftplats i M lämnas obevakad?
+	a. Högst ett tåg får finnas på den omgivande bevakningssträckan och det ska i så fall ha passerat driftplatsen. Driftplatsen får inte vara gräns för D-skydd.
+	b. Eventuella stängda angränsande driftplatser ska känna till ändringen; vid trafik på sträckan ska båda ändarna vara bevakade.
+8. Vad gör tågklareraren innan driftplatsen i M ställs för obevakad drift?
+	a. Kontrollerar att den avsedda tågvägen är fri, skyddar mot att uppställda fordon kommer ut i den och ställer om ställverket enligt dess instruktion.
+9. Hur fördelas säkerhetsorder mellan ordergivnings- och kontrolldriftplats?
+	a. Ordergivningsdriftplatsens tågklarerare delger ordern till berörda förare. Kontrolldriftplatsens tågklarerare kontrollerar att förare eller spärrfärdens tillsyningsman tagit emot den innan färden når det berörda området.
+
+Modul 17R – Trafikledning – system R – giltig från 1 juni 2020
+
+1. Hur ska modul 17R användas tillsammans med trafikledningsreglerna?
+	a. Reglerna för system R bygger på modul 17HMS. Modul 17R innehåller tillägg och ändringar; H/M/S-regler gäller i tillämpliga delar där inget annat anges.
+2. Vad skiljer radioblockcentralens information från ett fullständigt signalställverk?
+	a. Radioblockcentralen får positions- och beläggningsuppgifter från RATC och externmarkeringsterminaler, men har ingen direkt förbindelse med banan eller lokala signalanläggningar.
+	b. Tågklareraren kan därför inte tekniskt kontrollera tågväg, växellägen och hinderfrihet lika fullständigt som i system H.
+3. När ska tågklareraren i system R vara i tjänst?
+	a. När tåg finns på banan, när en verksamhet som kräver tillstånd pågår eller när ett vägavsnitt är avspärrat.
+4. Vad får tågklareraren lämna under systemstopp?
+	a. Inte tillstånd som kräver en manöver i radioblockcentralen.
+	b. Modulen medger särskilda stoppassagemedgivanden för angivna signaler och färdtyper; de är inte ett generellt tillstånd att fortsätta.
+5. Vad krävs normalt vid stoppassagemedgivande för infarts- eller mellansignalpunkt?
+	a. Om möjligt reserveras normal tågväg för tåg med verksam RATC eller särskild tågväg för andra angivna färder; sista vägavsnittet separatmarkeras.
+	b. Om tågväg inte kan reserveras ska i den angivna situationen separatmarkeras samtliga vägavsnitt utom sträckan mellan infartssignal och motriktad utfartsblocksignal.
+6. Hur skiljer sig reglerna för utfartsblocksignal?
+	a. Tåg med verksam RATC får inte få stoppassagemedgivande där; fortsatt färd hanteras enligt reglerna för tåg utan RATC.
+	b. För tåg utan RATC krävs särskild tågväg och externmarkering; för spärrfärd krävs avspärrad bevakningssträcka och externmarkering.
+7. Vad ska tågklareraren göra när en fjäderväxel inte sluter i normalläge?
+	a. Om växeln kan fås att sluta i normalläge ska föraren, efter tågklarerarens kontroll av motsatt riktning, låsa upp och försöka avlägsna hindret. Tågklareraren får ge fortsatt körtillstånd först när växeln sluter i normalläge och K13-nyckeln är tillbaka på sin plats.
+	b. Om växeln bara sluter i omlagt läge ska tågklareraren separatmarkera vägavsnittet dit växeln leder och ge särskilt tillstånd. Efter passage säkras växeln i normalläge och K13-nyckeln återförs; fortsatt körtillstånd kräver bekräftelse.
+8. Vad ska dokumenteras vid systemstopp och återstart?
+	a. Lägen för tåg, avspärrningar, externmarkeringar, lokalreserveringar och separatmarkeringar. När centralen fungerar igen ska tågpositioner identifieras och nödvändiga skydd och markeringar återställas.
+
+Modul 18M – Trafikledning – enkla signalställverk – giltig från 1 juni 2023
+
+1. När gäller reglerna i den här modulen?
+	a. För driftplatser med enkla signalställverk; modulen kompletterar trafikledningsreglerna för system H, M och S.
+2. Vad kan känneteckna ett enkelt signalställverk?
+	a. Det kan sakna hinderfrihetsspårledning, kontroll av skyddssträcka eller utfartssignal. Det kan också saknas huvudsignal för startande tåg på vissa tågfärdvägar.
+3. Vad ska tågklareraren kontrollera innan körtillstånd lämnas?
+	a. Att dokumentationen inte visar trafikverksamhet i tågfärdvägen eller skyddssträckan och att ingen växling pågår eller ska börja där eller på oskyddat anslutande spår.
+4. Hur kontrolleras hinderfrihet när spårledningar finns?
+	a. Tågklareraren kontrollerar ställverkets indikering för fri spårledning enligt den lösning som beskrivs i infrastrukturförvaltarens säkerhetsbestämmelser.
+5. Hur kontrolleras hinderfrihet när spårledningar saknas?
+	a. Tågklareraren tar emot anmälan om avslutad växling och kontrollerar berörda spåravsnitt på plats.
+	b. Även anslutande spår fram till det sidoskyddande objektet kontrolleras; saknas sidoskydd följs infrastrukturförvaltarens särskilda regler.
+6. Hur skyddas en tågfärdväg mot pågående växling på anslutande spår?
+	a. Med exempelvis låst skyddsväxel, låst spårspärr, dvärgsignal i stopp eller huvudsignal i stopp.
+	b. Om inget sådant skydd finns ska tågklareraren förvissa sig om att växlingen avslutats.
+7. Vad gäller för spåravsnitt framför ett stillastående tåg efter växling?
+	a. Om där har växlats ska tågklareraren förvissa sig om att avsnittet är hinderfritt, själv eller genom uppgift från växlingens tillsyningsman.
+8. Vem upprätthåller skyddssträckan när ställverket inte kan kontrollera den?
+	a. Tågklareraren enligt infrastrukturförvaltarens säkerhetsbestämmelser och håller den fri tills tåget har stannat.
+9. Vilka särskilda uppgifter ska finnas i infrastrukturförvaltarens säkerhetsbestämmelser?
+	a. Växel- och spårspärrlägen som skapar och skyddar varje färdväg, manuellt manövrerade vägskydd, metod för låsning av färdväg och skyddssträckor.
+
+Modul 19M – Trafikledning – obevakade vänddriftplatser – system M – giltig från 1 juni 2023
+
+1. Vad är en obevakad vänddriftplats?
+	a. En driftplats i system M där tågfärd får avslutas och en ny tågfärd med samma tågsätt påbörjas tillbaka, om infrastrukturförvaltarens säkerhetsbestämmelser medger det.
+2. Vilka två trafikupplägg skiljer modulen mellan?
+	a. En bevakad driftplats och en obevakad vänddriftplats vid banans slut.
+	b. Två bevakade driftplatser som avgränsar sträckan, med en obevakad vänddriftplats mellan dem.
+3. Vem övervakar sträckan när vänddriftplatsen ligger vid banans slut?
+	a. Tågklareraren vid den bevakade gränsdriftplatsen och distanstågklareraren för vänddriftplatsen gemensamt. Distanstågklareraren dokumenterar för vänddriftplatsen och den berörda sträckan.
+4. Vad krävs innan tågklareraren får ge körtillstånd för färd till vänddriftplatsen?
+	a. En klartanmälan från den ansvariga tågklareraren efter kontroll att sträckan är fri från tåg och inte avspärrad.
+5. Vad ska utanmälan innehålla?
+	a. Tågets beteckning och avgångstid samt, om tillämpligt, uppgift om utlämnad K16-nyckel.
+6. Vad gör tågklareraren när föraren begär körtillstånd tillbaka från vänddriftplatsen?
+	a. Kontrollerar i dokumentationen att sträckan fortfarande är reserverad för det återgående tåget, lämnar körtillstånd och dokumenterar det.
+7. Vad gäller när vänddriftplatsen ligger mellan två bevakade driftplatser?
+	a. Båda gränsdriftplatserna är bevakade och övervakar sträckan gemensamt. Vänddriftplatsen förblir obevakad så länge tågfärden finns på sträckan.
+8. När görs inanmälan efter fram-och-åter-färden?
+	a. När tåget har återkommit till utgångsdriftplatsen; den ansvariga tågklareraren anmäler snarast beteckning och tid, samt eventuell återlämnad K16-nyckel.
+9. Får spärrfärd eller skyddsform pågå när sträckan är reserverad för tåget?
+	a. Normalt inte. Undantag finns för spärrfärd med hjälpfordon och A-skydd till följd av olycka, enligt modulens regler.
+
+Modul 20 – Sidospår – giltig från 1 juni 2025
+
+1. Hur definieras sidospår i modulen?
+	a. Ett annat spår än huvudspår. Ett signalkontrollerat sidospår kan ingå i en växlingsväg.
+2. Hur ska säkerhetssamtal genomföras?
+	a. Kortfattat och entydigt med TTJ:s termer. Parterna identifierar sig och kontrollerar att de nått rätt person; efter avbrott identifierar de sig på nytt.
+3. Vad ska en växlingsplan för sidospår ange?
+	a. Växlingens beteckning, växlingsområde, syfte och när den ska utföras. Planen godkänns av trafikledningen eller infrastrukturförvaltaren.
+4. När kan växling på sidospår ske utan muntlig överenskommelse eller starttillstånd?
+	a. När en skyddsväxel eller spårspärr skyddar intilliggande huvudspår. Infrastrukturförvaltarens säkerhetsbestämmelser kan ändå kräva överenskommelse eller tillstånd.
+5. Vem ansvarar för trafiksäkerheten vid växling?
+	a. Järnvägsföretaget utser en tillsyningsman; om inget annat anges är föraren tillsyningsman.
+6. Hur hanteras växling som sammanfaller med annan trafikverksamhet?
+	a. Tillsyningsmannen ordnar nödvändiga överenskommelser och samråd. När en särskilt utsedd funktion finns ska tillsyningsmannen inhämta uppgifter om pågående växlingar och A-skydd samt kontakta berörda tillsyningsmän.
+7. När får hel siktfart användas vid växling?
+	a. Endast när dvärgsignalen för sträckan visar ”rörelse tillåten, fri väg”. I övrigt gäller halv siktfart, med hänsyn också till växlingssättets och spårets hastighetsgränser.
+8. Vad ska kontrolleras när växling avslutas?
+	a. Uppställda fordon ska stå hinderfritt och vara säkrade mot rullning. Småfordon som lämnas på spår med hinderfrihetsspårledning kräver dessutom kortslutning enligt reglerna.
+	b. Avslutsanmälan görs när infrastrukturförvaltarens säkerhetsbestämmelser kräver den.
+9. Vad är syftet med bromsprov på ett växlingssätt?
+	a. Att säkerställa att huvudledningen är öppen genom fordonssättet och att huvudbromssystemet fungerar på varje fordon med inkopplad broms.
+10. Vilka skydd krävs för A-skydd på sidospår?
+	a. Planen anger gränspunkter, tider och skyddsåtgärder. Tillsyningsmannen skyddar området med hindertavlor eller växlar låsta i avvisande läge; där hinderfrihetsspårledning finns kortsluts den på båda sidor om arbetsplatsen.
+
+Modul 22 – Trafikverksamheter – system R – giltig från 1 juni 2025
+
+1. Hur förhåller sig system R-reglerna till reglerna för system H?
+	a. System R bygger på H-reglerna med tillägg och ändringar i modul 22 samt särskilda trafikledningsregler i modul 17R.
+2. Vad kontrollerar radioblockcentralen och vad kontrollerar den inte?
+	a. Den tar emot uppgifter från RATC-fordon och externmarkeringsterminaler om tågpositioner och belagda vägavsnitt.
+	b. Den har inte direkt information om lokala signaler, fjäderväxellägen eller hinderfrihet; föraren måste därför göra föreskrivna kontroller på plats.
+3. Vad ska föraren anmäla före avgång från driftplats?
+	a. Om fordon lämnas kvar på huvudspår. Anmälan ska omfatta hela vägavsnittet där tåget står.
+	b. Om anmälan uteblir ska tågklareraren förutsätta att fordon lämnats kvar och separatmarkera vägavsnittet.
+4. Vem kontrollerar växlar och hinderfrihet vid körning på driftplats?
+	a. Föraren. Om kontrollsignal finns följs dess besked för det kontrollerade avsnittet; annars kontrolleras växelsignalens läge och föraren kör med högst hel siktfart tills spåret konstaterats hinderfritt fram till utfartsblocksignalen.
+5. Vad ska föraren göra efter att ha stannat på driftplats utan verksam RATC, eller på tågklarerarens begäran?
+	a. Anmäla att tåget står hinderfritt från andra huvudspår på driftplatsen.
+6. Vad gäller när fordon kopplas av och lämnas på huvudspår?
+	a. Föraren anmäler detta till tågklareraren innan färden fortsätter. Tågklareraren separatmarkerar det berörda vägavsnittet.
+7. Vilka skyddsåtgärder gäller för spärrfärd i system R?
+	a. Tillsyningsmannen externmarkerar bevakningssträckan. Före start kontrollerar tågklareraren bland annat att sträckan är fri från tåg, avspärrar den och verifierar externmarkeringen.
+8. Vad gäller särskilt för växling på driftplats i system R?
+	a. Endast en växling får pågå samtidigt. Växling på huvudspår och växling som kräver K13-nyckel kräver muntlig överenskommelse och starttillstånd.
+	b. Tågklareraren lokalreserverar driftplatsen före tillståndet; tillsyningsmannen ansvarar för att K13-nyckeln återlämnas och att växlar och spårspärrar säkras.
+9. Vilka gränspunkter får användas för A-skydd i system R?
+	a. Endast infartssignalpunkter. På linjen externmarkeras bevakningssträckan; på driftplats används hindertavlor och K13-låset enligt R-reglerna.
+10. Vad begränsar användningen av S-skydd i system R?
+	a. Det får bara användas för arbete i en vägskyddsanläggning eller en fristående försignal.

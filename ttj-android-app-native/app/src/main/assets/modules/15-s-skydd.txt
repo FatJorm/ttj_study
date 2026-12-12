@@ -1,0 +1,23 @@
+Modul 15 – S-skydd – system H, M och S – giltig från 1 juni 2025
+
+1. När används S-skydd?
+	a. För arbete i en signalanläggning som kan utföras utan att spåret stängs. S-skydd förekommer inte i system E2 eller E3.
+2. Vilka objekt kan omfattas på en driftplats respektive bevakningssträcka?
+	a. På driftplats: huvudsignal, dvärgsignal, växel eller vägskyddsanläggning.
+	b. På bevakningssträcka: fristående försignal eller vägskyddsanläggning.
+3. Vad ska arbetsplanen beskriva?
+	a. Berörd driftplats eller bevakningssträcka och spår, berörda signaler, växlar och vägskyddsanläggningar samt start- och sluttid.
+	b. Planen anger även skyddsåtgärder, ordergivning, kontroller före avslut och eventuell ställverksvakt.
+4. Vem ansvarar för trafiksäkerhetsåtgärderna?
+	a. Spårentreprenören utser en tillsyningsman med kännedom om berörda anläggningar. Tillsyningsmannen ansvarar för åtgärder och kontakt med tågklareraren.
+5. Vilka skyddsåtgärder kan tågklareraren utföra på tillsyningsmannens uppmaning?
+	a. Exempelvis lokalfrigivning av växel, spärrning av växel i avvisande läge, spåravsnitt, huvudsignal eller dvärgsignal, samt andra åtgärder som infrastrukturförvaltaren fastställt.
+6. Kan S-skydd finnas samtidigt med annan trafikverksamhet?
+	a. Ja, området kan helt eller delvis vara upplåtet för andra trafikverksamheter. Tågklareraren ska dock kontrollera att berörda tåg eller spärrfärder hinner få nödvändig order innan de når anläggningen.
+7. Hur går startförfarandet till?
+	a. Tillsyningsmannen begär starttillstånd, anger vilka skyddsåtgärder och vilken ordergivning som behövs, och upplyser om eventuell ställverksvakt.
+	b. Tågklareraren repeterar anvisningarna, utför skyddsåtgärderna, ger och dokumenterar starttillståndet; tillsyningsmannen repeterar och dokumenterar det.
+8. Vad gäller under arbetet?
+	a. Tillsyningsmannen utför de egna skyddsåtgärderna. Tågklareraren orderger tåg och spärrfärder när det behövs på grund av felaktiga huvudsignaler, fristående försignaler eller vägskydd.
+9. Vad ska vara återställt innan S-skyddet avslutas?
+	a. Planerade kontroller och besiktningar ska vara utförda, egna skyddsåtgärder upphävda och vägskydd återställt. Tillsyningsmannen anmäler avslut; tågklareraren häver sina skyddsåtgärder och båda dokumenterar tiden.

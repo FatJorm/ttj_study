@@ -1,0 +1,538 @@
+	1. Vad är en tågfärd?
+		a. En tågfär är den trafikverksamhet som normalt används när storfordon ska gå I en och samma riktning från en driftplats eller driftplatsdel till en annan.
+	2. Vilken rörelseform framförs tåg med?
+		a. Säkrad rörelse.
+	3. Vad är förutsättningarna för rörelseformen?
+		a. En tågfärd har en bestämd riktning och medger att tåget framförs som säkrad rörelse utan begränsningar I hastighet än de som banan eller fordonet ger. Därför ska tågfärdens väg normalt vara säkrad mot färder eller andra trafikverksamheter som kan komma I konflikt med tågfärden.
+	4. Vad krävs för att tågfärden ska få starta?
+		a. Innan tåget får starta ska det ha ett körtillstånd. Ett körtillstånd krävs också för att ett tåg ska få fortsätta från den punkt där tidigare kärtillstånd har upphört gälla.
+	5. Hur planeras en tågfärd?
+		a. En tågfärtd ska planeras I förväg genom att trafikledningen upprättar en körplan på beställning av järnvägsföretaget.
+	6. Vilka uppgifter ska finnas I tågets körplan?
+		a. En unik beteckning som trafikledningen tilldelar tågfärden.
+		b. Vid vilken driftplats eller driftplatsdel och tidpunkt som tågfärden ska påbörjas respektive avslutas.
+		c. Vilka driftplatser och driftplatsdelar som tåget ska passera.
+		d. Vid vilka trafikplatser tåget har uppehåll och vid vilka tidpunkter samt vilka uppehåll som är avsedda för trafikutbyte.
+		e. Om tågfärden är resandetåg.
+		f. Största tillåtna hastighet till förljd av specialtransport.
+		g. Uppgift om hastighetsnedsättning som gäller vid en bro, tunnel eller liknande till följd av specialtransport, så kallad punktnedsättning.
+	7. Hur ställs en påbörjad tågfärd in?
+		a. Tågklareraren orderger föraren.
+	8. Vilka funktioner ska finnas på ett resandetåg?
+		a. En förare och en ombordansvarig.
+	9. Vilket ansvar har dessa funktioner?
+		a. Föraren ansvarar för trafiksäkerheten, ombordansvarig har det övergripande ansvaret för de resande.
+	10. Vem utser dessa funktioner?
+		a. Järnvägsföretaget.
+	11. Kan föraren ha flera roller?
+		a. Ja, järnvägsföretagets säkerhetsbestämmelser anger vad som krävs för att föraren ska få vara ombordansvarig.
+	12. Kan det finnas fler funktioner ombord?
+		a. Ja, järnvägsföretagets säkerhetsbestämmelser kan även ange att gvissa tågfärder ska bemannas med fler funktioner.
+	13. Vilka krav ställs på föraren?
+		a. Föraren ska ha tillräcklig geografisk kännedom för att kunna avgära att den lagda tågfärdvägen stämmer övererns med körplanen.
+	14. Får någon annan än tågets förare färdas I förarhytten?
+		a. Inte utan järnvägsföretagets medgivande.
+	15. När ska järnvägsföretaget utse en person som kan bistå med att lokalisera en plats?
+		a. Om körplanen innenhåller uppgift om en punktnedsättning till följd av en specialtransport och järnvägsföretaget bedömer att föraren inte lätt kan identifiera platsen för punktnedsättningen.
+	16. Vad är en punktnedsättning?
+		a. En hastighetsbegränsning som gäller vid bro, tunnel eller liknande till följd av en specialtransport.
+	17. Vad ansvarar föraren för vad gäller fordonet?
+		a. Drivfordonet får gå på sträckan.
+		b. Tågskyddssystemet är verksamt på tågsättets främsta fordon och försätt med rätta värden.
+		c. Den förarplats som föraren ska manövrera tågsättet från har ett fungerande säkerhetsgrepp.
+		d. Bromsen kan manövreras från förarplatsen och fungerar som avsett.
+		e. Tågsättet har frontsignal.
+	18. Vem ansvarar för att tågsättet har slutsignal?
+		a. Tågsättsklargöraren.
+	19. Vem ansvarar för att fordonen I fordonssättet är löpdugliga?
+		a. Järnvägsföretaget.
+	20. Vilket krav finns angående broms på fordonssättet?
+		a. Tågsättet ska när det lämnar startplatsen ha broms på minst två axlar på första och sista fordonet som automatiskt sätts till om tågsättet oavsiktligt skulle delas.
+	21. Hur ska tågskyddssystemet hanteras då tåget startar inom ett ATC-arbetsområde?
+		a. Tågskyddssystemet ska vara avstängt tills tåget har lämnat ATC-arbetsområdet eller stannat vid tavla "starta ATC".
+	22. Hur ska fordonssättet vara sammansatt?
+		a. Enligt de begränsningar som gäller för banan enligt linjeboken.
+	23. När krävs tillstånd för specialtransport?
+		a. Det krävs tillstånd för specialtransport från infrastrukturförvaltaren föra tt få framföra fordon som överskrider den lastprofil, tillåten axellast eller hastighetsbegränsning med hänsyn tagen till axellast som gäller för den sträckan där tåget ska gå.
+	24. Vad ska tågsättsklargöraren kontrollera?
+		a. Tågsättet är rätt sammansatt.
+		b. Draginrättningar och andra förbindelser är rätt kopplade.
+		c. Fordon och laster är kontrollerade.
+		d. Tågsättet har slutsignal.
+		e. Uppgifter om tågsättet har upprättats.
+	25. Vad är tågsättets STH?
+		a. Tågsättets största tillåtna hastighet är den lägsta av följande hastigheter:
+			i. Drivfordonets största tillåtna hastighet på sträckan.
+			ii. Största tillåtna hastighet för det långsammaste fordonet.
+			iii. Tillåten hastighet på sträckan med hänsyn till tågsättets bromsprocent.
+			iv. Tillåten hastighet med hänsyn till tågsättets axellast.
+			v. Tillåten hastighet med hänsyn till begränsningar I förarens utbildning.
+			vi. Hastighet enligt säkerhetsorder om hastighetsnedsätting utan signalering.
+			vii. Största tillåtna hastighet till följd av specialtransport.
+	26. När ska tågsättets STH matas in I tågskyddssystemet?
+		a. Innan tågfärd påbörjas och vid varje tillfålle som något av förutsättningarna förändras. Detta krävs dock inte för hastighetsbegränsning vid punktnedsättning till förljd av en specialtransport.
+	27. Vilka uppgifter angående fordonssättet ska föraren ha tillgång till?
+		a. Tågsättets längd.
+		b. Tågvikt.
+		c. Bromsvikt.
+		d. Bromsprocent.
+		e. Axellast för vagnar som har högra axellast än 20 ton.
+		f. Största tillåtna hastighet för det långsammaste  fordonet som ingår I tåget.
+	28. Vad ska föraren ha tillgång till?
+		a. Giltiga säkerhetsordrar.
+		b. En så aktuell tågorder som möjligt.
+		c. Körplan.
+		d. Blanketter.
+		e. Linjebok.
+		f. En klocka som visar rätt tid.
+	29. Hur ska ifyllda blanketter hanteras?
+		a. Enligt järnvägsföretagets säkerhetsbestämmelser.
+	30. När krävs körtillstånd?
+		a. Innan ett tåg får starta. Det krävs även för att ett tåg ska få fortsätta från den punkt där tidigare körtillstånd har upphört att gälla.
+	31. Hur ges körtillstånd?
+		a. Normalt med signalbild "kör" I en huvudsignal på en driftplats. I vissa fall ges det muntligt av tågklareraren.
+	32. Hur länge gäller ett körtillstånd på en driftplats?
+		a. Till nästa huvudsignal, dock längst till stoppbock, S-tavla eller slutpunktsstopplykta som utgör tågfärdvägens slutpunkt.
+	33. Vad gäller om tåget stannar på linjen?
+		a. Körtillståndet fortsätter att gälla.
+	34. När kan tågklareraren återkalla körtillståndet?
+		a. När tåget står stilla.
+	35. Är ett körtillstånd även ett tillstånd att passera signal I stopp?
+		a. Nej.
+	36. När ska tågfärden ha muntligt körtillstånd?
+		a. Om föraren inte kan förvissa sig om att huvudsignalen visar "kör" eller om det finns en huvudspårsskiljande växel mellan tåget och den närmsta huvudsignalen.
+	37. Vad gäller om tåget stannar på en driftplats?
+		a. Tågets körtillstånd upphör normalt att gälla.
+	38. Vad gäller om tåget stannar på plats med tavla "fortsatt körtillstånd"?
+		a. Tågets körtillstånd fortsätter att gälla.
+	39. Vad gäller oplanerat kortvarigt stopp på driftplats?
+		a. Körtillståndet forstätter att gälla.
+	40. Vad ska tågklareraren förvissa sig om innan hen kan lämna körtillstånd?
+		a. Om det finns en huvudspårsskiljande växel mellan tåget osh den närmaste huvudsignalen ska tågklareraren förvissa sig om att växeln ligger rått och är I kontroll samt att den inte oavsiktligt kan läggas om.
+	41. Vad gör tågklareraren om vilkoren för muntligt körtillstånd inte kan uppfyllas?
+		a. Komplettera körtillståndet med beskedet "kontrollera växlarna".
+	42. Hur lämnar tågklareraren muntligt körtillstånd?
+		a. Tåg 00 får körtillstånd till den närmsta huvudsignalen som är ställd till "kör" för tåget.
+	43. Hur svarar föraren?
+		a. Föraren ska repetera medelandet.
+	44. Vad är förutsättningen för att tågklareraren ska få återkalla körtillståndet för ett stillastående tåg på driftplats?
+		a. Huvudsignalen ställs till "stopp" efter att föraren har underättats.
+	45. Vad ska föraren göra efter att ha mottagit information om att nästa huvudsignal är ställd I stopp?
+		a. Repetera meddelandet.
+	46. Hur återkallas ett körtilstånd på linjen?
+		a. Med säkerhetsorder.
+	47. När ska körtillståndet återkallas skriftligt på en driftplats?
+		a. Om hjäplfordon ska framföras till tåget.
+		b. I andra situationer där tågklareraren bedömmer att körtillståndet måste återkallas skriftligt.
+	48. Hur återfår tågfärden körtillstånd efter att ha fått det återkallat med säkerhetsorder?
+		a. Genom en ny säkerhetsorder.
+	49. Hur ser avgångsproceduren ut mellan förare och avgångssignalerare?
+		a. Föraren ger "klart för avgång"
+		b. Avgångssignaleraren kontrollerar att tiden är inne, att trafikutbytet är avklarat och ger därefter signalen "avgång" till föraren.
+		c. Föraren sätter igång tåget.
+	50. Vad händer om tåget stannas strax före avgång?
+		a. Hela avgångsproceduren ska tas om.
+	51. När får resandetåg utan avgångssignalerare starta?
+		a. När föraren har konstaterat att trafikutbytet är avslutat.
+	52. Om det tidigare körtillståndet inte upphört, vilken rörelseform och hastighet gäller?
+		a. Säkrad rörelse med tågfärdens största tillåtna hastighet.
+	53. Vad gäller om tåget är utgångståg eller det tidigare körtillståndet upphört att gälla?
+		a. Tåget ska efter start på en driftplats framföras med hel siktfart tills föraren säkert kan se:
+			i. Att närmaste huvudsignal visar "kör"
+			ii. Att sträckan fram till huvudsignalen är hinderfri och saknar växlar eller att eventuella växlingsdvärgsignaler visar bilden "lodrät"
+	54. Vad är undantag till regeln om hel siktfart efter att körtillståndet har upphört?
+		a. Föregående huvudsignal visade "kör" och någon av följande vilkor är uppfyllda:
+			i. Tåget har stått still I högst 5 minuter.
+			ii. Föraren har under hela uppehållet kunnat iakta att den närmaste huvudsignalen visar "kör".
+	55. Vad gäller om föraren fått muntligt körtillstånd med beskedet kontrollera växlarna?
+		a. Tåget ska framföras med:
+			i. Halv siktfart på spåravsnitt där föraren med säkerhet kan konstatera att det varken finns växlar eller spårspärrar.
+	56. Vad gäller om det finns en vägskyddsanläggning strax efter startplatsen?
+		a. Om anläggningen inte varnar passerande redan innan tåget startar, ska tåget framföras så sakta efter starten att anläggningen hinner varna korsande trafik innan tågt når övergången.
+	57. Vad är förarens ansvar under färd?
+		a. Föraren ansvarar för tågts säkra framförande och rätta hastight och ska under färd hålla uppsikt framåt på banan och signalerna.
+	58. Vad är tågfärdens största tillåtna hastighet?
+		a. Den hastighet som tåget får framföras med  vid ett visst tillfälle.
+	59. Vad avgör tågfärdens största tillåtna hastighet?
+		a. Tågsättets största tillåtna hastighet.
+		b. Hastighet enligt besked från tågskyddssystemet.
+		c. Hastighet enligt besked från huvudsignal när ATC-besked saknas.
+		d. Hastighet enligt besked från hastighetstavla.
+		e. Hastighet enligt reglerna för igångsättning.
+		f. Hastighet enligt reglerna för särfall.
+	60. Behöver föraren ta hänsyn till att signaler och tavlor inte syns I hastigheter över 40 km/h?
+		a. Vid körning med ATC-besked behöver inte föraren ta hänsyn till detta. Om V-signal eller V-försignal inte syns vid orienteringstavlan ska föraren ge ljudsignal "tåg kommer".
+	61. Var ska ett tåg som gör uppehåll för resandeutbyte stanna?
+		a. Enligt följande prioriteringsordning:
+			i. Enligt säkerhetsorder.
+			ii. Enligt uppgift I körplanen.
+			iii. Enligt en uppehållstavla.
+			iv. Vid lämpligt stäle vid plattform.
+			v. Vid tågfärdvägens slutpunkt.
+	62. Var ska ett tåg som stannar av annan anledning än resandeutbyte stanna?
+		a. Enligt följande prioriteringsording:
+			i. Enligt säkerhetsorder.
+			ii. Enligt uppgift I körplanen.
+			iii. Enligt stopplatstavla.
+			iv. Vid lämplig huvudljussignal på en driftplats.
+			v. Vid tågfärvägens slutpunkt.
+			vi. Vid lämpligt ställe på en trafikplats på linjen.
+	63.  Var ska föraren stanna om stopplatsen är före en huvudsignal?
+		a. Så att föraren tydligt kan se huvudsignalen.
+	64. Var ska föraren stanna om stopplatsen är strax efter en huvudsignal?
+		a. Med framänden minst 10 meter bortom huvudsignalen.
+	65. Hur får föraren reda på ifall stopplatsen har ändrats?
+		a. Genom säkerhetsorder.
+	66. När får tågfärden fortsätta förbi en stopplats?
+		a. Om ett uppehåll inte behövs och tåget fått körtillstånd förbi stopplatsen får tågeet fortsätta utan att stanna om detta är tillåtet enligt järnvägsföretagets säkerhetsbestämmelser.
+	67. När ska föraren lämna ankomstanmälan?
+		a. Om det framgår I linjeboken, av säkerhetsorder eller körplanen.
+	68. Vad är förutsättningarna för att föraren ska kunna lämna ankomstanmälan?
+		a. Tåget är innanför driftplatsgränsen och inga fordon har lämnats kvar på huvudspår på bevakningssträckan.
+	69. Hur lämnar föraren ankomstanmälan?
+		a. Tåg 00 har I sin helhet ankommit till A-stad.
+	70. Hur hanteras säkerhetsordrar vid förarbyte?
+		a. Den frånträdande föraren ska överlämna de säkerhetsordra som forfarande gäller.
+	71. När får växlar och spårspärrar på linjen manövreras?
+		a. När tåget har uppehåll vid linjeplatsen och har stannat där.
+	72. När får tågklareraren återta signalbeskedet "kör" I en huvudsignal?
+		a. Om tåget inte kan ha nåtts av signalens försignalering får kör I huvudsignal alltid återtas. Annars ska tågklareraren samråda med föraren för att avgöra om det är möjligt att stanna innan den aktuella huvudsignalen innan tågklareraeren ställer de till stop.
+	73. När får tågklareraren alltid återta kör I en huvudsignal?
+		a. Om en akut fara hotar.
+	74. När får tågvägslåsningen upphävas på driftplats efter att "kör" I huvudsignal har återtagits?
+		a. Efter att tågklareraren genom samtal med föraren har försäkrat sig om att föraren har uppfattat att signalen inte längre visar kör.
+	75. Vid vilka stopp signaler ska tåget omedelbart stanna?
+		a. Om stopp signaleras med A-signal, rangersignal, blinkande frontljus eller rörlig stoppsignal. Om stopp signaleras på något annat sätt  får tåget fortsätta fram till signalen.
+	76. Har föraren skylldighet att kunna stanna före en signal som visar stopp vid säkrad rörelse?
+		a. Ja, men endast om signlaen har försignalerats.
+	77. Var ska föraren stanna om "stopp" visas oväntat?
+		a. Snarast möjligt.
+	78. Vad gäller I detta fall om föraren passerade stopsignalen?
+		a. Samma regler som om föraren hade lyckats stanna före stoppsignalen.
+	79. Vad gäller om en signal oväntat slår om till "stopp" framför ett tåg som färdas I siktfart?
+		a. Tåget ska kunna stanna. Om signalbilden ändras till stopp då tåget är för nära för att kunna stanna ska det stanna snarast möjligt.
+	80. Vad gäller I detta fall om tåget passerar stopsignalen?
+		a. Samma regler som om föraren hade stannat före stoppsignalen.
+	81. Vad ska föraren göra efter att ha stannat vid en signal I "stopp"?
+		a. Anmäla att signalen visar stopp till tågklareraren. Om orsaken till stoppsignalen är uppenbar för föraren får hen avvaketa med anmälan.
+	82. Hur anmäler föraren att hen står vid en signal I "stopp"?
+		a. Tåg 00 står vid signal yy som visar "stopp".
+	83. Vad gäller om föraren inte kan se beteckningen på signalen som visar "stopp"?
+		a. Då ska föraren ange vilken driftplats eller driftplatsdel samt vilket spår tåget står på.
+	84. Vad innebär ett stoppassagemedgivande till tåg på en driftplats?
+		a. Att tåget får passera signal I stopp och att tåget har körtillstånd.
+	85. För hur många huvudsignaler kan stoppassagemedgivandet ges åt gången enligt grundregeln?
+		a. En huvudsignal åt gången.
+	86. Vilka vilkor ska vara uppfyllda för att tågklareraren ska kunna lämna stoppassagemedgivande för två eller fler huvudsignaler samtidigt?
+		a. Samma tågklarerare ska övervaka driftplatsen och bevakningsstäckan.
+		b. Motväxlar I tågfärdvägen ska vara låsta I rätt läge så att tågefården inte kan komma ut på en anna bevakningssträcka eller på ett annat spår på bevakningssträckan än vad som är avsett.
+	87. För vilka signaler får tågklareraren samtidigt lämna stoppassagemedgivande?
+		a. En mellansignal och efterföljande utfartsblocksignal då tåget står vid mellansignal som visar stopp.
+		b. En mellansignal, efterföljande utfartsblocksignaler och samtliga mellanblocksignaler på bevakningssträckan, när tåget står vid en mellansignal som visar stopp.
+		c. En utfartsblocksignal och samtliga mellanblocksignaler på bevakningssträckan, när tåget står vid en utfartsblocksignal som visar stopp.
+		d. Samtliga efterföljande mellanblocksignaler på bevakningssträckan, när tåget står vid en mellanblocksignal som visar stopp.
+		e. En infartssignal och efterföljande utfartsblocksignal, när tåget står vid infartssignalen som visar stopp.
+		f. En infarssignal, efterföljande utfartsblocksignal och samtliga mellanblocksignaler på bevakningssträckan, när tåget står vid en infartssignal som visar stopp.
+	88. Hur ska föraren agera vid stoppassagemedgivande av flera signaler?
+		a. För varje signal som föraren passerar ska föraren kontrollera signalbeteckningen på stoppassagemedgivandet och dokumentera på blanketten vilka signaler som har passerats.
+	89. Vad händer om en mellanblocksignal som ingår I stoppassagemedgivandet visar "kör"?
+		a. Medgivandet upphör att gälla för denna signal och efterföljande.
+	90. Vad händer om någon av de efterföljande mellanblocksignaleran visar "stopp"?
+		a. Det ska anmälas och ett nytt stoppassagemedgivande ska inhämtas.
+	91. Hur många växlingsdvärgsignaler, skyddsstopplyktor eller slutpunktsstopplyktor kan tågklareraren ange I stoppassagemedgivandet?
+		a. Samtliga mellan de signaler som stoppassagemedgivande avser.
+	92. Bör tågklareraren lägga växlingsväg för tågfärden?
+		a. Ja.
+	93. När får tågklareraren kombinera stoppassagemedgivandet med "växlarna ligger rätt"?
+		a. Om tågklareraren vet att växlarna ligger rätt och är I kontroll samt att deras läge inte kan ändras oavsiktligt.
+	94. Vad ska stoppassagemedgivandet kombineras med annars?
+		a. Kontrollera växlarna.
+	95. Är det altid tillåtet för tågklareraren att lämna stoppassagemedgivande med "kontrollera växlarna"?
+		a. Nej, det kan framgå av infrastrukturförvaltarens säkerhetsbestämmelser att medgivande endast får ges då vilkoren för beskedet växlarna ligger rätt är uppfyllda.
+	96. Hur länge gäller hastighetsrestriktionen efter stoppassagemedgivande?
+		a. Fram till nästa huvudsignal.
+	97. Får kontroll av att en motväxel sluter ske från förarhytten?
+		a. Ja, om järnvägsföretagets säkerhetsbestämmelser och siktförhållanden medger det. Tågfärden måste dock alltid stanna före motväxel.
+	98. Får kontroll av att en motväxel sluter ske då tåget är I rörelse?
+		a. Nej.
+	99. Får kontroll av att en medväxel ligger I rätt läge ske från förarhytten?
+		a. Ja, om järnvägsföretagets säkerhetsbestämmelser  och siktförhållandena medger det.
+	100. Får kontroll av att en medväxel ligger rätt ske då tåget är I rörelse?
+		a. Ja om järnvägsföretagets säkerhetsbestämmelser medger.
+	101. När behövs inte växlarna kontrolleras efter tillägg "kontrollera växlarna"?
+		a. Om en dvärgsignal visar lodrätt eller snett vänster.
+	102. Vad blir hastigheten efter "lodrätt" eller "snett vänster" I en dvärgsignal?
+		a. Hel siktfart.
+	103. Vad ska föraren göra om en växlingsdvärgsignal, slutpunktsstopplykta eller skyddsstopplykta visar stopp?
+		a. Om det saknas ett medgivande för signalen ska föraren stanna tåget och kontakta tågklareraren som då får utfärda ett stoppassagemedgivande.
+	104. Får en brosignal som visar stopp eller en skredvarningsstopplykta som visar "stopp, skredvarning" passeras utan tågklarerarens medgivande?
+		a. Nej.
+	105. Vad är förutsättningen för att tågklareraren ska kunna lämna stoppassagemedgivande för dessa?
+		a. Att infrastrukturförvaltaren har besiktigat bron eller sträckan och gett tillstånd att passera. Infrastrukturförvaltaren kan för vissa rörliga broar ange vilkor när tågklarearen får medge stoppassage utan tillstånd från infrastrukturförvaltaren.
+	106. Vad ska föraren göra efter otillåten passage av signal I "stopp"?
+		a. Omedelbart stanna och kontakta tågklareraren. Ange vilken signal det gäller.
+	107. Vad ska föraren göra om hen inte vet signalens beteckning?
+		a. Om föraren inte vet beteckningen på signalen ska hen så noggrant som möjligt ange vilken signal det gäller.
+	108. Vad krävs för att tåget ska få fortsätta efter passage av signal I "stopp"?
+		a. Retroaktivt stoppassagemedgivande.
+	109. Vad ska föraren göra om en försignal eller huvudsignal är släckt och hen inte har fått en säkerhetsorder?
+		a. Snarast anmäla felet till tågklareraren.
+	110. Vad ska föraren göra om hen fått en säkerhetsorder om felaktig huvudsignal?
+		a. Signalen ska anses betyda stopp oavsett vad signalbilden visar.
+	111. När upphör säkerhetsorder om felaktig huvudsignal att gälla?
+		a. Om föraren kan se att huvudsignalen visar kör samtidigt som tågklareraren kan bekräfta att signalen ska visa kör upphör säkerhetsordern att gälla.
+	112. Vad ska föraren göra om hen fått en säkerhetsorder om felaktig försignal?
+		a. Signalen ska anses visa vänta stopp.
+	113. Vad innebär en säkerhetsorder om felaktig riktningssignal?
+		a. Signalinrättningen saknar signalbetydelse.
+	114. Vad ska föraren göra då en V-försignal eller V-signal visar "stopp" då tåget passerar orienteringstavlan?
+		a. Genast börja bromsa och ge ljudsignal tåg kommer upprepade gånger.
+	115. Vad ska föraren göra då hen inte kan se vad V-försignalen eller  V-signalen visar då hen passerar orienteringstavlan?
+		a. Ge ljudsignal tåg kommer upprepade gånger.
+	116. I vilket fall behöver inte "tåg kommer" ges?
+		a. Om föraren är säker på att tåget kommer kunna stanna före plankorsningen.
+	117. Hur ska föraren agera om V-signalen visar "stopp före plankorsning"?
+		a. Om möjligt stanna före plankorsningen.
+	118. Får tåget passera en V-signal som visar "stopp före plankorsning"?
+		a. Ja, när föraren har förvissat sig om att det kan göras på ett säkert sätt. Tåg kommer ska ges upprepade gånger från igångsättnignen tills att tåget kommit fram till plankorsningen.
+	119. Hur ska föraren agera om hen har fått säkerhetsorder om felaktig plankorsning?
+		a. Stanna omedelbart före plankorsningen. Därefter får tåget fortsätta sedan föraren förvissat sig om att inget hinder finns. Tåg kommer ska ges upprepade gånger.
+	120. Hur ska föraren agera om säkerhetsordern innehåller information om att det finns vägvakt vid plankorsningen?
+		a. Tåget får fortsätta utan att stanna förutsatt att hen ser att vägvakten varnar korsande trafik. Max hastighet förbi plankorsningen är 40km/tim.
+	121. Hur ska föraren agera om hen fått säkerhetsorder om felaktiv V-försignal?
+		a. Anpassa farten för att kunna stanna omedelbart före plankorsningen om V-signalen visar stopp före plankorsning.
+	122. I vilket fall får tåget fortsätta utan att stanna då tåget fått order om felaktig V-signal?
+		a. Om föraren ser att V-försignalen visar passera och anläggningen varnar varnar vägtrafikanter.
+	123. Hur ska föraren agera om varningsanläggningen vid platformsövergång inte varna korsande trafik?
+		a. Tåget får starta om plattformsövergången övervakas av en vakt. Om det inte finns en vakt får tåget passera om föraren kan se att inga personer kan komma ivägen för tåget. Ljudsignal tåg kommer ska ges vid behov.
+	124. Vad innebär balisinformationsfel?
+		a. Att tågskuddssystemet inte har tagit emot tillräcklig information från en balisgrupp.
+	125. Hur ska föraren agera vid balisinformationsfel på driftplats?
+		a. Om beskeded I huvudindikatorn försvinner ska föraren köra tåget som om föregående huvudsignal visade kör 40 varsamhet.
+	126. Hur ska föraren agera vid balisinformationsfel på linjen?
+		a. Köra så att tåget kan stanna vod närmaste huvudsignal om den skulle visa stopp.
+	127. Hur ska föraren agera ifall felet är känt genom säkerhetsorder?
+		a. Föraren får fortsätta enligt besked I som lämnas genom signaler. Om tågskyddsystemet larmar men huvudbeskedet finns kvar får tåget fortsätta utan särskilda restriktioner.
+	128. Vad ska anmälan om balisinformationsfel innehålla?
+		a. Uppgift om felkod, kilometertal, signalbeteckning, typ av tavla och uppgift som anger om felet gav 80 övervakningn eller inte.
+	129. Vad innebär balisöverenstämmelsefel?
+		a. Att tågskyddssystemet oväntat ger ett mer restriktivt besked än den som signaler visar. Föraren ska då köra enligt det mer restriktiva beskedet.
+	130. Hur ska föraren agera om ATC-huvudbeskedet anger att stoppsignal har passerats?
+		a. Som om tåget passerat en huvudsignal som visar stopp.
+	131. Hur ska föraren agera om hen fått en säkerhetsorder om balisöverenstämmelsefel som ger nödbroms?
+		a. Tåget får passera om huvudsignalen visar kör.
+	132. Vad ska anmälan av balisöverenstämmelsefel innehålla?
+		a. Om möjligt beteckningen på signaler.
+	133. Hur ska föraren agera vid fel på fordonets tågskyddssystem?
+		a. Omedelbart bromsa till stopp. När föraren har konstaterat att det inte fins något som hindrar att tåget forsätter utan tågskyddssystem får tåget fortsätta till nästa driftplats. Järnvägsföretaget ska se till att tågskyddssystemet åtgärdas eller fordonsbyte. Går felet inte att avhjälpa på driftplatsen får tåget fortsätta till nästa. Tåget framförs då utan ATC I ATC område. Max 80 km/tim.
+	134. Vad är STH vid framförande utan verksamt tågskyddssystem inom ATC-område?
+		a. 80 km/tim.
+	135. Vad är STH om ett fel uppstår som leder till att första eller sista fordon saknar broms?
+		a. 40 km/tim.
+	136. Hur långt får tåget framföras utan broms på första eller sista fordon?
+		a. Tille en driftplats där det är möjligt att ändra tågets sammansättning så att krav på broms på första och sista fordon kan uppfyllas.
+	137. Vad gäller om det finns resande I det fordon som saknar broms?
+		a. Handbromsen I fordonet ska vara bemannad.
+	138. Hur ska tågklareraren agera om hen fått information om slag från hjul?
+		a. Stanna tåget innan det kommer in på nästa driftplat.  Utfärda säkerhetsorder om att tåget max får hålla 10km/tim in på driftplatsen. På driftplatsen ska föraren undersöka fordonets hjul.
+	139. Vad gäller vid fel på säkerhetsgreppet?
+		a. STH 40 km/tim. Om en person kan övervaka föraren och nödbromsa tåget vid behov får tåget fortsätta utan restriktioner.
+	140. Vad gäller vid fel på tyfon eller vissla?
+		a. Hastighet hel siktfart, 10 km/tim över plankorsning som föregås av ljudsignaltavla tills första fordonet har passerat.
+	141. Vad gäller om det blir fel på frontsignalen under färd?
+		a. Föraren ska underätta tågklareraren. Vid god sikt får tåget fortsätta till närmsta dirftplats där felavhjälpning kan ske. I mörker eller då föraren bedömmer att det är dålig sikt får tåget inte fortsätta. Om föraren och tågklareraren kommer överens om att det är nödvändigt får tåget fortsätta till närmsta driftplats där felavhjälpning kan ske. STH 40 km/tim. Tåg kommer ska ges vid varje för föraren känd plankorsning utan vägskyddsanläggning samt med jämna mellanrum för att varna personer som kan befinna sig I närheten av spåret.
+	142. Vad ska den göra som upptäcker fel på slutsignal på ett fordon?
+		a. Anmäla till tågklarerare.
+	143. Hur ska tågklareraren agera om hen får reda på att ett tåg saknar slutsignal?
+		a. Stoppa tåget på nästa lämpliga driftplats. Föraren ska då kontrollera att tåget är komplett och reparera eller ersätta slutsignalen. Om den inte är möjlig att reparera eller byta ut får tåget fortsätta efter särskilt medgivande.
+	144. Vad gäller om inte tåget kan manövreras från främsta hytt?
+		a. Tåget får manövreras från en bakre hytt med hjälp av en biträdandr förare eller signalgivare främst.
+	145. Vad gäller om tåget framförs med signalgivare främst?
+		a. Föraren och signalgivaren ska ha kontakt via talförbindelse. Signalvigaren ska hålla uppsikt och ge signal till rörelse som vid växling. Hastigheten får inte överskrida hel siktfart. Föraren ska ha instruerat signalgivaren hur fordonet kan stoppas från främsta hytt.
+	146. Vad gäller om tåget framförs med annan förare främst?
+		a. Pådraget manövreras från en bakre hytt efter instruktioner från tågets förare som befinner sig I den främre hytten. Tåget får framföras I 80km/tim förutsatt att:
+			i. Tågskyddsystemet är verksamt.
+			ii. Den främsta hytten har fungerande säkerhetsgrepp.
+			iii. Föraren kan manövrera bromsen på normalt sätt från den främsta hytten.
+			iv. Föraren har talförbindelse mellan varandra.
+		b. Annars 40 km/tim.
+	147. Hur begär föraren hjälpfordon?
+		a. Fyll I blankett 22, kontakta tågklareraren. Förbered begäran om hjälpfordon på blankett 22. Tåg 00 på sträckan A-stad-B-stad behöver hjälpfordon.
+	148. Vad ska tågklareraren göra efter att föraren har begärt hjälpfordon?
+		a. Återkalla körtillståndet. Därefter får tågklareraren anordna färd med hjälpfordon till tåget.
+	149. Hur anger föraren var tåget befinner sig?
+		a. Med bevakningssträcka.
+	150. Hur ska föraren agera om behovet av hjälpfordon bortfaller?
+		a. Återta begäran om hjälpfordon. Begära nytt körtillstånd från tågklareraren.
+	151. Vad gäller om det hjälpbehövande tåget ska föras vidare från driftplats?
+		a. Hjälpfordon ska framföras som växling enligt normala regler.
+	152. Vad gäller om det hjälpbehövande tåget ska föras vidare från driftplats?
+		a. Enligt normala regler för tågfärd eller spärrfärd.
+	153. Hur framförs hjälpfordon på linjen?
+		a. Som spärrfärd med hjälpfordon.
+	154. Hur förs det hjälpbehövande tåget undan från linjen?
+		a. Tågsätt och hjälpfordon kopplas ihop. Spärrfärden avslutas. Tåget fortsätter efter att ha fått körtillstånd. Inga fordon får lämnas kvar på bevakningssträckan.
+		b. Tågsättet och hjälpfordonet kopplas ihop och förs ifrån bevakningssträckan som spärrfärd.
+	155. Hur ska föraren agera då fordon behöver lämnas på linjen?
+		a. Föraren ska säkra fordonet mot rullning. Om det inte går att säkra på ett betryggande sätt ska föraren begära hjälpfordon.
+	156. Vad ska föraren göra om det inte går att säkra fordonet på ett betryggande sätt?
+		a. Begäre hjälpfordon.
+	157. Vad ska föraren göra när ett fordon har lämnats kvar på linjen?
+		a. Det får inte finnas slutsignal på fordonsättet som fortsätter. Föraren ska göra ny bromsberäkning och mata in det nya värdet I tågskyddsystemet och kontrollera att sista vagn har inkopplad broms.
+	158. Hur agerar tågklareraren då fordon lämnas kvar på linjen?
+		a. Tågklareraren ska spärra av sträckan så snart hen har tagit emot anmälan om att fordon har lämnats kvar. Det kvaralämnade fordonet ska sedan hämtas enligt reglerna för spärrfärd med hjälpfordon.
+	159. Kan ett tågsätt ibland framföras som växling?
+		a. Ja, I början eller slutet av tågfärden.
+	160. Vad är STH på någon del av tågsättet framförs på sidospår?
+		a. 30 km/tim.
+	161. Var anges det om en tågfärd får påbörjas som växling?
+		a. I linjeboken.
+	162. När övergår växlingen till tågfärd?
+		a. Omedelbart innan tågsättet passerar den närmaste huvudsignalen.
+	163. Var anges det ifall en tågfärd automatiskt övergår till växling?
+		a. I linjeboken.
+	164. Var övergår isåfall tågfärden till växling?
+		a. Vid infartssignalen eller vid tågfärdvägens slutpunkt.
+	165. Hur planeras behovet av pålok?
+		a. Om ett järnvägsföretag är I behov av pålok ska dom medela trafikledingen vilket tåg som behöver påskjutining och på vilken plats. Om trafikledningen godkänner ska tågklareraren orderge tåget och påloket..
+	166. Vilka regler gäller för pålok?
+		a. Påskjutning får endast påbörjas på en driftplats och tåget måste stå still när påloket sätts till. Om påloket under påskjutning tappar kontakt ska föraren av påloket genast stanna. STH 40 km/tim.
+	167. Ska påloket ha verksamt tågskyddssystem?
+		a. Nej.Påloket ska ha tågskyddssystemet avslaget så länge det skjuter på.
+	168. Som vilken färd framförs det påskjutande påloket?
+		a. Som del av det påskjutna tågets färd.
+	169. Som vilken färd framförs det återgående påloket?
+		a. Spärrfärd, återgående pålok.
+	170. I vilka fall får tågfärd framföras trots att främsta fordon saknar tågskyddssystem?
+		a. Tågfärden är på en driftplats som saknar tågskyddssystem.
+		b. Tågfärder på utgångs och slutdriftplatser om tågfärden ska framföras eller har framförts på område utan tågskyddssystem vilket ansluter utanför driftplatsen.
+		c. Tågfärd med syfte att förflytta drivfordon till och från arbeten på järnvägsinfrastruktur om drivfordonet inte kan kopplas in I ett tågsätt som kan framföras med verksamt tågskyddssystem.
+		d. Tågfärder med syfte att förflytta drivfordon till och från körningar om drivfordonet inet kan kopplas in I tågsätt som kan framföras med verksamt tågskyddssystem.
+		e. Tågfärder med syfte att förflytta drivfordon till coh från verkstad om drivfordonet inte kan kopplas in I ett tågsätt som kan framföras med verksamt tågskyddssystem.
+		f. Tågfärder so inte är resandetåg om avståndet för förflyttningen av tågsättet inte överstiger 50km.
+		g. Tågfärder vars tågsätt består av fordon som används vid ett museitågsarrangemang om anvståndet för förflyttningen av tågsättet inte överstiger 200 km.
+		h. Tågfärd med syfte att utgöra en insats som hjälpfordon eller en insats vid röjning och nödsituation.
+	171. Vad är högsta tillåtna hastighet för ett tågsätt som framförs utan verksamt tågskyddssystem inom ett ATC-område?
+		a. 80km/tim
+	172. Kan ett tåg omledas på anna väg än vad körplanen anger med samma tågnummer på driftplats?
+		a. Ja, vilka spår det gäller anges I infrastrukturförvaltarens säkerhetsbestämmelser.
+	173. Vilka vilkor ska vara uppfylda för att tågklareraren ska kunna besluta om omledning av tåg?
+		a. Inga vilkor för specialtransporter gäller för tåget på de driftplatsdelar som saknas I tågets körplan.
+		b. Föraren har de säkerhetsorder som gäller för tåget på de driftplatsdelar som inte finns I tågets körplan.
+		c. Föraren har bekräftat att tågsättet får framföras på omledningssträckan, enligt järnvägsföretagets säkerhetsbestämmelser.
+	174. Hur orderger tågklareraren föraren om omledningen?
+		a. Genom säkerhetsorder.
+	175. När kan ett tåg ha uppehåll på en driftplats om det inte anges I tågts körplan?
+		a. Tåget är genomfartståg på en sådan driftplats om inte en säkerhetsorder om uppehåll ges.
+	176. Vad ska tågklareraren göra ifall omledningen berör flera tågklarerares områden?
+		a. Beslut om omledning tas av tågklareraren för den driftplatsdel där omledningen startar, efter överenskommelse med övriga berörda tågklarerare.
+	177. Vad innebär backning vid tågfärd?
+		a. Att tågsättet, efter tillstånd från tågklarerare tillfälligt förs I motsatt riktning mot vad körplanen anger.
+	178. När får backning av tåg användas?
+		a. Efter att tågklarerare och förare gemensamt bedömt det som nödvändigt för att lösa en avikelse situation.
+	179. Var får backning av tågfärd ske?
+		a. Endast på huvudspår. Tågfärden får inte backas ut på en sträcka, driftplats eller driftplatsdel som inte omfattas av tågfärdens körplan.
+	180. Vad ska tågklareraren göra innan backning?
+		a. Fastställa och dokumentera backningssträckan. Undersöka om det finns något tåg eller någon spärrfärd bakom tåget på bevakningssträckan och I såfall försäkra sig om att tåget eller spärrfärden har stannat.
+	181. På vilka sätt kan backning vid tågfärd genomföras?
+		a. Med uppsikt av föraren: När föraren manövrerar tågsättet från förarhytten främst I backningsriktningen.
+		b. Med uppsikt av signalgivare: När uppsikt hålls I backningsriktningen av en signalgivare som befinner sig främst I backningsriktningen och har kontakt med föraren.
+		c. Utan uppsikt: När föraren manövrerar tågsättet från förarhytten I tågets ursprungliga framände. Ingen uppsikt hålls I backningsriktningen.
+	182. Vilka regler gäller då föraren radiostyr loket från en plats fråmst I backningsriktningen?
+		a. Reglerna för backning med uppsikt av signalgivare.
+	183. När får alternativet utan uppsikt användas?
+		a. Om det inte är möjligt för föraren att manövrera tågsättet från en plats främst I backningsriktningen och järnvägsföretaget inte har tillgång till någon signalgivare.
+	184. Hur identifieras tågsättet efter tillstånd för backning har mottagits?
+		a. Backande tåg 00
+	185. I vilket fall krävs inget tillstånd för backning?
+		a. Vid kortare backning av resandetåg vid plattform.
+	186. Kan det finnas ytterligare säkerhetsbestämmelser innan backning får påbörjas?
+		a. Ja, I järnvägsföretagets säkerhetsbestämmelser.
+	187. Vad utgör backningssträckan vid backning vid uppsikt av förare eller signalgivare.?
+		a. Sträckan från tågsättets bakände för backningen till den punkt som inte får passeras vid backningen av någon del av tågsättet.
+	188. Vad ska tågklareraren ha gjort innan tillstånd för backniong med uppsikt lämnas?
+		a. Se till att hela backsträckan är fri och säkrad för backning.
+	189. Vad är STH vid backning med uppsikt?
+		a. Hel siktfart.
+	190. Om signalgivare håller uppsikt I backningsriktningen, hur ska hen agera?
+		a. Hålla uppsikt, ha talförbindelse med föraren och ge signaler som vid växling.
+	191. När ska ljudsignal "tåg kommer" ges vid backning med uppsikt?
+		a. Vid behov och på uppmaning av signalgivaren. Om inte frontsignal visas främst I backningsriktnignen ska den som håller uppsikt se till att tåg kommer ges när tåget närmar sig plankorsning utan vägskyddsanlägging.
+	192. Gäller signaler och tavlor vid backning med uppsikt?
+		a. Ja, dom gäller som vid tågfärd.
+	193. Vad gäller vid passage av huvudsignal som visar "stopp" vid backning med uppsikt?
+		a. Det räcker med muntligt stoppassagemedgivande.
+	194. Hur ska tågklareraren formulera det muntliga stoppassagemedgivandet?
+		a. Backande tåg får passera yy I stopp.
+	195. Vad är skillnaden mellan stoppassagemedgivande för huvudsignal och växlingsdvärgsignaler, slutpunktsstopplyktor eller skyddsstopplyktor?
+		a. Stoppassagemedgivande för dessa får lämnas I förväg.
+	196. Hur ska föraren agera då en V-signal inte visar "passera" vid backning med uppsikt?
+		a. Tåget ska stanna före plankorsningen. Efter det frå täget passera  när föraren eller signalgivaren förvissat sig om att detta kan ske utan fare. Tåg kommer ska ges upprepade gånger.
+	197. Hur fastställs backningssträckan vid backning utan uppsikt?
+		a. Tills förarhytten befinner sig vid en bestämd punkt.
+		b. Backning utan uppsikt på linjen en bestämd sträcka. Max 200m.
+	198. Hur lång skyddssträcka skall finnas I backriktningens förlängning vid backning utan uppsikt?
+		a. Minst 200m.
+	199. Vad är den längsta sträcka som ett tåg får backas på linjen?
+		a. 200m.
+	200. Finns det något undantag till 199?
+		a.  Begränsningen gäller inte då ett tågsätt backas ut från driftplats för att flytta till ett annat spår.
+	201. Under vilka vilkor får ett tågsätt föras ut på linjen för att byta spår på en driftplats?
+		a. En normal tågväg ska läggas för rörelsen och signaler som ska passeras ska visa kör.
+	202. Vad gäller för passage av huvudsignaler vid backning utan uppsikt?
+		a. Föraren får godta ett muntligt besked från tågklareraren om att en signal visar kör.
+	203. Hur långt utanför driftplatsen får tåget föras då det förs ut på linjen för att byta spår på en driftplats?
+		a. Så att dess innersta del befinner sig strax utanför driftplatsgränsen.
+	204. Vad utgör backningssträckan vid backning utan uppsikt på linjen?
+		a. Av den sträcka som tågsättets bakända får backa. I backsträckans förlängning ska det finnas en skyddssträcka på minst 200 m.
+	205. Hur lång får denna sträcka vara?
+		a. Högst 200m.
+	206. Vad är förutsättningen för att tågklareraren får ge tillstånd till backning utan uppsikt?
+		a. Hela backningssträckan och skyddssträckan ska vara fri och säkrad för backning.
+	207. Vad är STH vid backning utan uppsikt?
+		a. 10km/tim.
+	208. Hur ska föraren agera vid backning utan uppsikt?
+		a. Ge ljudsignal tågkommer omedelbart före backning och upprepade gånger under backningen.
+	209. Gäller signaler och tavlor I backningsriktningen vid backning utan uppsikt?
+		a. Nej.
+	210. Hur avslutar föraren backningen?
+		a. Anmäler till tågklarerare. Backning med tåg 00 är avslutad.
+	211. I vilket fall behöver föraren inte tillstånd från tågklareraren för att påbörja backning?
+		a. Om ett resandetåg behöver backa vid platform max 30m.
+	212. Vad är förutsättningarna för att det ska vara tillåtet?
+		a. Backningen ska påbörjas omedelbart. Endast om föraren vet att tågsättets bakände inte passerar någon plattformsövergång eller någon med eller motriktad huvudsignal, växlingsdvärgsignal eller stopplykta.
+	213. När får reglerna angående backning vid plattform inte användas?
+		a. Om tåget obehörigt har förts förbi en signal I stopp.
+	214. Vad ska tågklareraren göra innan tillstånd för backning ges?
+		a. Backningssträckan och I vissa fall en skyddssträcka ska vara fri från andra trafikverksamheter och fordon.
+	215. Vad gäller om backningssträckan omfattar flera övervakningsområden?
+		a. Tågklareraren som lämnar tillstånd ska inhämta besked från  andra berörda tågklarerare.
+	216. Vad ska tågklareraren kontrollera innan backning med uppsikt påbörjas?
+		a. Om det finns tåg eller spärrfärder bakom tåget.
+	217. Hur säkras bevakningssträckan på linjen?
+		a. Utfartsblocksignalen spärras på bakomvarande driftplats.
+		b. I de fall det finns tåg eller spärrfärd på bevakningssträckan ska tågklareraren försäkra sig om att de har stannat.
+	218. Hur säkras bevakningssträckan på driftplats?
+		a. Nornal tågväg eller växlingsväg läggs.
+		b. Backningssträckan avspärras.
+	219. Vad gäller växlarna på bevakningssträckan?
+		a. De ska vara låsta I rätt läge för det backande tåget.
+	220. Vad gäller växlarna vid linjeplats?
+		a. De ska anses vara låsta om tågklareraren inte har lämnat medgivande som innebär att de får friges.
+	221. Hur lång skyddssträcka behövs vid backning utan uppsikt?
+		a. 200m.
+	222. Vad gäller för att ett tåg ska få backa utan uppsikt om det finns andra tåg eller spärrförder bakom tåget?
+		a. Föraren kan konstatera att tågets framände befinner sig minst 1000m från senast passerade utfartsblocksignal eller mellanblocksignal.
+		b. Minst en blocksträcka ska vara fri bakom det tåg som ska backa.
+	223. Vad gäller för vägskyddsanläggningar på backningssträckan vid backning utan uppsikt?
+		a. Tågklareraren måste kunna manövrera denna.
+
+
+
+
+
+
+
+
+
+

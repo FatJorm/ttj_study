@@ -1,0 +1,28 @@
+Modul 3HMS – Signaler (grundregler för system H, M och S; fil: 03hms-signaler-system-h-m-s.pdf; giltig från 1 juni 2025)
+
+	1. Vad används huvudsignaler till?
+		a. De reglerar rörelser vid tågfärd och spärrfärd. På driftplats kan de också ge sido- eller frontskydd för tågvägar och växlingsvägar.
+	2. Vilka huvudsignalkategorier förekommer och vad reglerar de?
+		a. Infartssignaler reglerar rörelser från linjen in på driftplats.
+		b. Mellansignaler reglerar rörelser inom driftplats eller mellan angränsande driftplatser.
+		c. Utfartsblocksignaler och mellanblocksignaler reglerar rörelser ut på blocksträckor på linjen.
+	3. Vad innebär ett huvudljussignalbesked ”stopp” vid tågfärd eller spärrfärd?
+		a. Signalen får inte passeras utan särskilt medgivande av tågklareraren enligt reglerna för den aktuella färden.
+	4. Vad måste föraren beakta när huvudljussignalen visar ett körbesked?
+		a. Den angivna hastighetsbegränsningen och försignalbeskedet om nästa signal eller tågfärdvägens slutpunkt.
+		b. Med ATC-besked framgår största tillåtna hastighet av ATC. Utan ATC-besked gäller signalens angivna hastighetsbesked till nästa huvudsignal.
+	5. Hur hanteras en släckt, otydlig eller felaktig huvudljussignal?
+		a. Den jämställs med signalbeskedet ”stopp”.
+	6. Vad är en fristående försignal och hur hanteras ett fel på den?
+		a. Den försignalerar alltid den följande huvudljussignalen och saknar signalbetydelse vid växling.
+		b. En släckt, otydlig eller felaktig försignal jämställs med ”vänta stopp”.
+	7. Vad innebär tavlan ”fortsatt körtillstånd” för ett tåg som stannat?
+		a. Om närmast föregående huvudsignal i samma riktning visade kör för tåget, får tåget sättas igång utan nytt körtillstånd, så länge tågklareraren inte återtagit körtillståndet.
+		b. Tavlan har ingen signalbetydelse vid spärrfärd eller växling.
+	8. Vad är en slutpunktsstopplykta respektive en S-tavla?
+		a. Slutpunktsstopplyktan kan utgöra tågfärdvägens slutpunkt i stället för en huvudsignal; stopp får inte passeras utan särskilt medgivande.
+		b. S-tavlan anger i regel tågfärdvägens slutpunkt för tågfärd och spärrfärd och får inte passeras.
+	9. Vilka funktioner har växlings-, medgivande- och huvuddvärgsignaler?
+		a. Växlingsdvärgsignaler reglerar växling. Medgivandedvärgsignaler kan upphäva stoppbesked vid växling. Huvuddvärgsignaler kombinerar funktioner från huvudsignal och dvärgsignal.
+	10. Vad ska föraren göra om en visad riktningssignal inte stämmer med planerad färdväg?
+		a. Om möjligt stoppa före huvudsignalen; annars stoppa så snart som möjligt efter den.

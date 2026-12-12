@@ -1,0 +1,25 @@
+Modul 22 – Trafikverksamheter – system R – giltig från 1 juni 2025
+
+1. Hur förhåller sig system R-reglerna till reglerna för system H?
+	a. System R bygger på H-reglerna med tillägg och ändringar i modul 22 samt särskilda trafikledningsregler i modul 17R.
+2. Vad kontrollerar radioblockcentralen och vad kontrollerar den inte?
+	a. Den tar emot uppgifter från RATC-fordon och externmarkeringsterminaler om tågpositioner och belagda vägavsnitt.
+	b. Den har inte direkt information om lokala signaler, fjäderväxellägen eller hinderfrihet; föraren måste därför göra föreskrivna kontroller på plats.
+3. Vad ska föraren anmäla före avgång från driftplats?
+	a. Om fordon lämnas kvar på huvudspår. Anmälan ska omfatta hela vägavsnittet där tåget står.
+	b. Om anmälan uteblir ska tågklareraren förutsätta att fordon lämnats kvar och separatmarkera vägavsnittet.
+4. Vem kontrollerar växlar och hinderfrihet vid körning på driftplats?
+	a. Föraren. Om kontrollsignal finns följs dess besked för det kontrollerade avsnittet; annars kontrolleras växelsignalens läge och föraren kör med högst hel siktfart tills spåret konstaterats hinderfritt fram till utfartsblocksignalen.
+5. Vad ska föraren göra efter att ha stannat på driftplats utan verksam RATC, eller på tågklarerarens begäran?
+	a. Anmäla att tåget står hinderfritt från andra huvudspår på driftplatsen.
+6. Vad gäller när fordon kopplas av och lämnas på huvudspår?
+	a. Föraren anmäler detta till tågklareraren innan färden fortsätter. Tågklareraren separatmarkerar det berörda vägavsnittet.
+7. Vilka skyddsåtgärder gäller för spärrfärd i system R?
+	a. Tillsyningsmannen externmarkerar bevakningssträckan. Före start kontrollerar tågklareraren bland annat att sträckan är fri från tåg, avspärrar den och verifierar externmarkeringen.
+8. Vad gäller särskilt för växling på driftplats i system R?
+	a. Endast en växling får pågå samtidigt. Växling på huvudspår och växling som kräver K13-nyckel kräver muntlig överenskommelse och starttillstånd.
+	b. Tågklareraren lokalreserverar driftplatsen före tillståndet; tillsyningsmannen ansvarar för att K13-nyckeln återlämnas och att växlar och spårspärrar säkras.
+9. Vilka gränspunkter får användas för A-skydd i system R?
+	a. Endast infartssignalpunkter. På linjen externmarkeras bevakningssträckan; på driftplats används hindertavlor och K13-låset enligt R-reglerna.
+10. Vad begränsar användningen av S-skydd i system R?
+	a. Det får bara användas för arbete i en vägskyddsanläggning eller en fristående försignal.

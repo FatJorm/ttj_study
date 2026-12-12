@@ -1,0 +1,41 @@
+Modul 3 – Signaler, gemensamma regler (fil: 03-signaler-gemensamma-regler.pdf; giltig från 1 juni 2025)
+
+	1. Vad gäller när TTJ använder uttrycken ”kör” eller ”rörelse tillåten”?
+		a. ”Kör” omfattar signalbesked som inleds med kör, även besked med försignalering.
+		b. ”Rörelse tillåten” omfattar även varianter som anger att hinder finns; den särskilda signalens betydelse måste ändå beaktas.
+	2. När används dagsignal respektive nattsignal?
+		a. Dagsignal används i dagsljus eller motsvarande goda ljusförhållanden. Nattsignal används när dagsignalen inte kan ses tydligt.
+	3. Vilka krav gäller för tydlig handsignalering?
+		a. Signalen hålls tills mottagaren börjar lyda eller besvarar den. Signalgivaren placerar sig så att det är klart vem signalen gäller och använder rätt signalredskap.
+		b. Muntlig signal kan ersätta handsignal när parterna kan tala direkt eller via dubbelriktad sluten talförbindelse; signalbeskedet ska uttalas tydligt.
+	4. Hur avgörs vilket spår en signal eller tavla gäller för?
+		a. Normalt gäller signalen eller tavlan ett spår och placeras vanligen till vänster om det.
+		b. Vid avvikande placering används normalt en pilskylt; den pekar ut spåret som signalen gäller för. Undantag kan anges för enskilda signaler.
+	5. Vad innebär att en signalinrättning eller signaltavla är ogiltig?
+		a. Den betraktas som obefintlig. Ogiltighet markeras genom ogiltighetsskylt, övertäckning eller att signalen vridits bort från spåret.
+	6. Vad ska den som upptäcker en felaktig eller saknad signal göra?
+		a. Anmäla felet eller den saknade signalen till tågklareraren.
+	7. Vad innebär V-signal ”stopp före plankorsningen” och när får färden fortsätta?
+		a. Vid tågfärd i säkrad rörelse ska tåget om möjligt stanna före plankorsningen; vid växling, spärrfärd och tågfärd i siktrörelse ska fordonssättet stanna.
+		b. Efter stopp får färden fortsätta först sedan reglerna för den aktuella färden har tillämpats. En släckt, otydlig eller felaktig V-signal jämställs med stopp.
+	8. Vad betyder V-signal ”passera”?
+		a. Vägskyddsanläggningen spärrar vägtrafiken och plankorsningen får passeras.
+	9. Vad ska föraren räkna med vid V-försignal ”stopp före plankorsningen”?
+		a. Att den följande V-signalen visar ”stopp före plankorsningen”. En släckt, otydlig eller felaktig V-försignal jämställs också med stopp.
+	10. Vad är grundprincipen för tavlan ”vägskyddsanläggning” i system E2/E3?
+		a. Den kan ersätta V-signal vid en plankorsning som signaleras med hyttsignalbesked.
+		b. Om färden fått besked om stopp före plankorsningen eller körs utan tekniskt körbesked ska föraren stanna före korsningen och bara fortsätta efter att ha förvissat sig om att det kan ske utan fara.
+	11. Vad innebär ett stoppbesked från en skredvarningsstopplykta?
+		a. Signalen får inte passeras utan särskilt medgivande av tågklareraren. En släckt skredvarningsstopplykta saknar signalbetydelse.
+		b. Skredvarningsförsignalen betyder att den följande stopplyktan väntas visa ”stopp, skredvarning”.
+	12. Vad betyder brosignal ”passera” respektive ”stopp”?
+		a. ”Passera” betyder att den rörliga bron är i kontroll och kan passeras.
+		b. ”Stopp” får inte passeras utan särskilt medgivande av tågklareraren. En släckt, otydlig eller felaktig brosignal jämställs med stopp.
+	13. Vad ska föraren göra vid en oväntad hindertavla som visar stopp?
+		a. Om möjligt stanna före tavlan, annars snarast möjligt därefter. Innan färden fortsätter ska föraren undersöka om något hindrar fortsatt färd.
+		b. En flyttbar hindertavla får bara passeras om tillsyningsmannen för den trafikverksamhet som tavlan skyddar har medgett det vid samråd.
+	14. När gäller elspärrsignaler och vad är den grundläggande skillnaden mellan röd och gul elspärrsignal?
+		a. De gäller fordon med uppfälld strömavtagare vid växling och vid färd i siktrörelse; de gäller inte vid säkrad rörelse.
+		b. Röd elspärrsignal förbjuder passage med uppfälld strömavtagare. Gul signal får passeras först efter besked från tågklarerare eller tillsyningsman att kontaktledningen är spänningssatt.
+	15. Vad visar en stillahållen stoppsignal och kan den ges muntligt?
+		a. Den betyder att signalgivaren inte får passeras. Den kan inte ges muntligt.

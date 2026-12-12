@@ -1,0 +1,1465 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+Modul 8E
+Tågfärd - System E2 och E3
+  32    3 8E Tågfärd - System E2 och E3
+TDOK 2016:0069 - Modul 8E Tågfärd - System E2 och E3, version 6
+  3  38E Tågfärd - System E2 och E3  
+Innehåll
+Inledning 7
+A  Gemensamma regler för system E2 och E3 9
+1 Förbereda tågfärd 10
+1.1 TÅGFÄRDENS KÖRPLAN 10
+1.2  TÅGFÄRDENS BEMANNING 10
+1.3  GRUNDLÄGGANDE KRAV PÅ FORDON 11
+1.4  TÅGSÄTTETS FORDON OCH LAST 11
+1.6  FASTSTÄLLA HASTIGHET 12
+1.7  FÄRDDOKUMENTATION 13
+2 Körtillstånd 14
+2.1  PÅBÖRJA TÅGFÄRD 14
+2.2  TÅG SOM HAR STANNAT 14
+2.3 ÅTERKALLA KÖRTILLSTÅND, ORDER OM ATT STÅ STILLA 14
+2.4 AVSLUTAT TRAFIKUTBYTE 16
+2.5  HASTIGHET VID IGÅNGSÄTTNING 16
+3 Genomföra tågfärd 17
+3.1  TÅGFÄRDENS STÖRSTA TILLÅTNA HASTIGHET 17
+3.2  STOPPLATS FÖR TÅG 17
+3.3  ÄNDRING AV TÅGDATA 18
+3.4  ANKOMSTANMÄLAN 18
+3.5  PASSAGE AV SYSTEMGRÄNS 18
+3.6  BYTE AV FÖRARE 18
+4 Särfall 19
+4.1  TÅGET FÅR STOPPBESKED 19
+4.2  ANMÄLAN VID STOPPBESKED 19
+4.3  TEKNISKT KÖRBESKED SAKNAS 19
+4.4  VÄXLINGSDVÄRGSIGNAL SOM VISAR ”STOPP” 26
+4.5 SKREDVARNINGSSTOPPLYKTA SOM VISAR ”STOPP” 26
+4.6  PLANKORSNING 27
+4.7  PLATTFORMSÖVERGÅNG 27
+4.8  OBEHÖRIG PASSAGE AV SIGNALPUNKT 28
+4.9  OBEHÖRIG PASSAGE AV VÄXLINGSDVÄRGSIGNAL ELLER SKREDVARNINGSSTOPP- 
+ LYKTA SOM VISAR ”STOPP” 28
+4.10  TÅGET KAN INTE TA EMOT TEKNISKT KÖRBESKED 28
+4.11  FEL PÅ TÅGSKYDDSSYSTEMET 29
+4.12  FEL PÅ FORDON 29
+4.14  HJÄLPFORDON BEHÖVS 31
+4.15  FORDON FRÅN TÅG MÅSTE LÄMNAS KVAR PÅ LINJEN 32
+4.16  TÅGSÄTT SOM FRAMFÖRS SOM VÄXLING 33
+4.17  OMLEDNING AV TÅGFÄRD PÅ EN DRIFTPLATS MED DRIFTPLATSDELAR 33
+4.18 BACKNING VID TÅGFÄRD 34
+  54   8E Tågfärd - System E2 och E3   5
+2  Körtillstånd 43
+2.1  PÅBÖRJA TÅGFÄRD 43
+3  Genomföra Tågfärd 44
+3.1  TÅGFÄRDENS STÖRSTA TILLÅTNA HASTIGHET 44
+3.5  PASSAGE AV SYSTEMGRÄNS 44
+3.7  ÄNDRING AV SAMMANSÄTTNING PÅ DRIFTPLATS 44
+4  Särfall 46
+4.5  PLANKORSNING 46
+4.9  TÅGET KAN INTE TA EMOT TEKNISKT KÖRBESKED 47
+4.14  FORDON FRÅN TÅG MÅSTE LÄMNAS KVAR PÅ LINJEN 47
+4.1  BACKNING VID TÅGFÄRD 47
+  5  58E Tågfärd - System E2 och E3  
+2  Körtillstånd 43
+2.1  PÅBÖRJA TÅGFÄRD 43
+3  Genomföra Tågfärd 44
+3.1  TÅGFÄRDENS STÖRSTA TILLÅTNA HASTIGHET 44
+3.5  PASSAGE AV SYSTEMGRÄNS 44
+3.7  ÄNDRING AV SAMMANSÄTTNING PÅ DRIFTPLATS 44
+4  Särfall 46
+4.5  PLANKORSNING 46
+4.9  TÅGET KAN INTE TA EMOT TEKNISKT KÖRBESKED 47
+4.14  FORDON FRÅN TÅG MÅSTE LÄMNAS KVAR PÅ LINJEN 47
+4.1  BACKNING VID TÅGFÄRD 47
+  76   8E Tågfärd - System E2 och E3   7
+  7  78E Tågfärd - System E2 och E3  
+Inledning
+En tågfärd är den trafikverksamhet som normalt används när storfor-
+don ska gå i en och samma riktning från en driftplats eller driftplatsdel 
+till en annan.
+En tågfärd har en bestämd riktning och medger att tåget framförs som 
+säkrad rörelse utan andra begränsningar i hastigheten än de som ba-
+nan eller fordonen ger. Därför ska tågfärdens väg normalt vara säkrad 
+mot färder eller andra trafikverksamheter som kan komma i konflikt 
+med tågfärden. Om förutsättningarna för säkrad rörelse inte är helt 
+uppfyllda finns det särskilda rutiner och restriktioner för framförandet. 
+Innan ett tåg får starta ska det ha ett körtillstånd. Ett körtillstånd krävs 
+också för att ett tåg ska få fortsätta från den punkt där tidigare körtill-
+stånd har upphört att gälla.
+De regler som gäller för tågfärd både i system E2 och E3 kommer först 
+i regelmodulen.
+I slutet av regelmodulen finns tillägg och ändringar för tågfärd i system 
+E3 i ett eget kapitel.
+  98    9 8E Tågfärd - System E2 och E3
+  9  98E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+A  Gemensamma regler för 
+system E2 och E3
+  1110   8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+1 Förbereda tågfärd
+En tågfärd ska planeras i förväg genom att trafikledningen upprättar 
+en körplan på beställning av järnvägsföretaget.
+1.1 TÅGFÄRDENS KÖRPLAN
+För varje tågfärd ska det finnas en körplan med följande uppgifter 
+om tågfärden:
+• en unik beteckning som trafikledningen tilldelar tågfärden
+• vid vilken driftplats eller driftplatsdel och tidpunkt som tågfär-
+den ska påbörjas respektive avslutas
+• vilka driftplatser och driftplatsdelar som tåget ska passera
+• vid vilka trafikplatser tåget har uppehåll och vid vilka tidpunk-
+ter samt vilka uppehåll som är avsedda för trafikutbyte
+• om tågfärden är resandetåg.
+• största tillåtna hastighet till följd av specialtransport
+• uppgift om hastighetsnedsättning som gäller vid en bro, tunnel 
+eller liknande  till följd av specialtransport, så kallad punktned-
+sättning.
+Om en påbörjad tågfärd ställs in ska tågklareraren orderge föraren.
+1.2  TÅGFÄRDENS BEMANNING
+Järnvägsföretaget ska utse en förare som ansvarar för trafiksäkerhe-
+ten i samband med tågfärden. Om tåget är resandetåg ska järnvägs-
+företaget utse en ombordansvarig som har det övergripande ansvaret 
+för de resande. Järnvägsföretagets säkerhetsbestämmelser ska ange 
+vad som ska krävas för att föraren ska få vara ombordansvarig.
+Järnvägsföretagets säkerhetsbestämmelser kan även ange att vissa 
+ågfärder ska bemannas med fler funktioner som har arbetsuppgifter 
+med betydelse för trafiksäkerheten. Fördelningen av arbetsuppgif-
+terna i dessa fall samt villkor för när flera funktioner behövs ska 
+järnvägsföretaget då ange i bestämmelserna.
+Föraren ska ha tillräcklig geografisk kännedom för att kunna avgöra 
+att den lagda tågfärdvägen stämmer överens med körplanen.
+Föraren ska vara placerad i tågsättets främsta förarhytt. I den förar-
+hytten år ingen annan än tågets förare färdas utan järnvägsföretagets 
+medgivande.
+Vid hastighetsbegränsning som gäller vid en bro, tunnel eller lik-
+nande till följd av en specialtransport, så kallad punktnedsättning, 
+gäller dessutom följande avseende tågfärdens bemanning. 
+Om körplanen innehåller uppgift om en punktnedsättning till följd 
+  11
+  11  118E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+av en specialtransport och järnvägsföretaget bedömer att föraren 
+inte lätt kan identifiera  platsen för punktnedsättningen ska järn-
+vägsföretaget se till att en person medföljer som kan bistå med att 
+lokalisera platsen. Detsamma gäller om järnvägsföretaget  bedömer 
+att antalet punktnedsättningar är för många för att föraren säkert ska  
+kunna följa dem.
+1.3  GRUNDLÄGGANDE KRAV PÅ FORDON
+Innan tåget startar ska föraren förvissa sig om att
+•  drivfordonet får gå på den sträcka som tågfärden enligt körpla-
+nen ska gå
+•  radiokommunikation är etablerad med radioblockcentralen
+• tågskyddssystemet är verksamt på tågsättets främsta fordon 
+och försett med rätta värden
+• tågskyddssystemet på övriga fordon i tågsättet om möjligt är 
+tillslaget
+• den förarplats som föraren ska manövrera tågsättet från har ett 
+fungerande säkerhetsgrepp
+• bromsen kan manövreras från förarplatsen och fungerar som 
+avsett
+• tågsättet har frontsignal.
+Tågsättsklargöraren ska förvissa sig om att tågsättet har slutsignal, 
+enligt reglerna under rubriken 1.5 Tågsättets iordningställande och 
+kontroll.
+Järnvägsföretaget ansvarar för att fordonen som ingår i tågsättet är 
+löpdugliga.
+Tågsättet ska när det lämnar startplatsen ha broms på minst två axlar 
+på första och sista fordonet som automatiskt sätts till om tågsättet 
+oavsiktligt skulle delas.
+1.4  TÅGSÄTTETS FORDON OCH LAST
+Fordonssättet ska vara sammansatt med hänsyn till de begränsningar 
+som gäller för banan enligt linjeboken.
+Det krävs tillstånd för specialtransport från infrastrukturförvaltaren 
+för att få framföra fordon som överskrider den lastprofil, tillåten  
+axellast eller hastighetsbegränsning med hänsyn tagen till axellast 
+som gäller för den sträcka som färden ska gå.
+1.5  TÅGSÄTTETS IORDNINGSTÄLLANDE OCH KONTROLL
+Ett tågsätt ska vara iordningställt enligt järnvägsföretagets säker-
+hetsbestämmelser amt kontrolleras före start. Järnvägsföretaget ska 
+utse en tågsättsklargörare som ansvarar för kontrollen. Det kan vara 
+föraren eller någon annan person som har denna funktion.
+  1312    13 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+Tågsättsklargöraren ska kontrollera att
+• tågsättet är rätt sammansatt
+• draginrättningar och andra förbindelser är rätt kopplade
+• fordon och laster är kontrollerade
+• tågsättet har slutsignal
+• uppgifter om tågsättet har upprättats.
+Bromsprov ska utföras enligt reglerna i modul 11 Broms.
+1.6  FASTSTÄLLA HASTIGHET
+Tågsättets största tillåtna hastighet är den hastighet som föraren ska 
+mata in i tågskyddssystemet. 
+Tågsättets största tillåtna hastighet
+Tågsättets största tillåtna hastighet är den lägsta av följande hastig-
+heter:
+• drivfordonets största tillåtna hastighet, om det finns någon 
+särskild begränsning för den aktuella sträckan enligt uppgift i 
+linjeboken
+• största tillåtna hastighet för det långsammaste fordonet
+• tillåten hastighet för den aktuella sträckan med hänsyn till tåg- 
+sättets bromsförmåga enligt reglerna i modul 11 Broms
+•  tillåten hastighet med hänsyn till tågsättets axellast
+•  tillåten hastighet med hänsyn till begränsningar i förarens ut-
+bildning 
+•  hastighet enligt säkerhetsorder om hastighetsnedsättning utan 
+signalering
+• största tillåtna hastighet till följd av specialtransport.
+Tågsättets största tillåtna hastighet ska matas in i tågskyddssystemet 
+innan tågfärden påbörjas och vid varje tillfälle som någon av förut-
+sättningarna ändras. Detta krävs dock inte för hastighetsbegränsning 
+vid punktnedsättning till följd av en specialtransport. 
+1.7  FÄRDDOKUMENTATION
+Föraren ska ha tillgång till aktuella uppgifter om tågsättets längd, 
+tågvikt, bromsvikt och bromsprocent, axellast för vagnar som har  
+högre axellast än 20 ton samt största tillåtna hastighet för det lång-
+sammaste fordonet som ingår i tåget.
+Föraren ska ha giltiga säkerhetsorder och en så aktuell tågorder som 
+möjligt. Dessa ska alltid finnas framme så att föraren omedelbart kan 
+läsa dem. Föraren ska även ha körplanen för tågfärden framme så att 
+hen omedelbart kan läsa den.
+  13  138E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+Föraren ska även ha tillgång till
+•  blanketter för att ta emot säkerhetsorder
+•  linjebok
+•  en klocka som visar rätt tid.
+Ifyllda blanketter för att ta emot säkerhetsorder ska arkiveras enligt 
+järnvägsföretagets säkerhetsbestämmelser.
+  1514    15 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E33
+2 Körtillstånd
+Innan ett tåg får starta ska det vara positionerat och ha fått ett kör-
+tillstånd från tågklareraren. Ett körtillstånd krävs också för att ett tåg 
+ska få fortsätta från den punkt där tidigare körtillstånd har upphört 
+att gälla. 
+Körtillståndet ges normalt med tekniskt körbesked.
+I vissa fall ger tågklareraren ett skriftligt körtillstånd, enligt reglerna 
+under rubriken 4.3 Tekniskt körbesked saknas.
+Körtillstånd med tekniskt körbesked gäller så långt som tågskydds-
+systemet anger. Ett skriftligt körtillstånd gäller för färd antingen 
+förbi den närmaste signalpunktstavlan eller endast fram till denna. 
+Tågklareraren kan återkalla ett körtillstånd.
+2.1  PÅBÖRJA TÅGFÄRD
+En tågfärd får påbörjas när den har fått körtillstånd. 
+2.2  TÅG SOM HAR STANNAT
+Om tåget har stannat får tågfärden åter sättas igång om den har 
+körtillstånd och tågklareraren inte har återkallat körtillståndet med 
+en order enligt Samlingsblankett E2 och E3, Avd. 03 Order om att stå 
+stilla.
+2.3 ÅTERKALLA KÖRTILLSTÅND, ORDER OM ATT STÅ STILLA
+Om tågklareraren behöver återkalla ett lämnat körtillstånd ska hen i 
+första hand återta det tekniska körbeskedet.
+Om det inte är möjligt att återta det tekniska körbeskedet och det är 
+frågan om en nödsituation, kan tågklareraren återta ett körtillstånd 
+genom att nödstoppa färden.
+Om det inte är möjligt att återta det tekniska körbeskedet, kan tåg-
+klareraren återkalla körtillståndet med order enligt Samlingsblan-
+kett E2 och E3, Avd. 03 Order om att stå stilla. Den ordern kan också 
+användas för att återkalla ett tidigare utfärdat skriftligt körtillstånd.
+  15  158E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+Upphävande av order att stå stilla
+Sedan ett tåg har fått order om att stå stilla, får det inte fortsätta 
+förrän det har fått order enligt Samlingsblankett E2 och E3, Avd. 04 
+Upphävande av order  och åter har körtillstånd.
+ Tågklareraren
+• fyller i Samlingsblankett E2 och E3 03
+•  tar kontakt med föraren
+•  förvissar sig om att tåget står stilla
+•  uppmanar föraren att ta fram Samlingsblankett 
+E2 och E3 03
+•  ger order om att tåget ska stå stilla och om 
+återkallat körtillstånd, enligt formuleringarna 
+på blanketten.
+ Föraren
+• noterar på egen Samlingsblankett E2 och E3 03
+•  repeterar ordern.
+Tågklareraren
+• bekräftar att  ordern är rätt uppfattad.
+ Föraren
+• ansvarar för att tåget står kvar på platsen tills tågklareraren har 
+upphävt ordern och nytt körtillstånd finns. 
+ Tågklareraren
+• fyller i Samlingsblankett E2 och E3 04
+• tar kontakt med föraren
+• uppmanar föraren att ta fram blankett ETCS 04
+• ger order enligt formuleringarna på blanketten
+ Föraren
+• noterar på Samlingsblankett E2 och E3 04.
+• repeterar ordern.
+Tågklareraren
+• bekräftar att  ordern är rätt uppfattad.
+ Föraren
+• fortsätter färden om tåget har körtillstånd
+  1716    17 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+     Föraren
+• ger "klart för avgång” till avgångssignaleraren när hen har fått 
+körtillstånd och är beredd att sätta igång tåget.
+Avgångssignaleraren
+• kontrollerar att den tid då tåget tidigast får avgå 
+är inne
+•  kontrollerar att trafikutbytet är avslutat
+•  ger signalen ”avgång” till föraren.
+ Föraren
+• sätter igång tåget.
+2.4 AVSLUTAT TRAFIKUTBYTE
+Om det finns en avgångssignalerare på ett resandetåg ska föraren och 
+avgångssignaleraren utföra följande åtgärder:
+Om tåget stannas strax efter avgång för att ”stopp” har visats med 
+handsignal eller ett fordonsinternt signaleringssystem, ska samma 
+procedur upprepas innan tåget får starta igen.
+Tåg utan avgångssignalerare
+Om ett tåg utan avgångssignalerare stannar för trafikutbyte får tåget 
+inte starta förrän föraren har konstaterat att trafikutbytet är avslutat.
+2.5  HASTIGHET VID IGÅNGSÄTTNING
+Efter start får tåget framföras med den hastighet som tågskydds-
+systemet medger. Om tågskyddssystemet indikerar ”ingång till full 
+övervakning” får tåget inte framföras med högre hastighet än den 
+som gäller före den signalpunkt där säkrad rörelse börjar. Detta 
+gäller så länge någon del av tåget befinner sig inom det område där 
+säkrad rörelse inte gäller. 
+Vägskyddsanläggning strax efter startplatsen
+Om det finns en plattformsövergång eller plankorsning med väg-
+skyddsanläggning strax efter startplatsen för ett tåg, och anlägg-
+ningen inte varnar passerande redan innan tåget startar, ska tåget 
+framföras så sakta efter starten att anläggningen hinner varna 
+korsande trafik innan tåget når övergången. 
+  17  178E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+3 Genomföra tågfärd
+Föraren ansvarar för tågets säkra framförande och rätta hastighet 
+och ska under färden hålla uppsikt framåt på banan och signalerna.
+3.1  TÅGFÄRDENS STÖRSTA TILLÅTNA HASTIGHET
+Tågfärdens största tillåtna hastighet är den hastighet som tågfärden 
+får framföras i vid ett visst tillfälle.
+Tågfärdens största tillåtna hastighet är den lägsta av följande hastig-
+heter:
+• tågsättets största tillåtna hastighet
+• hastighet enligt besked från tågskyddssystemet
+• hastighet enligt besked från en hastighetstavla
+• hastighet enligt reglerna för respektive driftläge
+• hastighet enligt reglerna under rubriken 2.5 Hastighet vid igång-
+sättning
+• hastighet enligt reglerna under rubriken 4 Särfall.
+Vid besvärliga siktförhållanden vid körning med tekniskt körbesked 
+i hastigheter över 40 km/tim behöver föraren inte ta hänsyn till att 
+signaler eller tavlor inte syns på tillräckligt avstånd.
+3.2  STOPPLATS FÖR TÅG
+Ett tåg som gör uppehåll för resandeutbyte ska stanna vid stopplat-
+sen enligt följande prioritetsordning:
+1. enligt säkerhetsorder
+2. enligt uppgift i körplanen
+3. enligt en uppehållstavla
+4. vid lämpligt ställe vid en plattform
+5. vid tågfärdvägens slutpunkt.
+Ett tåg som gör uppehåll av annan orsak än resandeutbyte ska stanna 
+vid stopplatsen enligt följande prioritetsordning:
+1. enligt säkerhetsorder
+2. enligt uppgift i körplanen
+3. enligt en stopplatstavla
+4. vid lämplig signalpunkt på en driftplats
+5. vid tågfärdvägens slutpunkt
+6. vid lämpligt ställe på en trafikplats på linjen.
+Om ett tågs stopplats behöver ändras ska tågklareraren orderge tåget.
+  19  1918   8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+     Föraren
+• tar kontakt med tågklareraren och meddelar: 
+Tåg 00 har i sin helhet ankommit till A-stad.
+Tågklareraren
+• repeterar meddelandet.
+ Föraren
+• bekräftar att meddelandet är rätt uppfattat.
+00 är tågfärdens beteckning
+ Om ett uppehåll inte behövs och tåget har fått körtillstånd förbi 
+stopplatsen får tåget fortsätta utan att stanna om detta är tillåtet 
+enligt järnvägsföretagets säkerhetsbestämmelser.
+3.3  ÄNDRING AV TÅGDATA
+Om tåget byter nummer vid en driftplats ska föraren mata in det nya 
+tågnumret i tågskyddssystemet innan tågfärden lämnar driftplatsen. 
+Om andra tågdata ändras ska föraren mata in rätta värden i tåg-
+skyddssystemet innan tågfärden får fortsätta.
+3.4  ANKOMSTANMÄLAN
+Om det framgår av en säkerhetsorder eller av körplanen, eller om 
+tågklareraren tidigare har uppmanat föraren till det, ska föraren 
+lämna en ankomstanmälan vid den angivna driftplatsen.
+Ett villkor för anmälan är att tåget är helt innanför driftplatsgrän-
+sen. Inga fordon får ha lämnats kvar på huvudspår på bevaknings-
+sträckan.
+3.5  PASSAGE AV SYSTEMGRÄNS
+Om ett tåg ska passera gränsen från ett annat trafikeringssystem 
+in till system E2, ska tåget senast vid radiosignaleringstavlan ha 
+upprättat radiokontakt med radioblockcentralen. För att tåget ska få 
+fortsätta och passera signalpunkten vid systemgränstavla ”E2”, ska 
+tåget ha ett körtillstånd. Om tåget inte kan upprätta radiokontakt 
+eller av någon annan anledning inte kan få något tekniskt körbesked, 
+ska föraren ha ett skriftligt körtillstånd av tågklareraren. Se reglerna 
+under rubriken 4.3 Tekniskt körbesked saknas. Det körtillstånd som 
+tåget har gäller fram till systemgränsen.
+3.6  BYTE AV FÖRARE
+Vid byte av förare ska den frånträdande föraren överlämna sådana 
+säkerhetsorder som fortfarande gäller. Den tillträdande föraren ska 
+kvittera mottagna säkerhetsorder.
+  19  198E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+4 Särfall
+4.1  TÅGET FÅR STOPPBESKED
+Om ”stopp” signaleras med rangersignal, blinkande frontljus eller 
+rörlig stoppsignal ska föraren genast stanna tåget och undersöka för-
+hållandena. Samma sak gäller om det tekniska körbeskedet försvin-
+ner. Om ”stopp” signaleras på något annat sätt får tåget fortsätta fram 
+till signalen.
+Skulle tåget oväntat få stoppbesked vid säkrad rörelse ska fordons-
+sättet om möjligt stannas före stoppsignalen och annars snarast 
+möjligt därefter.
+Vid siktrörelse ska tåget kunna stannas före en signalinrättning el-
+ler signaltavla som ger ett stoppbesked. Om signalbeskedet ändras 
+till ”stopp” när tåget är så nära att det inte är möjligt att stanna före 
+stoppsignalen, ska det stannas snarast möjligt därefter. För fortsatt 
+rörelse gäller då samma regler som om tåget hade stannats före 
+stoppsignalen.
+Om tågfärden får driftläge ”nödstopp” gäller reglerna under rubriken 
+4.3 Tekniskt körbesked saknas, Start efter driftläge ”nödstopp”.
+4.2  ANMÄLAN VID STOPPBESKED
+När ett tåg har stannat för att tekniskt körbesked saknas eller vid en 
+signal som visar ”stopp” ska föraren anmäla detta till tågklareraren. 
+Om orsaken till stoppbeskedet är uppenbar för föraren får hen av-
+vakta med anmälan.
+4.3  TEKNISKT KÖRBESKED SAKNAS
+Om ett tåg saknar ett tekniskt körbesked, ska det ha ett skriftligt kör-
+tillstånd. Tågklareraren ska se till att villkoren i kapitel F Åtgärder 
+vid tillstånd och medgivanden i modul 17E Trafikledning - System E2 
+ Föraren
+•  kontaktar tågklareraren när tågt står stilla och anmäler: 
+Tåg 00 har stannat vid yy på grund av stoppbesked.
+Tågklareraren
+• utför en av följande åtgärder:
+ − ger besked om att avvakta
+ − uppmanar föraren att ta fram blankett för att 
+ta emot ett skriftligt körtillstånd.
+00 är tågfärdens beteckning.
+yy är signalpunktens
+beteckning eller tågets
+position.
+  2120    21 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+Föraren
+• tar kontakt med tågklareraren 
+• anmäler: 
+Tåg 00 befinner sig vid signalpunkt yy och 
+har okänd position.
+Tågklareraren
+• kontrollerar att den uppgivna positionen är 
+rimlig
+• matar in den angivna positionen
+• reserverar en normal tågväg
+• fyller i Samlingsblankett E2 och E3 07
+• uppmanar föraren att ta fram Samlingsblankett 
+E2 och E3 07
+• lämnar körtillstånd och vid behov stoppassage-
+medgivande enligt uppgifterna på Samlingsblan-
+kett E2 och E3 07
+• meddelar föraren: 
+Växlarna ligger rätt.
+Föraren
+• fyller i Samlingsblankett E2 och E3 07 
+• repeterar meddelandet.
+Föraren ska vid körning utan tekniskt körbesked känna till var nästa 
+signalpunktstavla finns. Vid behov ska hen kontrollera detta i linje-
+boken.
+I vissa fall ska tågklareraren lämna besked om växlar är i kontroll 
+eller inte samt vilka lägen växlarna ska inta. Tågklareraren behöver 
+inte lämna dessa uppgifter om körtillståndet enbart avser ett spårav-
+snitt på linjen.
+Start med okänd position
+Om tåget saknar ett tekniskt körbesked enbart på grund av att 
+positionen för tågsättet är okänd och under förutsättning att tåget 
+står vid en signalpunktstavla, får tågklareraren lämna ett skriftligt 
+körtillstånd enligt Samlingsblankett E2 och E3, Avd. 07 Tillstånd att 
+starta i driftläge ”särskilt ansvar” efter aktivering. Körtillståndet ges 
+för att tåget ska få framföras i driftläge ”särskilt ansvar” fram mot 
+signalpunktstavlan så att tåget ska kunna få ett tekniskt körbesked. 
+Körtillståndet kan vid behov också innehålla ett stoppassagemedgi-
+vande för den närmaste signalpunktstavlan.
+Föraren ska kontakta tågklareraren för att få ett skriftligt körtillstånd 
+och ange tågets position genom att ange beteckningen på den när-
+maste signalpunkten. Tågklareraren ska sedan reservera en normal 
+tågväg för tåget.
+yy är signalpunktens 
+beteckning eller tågets 
+position. 
+00 är tågfärdens beteckning.
+  21  218E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+Tågklareraren
+• bekräftar att meddelandet är rätt uppfattat.
+ Föraren
+• kvitterar när tågskyddssystemet indikerar ”kvittera särskilt 
+ansvar”
+• kör med halv siktfart efter att tågskyddssystemet visar driftläge 
+”särskilt ansvar” tills tåget fått ett tekniskt körbesked. Den när-
+maste signalpunktstavlan får passeras bara om tågklareraren har 
+gett ett stoppassagemedgivande.
+Om tåget inte står vid en signalpunktstavla, eller om tågklareraren inte kan 
+reservera en normal tågväg för tåget, ska reglerna under rubriken Start med 
+skriftligt körtillstånd i andra situationer tilllämpas.
+Start efter driftläge ”nödstopp”
+Om tåget har fått driftläge ”nödstopp” får föraren inte trycka på ”start” utan 
+att ha fått ett skriftligt körtillstånd. Tågklareraren ska då lämna ett sådant 
+enligt Samlingsblankett E2 och E3 02 Tillstånd att fortsätta efter driftläge 
+”nödstopp”. Det får ges för färd fram till till den närmaste signalpunktstavlan 
+för att tåget ska kunna få ett tekniskt körbesked.
+    Föraren
+• kontaktar tågklareraren när tåget står stilla och anmäler: 
+Tåg 00 har stannat vid yy och är i driftläge ”nödstopp”.
+Tågklareraren
+• kontrollerar att det inte finns något som hindrar 
+tåget att starta
+• om tågvägen för tåget inte ligger kvar: reserve-
+rar spåravsnittet fram till den närmaste signal-
+punktstavlan
+• fyller i Samlingsblankett E2 och E3 02
+• uppmanar föraren att ta framSamlingsblankett 
+E2 och E3 02
+• lämnar körtillstånd enligt uppgifterna på Sam-
+lingsblankett E2 och E3 02
+• meddelar föraren:
+ − Kontrollera växlarna, om växlarna inte är i 
+kontroll
+ − Växlarna ligger rätt, om växlarna ligger rätt 
+och är i kontroll
+ − Tågvägen ligger kvar, om så är fallet.
+ Föraren
+• repeterar körtillståndet och dokumenterar på Samlingsblankett 
+E2 och E3 02
+00 är tågfärdens beteckning.
+ 
+yy är signalpunktens 
+beteckning eller tågets 
+position.
+  2322    23 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+Tågklareraren
+• bekräftar att meddelandet är rätt uppfattat..
+ Föraren
+• trycker på ”start” om tågvägen ligger kvar för tåget
+• aktiverar funktionen ”passera stopp” om tågvägen inte ligger 
+kvar för tåget
+• framför tåget
+ − i hel siktfart, om föraren har fått beskedet Växlarna ligger rätt
+ − i halv siktfart på spåravsnitt där föraren med säkerhet kan  
+konstatera att det varken finns växlar eller spårspärrar, om hen 
+har fått beskedet Kontrollera växlarna
+ − i krypfart genom växlar och förbi spårspärrar, om föraren har 
+fått beskedet Kontrollera växlarna
+• kontrollerar från plats på marken att varje motväxel sluter i rätt 
+läge innan fordonssättet förs in i växeln, om föraren har fått 
+beskedet Kontrollera växlarna
+• kontrollerar från plats på marken att varje medväxel ligger i rätt 
+läge, om föraren har fått beskedet Kontrollera växlarna.
+Körtillstånd enligt Samlingsblankett E2 och E3 02 innebär samtidigt 
+att tåget har fått stoppassagemedgivande för en signalpunkt som det 
+eventuellt har passerat obehörigt med driftläge ”nödstopp”.
+Om järnvägsföretagets säkerhetsbestämmelser och siktförhållandena 
+medger det, får kontrollen av att en motväxel sluter ske från förar-
+hytten sedan tåget har stannats omedelbart före motväxeln.
+Om järnvägsföretagets säkerhetsbestämmelser och siktförhållandena 
+medger det, får kontrollen av att en medväxel ligger rätt ske från 
+förarhytten. Järnvägsföretagets säkerhetsbestämmelser anger om 
+kontrollen ska ske sedan tåget har stannats omedelbart före medväx-
+eln eller om kontrollen får ske under gång.
+Om en dvärgsignal visar signalbilden ”lodrätt” eller ”snett vänster” 
+behövs inte någon kontroll av växlar eller spårspärrar på dvärgsig-
+nalsträckan, även om tågklareraren har meddelat Kontrollera väx-
+larna. Hastigheten får vara hel siktfart bortom signalbilden ”lodrätt” 
+och halv siktfart bortom signalbilden ”snett vänster”.
+Hastighetsrestriktionen gäller fram till att tåget får ett tekniskt 
+körbesked.
+Om tåget inte får ett tekniskt körbesked innan det kommer fram till 
+den närmaste signalpunktstavlan, ska det ha ett stoppassagemedgi-
+vande enligt Samlingsblankett E2 och E3 01 Stoppassagemedgivande 
+innan det får passera signalpunktstavlan.
+Om tåget inte ska flyttas efter att det fått driftläge ”nödstopp”, ska 
+tågklararen ange ”får inte flyttas” under ”ytterligare instruktioner” 
+på Samlingsblankett E2 och E3 02. Denna order innebär att föraren 
+får välja ”start” för att kunna avaktivera förarplatsen.
+  23  238E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+Start efter återkallat körtillstånd
+Om tåget saknar körtillstånd på grund av att det är återkallat enligt 
+Samlingsblankett E2 och E3 03 Order om att stå stilla får tåget inte 
+köra utan att tågklareraren har gett order enligt Samlingsblankett E2 
+och E3 04 Upphävande av order.
+Tågklareraren får ge ordern utan ytterligare kontroller när orsaken 
+till att ordern på Samlingsblankett E2 och E3 03 gavs är borta. Ordern 
+på Samlingsblankett E2 och E3 04 innebär att tåget får starta med 
+tekniskt körbesked.
+Om tåget inte får något tekniskt körbesked, ska det också ha ett 
+skriftligt körtillstånd enligt Samlingsblankett E2 och E3 01 Stoppas-
+sagemed- 
+givande, enligt reglerna under rubriken Start med skriftligt körtill-
+stånd i andra situationer.
+Tågklareraren
+• konstaterar att orsaken till ordern om att stå 
+stilla är borta
+• fyller i Samlingsblankett E2 och E3 04
+• uppmanar föraren att ta fram Samlingsblankett 
+E2 och E3 04
+• ger ordern enligt uppgifterna på Samlingsblan-
+kett E2 och E3 04.
+ Föraren
+•  repeterar ordern och dokumenterar på Samlingsblankett E2 och 
+E3 04
+• trycker vid behov på ”start”
+  2524    25 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+Start med skriftligt körtillstånd i andra situationer
+Detta avsnitt gäller i andra situationer än dem som behandlas under 
+rubrikerna Start med okänd position, Start efter driftläge ”nödstopp” och 
+Start efter återkallat körtillstånd.
+Om tåget saknar tekniskt körbesked för att passera en signalpunkt, får 
+tågklareraren lämna ett skriftligt körtillstånd som innehåller ett stoppas-
+sagemedgivande, enligt Samlingsblankett E2 och E3 01 Stoppassagemed-
+givande. Stoppassagemedgivande får bara ges för en signalpunktstavla i 
+taget. Körtillståndet kan vid behov även användas utan något stoppassa-
+gemedgivande för den närmaste signalpunktstavlan.
+Om tågklareraren vet att växlarna ligger rätt och är i kontroll samt att 
+deras läge inte oavsiktligt kan ändras får tillståndet kombineras med be-
+skedet växlarna ligger rätt. Detta besked lämnas även när växlar saknas. 
+I annat fall ska tågklareraren ge beskedet kontrollera växlarna.
+I infrastrukturförvaltarens säkerhetsbestämmelser kan det för vissa 
+typer av växlar anges att medgivande får lämnas bara om villkoren för 
+beskedet växlarna ligger rätt är uppfyllda. 
+På en driftplats får tågklareraren kombinera ett skriftligt körtillstånd på 
+Samlingsblankett E2 och E3 01 med stoppassagemedgivande för en eller 
+flera växlingsdvärgsignaler.
+ Föraren
+• kontaktar tågklareraren när tåget står stilla och anmäler: 
+Tåg 00 har stannat vid yy och saknar körtillstånd.
+Tågklareraren
+• kontrollerar att det inte finns något som hindrar 
+tåget att framföras utan tekniskt körbesked på ett 
+säkert sätt
+•  fyller i Samlingsblankett E2 och E3 01
+• uppmanar föraren att ta fram Samlingsblankett E2 
+och E3 01
+• ger föraren körtillstånd och stoppassagemedgi-
+vande enligt uppgifterna på Samlingsblankett E2 
+och E3 01
+• meddelar föraren:
+ − Växlarna ligger rätt, om växlarna ligger rätt och 
+är i kontroll
+ − Kontrollera växlarna, om växlarna inte är i 
+kontroll
+• meddelar i förekommande fall vilka lägen respek-
+tive motväxel ska inta
+• ger i förekommande fall stoppassagemedgivande 
+för dvärgsignaler: 
+x växlingsdvärgsignaler får passeras i ”stopp”
+• orderger i förekommande fall om det finns hinder 
+i tågfärdvägen eller på dess skyddssträcka
+00 är tågfärdens beteckning.
+yy är signalpunktens beteck-
+ning eller tågets position.
+x är antalet 
+växlingsdvärgsignaler.
+  25  258E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+    Föraren
+• repeterar körtillståndet och stoppassagemedgivandet och doku-
+menterar på Samlingsblankett E2 och E3 01
+• repeterar och dokumenterar på blanketten de växellägen som 
+tågklareraren eventuellt har angett.
+Tågklareraren
+• bekräftar att körtillståndet, stoppassagemedgi-
+vandet och eventuella växellägen är rätt uppfat-
+tade.
+ Föraren
+• aktiverar funktionen ”passera stopp”
+• kontrollerar före passage av signalpunkt att märkskylten har den 
+angivna beteckningen
+• framför tåget
+ − - i hel siktfart, om föraren har fått beskedet Växlarna ligger rätt
+ − - i halv siktfart på spåravsnitt där föraren med säkerhet kan 
+konstatera att det varken finns växlar eller spårspärrar, om hen 
+har fått beskedet Kontrollera växlarna
+ − - i krypfart genom växlar och förbi spårspärrar, om föraren har 
+fått beskedet Kontrollera växlarna 
+• kontrollerar från plats på marken att varje motväxel sluter i rätt 
+läge innan fordonssättet förs in i växeln, om föraren har fått 
+beskedet Kontrollera växlarna
+• kontrollerar från plats på marken att varje medväxel ligger i rätt 
+läge, om föraren har fått beskedet Kontrollera växlarna.
+Hastighetsrestriktionen gäller tills tåget får ett tekniskt körbesked. 
+Om järnvägsföretagets säkerhetsbestämmelser och siktförhållandena 
+medger det, får kontrollen av att en motväxel sluter ske från förarhyt-
+ten sedan tåget har stannats omedelbart före motväxeln.
+Om järnvägsföretagets säkerhetsbestämmelser och siktförhållandena 
+medger det, får kontrollen av att en medväxel ligger rätt ske från förar-
+hytten. Järnvägsföretagets säkerhetsbestämmelser anger om kontrol-
+len ska ske sedan tåget har stannats omedelbart före medväxeln eller 
+om kontrollen får ske under gång.
+Om en dvärgsignal visar signalbilden ”lodrätt” eller ”snett vänster” 
+behövs inte någon kontroll av växlar eller spårspärrar på dvärgsignal-
+sträckan, även om tågklareraren har meddelat Kontrollera växlarna. 
+Hastigheten får vara hel siktfart bortom signalbilden ”lodrätt” och halv 
+siktfart bortom signalbilden ”snett vänster”.
+Om körtillståndet gäller fram till den närmaste signalpunktstavlan men 
+inte förbi denna, ska tågklararen ange Får körtillstånd och får gå fram 
+till signalpunktstavla yy, där yy är signalpunktstavlans beteckning.
+Om det vid signalpunkts-    
+tavlan finns en medgivande-
+dvärgsignal krävs det inget 
+särskilt medgivande för 
+att få passera medgi-
+vandedvärgsignalen.
+  2726    27 8 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+4.4  VÄXLINGSDVÄRGSIGNAL SOM VISAR ”STOPP”
+Om en växlingsdvärgsignal visar ”stopp” och det saknas ett stop-
+passagemedgivande för signalen, ska föraren stanna tåget. Hen 
+ska därefter kontakta tågklareraren och anmäla att signalen visar 
+”stopp”. Tågklareraren får då lämna stoppassagemedgivande för väx-
+lingsdvärgsignalen enligt samma regler som gäller för signalpunkter 
+under rubrik 4.3 Tekniskt körbesked saknas, Start med skriftligt 
+körtillstånd i andra situationer. Medgivandet får avse flera signaler 
+växlingsdvärgsignaler längs tågfärdvägen.
+4.5 SKREDVARNINGSSTOPPLYKTA SOM VISAR ”STOPP”
+En skredvarningsstopplykta som visar ”stopp, skredvarning” får inte 
+passeras utan tågklarerarens medgivande. Tågklarerarens medgi-
+vande förutsätter att infrastrukturförvaltaren gett tillstånd enligt 
+infrastrukturförvaltarens säkerhetsbestämmelser.
+För tågklareraren finns ytterligare regler i infrastrukturförvaltarens 
+säkerhetsbestämmelser.
+Föraren
+•  stannar tåget
+•  kontaktar tågklareraren och anmäler:  
+Tåg 00 står vid skredvarningsstopplykta yy som 
+visar ”stopp”.
+Tågklareraren
+• kontaktar infrastrukturförvaltaren, och in-
+hämtar tillstånd för att sträckan ska få passeras
+• fyller i blankett 21
+• uppmanar föraren att ta fram blankett 21
+• meddelar föraren:  
+Tåg 00 får passera skredvarningsstopplykta yy.
+Tågklareraren
+• bekräftar att medgivandet är rätt uppfattat
+• dokumenterar förarens namn
+• uppger sitt namn.
+Föraren
+• repeterar och dokumenterar medgivandet på 
+blankett 21
+• uppger sitt namn
+Föraren
+• dokumenterar tågklarerarens namn
+• fortsätter tågfärden
+  27  278E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+4.6  PLANKORSNING
+Signal visar ”stopp före plankorsningen” 
+Om hyttsignaleringen visar ”stopp före plankorsningen” eller om en 
+hastighetsnedsättning till 20 km/tim signaleras utan att det finns 
+angivet i en säkerhetsorder eller i linjeboken, ska föraren genast 
+börja bromsa och ge ljudsignalen ”tåg kommer” upprepade gånger. 
+”Tåg kommer” behöver inte ges om föraren är säker på att tåget kan 
+stanna före plankorsningen.
+Om föraren på ett tåg som framförs utan tekniskt körbesked ser att 
+en V-signal visar ”stopp före plankorsningen” ska föraren stanna 
+tåget före plankorsningen. Detsamma gäller om det finns en tavla 
+”vägskyddsanläggning” vid plankorsningen .
+När tåget har stannat får det fortsätta förbi plankorsningen när föra-
+ren har förvissat sig om att detta kan ske utan fara. Ljudsignalen ”tåg 
+kommer” ska ges upprepade gånger från igångsättningen tills tåget 
+har kommit fram till plankorsningen.
+Föraren ska snarast anmäla fel på vägskyddsanläggningens funktion 
+till tågklareraren.
+Tåget har fått säkerhetsorder om att en vägskyddsanläggning är 
+felaktig
+Om tåget har fått en säkerhetsorder om fel på en vägskyddsanlägg-
+ning ska föraren stanna tåget omedelbart före plankorsningen. 
+Därefter får tåget fortsätta, sedan föraren har förvissat sig om att 
+inget hinder finns. ”Tåg kommer” ska ges upprepade gånger. Om en 
+säkerhetsorder innehåller besked om att det finns en vägvakt vid 
+plankorsningen, får tåget fortsätta utan att stanna när föraren ser att 
+vägvakten har varnat vägtrafiken. Hastigheten får i samtliga fall vara 
+högst 40 km/tim när det främsta fordonet passerar korsningen.
+4.7  PLATTFORMSÖVERGÅNG
+Om varningsanläggningen vid en plattformsövergång inte varnar 
+korsande trafik när ett tåg ska starta från en plats strax före en platt-
+formsövergång, får tåget passera övergången om den bevakas av en 
+vakt. Finns det ingen vakt får tåget passera övergången om föraren 
+kan se att inga personer kan komma i vägen för tåget. Föraren ska 
+signalera ”tåg kommer” vid behov.
+  2928    29 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+4.8  OBEHÖRIG PASSAGE AV SIGNALPUNKT
+Om ett tåg obehörigt har passerat en signalpunkt ska föraren omedel-
+bart stanna tåget. Därefter ska föraren meddela tågklareraren: Tåg 00 
+har passerat signalpunkt yy utan körtillstånd, där yy är signalpunktens 
+beteckning. Om föraren inte säkert vet signalpunktens beteckning ska 
+hen så noggrant som möjligt ange vilken signalpunkt det gäller.
+För att tåget ska få fortsätta ska det ha ett skriftligt körtillstånd och 
+stoppassagemedgivande enligt reglerna under rubriken 4.3 Tekniskt 
+körbesked saknas, Start med skriftligt körtillstånd i andra situationer. 
+Reglerna tillämpas på samma sätt som om tåget hade stått vid den 
+signalpunkt som passerades obehörigt. Om tåget har fått driftläge 
+”nödstopp” gäller istället reglerna under rubriken 4.3 Tekniskt körbe-
+sked saknas, Start efter driftläge ”nödstopp”.
+4.9  OBEHÖRIG PASSAGE AV VÄXLINGSDVÄRGSIGNAL ELLER 
+SKREDVARNINGSSTOPPLYKTA SOM VISAR ”STOPP”
+Om ett tåg utan medgivande har passerat en växlingsdvärgsignal 
+som visar ”stopp” eller en skredvarningsstopplykta som visar "stopp, 
+skredvarning”, ska föraren omedelbart stanna tåget. Därefter ska fö-
+raren meddela tågklareraren: Tåg 00 har passerat signal yy som visade 
+”stopp”, där signal yy är signalens typ och beteckning. Om föraren inte 
+säkert vet signalens beteckning ska hen så noggrant som möjligt ange 
+vilken signal det gäller.
+För att tåget ska få fortsätta ska det ha stoppassagemedgivande, enligt 
+nedan.
+Om en växlingsdvärgssignal har passerats obehörigt ska tåget få ett 
+stopppassagemedgivande enligt reglerna under rubriken 4.3 Tekniskt 
+körbesked saknas, Start med skriftligt körtillstånd i andra situationer.
+Om en skredvarningsstopplykta har passerats obehörigt ska tåget få 
+ett stopppassagemedgivande enligt reglerna under rubriken 4.5 Skred-
+varningsstopplykta som visar ”stopp”.
+Reglerna tillämpas på samma sätt som om tåget hade stått vid den 
+signal som passerades obehörigt.
+4.10  TÅGET KAN INTE TA EMOT TEKNISKT KÖRBESKED
+Om föraren upptäcker att det blir fel på tågskyddssystemet i fordo-
+net så att det inte kan ta emot något tekniskt körbesked, ska föraren 
+kontakta tågklareraren. För fortsatt körning gäller reglerna under 
+rubriken 4.3 Tekniskt körbesked saknas, Start med skriftligt körtillstånd 
+i andra situationer. Om tåget befinner sig på linjen får det köras till den 
+närmaste driftplatsen. Järnvägsföretaget ska se till att felavhjälpning 
+eller fordonsbyte om möjligt sker på driftplatsen. Om det inte är möj-
+ligt att vidta åtgärder där fordonet befinner sig, får tåget framföras till 
+närmaste driftplats där felavhjälpning eller fordonsbyte kan ske.
+Om tåget inte kan ta emot något tekniskt körbesked på grund av 
+bruten radiokommunikation, ska föraren stanna tåget och informera 
+tågklareraren om förhållandet. För att fortsätta ska tåget antingen
+  29  298E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+åter ha fått radiokontakt och ett tekniskt körbesked eller ett skriftligt 
+körtillstånd. Tågklareraren får i detta fall inte lämna något skriftligt 
+körtillstånd förrän föraren och tågklareraren konstaterat att det inte 
+går att upprätta radiokontakt.
+4.10  FEL PÅ TÅGSKYDDSSYSTEMET
+Balisläsningsfel
+Om föraren får ett textmeddelande om balisläsningsfel samtidigt som 
+färden systembromsas gäller följande.
+Om färden inte får ett nytt tekniskt körbesked ska föraren kontakta 
+tågklareraren. För fortsatt färd gäller reglerna under rubriken 4.3 
+Tekniskt körbesked saknas, Start med skriftligt körtillstånd i andra 
+situationer.
+Om färden får ett nytt tekniskt körbesked får den fortsätta utan 
+restriktioner.
+4.12  FEL PÅ FORDON
+Fel på broms på första eller sista fordonet
+Om ett fel uppstår så att tågsättet saknar broms på första eller sista 
+fordonet får tåget fortsätta med en största tillåten hastighet av 40 
+km/tim. Tåget får framföras på detta sätt längst till en driftplats där 
+det är möjligt att ändra tågets sammansättning så att krav på broms 
+på första och sista fordonet kan uppfyllas. Om det finns resande i det 
+fordon där bromsen är felaktig ska handbromsen i detta fordon vara 
+bemannad.
+Hjulskada
+Om tågklareraren får reda på att ett tåg har hårda slag från hjul ska 
+tågklareraren kontakta föraren för att se till att tåget stoppas innan 
+det kommer till en driftplats. Tågklareraren ska ge föraren en säker-
+hetsorder om att tåget ska föras in till driftplatsen med högst 10 km/
+tim. På driftplatsen ska föraren undersöka tågsättets hjul.
+Se även reglerna under rubriken 1.2 Hjulskador och föremål på banan 
+i modul 6 Fara och olycka.
+Felaktigt säkerhetsgrepp
+Om det blir fel på säkerhetsgreppet sedan tågfärden har påbörjats 
+blir den största tillåtna hastigheten 40 km/tim. Om en person som 
+kan avbryta pådraget och stoppa tåget tar plats vid föraren får tåget 
+föras vidare utan särskild hastighetsrestriktion.
+Felaktig tyfon eller vissla
+Om det är fel på tyfonen eller visslan får tågets hastighet inte över-
+skrida hel siktfart. Tåget får fortsätta till närmaste driftplats där 
+felavhjälpning eller fordonsbyte kan ske. Vid de plankorsningar som 
+föregås av en ljudsignaltavla får hastigheten inte överstiga 10 km/tim 
+när tågets främsta fordon passerar.
+  3130    31 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+Avsaknad av frontsignal
+Om det blir fel på frontsignal så att inget ljus avges, ska föraren un-
+derrätta tågklareraren. För den fortsatta färden gäller följande. 
+Vid god sikt får tåget fortsätta till närmaste driftplats där felavhjälp-
+ning eller fordonsbyte kan ske. I mörker eller då föraren bedömer att 
+det är dålig sikt, får tåget inte fortsätta. Om tågklareraren och föraren 
+bedömer det nödvändigt, kan tågsättet få fortsätta till närmaste 
+lämpliga driftplats. Hastigheten får inte överstiga 40 km/tim.
+I båda fallen ska föraren ge ”tåg kommer” före varje av föraren känd 
+plankorsning utan vägskyddsanläggning eller gångvägskorsning, 
+och dessutom med jämna mellanrum för att varna personal som kan 
+förekomma i eller i närheten av spåret.
+Avsaknad av slutsignal
+Den som upptäcker att slutsignal helt saknas på ett tåg ska anmäla 
+det till tågklareraren.
+Tågklareraren ska stoppa tåget på nästa lämpliga driftplats.  Tåg-
+klareraren ska underrätta föraren, som ska kontrollera att tåget är 
+komplett och reparera eller ersätta slutsignalen.
+Om det inte är möjligt att reparera eller ersätta slutsignalen, får tåget 
+fortsätta efter särskilt medgivande. Följande gäller: 
+• Tågklareraren för den driftplats där tåget befinner sig ger en 
+säkerhetsorder om att tåget får gå utan slutsignal från xx till yy 
+samt underrättar alla tågklarerare för den sträcka där medgi-
+vandet gäller.
+• Om det skulle bli aktuellt med hjälpfordon till tåget, ska tåg-
+klareraren underrätta tillsyningsmannen för spärrfärden eller 
+växlingen om att tåget saknar slutsignal.
+Utan säkerhetsorder med medgivande får tåget inte fortsätta utan 
+slutsignal.
+4.13  TÅGET KAN INTE MANÖVRERAS FRÅN DEN FRÄMSTA 
+FÖRARHYTTEN
+Om det efter att tågfärden har påbörjats inträffar ett fel som innebär 
+att tåget inte kan manövreras från den främsta förarhytten, får tåget 
+manövreras från en bakre hytt. Detta får ske antingen med en signal-
+givare främst eller genom att en annan förare biträder tågets förare 
+genom att manövrera tåget från en annan förarhytt än tågets främsta.
+Tåget ska ha ett skriftligt körtillstånd enligt reglerna i avsnitt 4.3 
+Tekniskt körbesked saknas, Start med skriftligt körtillstånd i andra 
+situationer.
+Signalgivare främst
+Om det finns en signalgivare i den främsta hytten får föraren manöv-
+rera tåget från en annan hytt. Signalgivaren och föraren ska ha kon-
+takt med varandra genom en talförbindelse. Signalgivaren ska hålla 
+uppsikt och ge signal till rörelse som vid växling. Hastigheten får
+xx är den driftplats där tåget 
+befinner sig.
+yy är den driftplats dit tåget 
+får framföras utan slutsignal.
+  31  318E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+får inte överstiga hel siktfart. Föraren ska ha instruerat signal-
+givaren om hur tåget kan stoppas från den främsta hytten.
+Annan förare finns
+Om det finns fler än en förare får tåget manövreras genom att 
+en biträdesförare manövrerar pådraget i en bakre hytt efter 
+anvisningar från tågets förare som befinner sig i den främsta 
+hytten. Tåget får då framföras med en största tillåten hastighet 
+av 80 km/tim om följande villkor är uppfyllda:
+• Tågskyddssystem i främsta hytten är verksamt med tekniskt 
+körbesked i driftläge ”full övervakning”.
+• Den främsta hytten har fungerande säkerhetsgrepp.
+• Föraren kan manövrera bromsen på normalt sätt från den 
+främsta förarhytten.
+• Förarna har talförbindelse med varandra.
+Om inte alla villkor är uppfyllda är den största tillåtna hastig-
+heten 40 km/tim.
+4.14  HJÄLPFORDON BEHÖVS
+Om ett tåg inte kan föras vidare utan hjälp ska föraren begära 
+hjälpfordon av tågklareraren.
+Tågklareraren återkallar körtillståndet skriftligt enligt avsnitt 
+2.3 Återkalla körtillstånd, order att stå stilla. Därefter får tåg-
+klareraren anordna en färd med hjälpfordon till tåget.
+    Föraren
+• fyller i blankett 22
+• kontaktar tågklareraren:  
+Detta är föraren på tåg 00. Förbered begäran om hjälpfordon på 
+blankett 22.
+Tågklareraren
+• svarar: 
+Blankett 22 framme.
+ Föraren
+• meddelar tågklareraren: 
+Tåg 00 på sträckan A-stad–B-stad (i A-stad) behöver hjälpfordon.
+Tågklareraren
+• repeterar och dokumenterar meddelandet.
+Föraren
+• bekräftar att meddelandet är rätt uppfattat.
+00 är tågfärdens beteckning
+  3332    33 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+Om tåget befinner sig på en bevakningsträcka får föraren inte ange 
+tågets plats mer exakt än på vilken bevakningssträcka tåget finns.
+Om orsaken till att tåget behöver hjälpfordon bortfaller ska föraren 
+återta begäran om hjälpfordon hos tågklareraren. Tåget får inte fort-
+sätta förrän det har fått order enligt Samlingsblankett E2 och E3, Avd. 
+04 Upphävande av order och har körtillstånd.
+Hjälpfordon till tåg på en driftplats
+Om det hjälpbehövande tåget befinner sig på en driftplats ska hjälp-
+fordonet framföras som växling enligt normala regler. Tågsättet förs 
+också undan på driftplatsen som en växlingsrörelse. Ska tågsättet 
+föras vidare till en annan driftplats ska det ske enligt de normala 
+reglerna för tågfärd eller spärrfärd.
+Hjälpfordon till tåg på linjen
+Om det hjälpbehövande tåget befinner sig på linjen ska hjälpfordonet 
+framföras som spärrfärd med hjälpfordon.
+När hjälpfordonet har kommit till det hjälpbehövande tågsättet ska 
+fordonen efter överenskommelse med tågklareraren föras undan 
+efter hjälpinsatsen på något av följande sätt:
+• Det hjälpbehövande tågsättet och hjälpfordonet kopplas ihop 
+och hjälpfordonets spärrfärd avslutas. Tåget fortsätter efter att 
+ha fått order enligt Samlingsblankett E2 och E3, Avd. 04 Upp-
+hävande av order och har körtillstånd. Inga fordon får lämnas 
+kvar på bevakningssträckan.
+• Det hjälpbehövande tågsättet och hjälpfordonet kopplas sam-
+man och förs från bevakningssträckan som spärrfärd.
+4.15  FORDON FRÅN TÅG MÅSTE LÄMNAS KVAR PÅ LINJEN
+Om fordon måste lämnas på ett huvudspår på linjen ska föraren 
+säkra dessa mot rullning enligt reglerna i modul 11 Broms. Om det 
+inte går att säkra de lämnade fordonen på ett betryggande sätt ska 
+föraren begära hjälpfordon.
+Det får inte finnas slutsignal på den del av tåget som fortsätter. Föra-
+ren ska göra en ny bromsberäkning, mata in nya värden i tågskydds-
+systemet och kontrollera att sista vagnen på den del som fortsätter 
+har inkopplad broms.
+Innan tåget fortsätter, ska föraren anmäla till tågklareraren att 
+fordon har lämnats på linjen. Tågklareraren ska avspärra sträckan så 
+snart hen har tagit emot anmälan om att fordon har lämnats kvar.
+De kvarlämnade fordonen ska sedan hämtas enligt reglerna för 
+spärrfärd med hjälpfordon.
+  33  338E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3    
+4.16  TÅGSÄTT SOM FRAMFÖRS SOM VÄXLING
+Ett tågsätt kan ibland framföras som växling i början av tågfärden. 
+Om tågsättet framförs på ett sidospår får hastigheten vara högst 30 
+km/tim så länge någon del av tågsättet är på sidospåret.
+Växling som inleder tågfärd
+På vissa driftplatser, som är särskilt angivna i linjeboken, får färden 
+påbörjas som växling för att sedan direkt övergå till tågfärd utan att 
+stanna. I linjeboken anges hur föraren får besked om att färden får 
+starta.
+Tågsättet ska framföras enligt reglerna för växling men med verk-
+samt tågskyddssystem. Växlingen övergår till tågfärd efter att tåget 
+har fått körtillstånd och omedelbart innan tågsättet passerar den 
+närmaste signalpunktstavlan.
+Tågfärd som övergår till växling
+På vissa driftplatser, som är särskilt angivna i linjeboken, får tågfär-
+den övergå till växling i driftläge ”skiftning” på en driftplats utan 
+att tågfärden stannas. I linjeboken anges de villkor som gäller för att 
+växlingen ska få påbörjas och var på driftplatsen övergången får ske.
+Färden ska efter övergång till driftläge ”skiftning” framföras enligt 
+reglerna för växling.
+4.17  OMLEDNING AV TÅGFÄRD PÅ EN DRIFTPLATS MED 
+DRIFTPLATSDELAR
+Inom vissa driftplatser med driftplatsdelar kan ett tåg omledas med 
+samma tågnummer via en annan väg än vad körplanen anger. De 
+berörda driftplatsdelarna anges i infrastrukturförvaltarens säker-
+hetsbestämmelser.
+Tågklareraren får besluta om omledningen av ett tåg först sedan hen 
+har kontrollerat att följande villkor är uppfyllda:
+• Inga villkor för specialtransport gäller för tåget på de drift-
+platsdelar som saknas i tågets körplan.
+• Föraren har de säkerhetsorder som gäller för tåget på de drift-
+platsdelar som inte finns i tågets körplan.
+• Föraren har bekräftat att tågsättet får framföras på omled-
+ningssträckan, enligt järnvägsföretagets säkerhetsbestämmel-
+ser.
+Tågklareraren ska ge en säkerhetsorder om omledningen till föraren. 
+Ordern formuleras på något av följande sätt::
+•  Tåg 11 ska omledas mellan A-del och C-del med samma tågnum-
+mer över B-del.
+• Tåg 11 ska omledas mellan A-del och C-del med samma tågnum-
+mer genom att inte gå över B del.
+På en driftplatsdel som inte finns i tågets körplan är tåget genom-
+fartståg, om inte en säkerhetsorder om uppehåll ges.
+Tåg 11 är det tåg som
+ska omledas. A-del,
+B-del och C-del är
+driftplatsdelar inom
+samma driftplats.
+  3534    35 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+Berör omledningen flera tågklarerares övervakningsområden, tas 
+beslut om omledning av tågklareraren för den driftplatsdel där 
+omledningen startar, efter överenskommelse med övriga berörda 
+tågklarerare.
+4.18 BACKNING VID TÅGFÄRD
+Backning vid tågfärd innebär att tågsättet efter tillstånd från tågkla-
+reraren tillfälligt förs i motsatt riktning mot vad körplanen anger, på 
+annat sätt än som spärrfärd eller växling och oavsett från vilken ände 
+föraren manövrerar tågsättet. 
+Backning vid tågfärd får endast användas efter att tågklareraren och 
+förare gemensamt bedömt det som nödvändigt för att lösa en avvikel-
+sesituation.
+Backning vid tågfärd får ske bara på huvudspår. Tågsättet får inte 
+backas ut på en sträcka eller in på en driftplats eller driftplatsdel 
+som inte omfattas av tågfärdens körplan. De övriga villkor som ska 
+vara uppfyllda framgår under rubriken Tågklarerarens kontroll och 
+säkrande av backningssträckan. 
+Före backningen ska tågklareraren fastställa och dokumentera back-
+ningssträckan.
+Backning vid tågfärd genomförs enligt något av följande tre alterna-
+tiv:
+• Med uppsikt av föraren: när föraren manövrerar tågsättet från 
+en förarhytt främst i backningsriktningen.
+• Med uppsikt av signalgivare: när uppsikt hålls i backningsrikt-
+ningen av en signalgivare som befinner sig främst i backnings-
+riktningen och har kontakt med föraren. 
+Reglerna för alternativet med uppsikt av signalgivare tillämpas 
+också när föraren radiostyr drivfordonet från en plats främst i 
+backningsriktningen.
+• Utan uppsikt: när föraren manövrerar tågsättet från förarhytten 
+i tågets ursprungliga framände.  Ingen uppsikt hålls i back-
+ningsriktningen. 
+Alternativet utan uppsikt får användas bara om dels det inte 
+finns möjlighet för föraren att manövrera tågsättet från en fö-
+rarhytt främst i backningsriktningen och dels järnvägsföretaget 
+inte har tillgång till någon signalgivare.
+Efter samtal med föraren om förutsättningarna anger tågklareraren i 
+säkerhetsordern vilket av alternativen som ska användas.
+Sedan tillstånd har lämnats för backning vid tågfärd identifieras 
+tågsättet vid säkerhetssamtal och ordergivning med benämningen 
+backande tåg 00. 
+(00 är tågfärdens nummer.)
+  35  358E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+För kortare backning av resandetåg vid plattform krävs i vissa fall 
+inget tillstånd, se rubriken Backning en kort sträcka vid plattform.
+I järnvägsföretagets säkerhetsbestämmelser kan det finnas komplet-
+terande regler om ytterligare åtgärder innan backning får påbörjas. 
+Driftläge vid backning 
+Om tågsättet kan framföras från en förarhytt främst i backningsrikt-
+ningen ska backningen om möjligt ske med tekniskt körbesked.
+Vid backning med uppsikt av signalgivare eller utan uppsikt gäller 
+följande: 
+• Om backningen kan ske i driftläge ”kvitterat nödstopp” ska det 
+användas.
+• Om backningen kan ske i driftläge ”nödbackning” ska det 
+användas.
+• I övriga fall får backningen ske i driftläge ”förbikopplat”.
+Backning med uppsikt av föraren
+Backningssträcka
+Backningssträckan utgörs av hela den sträcka som tågsättet ska 
+backa. Tågklareraren fastställer backningssträckan efter överens-
+kommelse med föraren.
+Tillstånd till backning med uppsikt av föraren
+Tågklarerarens tillstånd till backning lämnas genom tekniskt körbe-
+sked.
+Om tekniskt körbesked inte kan lämnas, gäller reglerna under rub-
+riken 4.3 Tekniskt körbesked saknas för det backande tåget. Det som 
+där anges om skriftligt körtillstånd gäller som tillstånd för back-
+ningen.
+Genomförande av backning med uppsikt av föraren
+Tågsättets största tillåtna hastighet får vid backningen inte överstiga 
+40 km/tim. I övrigt gäller för det backande tåget de ordinarie reg-
+lerna för tågs framförande.
+Backning med uppsikt av signalgivare
+Backningssträcka 
+Innan tågklareraren fastställer backningssträckan ska hen hos föra-
+ren ta reda på ungefär var tågsättets framände befinner sig.
+Backningssträckan utgörs i detta fall av sträckan från tågsättets 
+bakände före backningen till den punkt som inte får passeras vid 
+backningen med någon del av tågsättet. Den ska utgöras av en för 
+signalgivaren tydlig punkt, i första hand av en signalpunktstavla el-
+ler växlingsdvärgsignal som gäller för backningsriktningen eller en 
+plankorsning med vägskyddsanläggning. 
+  3736    37 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+Tillstånd till backning med uppsikt av signalgivare
+Innan tågklareraren lämnar tillstånd till backning med uppsikt av 
+signalgivare, ska hela backningssträckan vara fri och säkrad för back-
+ningen, och tågklareraren ska ha genomfört kontroller och vidtagit 
+åtgärder enligt reglerna under rubriken Tågklarerarens kontroll och 
+säkrande av backningssträckan. 
+Tågklarerarens tillstånd för backningen ges med en säkerhetsorder 
+till föraren.
+Föraren informerar signalgivaren.
+Genomförande av backning med uppsikt av signalgivare
+Hastigheteten får vara högst hel siktfart.
+Signalgivaren ska hålla kontakt med föraren genom en talförbin-
+delse samt hålla uppsikt i rörelseriktningen och ge signaler som vid 
+växling. 
+Föraren ger ljudsignal ”tåg kommer” vid behov och efter uppmaning 
+från signalgivaren. Om inte frontsignal visas främst i backningsrikt-
+ningen ska signalgivaren se till att ”tåg kommer” ges när tågsättet 
+närmar sig en plankorsning utan vägskyddsanläggning i mörker eller 
+vid dålig sikt på grund av dimma etc. 
+Signaler och tavlor för backningsriktningen gäller vid backningen 
+som vid tågfärd.
+Tågklareraren
+• fyller i blankett 22
+•  uppmanar föraren att ta fram blankett 22
+•  Meddelar föraren 
+Tåg 00 får backa med uppsikt längst tills 
+tågets ursprungliga bakände finns vid xx.
+(xx är den punkt som inte får passeras med 
+någon del av tågsättet)
+Föraren
+• repeterar och dokumenterar ordern på blankett 
+22 
+• uppger sitt namn. 
+Tågklareraren
+• bekräftar att ordern är rätt uppfattad.
+  37  378E Tågfärd - System E2 och E3, B Tillägg för system E3  
+För passage av en signalpunktstavla gäller följande: Föraren ska 
+anmäla till tågklareraren när tåget har stannat vid signalpunktstav-
+lan. Den får passeras sedan tågklareraren har lämnat ett muntligt 
+stoppassagemedgivande med följande formulering: Backande tåg 00 
+får passera yy. Samlingsblankett E2 och E3, avdelning 1 Stoppassage-
+medgivande används inte. Tågklareraren behöver inte utföra andra 
+kontroller än dem som anges under rubriken Tågklarerarens kontroll 
+och säkrande av backningssträckan.
+För passage av växlingsdvärgsignaler som visar ”stopp” gäller samma 
+som för signalpunktstavlor. Medgivande för passage av en växlings-
+dvärgsignal får dock lämnas i förväg samtidigt med medgivande för 
+den föregående signalpunktstavlan.
+Om en V-signal inte visar ”passera” eller om det finns en tavla ”väg-
+skyddsanläggning”, ska tågsättet stannas före plankorsningen. När 
+tågsättet har stannat får det fortsätta förbi plankorsningen när sig-
+nalgivaren har förvissat sig som att detta kan ske utan fara. Föraren 
+ska ge ljudsignalen ”tåg kommer” upprepade gånger från igångsätt-
+ningen tills tågsättet har kommit fram till plankorsningen.
+Backning utan uppsikt
+Backningssträcka
+Innan tågklareraren fastställer backningssträckan ska hen hos föra-
+ren ta reda på hur långt tåget är samt ungefär var tågsättets framände 
+befinner sig.
+Backningssträckan fastställs enligt någon av följande två varianter.
+1. Backning utan uppsikt tills förarhytten finns vid en bestämd punkt
+Backningen sker till en punkt bortom vilken tågets bemannade förar-
+hytt i tågsättets ursprungliga framände ska stanna. Den ska utgöras 
+av en för föraren tydlig punkt, i första hand en signalpunktstavla eller 
+växlingsdvärgsignal som gäller för tågets fortsatta färd framåt efter 
+avslutad backning.
+Backningssträckan utgörs av sträckan från tågsättets bakände före 
+backningen till den punkt som förarhytten ska stanna vid, plus tåg-
+längden. I backningssträckans förlängning ska det finnas en skydds-
+sträcka för backningen om minst 200 meter.
+Om någon del av tågsättet befinner sig på linjen, får backning på lin-
+jen ske högst 200 meter. Begränsningen gäller dock inte vid backning 
+ut från en driftplats i samband med att ett tågsätt ska flyttas från ett 
+spår till ett annat.
+ (yy är signalpunkts-
+tavlans beteckning.)
+  3938    398E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+2. Backning utan uppsikt på linjen en bestämd sträcka
+Denna variant får bara användas vid backning på linjen. Backningen 
+får ske högst 200 meter.
+Backningssträckan utgörs av den sträcka som tågsättets bakände får 
+backa. I backningssträckans förlängning ska det finnas en skydds-
+sträcka för backningen om minst 200 meter.
+Tillstånd till backning utan uppsikt
+Innan tågklareraren lämnar tillstånd till backning utan uppsikt, ska 
+hela backningssträckan och dess skyddssträcka vara fri och säkrad 
+för backningen, och tågklareraren ska ha genomfört kontroller och 
+vidtagit åtgärder enligt reglerna under rubriken Tågklarerarens kon-
+troll och säkrande av backningssträckan. 
+Tågklarerarens tillstånd till backningen ges med en säkerhetsorder.
+Tågklareraren
+• fyller i blankett 22
+•  uppmanar föraren att ta fram blankett 22
+• Meddelar föraren
+ − vid tillstånd till backning utan uppsikt 
+tills förarhytten finns vid en bestämd 
+punkt: 
+Tåg 00 får backa utan uppsikt längst tills 
+tågets ursprungliga framände finns vid zz 
+(zz ä
+ − är den punkt som föraren senast ska 
+stanna vid)
+ − vid tillstånd till backning utan uppsikt på 
+linjen en bestämd sträcka:: 
+Tåg 00 får backa utan uppsikt längst högst 
+Föraren
+• repeterar och dokumenterar ordern på blankett 
+22 
+• uppger sitt namn. 
+Tågklareraren
+• bekräftar att ordern är rätt uppfattad.
+  39  398E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3  
+Genomförande av backning utan uppsikt
+Hastigheten får vara högst 10 km/h. 
+Föraren ska ge ljudsignalen ”tåg kommer” omedelbart innan tågsättet 
+börjar backa och sedan upprepade gånger under backningen, i synner-
+het där tågsättets bakände kan vara i rörelse mot plankorsningar utan 
+vägskyddsanläggningar, gångvägskorsningar eller plattformsövergångar.
+Signaler och tavlor för backningsriktningen gäller inte vid backningen.
+Avslutad backning vid tågfärd
+Backning av tågfärd måste avslutas innan färd framåt kan återupptas, 
+Om körtillståndet återkallats av tågklareraren får färden fortsätta först 
+efter nytt att nytt körtillstånd givits av tågklareraren.
+När backning vid tågfärd inte längre ska fortsätta och tågsättet står 
+stilla, ska föraren se till att ombordsystemet inte är i driftläge ”förbi-
+kopplat”. Därefter anmäler föraren till tågklareraren: Backningen med 
+tåg 00 är avslutad.
+Backning en kort sträcka vid plattform
+Om ett resandetåg oavsiktligt har förts för långt vid en plattform där 
+tåget har uppehåll för resandeutbyte, får tågsättet backas högst 10 meter 
+utan att uppsikt hålls i backningsriktningen och utan att tågklareraren 
+har lämnat tillstånd för backningen.
+Tågsättet får backas på detta sätt bara om backningen påbörjas omedel-
+bart och bara om föraren vet att tågsättets bakände vid backningen inte 
+passerar någon plattformsövergång och inte passerar någon med- eller 
+motriktad signalpunktstavla eller växlingsdvärgsignal.
+Ljudsignal ”tåg kommer” ges endast om föraren bedömer det nödvän-
+digt.
+Dessa regler får tillämpas även om det skulle vara möjligt för föraren 
+att placera sig främst i backningsriktningen eller en signalgivare finns 
+tillgänglig för att hålla uppsikt i backningsriktningen. Reglerna får inte 
+tillämpas om tågsättet obehörigt har förts förbi en signalpunktstavla 
+utan tekniskt körbesked.
+Tågklarerarens kontroll och säkrande av backningssträckan
+Innan tågklareraren ger tillstånd till backning, gäller följande.
+Backningssträckan och i vissa fall en skyddssträcka ska säkras och vara 
+fri från andra trafikverksamheter och från fordon.
+Säkrandet av backningssträckan och skyddssträckan ska upprätthållas i 
+backningsriktningen tills föraren har anmält backningen avslutad, enligt 
+reglerna under rubriken Avslutad backning vid tågfärd.
+Om backningssträckan eller skyddssträckan för backningen ska omfatta 
+flera övervakningsområden, ska den tågklarerare som ska lämna till-
+  4140    41 8E Tågfärd - System E2 och E3, A Gemensamma regler för system E2 och E3
+ståndet till backningen till föraren ha inhämtat besked från de andra 
+berörda tågklarerarna om att backningssträcka och eventuell skydds-
+sträcka inom deras respektive övervakningsområde är kontrollerad 
+och säkrad.
+Backning med uppsikt av föraren
+För kontroll och säkrande av backningssträckan i samband med 
+backning med uppsikt av föraren gäller ordinarie regler för tåg som 
+ska framföras med tekniskt körbesked.
+Backning med uppsikt av signalgivare eller utan uppsikt
+Backningssträckan ska vara säkrad mot andra färder genom en att en 
+särskild tågväg är låst på backningssträckan i backningsriktningen.
+Vid backning utan uppsikt gäller dessutom följande:
+Utöver backningssträckan ska även en skyddsträcka om ytterligare 
+200 meter säkras. Kraven på backningssträckan enligt ovan gäller 
+även för backningssträckans skyddssträcka.
+Backningssträckan, inklusive skyddssträcka, ska vara säkrad mot 
+andra färder genom en att en särskild tågväg är låst på backnings-
+sträckan i backningsriktningen. 
+Om det på backningssträckan finns någon plankorsning med väg-
+skyddsanläggning på sträckan ska följande vara uppfyllt: 
+ − Vägskyddsanläggningen igångsätts automatiskt för det back-
+ande tåget, i en låst tågväg eller växlingsväg förbi plankors-
+ningen i backningsriktningen.
+ − Tågklareraren kan sätta igång vägskyddsanläggningen med 
+särskild manöver innan det backande tågsättet når plankors-
+ningen.
+  41  418E Tågfärd - System E2 och E3, B Tillägg för system E3  
+B  Tillägg för system E3
+  4342    43 8E Tågfärd - System E2 och E3, B Tillägg för system E3
+4.16 BACKNING VID TÅGFÄRD
+Driftläge vid backning
+Backning med uppsikt av signalgivare eller utan uppsikt i system E3 
+ska genomföras endast i driftläge ”nödbackning”.
+Tågklarerarens kontroll och säkrande av backningssträckan
+Vid backning med uppsikt av signalgivare och vid backning utan upp-
+sikt gäller följande i system E3:
+Backningssträckan ska vara säkrad mot andra färder genom att en 
+backningstågväg är låst på hela backningssträckan i backningsrikt-
+ningen. Skyddsträcka för backningssträckan behöver inte upprätthål-
+las.
+Vid backning utan uppsikt, gäller dessutom följande i system E3, i 
+stället för motsvarande bestämmelser för system E2:
+Om det på backningssträckan finns någon plankorsning med väg-
+skyddsanläggning får backning över plankorsningen inte medges.
+  43  438E Tågfärd - System E2 och E3, B Tillägg för system E3  
+2  Körtillstånd
+2.1  PÅBÖRJA TÅGFÄRD
+Anmälan innan tågfärd påbörjas
+Vid den driftplats där tågfärden påbörjas ska föraren innan avgång 
+alltid anmäla till tågklareraren om fordon har lämnats på huvudspår 
+eller inte enligt något av följande exempel:
+Inga fordon lämnas kvar efter tåg 11 på spår 1 i A-stad.  
+Fordon lämnas kvar hinderfritt på spår 1 i A-stad. 
+Fordon lämnas kvar på spår 1 och 2 i A-stad.
+Tågklareraren ska dokumentera anmälan. Det sista exemplet avser 
+när fordon inte står hinderfritt och anmälan därför ska göras för 
+samtliga spår för vilka fordon hindrar trafik.
+Anmälan ska avse hela det spår där tåget står, oavsett om de fordon 
+som står kvar har ingått i det egna tågsättet eller inte. Om tågklarera-
+ren inte får någon anmälan ska hen förutsätta att fordon har lämnats 
+kvar på det spåravsnitt där tåget stod före avgången.
+Tågklareraren ska separatmarkera det spåravsnitt där fordon har 
+lämnats kvar eller där tågklareraren ska förutsätta att fordon har 
+lämnats kvar.
+  4544    45 8E Tågfärd - System E2 och E3, B Tillägg för system E3
+3  Genomföra Tågfärd
+3.1  TÅGFÄRDENS STÖRSTA TILLÅTNA HASTIGHET
+Om en V-signal eller V-försignal inte syns vid orienteringstavlan för 
+vägskyddsanläggningen på grund av besvärliga siktförhållanden, ska 
+föraren ge ljudsignalen ”tåg kommer” upprepade gånger.
+3.5  PASSAGE AV SYSTEMGRÄNS
+Om en tågfärd ska passera gränsen från ett annat trafikeringssystem 
+in till system E3 gäller motsvarande regler som för att passera en 
+gräns in till system E2.
+3.7  ÄNDRING AV SAMMANSÄTTNING PÅ DRIFTPLATS
+Anmälan före avkoppling av fordon på huvudspår
+Om fordon kopplas av från ett tågsätt och lämnas på ett huvudspår 
+utan att tågfärden ska övergå i växling, ska föraren anmäla detta till 
+tågklareraren innan fordonen får kopplas av. Anmälan får göras först 
+efter att tåget har stannat på driftplatsen.
+Anmälan efter växling med tågsättet
+Om växling med tågsättet har ägt rum under tågfärdens uppehåll på 
+en driftplats ska föraren före avgång alltid anmäla till tågklareraren 
+om fordon lämnas kvar på huvudspår eller inte enligt reglerna under 
+rubriken 2.1 Påbörja tågfärd, Anmälan innan tågfärd börjar.
+     Föraren
+• tar kontakt med tågklareraren
+• anmäler: 
+Fordon från tåg 00 kommer att lämnas kvar hinderfritt på spår 1 i 
+A-stad.
+Tågklareraren
+• separatmarkerar angivet spår
+• lämnar föraren tillstånd att koppla av och lämna 
+fordon: 
+Fordon får lämnas kvar hinderfritt från tåg 00 
+på spår 1 i A-stad.
+ Föraren
+• repeterar meddelandet
+• kopplar av fordonen och förstänger dem enligt reglerna i modul 
+11 Broms.
+00 är tågfärdens beteckning
+  45  458E Tågfärd - System E2 och E3, B Tillägg för system E3  
+Anmälan ska avse hela det spåravsnitt där tåget står, alltså när fordon 
+står kvar oavsett om dessa har ingått i det egna tågsättet eller inte.
+Om tågklareraren inte får någon anmälan efter att ett tåg har växlat, 
+ska hen förutsätta att fordon lämnas kvar på det spåravsnitt där tåget 
+stod före avgången.
+Tågklareraren ska separatmarkera det spåravsnitt där fordon har 
+lämnats kvar eller där tågklareraren ska förutsätta att fordon har 
+lämnats kvar.
+  4746    47 8E Tågfärd - System E2 och E3, B Tillägg för system E3
+4  Särfall
+4.5  PLANKORSNING
+I stället för bestämmelserna för system E2 i kapitel A, i avsnitt 4.5 
+Plankorsning gäller följande för system E3.
+Signal visar ”stopp före plankorsningen”
+Om föraren ser att en V-försignal eller en V-signal visar ”stopp före 
+plankorsningen” när tåget har passerat en orienteringstavla för 
+en vägskyddsanläggning, ska föraren genast börja bromsa och ge 
+ljudsignalen ”tåg kommer” upprepade gånger. Samma sak gäller om 
+hyttsignaleringen visar ”stopp före plankorsningen” eller om hastig-
+hetsnedsättning till 20 km/tim signaleras utan att det finns angivet i 
+order eller linjeboken.
+Om föraren inte kan se vad V-försignalen eller V-signalen visar när 
+tåget passerar orienteringstavlan ska hen ge ljudsignalen ”tåg kom-
+mer” upprepade gånger. Föraren behöver då inte börja bromsa förrän 
+hen ser att V-försignalen eller V-signalen visar ”stopp före plankors-
+ningen”.
+”Tåg kommer” behöver inte ges om föraren är säker på att tåget kan 
+stanna före plankorsningen. Om föraren ser att V-signalen har växlat 
+till ”passera” får bromsningen hävas, ljudsignaleringen upphöra och 
+tåget fortsätta.
+Om en V-signal visar ”stopp före plankorsningen” ska föraren om 
+möjligt stanna tåget före plankorsningen. När tåget har stannat får 
+det fortsätta förbi plankorsningen när föraren har förvissat sig som 
+att detta kan ske utan fara. Ljudsignalen ”tåg kommer” ska ges upp-
+repade gånger från igångsättningen tills tåget har kommit fram till 
+plankorsningen. 
+Föraren ska snarast anmäla fel på vägskyddsanläggningens funktion 
+till tågklareraren.
+Tåget har fått säkerhetsorder om att en vägskyddsanläggning är 
+felaktig
+Om tåget har fått en säkerhetsorder om fel på en vägskyddsanlägg-
+ning ska föraren stanna tåget omedelbart före plankorsningen.
+Därefter får tåget fortsätta, sedan föraren har förvissat sig om att 
+inget hinder finns. ”Tåg kommer” ska ges upprepade gånger. Om en 
+säkerhetsorder innehåller besked om att det finns en vägvakt vid 
+plankorsningen, får tåget fortsätta utan att stanna när föraren ser att 
+vägvakten har varnat vägtrafiken. Hastigheten får i samtliga fall vara 
+högst 40 km/tim när det främsta fordonet passerar korsningen.
+  47  478E Tågfärd - System E2 och E3, B Tillägg för system E3  
+Om tåget har fått en säkerhetsorder om fel på en V-försignal, ska fö-
+raren anpassa körningen så att hen kan stanna tåget omedelbart före 
+plankorsningen om V-signalen visar ”stopp före plankorsningen”.
+Om tåget har fått en säkerhetsorder om fel på en V-signal får tåget 
+fortsätta utan att stanna om föraren ser att V-signalen visar ”passera” 
+och att anläggningen varnar vägtrafikanter.
+4.9  TÅGET KAN INTE TA EMOT TEKNISKT KÖRBESKED
+Om föraren upptäcker att det blir fel på tågskyddssystemet i fordonet 
+så att det inte kan ta emot något tekniskt körbesked får tåg på linjen 
+i system E3 inte gå längre än till den närmaste driftplatsen. Tåget får 
+inte lämna en driftplats om det inte kan ta emot tekniskt körbesked.
+4.14  FORDON FRÅN TÅG MÅSTE LÄMNAS KVAR PÅ LINJEN
+När tågklareraren har tagit emot en anmälan om att fordon har läm-
+nats kvar på linjen ska hen utöver att avspärra även separatmarkera 
+det spåravsnitt där fordon har lämnats.
+4.16  BACKNING VID TÅGFÄRD
+Driftläge vid backning
+Backning med uppsikt av signalgivare eller utan uppsikt i system E3 
+ska genomföras endast i driftläge ”nödbackning”.
+Tågklarerarens kontroll och säkrande av backningssträckan
+Vid backning med uppsikt av signalgivare och vid backning utan 
+uppsikt gäller följande i system E3:
+Backningssträckan ska vara säkrad mot andra färder genom att en 
+backningstågväg är låst på hela backningssträckan i backningsrikt-
+ningen. Skyddsträcka för backningssträckan behöver inte upprätthål-
+las.
+Vid backning utan uppsikt, gäller dessutom följande i system E3, i 
+stället för motsvarande bestämmelser för system E2:
+Om det på backningssträckan finns någon plankorsning med väg-
+skyddsanläggning får backning över plankorsningen inte medges.
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

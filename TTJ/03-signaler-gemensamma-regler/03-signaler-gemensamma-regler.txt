@@ -1,0 +1,2288 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+Modul 3
+Signaler – Gemensamma regler
+2  3 Signaler – Gemensamma regler
+TDOK 2019:0052 - Modul 3 Signaler  - Gemensamma regler, version 4
+33 Signaler – Gemensamma regler
+Innehåll
+Inledning 7
+A Allmänna anvisningar 9
+1 Allmänt 10
+1.1 UTTRYCK OCH BETYDELSE 10
+1.2 SYMBOLER FÖR FAST OCH BLINKANDE SKEN 10
+1.3 HANDSIGNALER OCH MUNTLIG SIGNALGIVNING 10
+1.4 PLACERINGSREGLER 11
+1.5 OGILTIG SIGNAL 11
+1.6 FELAKTIG ELLER SAKNAD SIGNAL 12
+B Tillåta och styra rörelser 13
+C Hyttsignalering 15
+D Skydd av punkter på banan 17
+1 Signaler för vägskyddsanläggning 18
+1.1 VÄGSKYDDSSIGNAL (V-SIGNAL) 18
+1.2 VÄGSKYDDSFÖRSIGNAL (V-FÖRSIGNAL) 19
+1.3 TAVLA ”VÄGSKYDDSANLÄGGNING” 20
+1.4 ORIENTERINGSTAVLA FÖR VÄGSKYDDSANLÄGGNING 21
+1.5 SIGNALER FÖR VÄGSKYDDSANLÄGGNING  
+ – INFORMATION FRÅN TÅGSKYDDSSYSTEMET 22
+1.6 HIS-TAVLA 22
+2 Signaler för skredvarning 23
+2.1 SKREDVARNINGSSTOPPLYKTA 23
+2.2 SKREDVARNINGSFÖRSIGNAL 23
+2.3 SIGNALER FÖR SKREDVARNING  
+ – INFORMATION FRÅN TÅGSKYDDSSYSTEMET 24
+3 Brosignal 25
+3.1 SLÄCKT, OTYDLIG ELLER FELAKTIG BROSIGNAL 25
+4 Signaler för tunnelportar 26
+4.1 PORTKONTROLLSIGNAL 26
+4.2 PORTKONTROLLFÖRSIGNAL 26
+4.3 PORTSIGNALER – INFORMATION FRÅN TÅGSKYDDSSYSTEMET 27
+4.4 SLÄCKT, OTYDLIG ELLER FELAKTIG PORTKONTROLLSIGNAL 27
+5 Signaler för skydd av andra punkter på banan 28
+5.1 SPÅRSPÄRRSKÄRM 28
+5.2 HINDERSTOPPLYKTA 29
+5.3 HINDERTAVLA 29
+5.4 TAVLA ”RÖRLIG KORSNING” 30
+5.5 PLOGLYFTTAVLA 30
+4  3 Signaler – Gemensamma regler
+6 Växelsignaler 31
+6.1 VÄXELSKÄRM 31
+6.2 VÄXELSIGNAL (TABLÅSIGNAL) 32
+6.3 HINDERPÅLE 33
+7 Signaler för eldriften 34
+7.1 ELSPÄRRSIGNAL 34
+7.2 NEDKOPPLINGSTAVLA 35
+7.3 STRÖMBEGRÄNSNINGSTAVLA 36
+7.4 URKOPPLINGSTAVLA OCH INKOPPLINGSTAVLA 36
+7.5 STOPPFÖRBUDSTAVLA 37
+E Handsignal ”stopp” 39
+1.1 RÖRLIG STOPPSIGNAL 40
+1.2 STILLAHÅLLEN STOPPSIGNAL 40
+F Uppehåll, växling och bromsprovning 41
+1 Signaler vid trafikutbyte med resandetåg 42
+1.1 AVGÅNG 42
+1.2 ”KLART FÖR AVGÅNG” FRÅN FÖRAREN 43
+1.3 KLART 44
+2 Påstigningssignal 45
+3 Signaler för att leda växling 46
+3.1 FRAMÅT 46
+3.2 BACK 47
+3.3 SAKTA 48
+3.4 ÖKA HASTIGHETEN 49
+3.5 RÖRLIG STOPPSIGNAL 50
+3.6 ”STOPP” FRÅN RANGERSIGNAL 51
+3.7 KOPPLET 51
+3.8 SKJUTS 52
+4 Signaler för provning av bromsen 53
+4.1 BROMSA 53
+4.2 LOSSA 54
+4.3 KLART 55
+G Övrig information 57
+1 Signaltavlor för information om platser och gränser 58
+1.1 ORIENTERINGSTAVLA FÖR TRAFIKPLATS 58
+1.2 SYSTEMGRÄNSTAVLA 59
+1.3 ORIENTERINGSTAVLA FÖR SYSTEMGRÄNS 60
+1.4 TAVLA ”GRÄNS MOT DRIFTPLATSDEL” 60
+1.5 TAVLA ”GRÄNS MOT DRIFTPLATS” 61
+1.6 KILOMETERTAVLA 61
+1.7 LUTNINGSTAVLA 62
+1.8 DELOMRÅDESTAVLA 63
+1.9 ORIENTERINGSTAVLA FÖR DETEKTORANLÄGGNING 63
+1.10 SPÅRNUMMERTAVLA 63
+53 Signaler – Gemensamma regler
+2 Signaltavlor för utmärkning av tågs stopplats 64
+2.1  UPPEHÅLLSTAVLA (U-TAVLA) 64
+2.2 STOPPLATSTAVLA 65
+3 Signaler för varning och information 66
+3.1 LJUDSIGNALER 66
+3.2 LJUDSIGNALTAVLA 67
+3.3 FRONTSIGNAL OCH SLUTSIGNAL 68
+3.4 FRAMÄNDESSIGNAL OCH BAKÄNDESSIGNAL VID VÄXLING 70
+3.5 KLART – ALLMÄN BETYDELSE 71
+3.6 LÄGG OM VÄXELN 72
+3.7 UTRYM SPÅRET 72
+4 Signaler vid fara 73
+4.1 RÖRLIG STOPPSIGNAL 73
+4.2 BLINKANDE FRONTLJUS 74
+4.3 LJUDSIGNAL ”FARA” 74
+H Äldre signaleringsformer 75
+J Tvåskenssignalering 77
+6  3 Signaler – Gemensamma regler
+73 Signaler – Gemensamma regler
+Inledning
+Denna modul innehåller beskrivningar med betydelser för de signaler som 
+gäller alla trafikeringssystem. Som tillägg till denna modul finns moduler som 
+presenterar signaler, betydelser och hyttsignaler som gäller specifikt inom ett 
+trafikeringssystem.
+8  3 Signaler – Gemensamma regler
+93 Signaler – Gemensamma regler, A Allmänna anvisningar
+A Allmänna anvisningar
+10  3 Signaler – Gemensamma regler, A Allmänna anvisningar
+1 Allmänt
+1.1 UTTRYCK OCH BETYDELSE
+Med ”kör” menas i denna bilaga alla de signalbesked som inleds med 
+”kör”, alltså även ”kör 40”, ”kör 80”, ”kör” i huvuddvärgsignaler och 
+alla dessa signalbilder kombinerade med försignalbesked. På samma 
+sätt menas med ”kör 80” och ”kör 40” alla de signalbesked som inne-
+håller ”kör 80” respektive ”kör 40” med olika försignalbesked och 
+inklusive huvuddvärgsignalbesked.
+På motsvarande sätt ska uttrycket ”rörelse tillåten” tolkas. Det inne-
+fattar alltså även till exempel ”rörelse tillåten, hinder finns”.
+1.2 SYMBOLER FÖR FAST OCH BLINKANDE SKEN
+Olika symboler används för fast och blinkande sken.
+3 Signaler  - Gemensamma regler, A Allmänna anvisningar
+11  
+1 Allmänt
+1.1 UTTRYCK OCH BETYDELSE
+Med ”kör” menas i denna bilaga alla de signalbesked som inleds med ”kör”, alltså även 
+”kör 40”, ”kör 80”, ”kör” i huvuddvärgsignaler och alla dessa signalbilder kombine-
+rade med försignalbesked. På samma sätt menas med ”kör 80” och ”kör 40” alla de 
+signalbesked som innehåller ”kör 80” respektive ”kör 40” med olika försignalbesked 
+och inklusive huvuddvärgsignalbesked.
+På motsvarande sätt ska uttrycket ”rörelse tillåten” tolkas. Det innefattar alltså även 
+till exempel ”rörelse tillåten, hinder finns”.
+1.2 SYMBOLER FÖR FAST OCH BLINKANDE SKEN
+Olika symboler används för fast och blinkande sken
+1.3 HANDSIGNALER OCH MUNTLIG SIGNALGIVNING
+Signaler ges ibland på olika sätt i ljus eller mörker. Dagsignal används vid dagsljus 
+eller motsvarande goda ljusförhållanden. Nattsignal ska användas när dagsignal inte 
+kan ses tydligt.
+Handsignaler ska ges tydligt. Det innebär att signalgivaren ger en signal tills signal-
+mottagaren börjar lyda signalen eller besvarar den. Signalgivaren måste placera sig så 
+att det klart framgår för vem signalen gäller. Det är särskilt viktigt när det finns flera 
+förarbemannade fordon nära varandra. Den som ska ge handsignaler är ansvarig för 
+att rätt signalredskap finns till hands. Signalredskap får inte placeras eller bäras så att 
+en signal ges oavsiktligt. I en lykta för handsignalering får färgat sken bara visas när 
+signalgivaren ska ge signal med detta sken.
+Muntlig signalgivning kan ersätta handsignaler. Detta förutsätter att signalgivaren 
+och signalmottagaren kan tala med varandra, direkt eller via en dubbelriktad sluten 
+talförbindelse. När muntlig signal ges, ska signalgivaren tydligt uttala signalbeskedet, 
+till exempel Framåt.
+Avvikelser från dessa regler anges i reglerna för respektive handsignal. 
+Fast sken
+Blinkande sken
+Fast sken 
+Fast sken
+Blinkande sken
+1.3 HANDSIGNALER OCH MUNTLIG SIGNALGIVNING
+Signaler ges ibland på olika sätt i ljus eller mörker. Dagsignal används 
+vid dagsljus eller motsvarande goda ljusförhållanden. Nattsignal ska 
+användas när dagsignal inte kan ses tydligt.
+Handsignaler ska ges tydligt. Det innebär att signalgivaren ger en 
+signal tills signalmottagaren börjar lyda signalen eller besvarar den. 
+Signalgivaren måste placera sig så att det klart framgår för vem sig-
+nalen gäller. Det är särskilt viktigt när det finns flera förarbemannade 
+fordon nära varandra. Den som ska ge handsignaler är ansvarig för 
+att rätt signalredskap finns till hands. Signalredskap får inte placeras 
+eller bäras så att en signal ges oavsiktligt. I en lykta för handsigna-
+lering får färgat sken bara visas när signalgivaren ska ge signal med 
+detta sken.
+Muntlig signalgivning kan ersätta handsignaler. Detta förutsätter att 
+signalgivaren och signalmottagaren kan tala med varandra, direkt el-
+ler via en dubbelriktad sluten talförbindelse. När muntlig signal ges, 
+ska signalgivaren tydligt uttala signalbeskedet, till exempel Framåt.
+Avvikelser från dessa regler anges i reglerna för respektive hand-
+signal.
+113 Signaler – Gemensamma regler, A Allmänna anvisningar
+1.4 PLACERINGSREGLER
+Signaler placeras normalt till vänster om spåret och gäller bara ett 
+spår. Om det bara finns ett spår kan en signal även placeras till höger 
+om spåret. 
+Normala placeringsregler vid flera spår i bredd
+Vid flera spår i bredd står signaler och tavlor i regel till vänster men 
+kan även stå till höger. Vid flera spår i bredd står de
+• till vänster om spåret längst till vänster
+• till vänster om mellanliggande spår
+• till höger om spåret längst till höger men kan även stå till vän-
+ster om det spåret.
+Avvikande placeringsregler vid flera spår i bredd
+Om en signal eller tavla står på motsatt sida om spåret än vad som 
+anges i de normala placeringsreglerna är den försedd med en pil-
+skylt.
+Betydelse
+Pil i vit ruta
+Pilskylt
+Signalinrättningen eller signaltavlan gäller för det spår som pilen 
+pekar mot.
+För vissa signaler och tavlor gäller att pilskylt inte används eller att 
+signalen eller tavlan kan gälla för flera spår i bredd. Det står i anslut-
+ning till betydelsen för respektive signal eller tavla.
+1.5 OGILTIG SIGNAL
+Att en signalinrättning eller signaltavla är ogiltig innebär att den ska 
+betraktas som obefintlig. Detta markeras genom att den är försedd 
+med en ogiltighetsskylt, är övertäckt eller är vriden bort från spåret.
+Betydelse
+12   3 Signaler  - Gemensamma regler, A Allmänna anvisningar12  
+1.4 PLACERINGSREGLER
+Signaler placeras normalt till vänster om spåret och gäller bara ett spår. 
+Om det bara finns ett spår kan en signal även placeras till höger om 
+spåret. 
+Normala placeringsregler vid flera spår i bredd
+Vid flera spår i bredd står signaler och tavlor i regel till vänster men 
+kan även stå till höger. Vid flera spår i bredd står de
+• till vänster om spåret längst till vänster
+• till vänster om mellanliggande spår
+• till höger om spåret längst till höger men kan även stå till vänster 
+om det spåret.
+Avvikande placeringsregler vid flera spår i bredd
+Om en signal eller tavla står på motsatt sida om spåret än vad som ang-
+es i de normala placeringsreglerna är den försedd med en pilskylt.
+För vissa signaler och tavlor gäller att pilskylt inte används eller att sig-
+nalen eller tavlan kan gälla för flera spår i bredd. Det står i anslutning 
+till betydelsen för respektive signal eller tavla.
+1.5 OGILTIG SIGNAL
+Att en signalinrättning eller signaltavla är ogiltig innebär att den ska 
+betraktas som obefintlig. Detta markeras genom att den är försedd med 
+en ogiltighetsskylt, är övertäckt eller är vriden bort från spåret.
+1.6 FELAKTIG ELLER SAKNAD SIGNAL
+Den som upptäcker ett fel på en signal eller att en signal saknas ska 
+anmäla det till tågklareraren.
+Betydelse
+Signalinrättningen eller signaltavlan gäller för det 
+spår som pilen pekar mot.Pil i vit ruta
+Pilskylt
+Betydelse
+Signalinrättningen eller signaltavlan är ogiltig.
+Ogiltighetsskylt
+OgiltighetsskyltOgiltighetsskylt
+Signalinrättningen eller signaltavlan är ogiltig.
+12  3 Signaler – Gemensamma regler, A Allmänna anvisningar
+1.6 FELAKTIG ELLER SAKNAD SIGNAL
+Den som upptäcker ett fel på en signal eller att en signal saknas ska 
+anmäla det till tågklareraren.
+133 Signaler – Gemensamma regler, B Tillåta och styra rörelser
+B Tillåta och styra rörelser
+Bestämmelser för att tillåta och styra rörelser finns i  
+modul 3E Signaler – System E2 och E3 och i  
+modul 3HMS Signaler – System H, M och S.
+14  3 Signaler – Gemensamma regler, B Tillåta och styra rörelserr
+153 Signaler – Gemensamma regler, C Hyttsignalering
+C Hyttsignalering
+Bestämmelser för hyttsignalering finns i 
+modul 3E Signaler – System E2 och E3 och i  
+modul 3HMS Signaler – System H, M och S.
+16  3 Signaler – Gemensamma regler, C Hyttsignalering
+173 Signaler – Gemensamma regler, D Skydd av punkter på banan
+D Skydd av punkter på 
+banan
+I detta kapitel beskrivs de yttre signaler som ges till trafikverksamhe-
+ter från infrastrukturförvaltaren och trafikledningen i syfte att skydda 
+punkter på banan.
+18  3 Signaler – Gemensamma regler, D Skydd av punkter på banan
+1 Signaler för 
+vägskyddsanläggning
+1.1 VÄGSKYDDSSIGNAL (V-SIGNAL)
+Det finns V-signaler vid plankorsningar som har en vägskyddsanlägg-
+ning. V-signaler har i regel en gemensam ljusöppning för rött och vitt 
+sken. Det förekommer dock även V-signaler med olika ljusöppningar 
+för rött och vitt sken, placerade lodrätt eller vågrätt. V-signalerna är 
+försedda med en gul fyrkantig skylt med symbolen ”V”.
+V-signalen är placerad strax före eller bortom plankorsningen
+Följande undantag förekommer dock:
+• På sidospår förekommer plankorsningar med vägskyddsan-
+läggningar utan V-signal, så kallad förenklad bevakning.
+• En vägskyddsanläggning vid en plankorsning som endast är 
+avsedd för gång- och cykeltrafik kan sakna V-signal.
+• En V-signal kan undantagsvis finnas vid en plattformsöver-
+gång eller gångvägskorsning. (Det som fortsättningsvis sägs 
+om plankorsningar gäller då även plattformsövergångar eller 
+gångvägskorsningar.)
+• I system E2 och E3 kan det finnas en tavla ”vägskyddsanlägg-
+ning” i stället för V-signal.
+Vid behov kan det på längre avstånd före en plankorsning finnas 
+ytterligare en eller eller flera V-signaler. Som en avvikelse från de 
+normala placeringsreglerna gäller att en V-signal som står mellan 
+två spår gäller för båda spåren, om inte en pilskylt anger vilket av de 
+båda spåren som signalen gäller för.
+Före en plankorsning med en V-signal finns det i vissa fall en orien-
+teringstavla för vägskyddsanläggning och i vissa fall en V-försignal. 
+Avståndet från orienteringstavlan till plankorsningen är i regel 
+tillräckligt för att ett tåg eller spärrfärdssätt ska kunna bromsas till 
+stopp före plankorsningen, medan avståndet från V-försignalen till 
+plankorsningen inte är det.
+193 Signaler – Gemensamma regler, D Skydd av punkter på banan
+Betydelse
+Stopp före plankorsning
+V
+ 
+V-signal  
+”stopp före  
+plankorsningen”
+Vid tågfärd i säkrad rörelse ska tåget om möjligt stanna 
+föreplankorsningen. 
+Vid växling och spärrfärd samt vid tågfärd i siktrörelse ska 
+fordonssättet stanna före plankorsningen. 
+När fordonssättet har stannat vid plankorsningen får det 
+fortsätta sedan reglerna för respektive färd har tillämpats.
+passera
+V
+ 
+V-signal ”passera”
+Vägskyddsanläggningen spärrar vägtrafiken. Plankors-
+ningen får passeras.
+Släckt, otydlig eller felaktig V-signal
+Om en V-signal är släckt eller visar en otydlig eller felaktig signal-
+bild ska det jämställas med att den visar ”stopp före plankors- 
+ningen”.
+1.2 VÄGSKYDDSFÖRSIGNAL (V-FÖRSIGNAL)
+Betydelse
+Stopp före plankorsning
+ 
+V-försignal 
+”stopp före 
+ plankorsningen”
+Räkna med att den följande V-signalen visar ”stopp före 
+plankorsningen”.
+passera
+ 
+V-försignal  
+”passera”
+Räkna med att den följande V-signalen visar ”passera”.
+I system E2 finns inga V-försignaler.
+20  3 Signaler – Gemensamma regle, D Skydd av punkter på bananr
+Tilläggsskylt för flera plankorsningar
+En V-försignal kan försignalera V-signaler vid fler plankorsningar än 
+en. V-försignalen är då försedd med en tilläggsskylt som anger hur 
+många plankorsningar som signalen försignalerar.
+Betydelse
+Gäller
+2 vägar
+Tilläggstavla för V-försignal...
+ 
+Exempel på 
+ tilläggsskylt för 
+flera plankorsningar
+Tilläggsskylt för en V-försignal som gäller flera plankors-
+ningar.
+Släckt, otydlig eller felaktig V-försignal
+Om en V-försignal är släckt eller om den visar en otydlig eller felaktig 
+signalbild ska det jämställas med att den visar ”stopp före plankors-
+ningen”.
+1.3 TAVLA ”VÄGSKYDDSANLÄGGNING”
+I system E2 och E3 kan det vid en plankorsning med vägskyddsan-
+läggning som signaleras med hyttsignalbesked finnas en tavla ”väg-
+skyddsanläggning” i stället för en V-signal.
+Tavlan är placerad strax före plankorsningen.
+Betydelse
+ 
+Tavla ”vägskydds-
+anläggning”
+Om en färd har fått signalbeskedet ”stopp före plankors-
+ningen” eller hastighetsbesked ”20 km/tim”, ska föraren 
+om möjligt stanna färden före plankorsningen. Färden får 
+fortsätta när föraren har förvissat sig om att detta kan ske 
+utan fara. 
+Om en färd framförs utan tekniskt körbesked ska föraren 
+stanna färden före plankorsningen. Färden får fortsätta när 
+föraren har förvissat sig om att detta kan ske utan fara.
+Som en avvikelse från de normala  placeringsreglerna gäller att en 
+tavla ”vägskyddsanläggning” som står mellan två spår gäller för 
+båda spåren, om inte en pilskylt anger vilket av de båda spåren som 
+signalen gäller för.
+213 Signaler – Gemensamma regler, D Skydd av punkter på banan
+1.4 ORIENTERINGSTAVLA FÖR VÄGSKYDDSANLÄGGNING
+En orienteringstavla för en vägskyddsanläggning orienterar om en 
+följande V-försignal eller V-signal.
+På huvudspår markerar orienteringstavlan den punkt där föraren vid 
+säkrad rörelse ska kontrollera vad den följande V-försignalen eller 
+V-signalen visar.
+Orienteringstavlan finns i regel inte i följande fall:
+• om det finns beroende mellan vägskyddsanläggningen och en 
+huvudsignal, så att huvudsignalen inte kan visa ”kör” utan att 
+V-signalen visar ”passera”
+• om den största tillåtna hastigheten över plankorsningen är 
+högst  
+40 km/tim
+• före vissa vägskyddsanläggningar där det mot vägen finns en-
+dast ljud- och ljussignaler och där V-försignal saknas.
+• i system E2
+Om orienteringstavlan bara gäller vid rörelse från eller till ett visst 
+spår, är den försedd med en tilläggsskylt ”inskränkning”.
+Betydelse
+Anger den punkt där man...
+V
+ 
+Orienteringstavla 
+för vägskyddsan-
+läggning
+Anger den punkt där man kan förvänta sig att den följande 
+V-försignalen och V-signalen ska ha växlat till ”passera”.
+Vid tågfärd och spärrfärd ska föraren vid orienteringstavlan 
+kontrollera att den följande V-försignalen eller  V-signalen 
+visar ”passera”. Om signalen inte visar ”passera” ska åtgär-
+der vidtagas enligt reglerna för respektive färd.
+Vid tågfärd och spärrfärd...
+V
+Mot
+Kua
+ 
+Orienteringstavla 
+för vägskydds-
+anläggning 
+med tilläggskylt 
+ ”inskränkning”
+22  3 Signaler – Gemensamma regler, D Skydd av punkter på banan
+1.5 SIGNALER FÖR VÄGSKYDDSANLÄGGNING – 
+INFORMATION FRÅN TÅGSKYDDSSYSTEMET
+System H och M
+Vissa vägskyddsanläggningar i system H och M är ATC-övervakade, 
+vilket i så fall anges i linjeboken. Om V-signalen visar ”stopp före 
+plankorsningen” lämnas ATC-målinformation ”vänta stopp” så långt 
+före plankorsningen att tåget eller spärrfärdssättet kan stannas före 
+denna. 
+Tågskyddssystemet övervakar bromsning ned till den övervaknings-
+hastighet som anges med ett särskilt ATC-besked (exempel: ”4H” för 
+40 km/tim).
+System E2
+Vägskyddsanläggningarna i system E2 övervakas av tågskyddssyste-
+met. Om vägskyddsanläggningen inte varnar vägtrafikanterna lämnas 
+beskedet ”stopp före plankorsningen” så långt före plankorsningen 
+att tåget eller spärrfärden kan stanna före denna.
+1.6 HIS-TAVLA
+Det finns vägskyddsanläggningar som är utrustade med hastighetsin-
+formationssystem (HIS) för tidigare aktivering av vägskyddsanlägg-
+ningen för tåg med hög hastighet.
+En HIS-tavla utmärker den plats på banan där givare är placerade för 
+den tidigarelagda aktiveringen av vägskyddsanläggningen.
+Betydelse
+3 Signaler  - Gemensamma regler, D Skydd av punkter på banan 25  
+1.5 SIGNALER FÖR VÄGSKYDDSANLÄGGNING  
+– INFORMATION FRÅN TÅGSKYDDSSYSTEMET
+System H och M
+Vissa vägskyddsanläggningar i system H och M är ATC-övervakade, 
+vilket i så fall anges i linjeboken. Om V-signalen visar ”stopp före plan-
+korsningen” lämnas ATC-målinformation ”vänta stopp” så långt före 
+plankorsningen att tåget eller spärrfärdssättet kan stannas före denna. 
+Tågskyddssystemet övervakar bromsning ned till den övervakningshas-
+tighet som anges med ett särskilt ATC-besked (exempel: ”4H” för 40 
+km/tim).
+System E2
+Vägskyddsanläggningarna i system E2 övervakas av tågskyddssystemet. 
+Om vägskyddsanläggningen inte varnar vägtrafikanterna lämnas beske-
+det ”stopp före plankorsningen” så långt före plankorsningen att tåget 
+eller spärrfärden kan stanna före denna.
+1.6 HIS-TAVLA
+Det finns vägskyddsanläggningar som är utrustade med hastighetsin-
+formationssystem (HIS) för tidigare aktivering av vägskyddsanlägg-
+ningen för tåg med hög hastighet.
+En HIS-tavla utmärker den plats på banan där givare är placerade för 
+den tidigarelagda aktiveringen av vägskyddsanläggningen.
+Betydelse
+Anger den lägsta hastighet som tåget måste hålla vid tavlan för 
+att vägskyddsanläggningen ska kunna aktiveras vid tavlan. 
+Om tavlan passeras med en lägre hastighet än tavlans hastig-
+hetsinformation kommer vägskyddsanläggningen att aktiveras 
+först vid nästa aktiveringspunkt. Om hastigheten efter passage 
+av tavlan ökas över den hastighet som anges på HIS-tavlan finns 
+det risk för att tågskyddssystemet ingriper med bromsning innan 
+vägskyddsanläggningen passeras.
+HIS-tavla 
+HIS
+144 
+km/h
+ 
+HIS-tavla
+Anger den lägsta hastighet som tåget måste hålla vid tavlan 
+för att vägskyddsanläggningen ska kunna aktiveras vid 
+tavlan.
+Om tavlan passeras med en lägre hastighet än tavlans 
+hastighetsinformation kommer vägskyddsanläggningen att 
+aktiveras först vid nästa aktiveringspunkt. Om hastigheten 
+efter passage av tavlan ökas över den hastighet som anges 
+på HIS-tavlan finns det risk för att tågskyddssystemet 
+ingriper med bromsning innan vägskyddsanläggningen 
+passeras.
+233 Signaler – Gemensamma regler, D Skydd av punkter på banan
+2 Signaler för skredvarning
+Före platser med en skredvarningsanläggning i system H och E2 
+finns det skredvarningsstopplyktor. I system H är de försignalerade 
+av skredvarningsförsignaler. Signalerna är normalt släckta. De är för-
+sedda med en gul fyrkantig skylt med text  ”Skredvarning” respek-
+tive ”Fsi Skredvarning” samt signalbeteckning. 
+När ”stopp, skredvarning” visas i en skredvarningsstopplykta i sys-
+tem H, kan den närmast föregående huvudsignalen inte visa ”kör”.
+2.1 SKREDVARNINGSSTOPPLYKTA
+Betydelse
+Stopp, skredvarning
+Skred-
+varning
+A
+ 
+Skredvarnings-
+stopplykta 
+”stopp, 
+skredvarning”
+Signalen får inte passeras utan särskilt medgivande av 
+tågklarerare.
+En skredvarningsstopplykta som är släckt saknar signalbetydelse.
+2.2 SKREDVARNINGSFÖRSIGNAL
+Betydelse
+Vänta stopp, skredvarning
+Fsi
+Skred-
+varning
+A
+ 
+Skredvarningsför-
+signal 
+”vänta stopp, 
+skredvarning”
+Räkna med att den följande skredvarningsstopplyktan visar 
+”stopp, skredvarning”.
+En skredvarningsförsignal som är släckt saknar signalbetydelse.
+24  3 Signaler – Gemensamma regler, D Skydd av punkter på banan
+2.3 SKREDVARNINGSANLÄGGNING – INFORMATION 
+FRÅN TÅGSKYDDSSYSTEMET
+ATC-område
+Inom ATC-område finns balisgrupper vid skredvarningsförsignaler 
+och skredvarningsstopplyktor. Balisgrupperna lämnar ATC-infor-
+mationen ”vänta stopp” respektive ”stopp” när ”stopp, skredvarning” 
+visas.
+När en skredvarningsförsignal som visar ”vänta stopp, skredvarning” 
+har passerats, visas ATC-förbeskedet ”vänta 00”, på samma sätt som 
+efter passage av en fristående försignal i ”vänta stopp”.
+Efter passage av en skredvarningsstopplykta som visar ”stopp, 
+skredvarning” visas ATC-huvudbeskedet ”stoppsignal passerad”, 
+på samma sätt som efter passage av en huvudsignal i ”stopp”. Detta 
+gäller tills det område som övervakas av skredvarningsanläggningen 
+har passerats.
+ETCS-område
+Ett larm från en skredvarningsanläggning inom ETCS-område med-
+för att,
+•  ett nytt tekniskt körbesked inte kan ges till en färd in väg in i 
+området,
+• ett redan utsänt tekniskt körbesked avkortas för en färd på väg 
+in i området,
+• det tekniska körbeskedet återkallas för en färd inne i området.
+253 Signaler – Gemensamma regler, D Skydd av punkter på banan
+3 Brosignal
+Brosignaler är ljussignaler som finns före rörliga broar. De är inte 
+försignalerade. 
+Brosignaler har i regel en gemensam ljusöppning för rött och vitt 
+sken. Det förekommer dock även brosignaler med olika ljusöppning-
+ar för rött och vitt sken, placerade lodrätt eller vågrätt. Brosignalerna 
+är försedda med en gul fyrkantig skylt med en symbol för rörlig bro. 
+Skylten är i regel placerad under bakgrundsskärmen.
+Närmast föregående huvudsignal kan inte visa ”kör” när ”stopp” 
+visas i en följande brosignal.
+Betydelse
+Stopp
+ 
+Brosignal ”stopp”
+Signalen får inte passeras utan särskilt medgivande av 
+tågklareraren.
+passera
+ 
+Brosignal ”passera” 
+Den rörliga bron är i kontroll och kan passeras.
+3.1 SLÄCKT, OTYDLIG ELLER FELAKTIG BROSIGNAL
+Om en brosignal är släckt eller visar en otydlig eller felaktig signal-
+bild ska det jämställas med att den visar ”stopp”.
+Undantag: Brosignaler kan ha en reservlampa som tänds vid fel på 
+den ordinarie signallampan. Reservlampan visar vitt sken och är 
+placerad på bakgrundsskärmen, omedelbart under den ordinarie 
+ljusöppningen. När reservlampan lyser ska det jämställas med att 
+brosignalen visar ”passera”.
+26  3 Signaler – Gemensamma regler, D Skydd av punkter på banan
+4 Signaler för tunnelportar
+Portkontrollsignaler finns framför tunnlar med portar. De är försig-
+nalerade av portkontrollförsignaler.
+4.1 PORTKONTROLLSIGNAL
+Betydelse
+Portkontrollsingnal
+Port Port
+ 
+Portkontroll signal 
+”passera”
+Signalen får passeras.
+Portkontrollsingnal
+Port Port
+ 
+Portkontrollsignal 
+”stopp”
+Signalen får passeras sedan föraren har konstaterat att 
+porten kan passeras.
+4.2 PORTKONTROLLFÖRSIGNAL
+Betydelse
+Portkontrollsingnal, Försingnal
+Port
+800 m
+ 
+Portkontroll-
+försignal 
+”vänta stopp”
+Räkna med att portkontrollsignalen visar ”stopp”.
+En portkontrolllförsignal som är släckt saknar signalbety-
+delse.
+273 Signaler – Gemensamma regler, D Skydd av punkter på banan
+4.3 PORTSIGNALER – INFORMATION FRÅN 
+TÅGSKYDDSSYSTEMET
+System H
+Om portkontrollsignalen visar ”stopp” lämnas ATC-målinformation 
+så långt före porten att tåget eller spärrfärdssättet kan stanna före 
+denna. Tågskyddssystemet övervakar bromsning ned till den hastig-
+het som anges med ett särskilt ATC-besked, ”4H” för 40 km/tim vid 
+ingångsporten respektive ”8H” för 80 km/tim vid utgångsporten.
+4.4 SLÄCKT, OTYDLIG ELLER FELAKTIG 
+PORTKONTROLLSIGNAL
+Om en portkontrollsignal är släckt eller visar en otydlig eller felaktig 
+signalbild ska det jämställas med att den visar ”stopp”.
+28  3 Signaler – Gemensamma regler, D Skydd av punkter på banan
+5 Signaler för skydd av 
+andra punkter på banan
+5.1 SPÅRSPÄRRSKÄRM
+Spårspärrskärmar kan finnas för att märka ut spårspärrar, växlar 
+som leder till urspårning och andra liknande rörliga objekt i spåret. 
+De kan också finnas för att märka ut stoppbockar eller andra fasta 
+hinder i sidospår.
+Spårspärrskärmar vid rörliga objekt är vridbara mekaniska signa-
+ler, i form av en skärm eller i form av en lykta som när nattsignaler 
+används är upplyst inifrån. Spårspärrskärmar vid fasta hinder är 
+signaltavlor.
+Betydelse
+Spårspärrskärm
+ 
+Stopp
+ 
+Spårspärrskärm
+ 
+Spårspärrskärm 
+”stopp” 
+Det objekt som spårspärrskärmen märker ut får inte pas-
+seras.
+En spårspärrskärm med vågrätt svart streck, placerad bred-
+vid spåret, gäller för spåren på båda sidor om signalen. En 
+spårspärrskärm med ett lutande svart streck gäller för det 
+spår som det svarta strecket lutar ned mot.
+Passera
+ 
+Spårspärrskärm 
+”passera” 
+Det objekt som spårspärrskärmen märker ut kan passeras.
+Spårspärrskärmar ska normalt inte kunna visa ”stopp” vid säkrad rö-
+relse. Skulle en spårspärrskärm oväntat visa ”stopp” ska föraren om 
+möjligt stanna tåget eller spärrfärdssättet före signalen och annars 
+snarast möjligt därefter.
+Avvikelse från de normala placeringsreglerna
+Pilskylt för avvikande sidoplacering används inte för spårspärrskär-
+mar.
+Vid spårspärrar som är placerade i växlar förekommer det att samma 
+spårspärrskärm gäller för flera spår som löper in i växeln.
+293 Signaler – Gemensamma regler, D Skydd av punkter på banan
+5.2 HINDERSTOPPLYKTA
+Hinderstopplyktor är ljussignaler som kan finnas för att skydda 
+hinder i sidospår, till exempel en återfjädrande växel som inte sluter 
+eller en vagnhallsport. De kan även markera stoppbockar som kan 
+utgöra slutpunkten för en tågfärdväg.
+Hinderstopplyktor kan vara tända eller släckta. Hinderstopplyktor 
+på stoppbockar är dock i regel alltid tända. Hinderstopplyktor kan ha 
+en liten eller en stor ljusöppning och kan ha eller sakna bakgrunds-
+skärm.
+Betydelse
+Stopp
+ 
+Hinderstopplykta 
+”stopp”
+Det objekt som hinderstopplyktan skyddar får bara pas-
+seras enligt reglerna för respektie färd.
+En hinderstopplykta som är släckt saknar signalbetydelse.
+5.3 HINDERTAVLA
+En flyttbar hindertavla används bland annat för att stänga av ett ofar-
+bart spår eller för att skydda en arbetsplats vid A-skydd.
+Hindertavlan är försedd med en anordning för att sätta fast tavlan på 
+rälen. Den kan också sitta på en stolpe. Hindertavlan placeras så att 
+tavlan befinner sig mellan rälerna i det spår som den gäller för.
+En fast placerad hindertavla kan finnas för att markera
+• fasta eller rörliga hinder i sidospår, till exempel en stoppbock, 
+vagnhallsport eller grind
+• en stoppbock som kan utgöra slutpunkten för en tågfärdväg.
+Betydelse
+Hindertavla: Stopp
+ 
+Hindertavla ”stopp”
+Tavlan får inte passeras. En flyttbar tavla får dock passeras 
+om tillsyningsmannen för den trafikverksamhet som tavlan 
+skyddar har medgett detta vid samråd.
+Flyttbara hindertavlor ska normalt inte förekomma vid säkrad rö-
+relse. Skulle en sådan påträffas oväntat ska föraren om möjligt stanna 
+färden före tavlan och annars snarast möjligt därefter. Innan färden 
+får fortsätta ska föraren undersöka om det finns något som hindrar 
+fortsatt färd.
+30  3 Signaler – Gemensamma regler, D Skydd av punkter på banan
+5.4 TAVLA ”RÖRLIG KORSNING”
+Tavla ”rörlig korsning” finns för att markera växlar som har en rörlig 
+korsningsspets.
+Betydelse
+Rörlig korsningRörlig korsning
+ 
+Tavla  
+”rörlig korsning”
+Växeln har en rörlig korsningsspets.
+5.5 PLOGLYFTTAVLA
+Ploglyfttavla finns på platser där snöplog eller spårrensare måste 
+lyftas för att skydda utrustning i spåret.
+Betydelse
+Tavlor för höjning av spårrensare
+ 
+Ploglyfttavla
+Snöplog och spårrensare ska lyftas.
+313 Signaler – Gemensamma regler, D Skydd av punkter på banan
+6 Växelsignaler
+Växelsignaler kan finnas för att ange vilket läge en växel intar. Vissa växelsig-
+naler visar ”stopp” när en växel inte är i kontroll eller när en medväxel ligger 
+fel.
+6.1 VÄXELSKÄRM
+Växelskärmar är vridbara mekaniska signaler i form av en skärm eller en 
+inifrån upplyst lykta.
+Betydelse
+Signalbesked
+ 
+”rakläge”
+Motväxel som ligger i rakläge.
+Signalbesked
+ 
+”rakläge”
+Medväxel som ligger i rakläge.
+Signalbesked
+ 
+”kurvläge,   
+vänsterläge”
+Motväxel som ligger i kurvläge och vänsterläge.Signalbesked
+ 
+”kurvläge,   
+högerläge”
+Motväxel som ligger i kurvläge och högerläge.
+Signalbesked
+ 
+”kurvläge”
+Medväxel som ligger i kurvläge.
+Rakläge innebär att växeln ligger till eller från växelns rakspår eller det minst 
+krökta spåret. Kurvläge innebär att växeln ligger till eller från växelns kurv-
+spår eller det mest krökta spåret.
+Avsteg från de normala placeringsreglerna
+Växelskärmen är placerad invid växelns tungspets till höger eller till vänster 
+om spåret. Pilskylt för avvikande sidoplacering används inte.
+32  3 Signaler – Gemensamma regler, D Skydd av punkter på banan
+6.2 VÄXELSIGNAL (TABLÅSIGNAL)
+Om en växelsignal av typen tablåsignal avser en motväxel är den i 
+regel placerad ett stycke före växeln.
+Vid en medväxel används i regel en växelsignal för vartdera spåret. 
+Signalerna är då placerade strax före hinderfrihetspunkten. I vissa 
+fall finns det vid en medväxel en gemensam växelsignal, placerad i 
+höjd med växeltungorna.
+Betydelse
+Rakläge
+ 
+”rakläge”
+Motväxel eller medväxel som ligger i rakläge.
+Rakläge
+ 
+”rakläge”
+Medväxel eller motväxel som ligger i rakläge.
+Kurvläge, 
+vänsterläge 
+”kurvläge, 
+ vänsterläge”
+Motväxel som ligger i kurvläge och vänsterläge.
+Kurvläge, 
+högerläge 
+”kurvläge, 
+ högerläge”
+Motväxel som ligger i kurvläge och högerläge.
+Kurvläge, 
+vänsterläge 
+”kurvläge, 
+ vänsterläge”
+Medväxel som ligger i kurvläge och vänsterläge och som 
+därmed leder från det högra spåret.
+Kurvläge, 
+högerläge
+ 
+”kurvläge,  
+högerläge”
+Medväxel som ligger i kurvläge och högerläge och som 
+därmed leder från det vänstra spåret.
+333 Signaler – Gemensamma regler, D Skydd av punkter på banan
+Betydelse
+Stopp
+ 
+”stopp”
+Vid en medväxel ska fordonssättet stannas före hinderfri-
+hetspunkten. Det får föras vidare sedan man har kontrol-
+lerat att inga fordon nalkas på det andra spåret. Växeln får 
+passeras sedan man har kontrollerat att den sluter.
+Vid en motväxel får fordonssättet föras förbi växelsignalen, 
+men det ska stannas före växeln. Växeln får passeras sedan 
+man har kontrollerat att den sluter.
+Rakläge innebär att växeln leder till eller från växelns rakspår eller 
+det minst krökta spåret. Kurvläge innebär att växeln leder till eller 
+från växelns kurvspår eller det mest krökta spåret.
+Det är inte alla växelsignaler som kan visa ”stopp”.
+Växelsignaler ska normalt inte kunna visa ”stopp” vid säkrad rörelse. 
+Skulle en växelsignal oväntat visa ”stopp” ska tåget eller spärrfärds-
+sättet om möjligt stannas före växeln.
+6.3 HINDERPÅLE
+En hinderpåle står mellan de sammanlöpande spåren vid en växel 
+eller spårkorsning.
+Betydelse
+Hinderpåle
+ 
+Hinderpåle”
+Anger var hinderfrihetspunkten mellan de sammanlöpande 
+spåren är belägen.
+Om det finns en huvudsignal, dvärgsignal eller skyddsstopplykta vid 
+eller strax intill hinderfrihetspunkten, finns det i regel ingen hinder-
+påle där. Även i andra fall kan hinderpåle saknas.
+34  3 Signaler – Gemensamma regle,r D Skydd av punkter på banan
+7 Signaler för eldriften
+Signaler för eldriften gäller endast för spårfordon som framförs med 
+uppfälld strömavtagare.
+7.1 ELSPÄRRSIGNAL
+Det finns av två typer av elspärrsignal: röd elspärrsignal och gul 
+elspärrsignal.
+Elspärrsignalerna är i regel signaltavlor, men de kan även förekomma 
+som en mekanisk signal i form av en skärm som vrids undan när 
+stoppbeskedet inte ska gälla.
+Tavlan eller skärmen har urtag som kan vara lodräta eller vågräta.
+En elspärrsignal som är placerad vid en motväxel kan vara försedd 
+med en tilläggskylt med en vågrät pil. Tavlan gäller då bara när väx-
+eln leder i den angivna riktningen.
+Tilläggsskylten är antingen vit med en svart pil eller svart med en vit 
+pil.
+Elspärrsignalen gäller vid växling samt vid tågfärd eller spärrfärd 
+som framförs som siktrörelse.
+Vid säkrad rörelse gäller inte elspärrsignaler.
+Röd elspärrsignal
+En röd elspärrsignal finns där kontaktledningen tar slut. Den kan 
+också finnas för att markera frånkopplade och jordade kontaktled-
+ningssektioner på sidospår.
+Betydelse
+Stopp
+ 
+Röd elspärrsignal 
+”stopp”
+Stopp
+ 
+Röd elspärrsignal 
+med tilläggsskylt 
+med pil ”stopp”
+För fordon med uppfälld strömavtagare: Uppfälld strömav-
+tagare får inte passera signalen.
+Om det finns en tilläggsskylt gäller beskedet ”stopp” endast 
+om motväxeln ligger i det läge (vänsterläge eller högerläge) 
+som pilen anger.
+353 Signaler – Gemensamma regler, D Skydd av punkter på banan
+Gul elspärrsignal
+En gul elspärrsignal finns för att markera uppställningsområden där 
+kontaktledningen normalt är spänningslös och kan vara jordad.
+Betydelse
+Villkorligt 
+Stopp 
+Gul elspärrsignal 
+”villkorligt stopp”
+Villkorligt
+Stopp
+ 
+Gul elspärrsignal 
+med tilläggsskylt 
+med pil ”villkorligt 
+stopp”
+Fordon med uppfälld strömavtagare får bara passera sig-
+nalen om tågklareraren eller tillsyningsmannen har lämnat 
+besked om att kontaktledningen är spänningssatt. 
+Om det finns en tilläggsskylt gäller beskedet ”villkorligt 
+stopp” endast om motväxeln ligger i det läge (vänsterläge 
+eller högerläge) som pilen anger.
+Avvikelse från normala placeringsregler
+Pilskylt för avvikande sidoplacering används inte. Elspärrsignaler 
+kan vara placerade i kontaktledningen.
+7.2 NEDKOPPLINGSTAVLA
+Nedkopplingstavlor används vid skyddssektioner och vid enkla sek-
+tionspunkter i kontaktledningen.
+Vid skyddssektioner som ibland är urkopplade och ibland inkopp-
+lade finns nedkopplingstavlor med en signallampa som är tänd när 
+skyddssektionen är spänningsförande.
+En skyddssektion som normalt är inkopplad behöver inte vara för-
+sedd med någon nedkopplingstavla när den är inkopplad. En tavla 
+sätts då upp när skyddssektionen tillfälligtvis kopplas ur. Sådana 
+skyddssektioner är angivna i linjeboken.
+Betydelse
+Nedkopplingstavla 
+utan signallampa
+ 
+Nedkopplings tavla 
+utan  signallampa 
+Nedkopplingstavla 
+med släkt
+ signallampa 
+Nedkopplingstavla 
+med släckt signal-
+lampa
+Slå ifrån drivmotorströmmen innan någon strömavtagare 
+passerar nedkopplingstavlan.
+När alla strömavtagare har passerat nedkopplingstavlan för 
+motsatt körriktning får drivmotorströmmen åter kopplas in. 
+När ett fordonssätt med endast en uppfölld strömavtagare 
+har passerat en nedkoplingstavla med släckt signallampa 
+får drivmotorströmmen åter kopplas in när spänningen 
+återkommer.
+36  3 Signaler – Gemensamma regler, D Skydd av punkter på banan
+Betydelse
+Nedkopplingstavla 
+med tänd
+signallampa 
+Nedkopplingstavla 
+med tänd signal-
+lampa
+Drivmotorströmmen kan förbli  inkopplad.
+Avvikelse från normala placeringsregler
+En nedkopplingstavla utan signallampa kan vara placerad i kontakt-
+ledningen.
+7.3 STRÖMBEGRÄNSNINGSTAVLA
+Strömbegränsningstavlor används vid sektionsisolatorer där spän-
+ningsmatningen på ömse sidor sker över olika linjebrytare, men där 
+en spänningslös skyddssektion saknas.
+Betydelse
+Strömbegränsningstavla
+ 
+Strömbegräns-
+ningstavla
+Passera tavlan utan strömpådrag eller med så lågt pådrag 
+som omständigheterna medger.
+Med pådrag jämställs återmatande elbroms. Tavlan får 
+dock passeras med blandbroms om elbroms effekten är 
+måttlig.
+7.4 URKOPPLINGSTAVLA OCH INKOPPLINGSTAVLA
+Urkopplingstavlor och inkopplingstavlor används vid jordade 
+skyddssektioner.
+Betydelse
+Urkopplingstavlar
+ 
+Urkopplingstavla
+Huvudbrytaren på fordonet ska vara frånslagen innan någon 
+uppfälld strömavtagare passerar tavlan. Saknas huvudbry-
+tare ska drivmotorströmmen vara frånkopplad.
+Inkopplingstavla
+ 
+Inkopplingstavla
+Huvudbrytaren får åter slås till och drivmotorströmmen 
+åter kopplas in när alla uppfällda strömavtagare har pas-
+serat tavlan.
+373 Signaler – Gemensamma regler, D Skydd av punkter på banan
+7.5 STOPPFÖRBUDSTAVLA
+Stoppförbudstavlor används där det finns risk för att kontaktledning-
+en bränns av om ett fordon med uppfälld strömavtagare stannar.
+Betydelse
+Stoppförbudstavla
+ 
+Stoppförbudstavla
+Föraren får inte stanna fordonssättet så att någon uppfälld 
+strömavtagare hamnar mellan två stoppförbudstavlor. Om 
+ett fordon med uppfälld strömavtagare tvingas stanna ska 
+strömavtagaren genast fällas ned.
+Avvikelse från normala placeringsregler
+Pilskylt för avvikande sidoplacering används inte för stoppförbuds-
+tavlor. I stället pekar stoppförbudstavlans pilspetsar på det spår som 
+tavlan gäller för.
+38  3 Signaler – Gemensamma regler, D Skydd av punkter på banan
+393 Signaler – Gemensamma regler, E Handsignal “stopp”
+E Handsignal ”stopp”
+40  3 Signaler – Gemensamma regler, E Handsignal “stopp”
+Rörlig stoppsignal och stillahållen stoppsignal kan användas av tågkla-
+rerare för att markera annan stopplats än den normala.
+1.1 RÖRLIG STOPPSIGNAL
+Dagsignal
+Röd utvecklad signalflagga förs flera 
+gånger fram och åter i sidled.
+Nattsignal
+Lykta med rött sken förs flera gånger  
+upp och ned.
+”stopp”
+Betydelse
+Stanna snarast möjligt
+1.2 STILLAHÅLLEN STOPPSIGNAL
+Dagsignal
+Röd signalflagga hålls utvecklad  
+och stilla.
+Nattsignal
+Lykta med rött sken hålls stilla
+”stopp”
+Betydelse
+Signalgivaren får inte passeras.
+Stillahållen stoppsignal kan inte ges muntligt.
+413 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+F Uppehåll, växling och 
+bromsprovning
+42  3 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+1 Signaler vid trafikutbyte 
+med resandetåg
+Signalen ”avgång” och ”klart för avgång” ges när resandetåg har 
+avgångssignalerare. Järnvägsföretaget bestämmer vilka kontroller av 
+dörrstängning med mera som personalen måste göra, innan signalen 
+”avgång” ges och tåget får sättas igång. Järnvägsföretaget kan ha 
+egna fordonsinterna signalsystem för signaleringen.
+1.1 AVGÅNG
+Signalen ”avgång” ges av avgångssignaleraren till föraren när kon-
+trollen av trafikutbytet är klart.
+Handsignal
+Dagsignal
+ 
+Ena armen förs sakta i cirkel.
+Nattsignal
+ 
+Lykta med grönt sken förs sakta i cirkel.
+”avgång”
+433 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+1.2 ”KLART FÖR AVGÅNG” FRÅN FÖRAREN
+Signalen ”klart för avgång” ges av föraren till avgångssignaleraren 
+när hen är beredd att sätta igång tåget. Signalen får dock inte ges 
+innan tåget har fått körtillstånd.
+Dagsignal
+ 
+En utsträckt arm förs flera gånger uppåt 
+och nedåt.
+Nattsignal
+  
+En lykta med grönt sken förs sakta             
+flera gånger fram och åter i sidled.
+”klart för avgång”
+Signal från indikeringslampa på fordon
+Blinkande gult sken från en indikeringslampa på sidan av ett drivfor-
+don eller en manövervagn har signalbeskedet ”klart för avgång” från 
+förare.
+44  3 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+1.3 KLART
+Dagsignal
+ 
+Ena armen hålls utsträckt.
+Nattsignal
+ 
+Lykta med grönt blinkande sken (en 
+lykta med fast grönt sken vrids hastigt 
+åt sidorna, så att ett blinkande sken 
+framträder).
+”stopp”
+Betydelse
+Någon av följande:
+• bekräftelse till avgångssignaleraren från övrig tågpersonal att trafikutbytet är 
+avslutat i den egna tågdelen
+• fråga från avgångssignaleraren: Är trafikutbytet avslutat i din tågdel?
+• bekräftelse på att signalen ”klart” är uppfattad.
+453 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+2 Påstigningssignal
+En påstigningssignal kan finnas på plattformar där det finns behov 
+för resande att signalera att de vill följa med tåg. Påstigningssignalen 
+är en mekanisk signal som består av en skärm som vänds av resande 
+mot det ankommande tåget.
+Betydelse
+3 Signaler  - Gemensamma regler, F Uppehåll, växling och bromsprovning 47  
+2 Påstigningssignal
+En påstigningssignal kan finnas på plattformar där det finns behov för 
+resande att signalera att de vill följa med tåg. Påstigningssignalen är en 
+mekanisk signal som består av en skärm som vänds av resande mot det 
+ankommande tåget.
+Resande önskar stiga på tåget.
+Betydelse
+Påstigningssignal Påstigningssignal
+Resande önskar stiga på tåget.
+46  3 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+3 Signaler för att leda 
+växling
+Signaler för att leda växling är antingen handsignaler eller signaler 
+från rangersignaler. 
+Rangersignaler är tablåsignaler som vid växling används för signale-
+ring från en signalgivare till föraren. De manövreras enligt instruk-
+tioner från järnvägsföretaget.
+Om rangersignalen släcks när växlingssättet är i rörelse ska kon-
+takten anses ha brutits mellan signalgivaren och föraren, om inte 
+kontakt genast kan nås på annat sätt.
+3.1 FRAMÅT
+Handsignal
+Dagsignal
+ 
+Båda armarna hålls utsträckta. 
+Nattsignal
+Lykta med vitt sken förs sakta i cirkel.
+”framåt”
+Betydelse
+Motorvagnssätt ska gå åt det håll varåt dess framände är riktad.
+För andra växlingssätt gäller att drivfordonet ska dra övriga fordon. Om drivfordonet 
+är ensamt eller har fordon kopplade till båda ändar ska drivfordonet gå åt det håll 
+varåt dess framände är riktad.
+I tveksamma fall ger signalgivaren muntligt besked om i vilken riktning växlingssättet 
+ska gå.
+Signal från rangersignal
+Betydelse
+Framåt
+Rangersignal 
+”framåt”
+Samma som handsignal ”framåt”.
+473 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+3.2 BACK
+Handsignal
+Dagsignal
+Ena armen förs sakta flera gånger fram 
+och åter i sidled. 
+Nattsignal
+Lykta med vitt sken förs sakta flera 
+gånger fram och åter i sidled.
+”back”
+Betydelse
+Motorvagnssätt ska gå åt det håll varåt dess bakände är riktad.
+För andra växlingssätt gäller att drivfordonet ska skjuta övriga fordon. Om drivfordo-
+net är ensamt eller har fordon kopplade till båda ändar ska drivfordonet gå åt det håll 
+varåt dess bakände är riktad. (Bakänden är den ände där rött sken visas.)
+I tveksamma fall ger signalgivaren muntligt besked om i vilken riktning växlingssättet 
+ska gå.
+Signal från rangersignal
+Betydelse
+Back
+ 
+Rangersignal 
+”back”
+Samma som handsignal ”back”.
+48  3 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+3.3 SAKTA
+Handsignal
+Dagsignal
+Ena armen hålls uppsträckt. 
+Nattsignal
+ 
+Lykta med grönt sken hålls stilla.
+”sakta”
+Betydelse
+Hastigheten ska minskas så länge signalen ges.
+När signaleringen med handsignal upphör ska hastigheten hållas oförändrad tills 
+nästa signal ges.
+Om ”sakta” ges muntligt gäller följande:
+• Hastigheten ska minskas tills nästa signal ges. Om därefter ett muntligt be sked 
+”lagom” ges ska hastigheten hållas oförändrad tills nästa signal ges.
+• Signalgivaren kan efter signalbeskedet ”sakta” muntligt ange avståndet till stop-
+punkten. Exempel: ”Sakta ... 100 meter ... 50 meter ... 20 meter”.
+Hastigheten ska då minskas successivt i förhållande till avståndet.
+Betydelse
+sakta
+ 
+(visas växelvis med 
+”F” eller ”B”) 
+Rangersignal 
+”sakta”
+Hastigheten ska minskas. 
+När signaleringen upphör ska hastigheten hållas oförändrad 
+tills nästa signal ges.
+493 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+Handsignal ”sakta framåt” och ”sakta back”
+Om hastigheten ska vara låg redan vid igångsättningen kan ”sakta 
+framåt” eller ”sakta back” ges muntligt eller med handsignal. Med 
+handsignal ges
+• ”sakta framåt” genom att signalgivaren först ger ”sakta” och 
+sedan ”framåt”
+• ”sakta back” som nattsignal genom att signalgivaren först ger 
+”sakta” och sedan ”back”
+• ”sakta back” som dagsignal enligt figur nedan.
+Dagsignal
+Ena armen hålls uppsträckt och andra 
+armen förs sakta flera gånger fram och 
+åter i sidled. 
+”sakta back”
+3.4 ÖKA HASTIGHETEN
+Signal från ranger-
+signal
+Betydelse
+Öka hastigheten
+ 
+(visas växelvis med 
+”F” eller ”B”) 
+Rangersignal ”öka 
+hastigheten”
+Hastigheten ska minskas. 
+När signaleringen upphör ska hastigheten hållas oförändrad 
+tills nästa signal ges.
+”Öka hastigheten” kan inte ges med handsignal men kan ges muntligt 
+varvid följande gäller: Hastigheten ska ökas tills nästa signal ges. Om 
+därefter muntligt besked ”lagom” ges ska hastigheten hållas oföränd-
+rad tills nästa signal ges.
+50  3 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+3.5 RÖRLIG STOPPSIGNAL
+Dagsignal
+Uppsträckta armar förs flera gånger 
+fram och åter i sidled.
+”stopp”
+Betydelse
+Stanna snarast möjligt.
+Dagsignal
+En uppsträckt arm förs flera gånger 
+fram och åter i sidled av en person som 
+åker på ett fordon. 
+Nattsignal
+Lykta med vitt sken förs flera gånger 
+upp och ned
+”stopp”
+Betydelse
+Stanna snarast möjligt.
+513 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+3.6 ”STOPP” FRÅN RANGERSIGNAL
+Betydelse
+Stopp
+ 
+Rangersignal 
+”stopp”
+Stanna snarast möjligt.
+3.7 KOPPLET
+Dagsignal
+Armarna förs mot varandra och hän-
+derna slås samman flera gånger över 
+huvudet. 
+Nattsignal
+Omväxlande grönt och vitt sken från 
+lykta, upprepat flera gånger.
+”kopplet”
+Betydelse
+Fordonens buffertar ska tryckas ihop för sammankoppling eller isärkoppling  av 
+fordon.
+52  3 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+3.8 SKJUTS
+Dagsignal
+Ena armen förs hastigt snett uppåt och 
+åter. 
+Nattsignal
+Lykta med vitt sken förs hastigt snett 
+uppåt och åter
+”skjuts”
+Betydelse
+Drivfordonet ska hastigt skjuta iväg fordon som är avkopplade.
+533 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+4 Signaler för provning av 
+bromsen
+Signaler för provning av tryckluftbromsen är antingen handsignaler 
+eller signaler från bromsprovningssignaler. Bromsprovningssignaler 
+är tablåsignaler som används för signalering från den som provar 
+bromsen till föraren. De manövreras enligt instruktioner från järn-
+vägsföretaget. En Bromsprovningssignal kan vara försedd med en 
+skylt som anger vilket spår signalen gäller för. En bromsprovnings-
+signal kan vara kombinerad med en A-signal i samma tablåsignal
+4.1 BROMSA
+Handsignal
+Dagsignal
+Ena armen förs sakta i en halvcirkel                                                            
+utåt och uppåt, hålls sedan stilla ett 
+ögonblick och förs därefter hastigt rakt 
+nedåt.
+Nattsignal
+Lykta med vitt sken förs sakta i en halv-
+cirkel utåt och uppåt, hålls sedan stilla 
+ett ögonblick och förs därefter hastigt 
+rätt nedåt
+”bromsa”
+Betydelse
+När signal ges av föraren till bromsprovaren innebär det att täthetsprovet är avslutat.
+När signalen ges av bromsprovaren ska föraren sätta till tryckluftbromsen.
+Signal från bromsprovningssignal
+Betydelse
+Framåt
+ 
+Bromsprovnings-
+signal ”bromsa”
+Föraren ska sätta till tryckluftbromsen.
+54  3 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+4.2 LOSSA
+Handsignal
+Dagsignal
+Ena armen hålls sträckt uppåt medan 
+handen svängs fram och åter i sidled.
+Nattsignal
+Lykta med vitt blinkande sken (en 
+lykta med fast vitt sken vrids hastigt 
+åt sidorna, så att ett blinkande sken 
+framträder).
+”lossa”
+Betydelse
+Föraren ska lossa tryckluftsbromsen.
+Signal från bromsprovningnssignal
+Betydelse
+Lossa
+ 
+Bromsprovnings-
+signal ”lossa”
+Föraren ska lossa tryckluftbromsen.
+553 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+4.3 KLART
+Handsignal
+På en plats där både bromsprov och säkerhetssyning ska utföras gäl-
+ler följande: Handsignal ”klart” får inte användas som besked om att 
+bromsprovet eller säkerhetssyningen är färdiga förrän båda åtgär-
+derna har avslutats.
+Dagsignal
+Ena armen hålls utsträckt.
+Nattsignal
+Lykta med grönt blinkande sken (en 
+lykta med fast grönt sken vrids hastigt 
+åt sidorna, så att ett blinkande sken 
+framträder).
+”klart”
+Betydelse
+Bromsprovet är klart.
+Om signalen ges muntligt används uttrycket ”bromsprovet klart”. 
+Bromsprovaren får ge muntlig signal via högtalare eller någon annan 
+enkelriktad förbindelse enligt följande exempel: Föraren tåg 5630, 
+bromsprovet klart.
+Signal från bromsprovningssignal
+Betydelse
+Bromsprovet klart
+ 
+Bromsprovnings-
+signal ”bromspro-
+vet klart”
+Bromsprovet är klart.
+56  3 Signaler – Gemensamma regler, F Uppehåll, växling och bromsprovning
+573 Signaler – Gemensamma regler, G Övrig information
+G Övrig information
+I detta kapitel beskrivs yttre signaler med övrig information.
+58  3 Signaler – Gemensamma regler, G Övrig information
+1 Signaltavlor för 
+information om platser 
+och gränser
+1.1 ORIENTERINGSTAVLA FÖR TRAFIKPLATS
+Orienteringstavla för trafikplats finns 
+• före hållplatser
+• före hållställen samt vid behov före annan plattform inom 
+driftplatser eller driftplatsdelar
+• före linjeplatser, i system S dock endast vid behov.
+Tavlan står i regel 800–1 000 meter före trafikplatsen eller plattfor-
+men och anger trafikplatsens signatur. Om avståndet är kortare eller 
+längre, anges det på en tilläggsskylt ”avstånd”.
+60   3 Signaler  - Gemensamma regler, G Övrig information
+1  Signaltavlor för information 
+om platser och gränser
+1.1 ORIENTERINGSTAVLA FÖR TRAFIKPLATS
+Orienteringstavla för trafikplats finns 
+• före hållplatser
+• före hållställen samt vid behov före annan plattform inom driftplatser 
+eller driftplatsdelar
+• före linjeplatser, i system S dock endast vid behov.
+Tavlan står i regel 800–1 000 meter före trafikplatsen eller plattformen 
+och anger trafikplatsens signatur. Om avståndet är kortare eller längre, 
+anges det på en tilläggsskylt ”avstånd”.
+Orienteringstavla för trafikplats Orienteringstavla för trafikplats 
+med tilläggsskylt ”avstånd”
+Orienteringstavla för huvudsignal
+Kua Orienteringstavla  f. hvd ign. tilläggsskylt : trafikplatssignatur
+Orienteringstavla för huvudsignal
+Kua Orienteringstavla  f. hvd ign. tilläggsskylt : trafikplatssignatur
+ 
+ 
+ 
+Orienteringstavla för trafikplats
+60   3 Signaler  - Gemensamma regler, G Övrig information
+1  Signaltavlor för information 
+om platser och gränser
+1.1 ORIENTERINGSTAVLA FÖR TRAFIKPLATS
+Orienteringstavla för trafikplats finns 
+• före hållplatser
+• före hållställen samt vid behov före annan plattform inom driftplatser 
+eller driftplatsdelar
+• före linjeplatser, i system S dock endast vid behov.
+Tavlan står i regel 800–1 000 meter före trafikplatsen eller plattformen 
+och anger trafikplatsens signatur. Om avståndet är kortare eller längre, 
+anges det på en tilläggsskylt ”avstånd”.
+Orienteringstavla för trafikplats Orienteringstavla för trafikplats 
+med tilläggsskylt ”avstånd”
+Orienteringstavla för huvudsignal
+Kua Orienteringstavla  f. hvd ign. tilläggsskylt : trafikplatssignatur
+Orienteringstavla för huvudsignal
+Kua Orienteringstavla  f. hvd ign. tilläggsskylt : trafikplatssignatur
+ 
+Orienteringstavla för trafikplats med 
+tilläggsskylt ”avstånd”
+593 Signaler – Gemensamma regler, G Övrig information
+1.2 SYSTEMGRÄNSTAVLA
+En systemgränstavla finns vid eller strax före gränsen mot det trafi-
+keringssystem som anges på tavlan. 
+Om trafikeringssystemgränsen är belägen vid en driftplatsgräns mot 
+linjen, är systemgränstavlan placerad
+• i riktning mot driftplatsen: vid infartssignalen, infartstavlan 
+eller en ersättande huvudsignaltavla,
+• i riktning mot linjen: något innanför driftplatsgränsen, i regel 
+vid utfartsblocksignalen, utfartssignalen eller utfartstavlan.
+Om trafikeringssystemgränsen är belägen vid en driftplatsgräns i an-
+nat fall eller vid gränsen mellan två driftplatsdelar, är systemgräns-
+tavlan placerad
+• i ena riktningen: vid den mellansignal eller mellantavla där 
+trafikeringssystemgränsen finns,
+• andra riktningen: vid den mellansignal eller mellantavla som 
+finns närmast före trafikeringssystemgränsen. 
+H
+ 
+Systemgränstavla H 
+R
+ 
+Systemgränstavla R
+M
+ 
+Systemgränstavla M
+S
+ 
+Systemgränstavla S
+E2
+ 
+Systemgränstavla E2
+E3
+ 
+Systemgränstavla E3
+60  3 Signaler – Gemensamma regler, G Övrig information
+1.3 ORIENTERINGSTAVLA FÖR SYSTEMGRÄNS
+Orienteringstavla för systemgräns kan finnas före gräns från system 
+H eller M mot system E2 eller E3, om det finns behov av att i förväg 
+orientera färder som framförs utan verksam ATC om systemgränsen.
+Tavlan är i regel placerad på 800 m avstånd från systemgränstavlan. 
+Om avståndet är något annat, anges det på en tilläggsskylt.
+Om tavlan står före en huvudspårsskiljande motväxel och gäller bara 
+i en viss riktning, är den försedd med en tilläggsskylt ”inskränkning” 
+med uppgift om riktningen.
+Betydelse vid körning utan ATC-besked, vid tågfärd och spärrfärd
+Föraren ska senast vid orienteringstavlan börja minska hastigheten 
+till högst 40 km/tim.
+62   3 Signaler  - Gemensamma regler, G Övrig information
+1.3 ORIENTERINGSTAVLA FÖR SYSTEMGRÄNS
+Orienteringstavla för systemgräns kan finnas före gräns från system 
+H eller M mot system E2 eller E3, om det finns behov av att i förväg 
+orientera färder som framförs utan verksam ATC om systemgränsen.
+Tavlan är i regel placerad på 800 m avstånd från systemgränstavlan. 
+Om avståndet är något annat, anges det på en tilläggsskylt.
+Om tavlan står före en huvudspårsskiljande motväxel och gäller bara 
+i en viss riktning, är den försedd med en tilläggsskylt ”inskränkning” 
+med uppgift om riktningen.
+Betydelse vid körning utan ATC-besked, vid tågfärd och spärrfärd
+Föraren ska senast vid orienteringstavlan börja minska hastigheten till 
+högst 40 km/tim.
+Orienteringstavla för huvudsignalOrienteringstavla för huvudsignalOrienteringstavla för huvudsignal
+Orienteringstavla  
+för systemgräns
+På den nedre skylten 
+anges E2 eller E3
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”avstånd”
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”inskränkning”
+1.4 TAVLA ”GRÄNS MOT DRIFTPLATSDEL”
+Tavla ”gräns mot driftplatsdel” finns vid en driftplats som är uppdelad 
+i driftplatsdelar. Den är placerad dels vid driftplatsgränsen, dels vid 
+gränsen mellan två driftplatsdelar. Den anger signaturen för den drift-
+platsdel som är belägen bortom tavlan.
+Tavla ”gräns mot driftplatsdel”
+Abc
+dpd
+Avvikelse från normala placeringsregler
+Tavla ”gräns mot driftplatsdel” kan avse flera bredvidliggande spår 
+utan att det utmärks särskilt.
+ 
+Orienteringstavla för 
+systemgräns
+På den nedre skylten 
+anges E2 eller E3.
+62   3 Signaler  - Gemensamma regler, G Övrig information
+1.3 ORIENTERINGSTAVLA FÖR SYSTEMGRÄNS
+Orienteringstavla för systemgräns kan finnas före gräns från system 
+H eller M mot system E2 eller E3, om det finns behov av att i förväg 
+orientera färder som framförs utan verksam ATC om systemgränsen.
+Tavlan är i regel placerad på 800 m avstånd från systemgränstavlan. 
+Om avståndet är något annat, anges det på en tilläggsskylt.
+Om tavlan står före en huvudspårsskiljande motväxel och gäller bara 
+i en viss riktning, är den försedd med en tilläggsskylt ”inskränkning” 
+med uppgift om riktningen.
+Betydelse vid körning utan ATC-besked, vid tågfärd och spärrfärd
+Föraren ska senast vid orienteringstavlan börja minska hastigheten till 
+högst 40 km/tim.
+Orienteringstavla för huvudsignalOrienteringstavla för huvudsignalOrienteringstavla för huvudsignal
+Orienteringstavla  
+för systemgräns
+På den nedre skylten 
+anges E2 eller E3
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”avstånd”
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”inskränkning”
+1.4 TAVLA ”GRÄNS MOT DRIFTPLATSDEL”
+Tavla ”gräns mot driftplatsdel” finns vid en driftplats som är uppdelad 
+i driftplatsdelar. Den är placerad dels vid driftplatsgränsen, dels vid 
+gränsen mellan två driftplatsdelar. Den anger signaturen för den drift-
+platsdel som är belägen bortom tavlan.
+Tavla ”gräns mot driftplatsdel”
+Abc
+dpd
+Avvikelse från normala placeringsregler
+Tavla ”gräns mot driftplatsdel” kan avse flera bredvidliggande spår 
+utan att det utmärks särskilt.
+ 
+Orienteringstavla för 
+systemgräns med till-
+läggsskylt  ”avstånd”.
+62   3 Signaler  - Gemensamma regler, G Övrig information
+1.3 ORIENTERINGSTAVLA FÖR SYSTEMGRÄNS
+Orienteringstavla för systemgräns kan finnas före gräns från system 
+H eller M mot system E2 eller E3, om det finns behov av att i förväg 
+orientera färder som framförs utan verksam ATC om systemgränsen.
+Tavlan är i regel placerad på 800 m avstånd från systemgränstavlan. 
+Om avståndet är något annat, anges det på en tilläggsskylt.
+Om tavlan står före en huvudspårsskiljande motväxel och gäller bara 
+i en viss riktning, är den försedd med en tilläggsskylt ”inskränkning” 
+med uppgift om riktningen.
+Betydelse vid körning utan ATC-besked, vid tågfärd och spärrfärd
+Föraren ska senast vid orienteringstavlan börja minska hastigheten till 
+högst 40 km/tim.
+Orienteringstavla för huvudsignalOrienteringstavla för huvudsignalOrienteringstavla för huvudsignal
+Orienteringstavla  
+för systemgräns
+På den nedre skylten 
+anges E2 eller E3
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”avstånd”
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”inskränkning”
+1.4 TAVLA ”GRÄNS MOT DRIFTPLATSDEL”
+Tavla ”gräns mot driftplatsdel” finns vid en driftplats som är uppdelad 
+i driftplatsdelar. Den är placerad dels vid driftplatsgränsen, dels vid 
+gränsen mellan två driftplatsdelar. Den anger signaturen för den drift-
+platsdel som är belägen bortom tavlan.
+Tavla ”gräns mot driftplatsdel”
+Abc
+dpd
+Avvikelse från normala placeringsregler
+Tavla ”gräns mot driftplatsdel” kan avse flera bredvidliggande spår 
+utan att det utmärks särskilt.
+ 
+Orienteringstavla 
+för systemgräns 
+med tilläggsskylt 
+ ”inskränkning”.
+1.4 TAVLA ”GRÄNS MOT DRIFTPLATSDEL”
+Tavla ”gräns mot driftplatsdel” finns vid en driftplats som är uppde-
+lad i driftplatsdelar. Den är placerad dels vid driftplatsgränsen, dels 
+vid gränsen mellan två driftplatsdelar. Den anger signaturen för den 
+driftplatsdel som är belägen bortom tavlan.
+62   3 Signaler  - Gemensamma regler, G Övrig information
+1.3 ORIENTERINGSTAVLA FÖR SYSTEMGRÄNS
+Orienteringstavla för systemgräns kan finnas före gräns från system 
+H eller M mot system E2 eller E3, om det finns behov av att i förväg 
+orientera färder som framförs utan verksam ATC om systemgränsen.
+Tavlan är i regel placerad på 800 m avstånd från systemgränstavlan. 
+Om avståndet är något annat, anges det på en tilläggsskylt.
+Om tavlan står före en huvudspårsskiljande motväxel och gäller bara 
+i en viss riktning, är den försedd med en tilläggsskylt ”inskränkning” 
+med uppgift om riktningen.
+Betydelse vid körning utan ATC-besked, vid tågfärd och spärrfärd
+Föraren ska senast vid orienteringstavlan börja minska hastigheten till 
+högst 40 km/tim.
+Orienteringstavla för huvudsignalOrienteringstavla för huvudsignalOrienteringstavla för huvudsignal
+Orienteringstavla  
+för systemgräns
+På den nedre skylten 
+anges E2 eller E3
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”avstånd”
+Orienteringstavla 
+ för systemgräns  
+med tilläggsskylt  
+”inskränkning”
+1.4 TAVLA ”GRÄNS MOT DRIFTPLATSDEL”
+Tavla ”gräns mot driftplatsdel” finns vid en driftplats som är uppdelad 
+i driftplatsdelar. Den är placerad dels vid driftplatsgränsen, dels vid 
+gränsen mellan två driftplatsdelar. Den anger signaturen för den drift-
+platsdel som är belägen bortom tavlan.
+Tavla ”gräns mot driftplatsdel”
+Abc
+dpd
+Avvikelse från normala placeringsregler
+Tavla ”gräns mot driftplatsdel” kan avse flera bredvidliggande spår 
+utan att det utmärks särskilt.
+ 
+Tavla ”gräns mot drift-
+platsdel”
+Avvikelse från normala placeringsregler
+Tavla ”gräns mot driftplatsdel” kan avse flera bredvidliggande spår 
+utan att det utmärks särskilt.
+613 Signaler – Gemensamma regler, G Övrig information
+1.5 TAVLA ”GRÄNS MOT DRIFTPLATS”
+Tavla ”gräns mot driftplats” finns vid gränsen för en driftplats som 
+gränsar till en annan driftplats utan mellanliggande linje. Tavlan 
+anger signaturen för den driftplats som är belägen bortom tavlan.
+3 Signaler  - Gemensamma regler, G Övrig information 63  
+1.5 TAVLA ”GRÄNS MOT DRIFTPLATS”
+Tavla ”gräns mot driftplats” finns vid gränsen för en driftplats som 
+gränsar till en annan driftplats utan mellanliggande linje. Tavlan anger 
+signaturen för den driftplats som är belägen bortom tavlan.
+Tavla ”gräns mot driftplats”
+Abc
+dp
+Avvikelse från normala placeringsregler
+Tavla ”gräns mot driftplats” kan avse flera bredvidliggande spår utan 
+att det utmärks särskilt.
+1.6 KILOMETERTAVLA
+Kilometertavlor finns för lägesbestämning längs banan.
+Betydelse
+Det tal som finns på tavlan anger banans längdmätning i kilo-
+meter, räknat från längdmätningens utgångspunkt.24
+Kilometertavla
+Mellan kilometertavlorna kan det finnas tavlor som utmärker var 200:e 
+meter. Dessa tavlor är mindre än kilometertavlorna och försedda med 
+en siffra som utmärker hundratalet meter (”2” för 200, ”4” för 400 och 
+så vidare).
+Avvikelse från normala placeringsregler
+En kilometertavla är placerad på banans ena sida. Vid dubbelspår och 
+flerspår samt på driftplatser med parallella spår finns det i regel bara 
+en kilometertavla.
+ 
+Tavla ”gräns mot drift-
+plats”
+Avvikelse från normala placeringsregler
+Tavla ”gräns mot driftplats” kan avse flera bredvidliggande spår utan 
+att det utmärks särskilt.
+1.6 KILOMETERTAVLA
+Kilometertavlor finns för lägesbestämning längs banan.
+Betydelse
+3 Signaler  - Gemensamma regler, G Övrig information 63  
+1.5 TAVLA ”GRÄNS MOT DRIFTPLATS”
+Tavla ”gräns mot driftplats” finns vid gränsen för en driftplats som 
+gränsar till en annan driftplats utan mellanliggande linje. Tavlan anger 
+signaturen för den driftplats som är belägen bortom tavlan.
+Tavla ”gräns mot driftplats”
+Abc
+dp
+Avvikelse från normala placeringsregler
+Tavla ”gräns mot driftplats” kan avse flera bredvidliggande spår utan 
+att det utmärks särskilt.
+1.6 KILOMETERTAVLA
+Kilometertavlor finns för lägesbestämning längs banan.
+Betydelse
+Det tal som finns på tavlan anger banans längdmätning i kilo-
+meter, räknat från längdmätningens utgångspunkt.24
+Kilometertavla
+Mellan kilometertavlorna kan det finnas tavlor som utmärker var 200:e 
+meter. Dessa tavlor är mindre än kilometertavlorna och försedda med 
+en siffra som utmärker hundratalet meter (”2” för 200, ”4” för 400 och 
+så vidare).
+Avvikelse från normala placeringsregler
+En kilometertavla är placerad på banans ena sida. Vid dubbelspår och 
+flerspår samt på driftplatser med parallella spår finns det i regel bara 
+en kilometertavla.
+ 
+Kilometertavla
+Det som finns på tavlan anger banans längdmätning i kilo-
+meter, räknat från längdmätningens utgångspunkt.
+Mellan kilometertavlorna kan det finnas tavlor som utmärker var 
+200:e meter. Dessa tavlor är mindre än kilometertavlorna och för-
+sedda med en siffra som utmärker hundratalet meter (”2” för 200, 
+”4” för 400 och så vidare).
+Avvikelse från normala placeringsregler
+En kilometertavla är placerad på banans ena sida. Vid dubbelspår 
+och flerspår samt på driftplatser med parallella spår finns det i regel 
+bara en kilometertavla.
+62  3 Signaler – Gemensamma regler, G Övrig information
+1.7 LUTNINGSTAVLA
+Lutningstavlor anger kommande stigningar och lutningar samt 
+längden på dessa. Om den vänstra vingen pekar snett uppåt anger det 
+en stigning. Om den pekar snett nedåt anger tavlan en lutning nedåt. 
+Om den vänstra vingen är horisontell anger den en sträcka som är 
+plan eller som enbart har smärre stigningar eller lutningar. Den 
+högra vingen anger antalet meter som tavlan anger. Riktningen på 
+vingen anger profilen på bakomvarande sträcka. De flesta lutnings-
+tavlor är vita med svart text.
+Betydelse
+Lutningstavla: 8 och 2002008
+Lutningstavla: H och 1000H 1000
+Nedåtriktad tavla: 10 och 800
+10 800
+ 
+”stigning”
+Markerar början av en stigning. Det vänstra talet visar stig-
+ningen i promille och det högra stigningens längd i meter.
+Lutningstavla: 8 och 2002008
+Lutningstavla: H och 1000H 1000
+Nedåtriktad tavla: 10 och 800
+10 800
+ 
+”lutning”
+Markerar början av en lutning nedåt. Det vänstra talet visar 
+lutningen i promille och det högra lutningens längd i meter.
+Lutningstavla: 8 och 2002008
+Lutningstavla: H och 1000H 1000
+Nedåtriktad tavla: 10 och 800
+10 800
+ 
+”horisontell bana”
+Markerar början av en sträcka med horisontellbana eller 
+med enbart smärre stigningar och lutningar. Det högra talet 
+visar sträckans längd i meter.
+633 Signaler – Gemensamma regler, G Övrig information
+1.8 DELOMRÅDESTAVLA
+En delområdestavla kan användas för att markera gränspunkter för 
+delområden inom ett D-skydd. Tavlan är försedd med en bokstav 
+som anger gränspunkten enligt dispositionsarbetsplanen. Samma 
+bokstav får inte förekomma på mer än en tavla inom ett D-skydd.
+Betydelse
+3 Signaler  - Gemensamma regler, G Övrifg information 65  
+1.8 DELOMRÅDESTAVLA
+En delområdestavla kan användas för att markera gränspunkter för 
+delområden inom ett D-skydd. Tavlan är försedd med en bokstav som 
+anger gränspunkten enligt dispositionsarbetsplanen. Samma bokstav 
+får inte förekomma på mer än en tavla inom ett D-skydd.
+Betydelse
+Gräns ”A” mellan delområden enligt dispositionsarbetsplanen.
+Delområdestavla
+gräns ”A”
+A
+1.9 ORIENTERINGSTAVLA FÖR DETEKTORANLÄGGNING
+Tavlan orienterar om en följande detektoranläggning. Tavlan är 
+normalt placerad cirka 1000 m från detektoranläggningen. Avvikande 
+avstånd markeras med en tilläggsskylt ”avstånd”.
+Betydelse
+Föraren ska om möjligt undvika att bromsa eller accelerera när 
+någon del av fordonssättet befinner sig vid detektoranläggning-
+en, samt undvika att sanda när fordonssättets sandningsutrust-
+ning befinner sig där.
+Orienteringstavla för
+detektoranläggning
+Orienteringstavla för
+detektoranläggning
+med tilläggsskylt
+”avstånd”
+1.10 SPÅRNUMMERTAVLA
+En spårnummertavla kan finnas som anger vilken beteckning ett visst 
+spår har på en driftplats.
+1
+Spårnummertavla
+ 
+Delområdestavla 
+gräns ”A”
+Gräns ”A” mellan delområden enligt dispositionsarbetspla-
+nen.
+1.9 ORIENTERINGSTAVLA FÖR DETEKTORANLÄGGNING
+Tavlan orienterar om en följande detektoranläggning. Tavlan är nor-
+malt placerad cirka 1000 m från detektoranläggningen. Avvikande 
+avstånd markeras med en tilläggsskylt ”avstånd”.
+Betydelse
+ 
+Orienteringstavla för 
+detektoranläggning
+Föraren ska om möjligt undvika att bromsa eller accelerera 
+när någon del av fordonssättet befinner sig vid detektor-
+anläggningen, samt undvika att sanda när fordonssättets 
+sandningsutrustning befinner sig där.
+ 
+Orienteringstavla för 
+detektoranläggning 
+med tilläggsskylt 
+”avstånd”
+1.10 SPÅRNUMMERTAVLA
+En spårnummertavla kan finnas som anger vilken beteckning ett 
+visst spår har på en driftplats.
+3 Signaler  - Gemensamma regler, G Övrifg information 65  
+1.8 DELOMRÅDESTAVLA
+En delområdestavla kan användas för att markera gränspunkter för 
+delområden inom ett D-skydd. Tavlan är försedd med en bokstav som 
+anger gränspunkten enligt dispositionsarbetsplanen. Samma bokstav 
+får inte förekomma på mer än en tavla inom ett D-skydd.
+Betydelse
+Gräns ”A” mellan delområden enligt dispositionsarbetsplanen.
+Delområdestavla
+gräns ”A”
+A
+1.9 ORIENTERINGSTAVLA FÖR DETEKTORANLÄGGNING
+Tavlan orienterar om en följande detektoranläggning. Tavlan är 
+normalt placerad cirka 1000 m från detektoranläggningen. Avvikande 
+avstånd markeras med en tilläggsskylt ”avstånd”.
+Betydelse
+Föraren ska om möjligt undvika att bromsa eller accelerera när 
+någon del av fordonssättet befinner sig vid detektoranläggning-
+en, samt undvika att sanda när fordonssättets sandningsutrust-
+ning befinner sig där.
+Orienteringstavla för
+detektoranläggning
+Orienteringstavla för
+detektoranläggning
+med tilläggsskylt
+”avstånd”
+1.10 SPÅRNUMMERTAVLA
+En spårnummertavla kan finnas som anger vilken beteckning ett visst 
+spår har på en driftplats.
+1
+Spårnummertavla
+ 
+Spårnummertavla
+64  3 Signaler – Gemensamma regler, G Övrig information
+2 Signaltavlor för 
+utmärkning av tågs 
+stopplats
+2.1  UPPEHÅLLSTAVLA (U-TAVLA)
+U-tavlor gäller för tåg som har uppehåll för resande. De kan finnas på 
+en trafikplats för att ange tågets stopplats.
+U-tavlor är försedda antingen med bokstaven U eller med siffror som 
+anger tåglängden i meter.
+U-tavlor som är blå med vita siffror anger dessutom att tåg, på grund 
+av balisgruppers placering och ATC-övervakningen, bör stanna tidi-
+gast strax före nästa U-tavla.
+Betydelse
+240
+ 
+Vit U-tavla med 
+siffror
+Stopplats för tåg med den tåglängd som anges på U-tavlan.
+Finns det ingen tavla som motsvarar tåglängden gäller 
+följande:
+•  Ett tåg som är kortare än vad en U-tavla med siffror 
+anger ska stannas före tavlan enligt förarens uppskatt-
+ning. Ett tåg som är längre ska stannas efter tavlan 
+enligt förarens uppskattning 
+Tåget bör dock inte stannas mellan en blå U-tavla och 
+en punkt omedelbart före nästa U-tavla. Järnvägsföreta-
+get kan ge ut närmare bestämmelser.
+•  En tavla med U ska inte passeras.
+•  Finns det bara en tavla med U anger den stopplatsen, 
+oberoende av tåglängd.
+Om en U-tavla anger att en stopplats är invid en huvudsig-
+nal, ska tåget stannas så att föraren kan se vad huvudsig-
+nalen visar.
+ 
+Vit U-tavla med U
+240
+ 
+Blå U-tavla med 
+siffror
+Avvikelse från normala placeringsregler
+En U-tavla som är placerad mellan två spår kan gälla för båda spåren. 
+Tavlan är då försedd med en tilläggsskylt med en vågrät dubbelriktad 
+pil.
+U-tavla på sidospår
+Vita U-tavlor kan även förekomma vid sidospår som används som 
+uppställningsspår, för att ange hur långt ett fordonssätt bör dras 
+fram.
+653 Signaler – Gemensamma regler, G Övrig information
+2.2 STOPPLATSTAVLA
+En stopplatstavla gäller för tåg som ska stanna på trafikplatsen men inte har 
+uppehåll som är avsett för resandes av- och påstigning. Den kan finnas på en 
+trafikplats för att ange tågets stopplats.
+Betydelse
+240
+Stopplats för tåg vars tåglängd i meter inte överstiger det 
+som anges på tavlan.
+Avvikelse från normala placeringsregler
+En stopplatstavla som är placerad mellan två spår kan gälla för båda spåren. 
+Tavlan är då försedd med en tilläggsskylt med en vågrät dubbelriktad pil.
+66  3 Signaler – Gemensamma regler, G Övrig information
+3 Signaler för varning och 
+information
+3.1 LJUDSIGNALER
+”Tåg kommer”
+ 
+En lång signal, cirka 3 sekunder 
+”tåg kommer”
+Signalen ”tåg kommer” ska ges som en varningssignal med tyfon el-
+ler vissla i följande fall:
+• Vid och efter en ljudsignaltavla enligt reglerna för ljudsignalt-
+avlan.
+• När ett tåg eller spärrfärdssätt befinner sig vid en orienterings-
+tavla för vägskyddsanläggning och föraren inte kan se signalen 
+från den följande V-försignalen eller V-signalen. ”Tåg kommer” 
+ska då ges upprepade gånger.
+• När ett tåg eller spärrfärdssätt närmar sig en V-signal i ”stopp” 
+och riskerar att inte kunna stanna före plankorsningen. ”Tåg 
+kommer” ska då ges upprepade gånger.
+• När föraren bedömer att personer i eller i farlig närhet av spå-
+ret behöver varnas. När personer behöver varnas vid igångsätt-
+ning eller vid låg hastighet får signalen inskränkas till ett kort 
+ljud.
+• När ett vägfordon närmar sig en plankorsning och det ser ut 
+som om det inte kommer att stanna.
+”Uppfattat”
+Signalen ”uppfattat” ges antingen som ljudsignal med tyfon eller 
+vissla eller med strålkastarblinkningar.
+ 
+En kort signal
+Blinkning med ett fordons strålkastare 
+två gånger till eller från helljus
+”uppfattat”
+”Uppfattat” ges i följande fall:
+• i de fall som särskilt anges i dessa trafikbestämmelser
+• som bekräftelse på att en signal som inte kan eller ska åtlydas 
+genast är uppfattad.
+673 Signaler – Gemensamma regler, G Övrig information
+3.2 LJUDSIGNALTAVLA
+En ljudsignaltavla anger att föraren ska ge ljudsignal ”tåg kommer”. 
+Den kan vara försedd med följande tilläggsskyltar:
+• tilläggsskylt ”dagtid”
+• tilläggsskylt ”V”
+• tilläggsskylt ”A”.
+Betydelse
+Tåg Kommer
+ 
+Ljudsignaltavla
+”Tåg kommer” ska ges vid tavlan.
+Ljudsignaltavla m tillägg Dagtid
+ 
+Ljudsignaltavla 
+med tilläggsskylt 
+”dagtid”
+”Tåg kommer” ska ges vid tavlan mellan klockan 06.00 och 
+22.00.
+Ljudsignaltavla m tillägg V
+V
+ 
+Ljudsignaltavla 
+med tilläggsskylt 
+”V”
+”Tåg kommer” ska ges dels vid tavlan, dels vid en punkt 
+ungefär mitt emellan ljudsignaltavlan och den följande 
+plankorsningen. Är sikten nedsatt, till exempel vid dimma, 
+snöyra, kraftigt regn, ska ”tåg kommer” ges upprepade 
+gånger fram till plankorsningen.
+Finns före plankorsningar utan vägskyddsanläggning.
+Ljudsignaltavla m tillägg A
+A
+ 
+Ljudsignaltavla 
+med tilläggsskylt 
+”A”
+”Tåg kommer” ska ges dels vid tavlan, dels upprepade 
+gånger tills den följande arbetsplatsen har uppnåtts el-
+ler tills föraren bedömer att en tågvarnare har uppfattat 
+fordonssättet.
+En ljudsignaltavla med tilläggsskylt ”A” sätts upp tillfälligt 
+som en del i skyddet för personalen vid en arbetsplats. Den 
+får inte finnas uppsatt när inget arbete pågår vid arbets-
+platsen.
+68  3 Signaler – Gemensamma regler, G Övrig information
+3.3 FRONTSIGNAL OCH SLUTSIGNAL
+Vid tågfärd
+Frontsignal ska visas framåt på det främsta fordonet. Syftet med 
+frontsignalen är
+• att tåget ska bli uppmärksammat
+• att i mörker lysa upp reflekterande signaltavlor och vid behov 
+lysa upp spårområdet.
+Slutsignal ska visas bakåt på det bakersta fordonet. Syftet med slut-
+signalen är 
+• att markera att tåget är komplett, det vill säga att inga fordon 
+oavsiktligt har gått loss från tåget eller avsiktligt har lämnats 
+kvar på huvudspår på linjen
+• att tåget ska kunna uppmärksammas i mörker.
+Vid backning av ett tåg får den placering av frontsignal och slutsignal 
+behållas som är bestämd av tågets färdriktning enligt körplanen.
+På andra fordon än det sista i ett tågsätt får det inte finnas tända 
+fasta slutsignallyktor eller uppsatta flyttbara slutsignalskärmar eller 
+slutsignallyktor. Undantagna är verksamma drivfordon, där fasta 
+slutsignallyktor får vara tända mot det närmaste fordonet.
+På tåg som går mellan driftplatsdelar inom samma driftplats gäller 
+kravet på att slutsignal ska finnas bara om detta är särskilt angivet i 
+linjeboken.
+Vid spärrfärd 
+Frontsignal ska visas framåt på det första fordonet. Syftet är det 
+samma som vid tågfärd. Om det främsta fordonet inte har strålkas-
+tare krävs dock frontsignal bara när nattsignaler används.
+Slutsignal ska visas bakåt när nattsignaler används. Syftet är att 
+spärrfärdssättet ska kunna uppmärksammas. Om slutsignalen är 
+tydligt synlig bakifrån kan den vara placerad på något annat fordon 
+än det bakersta. Inget hindrar att slutsignal används även när dagsig-
+naler används. 
+Frontsignal och slutsignal placeras enligt den för tillfället använda 
+körriktningen. Vid kortare förflyttningar av spärrfärdssättet i högst 
+40 km/tim kan dock frontsignal visas på det bakersta fordonet och 
+slutsignal på det främsta fordonet.
+693 Signaler – Gemensamma regler, G Övrig information
+Frontsignalens utseende
+Frontsignal består av något av följande alternativ:
+1. Tre strålkastare som formar en likbent triangel. Se exempel.
+2. Ett eller flera vita sken placerade på annat sätt. Får endast 
+användas om fordonet inte är utrustat för att visa sken enligt 
+alternativ 1 eller vid fel på en strålkastare.
+3 Signaler  - Gemensamma regler, G Övrig information 71  
+Frontsignalens utseende
+Frontsignal består av något av följande alternativ:
+1. Tre strålkastare som formar en likbent triangel. Se exempel.
+2. Ett eller flera vita sken placerade på annat sätt. Får endast användas om
+fordonet inte är utrustat för att visa sken enligt alternativ 1 eller vid fel på 
+en strålkastare. 
+Exempel på frontsignal
+Ljus tänt i samtliga fyra strålkastare
+Följande indelning används med avseende på ljusstyrkan:
+• Helljus är icke avbländat ljus från nedre och övre strålkastare.
+• Halvljus är icke avbländat ljus från nedre strålkastare och avbländat eller 
+inget ljus från övre strålkastare.
+• Markeringsljus är avbländat ljus från alla strålkastare eller avbländat ljus 
+från bara nedre strålkastare.
+När ett tåg eller spärrfärdssätt är i rörelse ska om möjligt helljus eller halvljus
+användas. När det står stilla ska i regel markeringsljus användas.
+Slutsignalens utseende
+Slutsignal består av följande:
+Resandetåg
+Fast rött sken från två vågrätt placerade slutsignallyktor.
+Andra tåg än resandetåg, spärrfärd
+Två vita och röda flyttbara slutsignalskärmar, reflekterande, vågrätt place-
+rade och med utseende enligt figuren, eller slutsignal enligt reglerna för 
+resandetåg.
+ 
+Exempel på frontsignal
+Följande indelning används med avseende på ljusstyrkan:
+• Helljus är icke avbländat ljus från nedre och övre strålkastare.
+• Halvljus är icke avbländat ljus från nedre strålkastare och 
+avbländat eller inget ljus från övre strålkastare.
+• Markeringsljus är avbländat ljus från alla strålkastare eller 
+avbländat ljus från bara nedre strålkastare.
+När ett tåg eller spärrfärdssätt är i rörelse ska om möjligt helljus 
+eller halvljus användas. När det står stilla ska i regel markeringsljus 
+användas.
+Slutsignalens utseende
+Slutsignal består av följande:
+Resandetåg
+Fast rött sken från två vågrätt placerade slutsignallyktor.
+Andra tåg än resandetåg, spärrfärd
+Två vita och röda flyttbara slutsignalskärmar, reflekterande, vågrätt 
+place-rade och med utseende enligt figuren, eller slutsignal enligt 
+reglerna för resandetåg.
+70  3 Signaler – Gemensamma regler, G Övrig information
+Om det sista fordonet inte är utrustat för att kunna visa slutsignal 
+enligt ovan, eller vid fel på utrustningen, gäller följande:
+• Slutsignal får visas med blinkande i stället för fast rött sken.
+• Slutsignal får visas från endast en fast slutsignallykta.
+• På resandetåg får slutsignal visas enligt reglerna för andra tåg.
+• Slutsignal får visas med rött sken från flyttbara gula och röda 
+slutsignallyktor av äldre utformning.
+• Som dagsignal får slutsignal utgöras av flyttbara slutsignal-
+skärmar som är icke reflekterande, gula och röda och av äldre 
+utformning, eller av släckta flyttbara slutsignallyktor.
+I första hand ska flyttbara slutsignalskärmar eller slutsignallyktor 
+placeras på fordonets bakre gavel. På fordon med sidoplacerade hål-
+lare ska de sättas upp i den på vardera sidan bakersta hållaren.
+72   3 Signaler  - Gemensamma regler, G Övrig information
+3.4 FRAMÄNDESSIGNAL OCH BAKÄNDESSIGNAL VID VÄXLING
+Vid växling ska framändessignal och bakändessignal visas på växlings-
+sätt som består av motorvagnar samt på andra verksamma drivfordon. 
+Syftet är
+• att utmärka framänden och bakänden, så att man i vissa situationer 
+kan avgöra vad signalerna ”framåt” eller ”back” innebär
+• att fordonet ska kunna uppmärksammas i mörker.
+Framändessignal består av vita sken med samma utseende som front-
+signal. Bakändessignal består av ett eller två fasta eller blinkande röda 
+sken från en eller två fasta slutsignallyktor. Dessutom kan samtidigt 
+två vita sken visas på
+en vågrät linje.
+Exempel på framändessignal vid växling
+Exempel på framändessignal Exempel på bakändessignal 
+Exempel på bakändessignal vid växling
+Om det sista fordonet inte är utrustat för att kunna visa slutsignal 
+enligt ovan, eller vid fel på utrustningen, gäller följande:
+• Slutsignal får visas med blinkande i stället för fast rött sken.
+• Slutsignal får visas från endast en fast slutsignallykta.
+• På resandetåg får slutsignal får visas enligt reglerna för andra tåg.
+• Slutsignal får visas med rött sken från flyttbara gula och röda slutsig-
+nallyktor av äldre utformning.
+• Som dagsignal får slutsignal utgöras av flyttbara slutsignalskärmar 
+som är icke reflekterande, gula och röda och av äldre utformning, 
+eller av släckta flyttbara slutsignallyktor.
+ I första hand ska flyttbara slutsignalskärmar eller slutsignallyktor 
+placeras på fordonets bakre gavel. På fordon med sidoplacerade hållare 
+ska de sättas upp i den på vardera sidan bakersta hållaren.
+Slutsignalskärm
+ 
+Slutsignalskärm
+3.4 FRAMÄNDESSIGNAL OCH BAKÄNDESSIGNAL VID 
+VÄXLING
+Vid växling ska framändessignal och bakändessignal visas på 
+växlingssätt som består av motorvagnar samt på andra verksamma 
+drivfordon. Syftet är
+• att utmärka framänden och bakänden, så att man i vissa situa-
+tioner kan avgöra vad signalerna ”framåt” eller ”back” innebär
+• att fordonet ska kunna uppmärksammas i mörker.
+Framändessignal består av vita sken med samma utseende som 
+frontsignal. Bakändessignal består av ett eller två fasta eller blin-
+kande röda sken från en eller två fasta slutsignallyktor. Dessutom kan 
+samtidigt två vita sken visas på en vågrät linje.
+72   3 Signaler  - Gemensamma regler, G Övrig information
+3.4 FRAMÄNDESSIGNAL OCH BAKÄNDESSIGNAL VID VÄXLING
+Vid växling ska framändessignal och bakändessignal visas på växlings-
+sätt som består av motorvagnar samt på andra verksamma drivfordon. 
+Syftet är
+• att utmärka framänden och bakänden, så att man i vissa situationer 
+kan avgöra vad signalerna ”framåt” eller ”back” innebär
+• att fordonet ska kunna uppmärksammas i mörker.
+Framändessignal består av vita sken med samma utseende som front-
+signal. Bakändessignal består av ett eller två fasta eller blinkande röda 
+sken från en eller två fasta slutsignallyktor. Dessutom kan samtidigt 
+två vita sken visas på
+en vågrät linje.
+Exempel på framändessignal vid växling
+Exempel på framändessignal Exempel på bakändessignal 
+Exempel på bakändessignal vid växling
+Om det sista fordonet inte är utrustat för att kunna visa slutsignal 
+enligt ovan, eller vid fel på utrustningen, gäller följande:
+• Slutsignal får visas med blinkande i stället för fast rött sken.
+• Slutsignal får visas från endast en fast slutsignallykta.
+• På resandetåg får slutsignal får visas enligt reglerna för andra tåg.
+• Slutsignal får visas med rött sken från flyttbara gula och röda slutsig-
+nallyktor av äldre utformning.
+• Som dagsignal får slutsignal utgöras av flyttbara slutsignalskärmar 
+som är icke reflekterande, gula och röda och av äldre utformning, 
+eller av släckta flyttbara slutsignallyktor.
+ I första hand ska flyttbara slutsignalskärmar eller slutsignallyktor 
+placeras på fordonets bakre gavel. På fordon med sidoplacerade hållare 
+ska de sättas upp i den på vardera sidan bakersta hållaren.
+Slutsignalskärm
+ 
+Exempel på framändessignal
+72   3 Signaler  - Gemensamma regler, G Övrig information
+3.4 FRAMÄNDESSIGNAL OCH BAKÄNDESSIGNAL VID VÄXLING
+Vid växling ska framändessignal och bakändessignal visas på växlings-
+sätt som består av motorvagnar samt på andra verksamma drivfordon. 
+Syftet är
+• att utmärka framänden och bakänden, så att man i vissa situationer 
+kan avgöra vad signalerna ”framåt” eller ”back” innebär
+• att fordonet ska kunna uppmärksammas i mörker.
+Framändessignal består av vita sken med samma utseende som front-
+signal. Bakändessignal består av ett eller två fasta eller blinkande röda 
+sken från en eller två fasta slutsignallyktor. Dessutom kan samtidigt 
+två vita sken visas på
+en vågrät linje.
+Exempel på framändessignal vid växling
+Exempel på framändessignal Exempel på bakändessignal 
+Exempel på bakändessignal vid växling
+Om det sista fordonet inte är utrustat för att kunna visa slutsignal 
+enligt ovan, eller vid fel på utrustningen, gäller följande:
+• Slutsignal får visas med blinkande i stället för fast rött sken.
+• Slutsignal får visas från endast en fast slutsignallykta.
+• På resandetåg får slutsignal får visas enligt reglerna för andra tåg.
+• Slutsignal får visas med rött sken från flyttbara gula och röda slutsig-
+nallyktor av äldre utformning.
+• Som dagsignal får slutsignal utgöras av flyttbara slutsignalskärmar 
+som är icke reflekterande, gula och röda och av äldre utformning, 
+eller av släckta flyttbara slutsignallyktor.
+ I första hand ska flyttbara slutsignalskärmar eller slutsignallyktor 
+placeras på fordonets bakre gavel. På fordon med sidoplacerade hållare 
+ska de sättas upp i den på vardera sidan bakersta hållaren.
+Slutsignalskärm
+ 
+Exempel på bakändessignal
+713 Signaler – Gemensamma regler, G Övrig information
+3.5 KLART – ALLMÄN BETYDELSE
+Dagsignal
+Ena armen hålls utsträckt. 
+Nattsignal
+Lykta med grönt blinkande sken (en 
+lykta med fast grönt sken vrids hastigt 
+åt sidorna, så att ett blinkande sken 
+framträder)
+”klart”
+Betydelse
+Någon av följande:
+• bekräftelse på att en tidigare överenskommen uppgift är utförd
+• fråga: Är den tidigare överenskomna uppgiften utförd?
+• vägtrafikanterna har varnats
+• uppfattat.
+Om både säkerhetssyning och bromsprov ska utföras på en plats får 
+handsig-nalen ”klart” inte användas som besked om att säkerhets-
+syningen eller bromsprovet är färdiga förrän båda åtgärderna har 
+avslutats.
+72  3 Signaler – Gemensamma regler, G Övrig informationr
+3.6 LÄGG OM VÄXELN
+Signalen ges av den som vill ha en växel omlagd.
+Dagsignal
+Ena armen förs snett uppåt och sedan 
+nedåt mot den växel som ska läggas 
+om.
+Nattsignal
+En lykta med vitt sken förs snett uppåt 
+och sedan nedåt mot den växel som ska 
+läggas om
+”lägg om växeln”
+Betydelse
+Växeln ska läggas om.
+3.7 UTRYM SPÅRET
+Signalen ges av en tågvarnare som varning till personer som arbetar 
+i spåret.
+Dagsignal
+Gulsvart-rutig signalflagga förs flera 
+gånger fram och åter över huvudet.
+Nattsignal
+Lykta med gult sken förs flera gånger 
+fram och åter över huvudet. 
+”utrym spåret”
+Betydelse
+Spårområdet ska omedelbart utrymmas enligt den planering som finns.
+733 Signaler – Gemensamma regler, G Övrig information
+3.8 HINDERKONTROLLYKTA
+Hinderkontrollykta är en ljussignal som kan finnas på driftplatser strax bort-
+om en huvudsignal som kan utgöra tågfärdvägens slutpunkt. Den är avsedd 
+för föraren på en ankommande färd som ska stanna på driftplatsen. 
+Hinderkontrollyktan har endast en ljusöppning och kan visa vitt fast sken el-
+ler vara släckt, och den har en liten bakgrundsskärm eller saknar sådan.
+Hinderkontrollyktan tänds när normal tågväg läggs med slutpunkt vid en 
+huvudsignal som finns strax före hinderkontrollyktan. Om föraren ser att 
+hinderkontrollyktan lyser, kan hen räkna med att fordonssättets bakände har 
+kommit in hinderfritt på spåret när den släcks.
+74  3 Signaler – Gemensamma regler, G Övrig information
+4 Signaler vid fara
+4.1 RÖRLIG STOPPSIGNAL
+Dagsignal
+Uppsträckta armar förs flera gånger 
+fram och åter i sidled.
+ 
+Uppsträckt arm förs flera gånger fram 
+och åter i sidled.
+Nattsignal
+Lykta med vitt sken förs flera gånger 
+upp och ned.
+”stopp”
+Betydelse
+Stanna snarast möjligt.
+753 Signaler – Gemensamma regler, H Äldre signaleringsformer
+Dagsignal
+Röd utvecklad signalflagga förs flera 
+gånger fram och åter i sidled.
+Nattsignal
+Lykta med rött sken förs flera gånger 
+upp och ned.
+”stopp”
+Betydelse
+Stanna snarast möjligt.
+Signalen bör besvaras med ”uppfattat”. Om signalen ges till ett stillastående fordonssätt innebär det 
+att signalgivaren återtar en nyligen given signal som innebar att fordonssättet skulle sättas igång.
+4.2 BLINKANDE FRONTLJUS
+Betydelse
+Upprepade blink-
+ningar med  strål-
+kastarna ”stopp”
+Stanna snarast möjligt.
+Signalen gäller för alla rörelser i motsatt riktning, på samma eller på bredvidliggande spår.
+4.3 LJUDSIGNAL ”FARA”
+Betydelse
+ 
+Upprepade korta 
+ljud ”fara”
+Nödbromsning behövs.
+Hjälp behövs på grund av något missöde.
+76  3 Signaler – Gemensamma regler, H Äldre signaleringsformer
+H Äldre signaleringsformer
+Bestämmelserna för Äldre signaleringsformer återfinns i  
+modul 3HMS Signaler – System H, M och S, 
+modul 3M Signaler – Tillägg för system M och 
+modul 3S Signaler – Tillägg för system S.  
+773 Signaler – Gemensamma regler, J Tvåskenssignalering
+J Tvåskenssignalering
+Bestämmelserna för Tvåskenssignalering återfinns i 
+modul 3HMS Signaler – System H, M och S.
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

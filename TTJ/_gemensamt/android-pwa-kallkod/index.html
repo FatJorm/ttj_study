@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17324f">
+  <meta name="description" content="Offlinevänligt självtest för TTJ:s moduler.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>TTJ · Självtest</title>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand-mark" aria-hidden="true">TTJ</div>
+    <div class="brand-copy">
+      <p class="eyebrow">STUDIEAPP</p>
+      <h1 id="app-title">TTJ</h1>
+      <p class="subtitle" id="app-subtitle">Välj modul att studera</p>
+    </div>
+    <button class="icon-button" id="back-button" type="button" aria-label="Välj annan modul" title="Välj annan modul" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h12"/></svg>
+    </button>
+  </header>
+
+  <main class="main-content">
+    <section class="module-screen" id="module-screen" aria-labelledby="module-screen-title">
+      <div class="module-intro">
+        <p class="section-tag">STUDIEBIBLIOTEK</p>
+        <h2 id="module-screen-title">Välj en modul</h2>
+        <p>Välj ett ämne för att börja eller fortsätta där du slutade.</p>
+      </div>
+      <label class="module-search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <span class="visually-hidden">Sök bland moduler</span>
+        <input id="module-search" type="search" placeholder="Sök modul eller ämne" autocomplete="off">
+      </label>
+      <p class="module-total" id="module-total"></p>
+      <div class="module-list" id="module-list" aria-live="polite"></div>
+    </section>
+
+    <section class="study-screen" id="study-screen" aria-label="Självtest" hidden>
+    <section class="study-status" aria-label="Framsteg">
+      <div class="status-line">
+        <span class="status-label" id="question-count">Laddar frågor…</span>
+        <span class="source-label" id="question-source">TTJ</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="Position bland frågorna" aria-valuemin="1" aria-valuemax="1" aria-valuenow="0" id="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+
+    <section class="question-card" aria-labelledby="question-label">
+      <div class="card-topline">
+        <span class="section-tag">SJÄLVTEST</span>
+        <span class="question-number" id="question-number">—</span>
+      </div>
+      <h2 class="question-text" id="question-label" tabindex="-1">Laddar frågorna…</h2>
+      <p class="think-prompt" id="think-prompt">Fundera på svaret innan du visar facit.</p>
+      <div class="answer-panel" id="answer-panel" hidden>
+        <div class="answer-heading">
+          <span class="answer-check" aria-hidden="true">✓</span>
+          <h3>Facit</h3>
+        </div>
+        <p class="answer-text" id="answer-text"></p>
+      </div>
+      <button class="reveal-button" id="reveal-button" type="button" aria-expanded="false" aria-controls="answer-panel">
+        <span class="reveal-icon" aria-hidden="true">＋</span>
+        <span id="reveal-label">Visa svar</span>
+      </button>
+    </section>
+
+    <nav class="navigation" aria-label="Frågenavigering">
+      <button class="nav-button secondary-button" id="previous-button" type="button">
+        <span aria-hidden="true">←</span> Föregående
+      </button>
+      <button class="nav-button primary-button" id="next-button" type="button">
+        Nästa fråga <span aria-hidden="true">→</span>
+      </button>
+    </nav>
+
+    <p class="disclaimer">
+      Studieunderlag, inte körinstruktion. Kontrollera alltid mot aktuell TTJ-version och
+      järnvägsföretagets säkerhetsbestämmelser.
+    </p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript>Den här studieappen kräver JavaScript. Aktivera JavaScript i webbläsaren.</noscript>
+  <script src="./app.js" defer></script>
+</body>
+</html>

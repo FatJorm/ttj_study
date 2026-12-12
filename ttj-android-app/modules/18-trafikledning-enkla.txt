@@ -1,0 +1,22 @@
+Modul 18M – Trafikledning – enkla signalställverk – giltig från 1 juni 2023
+
+1. När gäller reglerna i den här modulen?
+	a. För driftplatser med enkla signalställverk; modulen kompletterar trafikledningsreglerna för system H, M och S.
+2. Vad kan känneteckna ett enkelt signalställverk?
+	a. Det kan sakna hinderfrihetsspårledning, kontroll av skyddssträcka eller utfartssignal. Det kan också saknas huvudsignal för startande tåg på vissa tågfärdvägar.
+3. Vad ska tågklareraren kontrollera innan körtillstånd lämnas?
+	a. Att dokumentationen inte visar trafikverksamhet i tågfärdvägen eller skyddssträckan och att ingen växling pågår eller ska börja där eller på oskyddat anslutande spår.
+4. Hur kontrolleras hinderfrihet när spårledningar finns?
+	a. Tågklareraren kontrollerar ställverkets indikering för fri spårledning enligt den lösning som beskrivs i infrastrukturförvaltarens säkerhetsbestämmelser.
+5. Hur kontrolleras hinderfrihet när spårledningar saknas?
+	a. Tågklareraren tar emot anmälan om avslutad växling och kontrollerar berörda spåravsnitt på plats.
+	b. Även anslutande spår fram till det sidoskyddande objektet kontrolleras; saknas sidoskydd följs infrastrukturförvaltarens särskilda regler.
+6. Hur skyddas en tågfärdväg mot pågående växling på anslutande spår?
+	a. Med exempelvis låst skyddsväxel, låst spårspärr, dvärgsignal i stopp eller huvudsignal i stopp.
+	b. Om inget sådant skydd finns ska tågklareraren förvissa sig om att växlingen avslutats.
+7. Vad gäller för spåravsnitt framför ett stillastående tåg efter växling?
+	a. Om där har växlats ska tågklareraren förvissa sig om att avsnittet är hinderfritt, själv eller genom uppgift från växlingens tillsyningsman.
+8. Vem upprätthåller skyddssträckan när ställverket inte kan kontrollera den?
+	a. Tågklareraren enligt infrastrukturförvaltarens säkerhetsbestämmelser och håller den fri tills tåget har stannat.
+9. Vilka särskilda uppgifter ska finnas i infrastrukturförvaltarens säkerhetsbestämmelser?
+	a. Växel- och spårspärrlägen som skapar och skyddar varje färdväg, manuellt manövrerade vägskydd, metod för låsning av färdväg och skyddssträckor.

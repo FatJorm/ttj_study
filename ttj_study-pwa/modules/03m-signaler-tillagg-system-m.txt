@@ -1,0 +1,28 @@
+Modul 3M – Signaler, tillägg för system M (fil: 03m-signaler-tillagg-system-m.pdf; giltig från 1 juni 2025)
+
+	1. Hur ska signalreglerna för system M läsas?
+		a. Modul 3M är ett tillägg till både modul 3, Signaler – Gemensamma regler, och modul 3HMS, Signaler – System H, M och S.
+	2. Var finns utfartssignaler i system M och vad reglerar de?
+		a. De finns på driftplatser vid eller strax innanför driftplatsgränsen mot linjen och reglerar rörelser ut på linjen.
+		b. Vissa driftplatser saknar utfartssignal mot system M-linje.
+	3. Hur kan växlar eller rörliga broar vid linjeplats kontrollbekräftas i system M?
+		a. Av en linjeplatssignal eller av närmast föregående utfartssignal med linjeplatsfunktion.
+		b. Det kan också förekomma att linjeplatsens växlar inte kontrollbekräftas i någon huvudsignal.
+	4. När får en huvudljussignal passeras vid växling i system M?
+		a. På obevakad driftplats eller vid linjeplatssignal får den passeras oavsett om den visar stopp eller kör.
+		b. På bevakad driftplats får en körställning för infarts- eller mellansignal bara användas för växling när det anges i säkerhetsbestämmelser eller efter särskild överenskommelse. Utfartssignal ställs inte till kör för växling.
+	5. Vad anger S-tavlan för tågfärd på en bevakad driftplats i system M?
+		a. Den anger slutpunkten för ankommande tågs tågfärdväg. Den får passeras endast efter tågklarerarens handsignal ”körtillstånd”.
+	6. Vad gäller för S-tavla på en obevakad driftplats i system M?
+		a. Om driftplatsen är tågfärdens slutplats markerar tavlan slutpunkten och får inte passeras.
+		b. Om den obevakade driftplatsen inte är tågfärdens slutplats har tavlan ingen signalbetydelse för tågfärd.
+	7. Vad betyder tågklarerarens handsignal ”körtillstånd” för tåget?
+		a. Ett stillastående tåg får sättas igång. Säkrad rörelse gäller om tågklareraren inte angett annat; en S-tavla får passeras och närmaste huvudsignal visar kör, med angivet undantag om stoppassage har medgetts.
+		b. På driftplats utan utfartssignal eller utfartsblocksignal innebär signalen också att tåget får lämna driftplatsen.
+	8. Hur visar föraren att handsignalen ”körtillstånd” är uppfattad?
+		a. Vid behov kan föraren ge en kort tyfonton eller blinka två gånger med strålkastaren till eller från helljus.
+	9. Vad betyder tavlan ”stopp vid plankorsning” i system M?
+		a. Tåget eller spärrfärdssättet kan behöva stanna före plankorsningen innan V-signalen växlar till ”passera”.
+	10. Vad betyder växellanterninens besked ”kontrollera växelläget”?
+		a. Fordonssättet ska stannas före växeln. Den får passeras efter att man kontrollerat att växeltungorna sluter.
+		b. Växellanterninen saknar signalbetydelse för tågfärd eller spärrfärd i säkrad rörelse.

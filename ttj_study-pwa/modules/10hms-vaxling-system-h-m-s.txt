@@ -1,0 +1,59 @@
+Modul 10HMS – Växling – System H, M och S
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad används växling till i H, M och S?
+	a. Att flytta spårfordon inom trafikplatser på huvud- och sidospår.
+	b. Den kan även flytta fordon på huvudspår på linjen under uppehåll för tågfärd eller spärrfärd.
+	c. All växling ska ske som siktrörelse.
+2. Hur skiljs växlingsplanen i HMS från 10E?
+	a. Den ska ange beteckning, område, syfte, i vilken utsträckning vägväxling används och när den ska utföras.
+	b. Växlingsplanen godkänns av trafikledningen.
+3. Vilka roller utses i HMS?
+	a. Järnvägsföretaget utser tillsyningsman.
+	b. Om inget annat anges är föraren tillsyningsman.
+	c. Tillsyningsmannen ansvarar för trafiksäkerhet och kontakt med tågklarerare och andra tillsyningsmän.
+	d. Tillsyningsmannen ska instruera föraren och signalgivaren.
+4. Vad får tillsyningsmannen bestämma?
+	a. Vem som beslutar om igångsättning.
+	b. Vem som håller uppsikt i rörelseriktningen.
+	c. Det kan vara tillsyningsmannen, föraren eller utsedd signalgivare.
+5. När behöver tillsyningsmannen begränsad eller utökad kännedom?
+	a. Vid normal växling krävs normal god kännedom om området.
+	b. Vid vägväxling krävs begränsad kännedom.
+	c. Om nödvändig kännedom saknas ska detta meddelas tågklareraren.
+6. Vad är växlingsområdet i HMS?
+	a. Ett sammanhängande område som normalt är en bevakad driftplats eller del av den.
+	b. Det kan omfatta sidospår vid linjeplats.
+	c. Vid underordnad växling under tågfärd/spärrfärd kan huvudspår på bevakningssträcka ingå.
+7. Vilken är normal växlingsgräns på driftplats?
+	a. Vid innersta av tavla gräns för växling, utfartsblocksignal eller driftplatsgränsen mot linjen.
+8. Vilka grundkrav gäller för drivfordonet?
+	a. Egen utrustning enligt järnvägsföretagets bestämmelser.
+	b. Fungerande broms.
+	c. Fram- och bakändessignal samt ljudsignaler.
+	d. Tillsyningsmannen ansvarar för fordonens löpduglighet och broms enligt modul 11.
+9. När ska muntlig överenskommelse användas?
+	a. Om växlingen saknar växlingsplan.
+	b. Om planen ska kompletteras eller korrigeras.
+	c. Om den innehåller småfordon.
+	d. Om tillsyningsmannen saknar kännedom om området.
+10. Vad ska samråd behandla?
+	a. Trafikverksamheters art, sluttider och positioner.
+	b. Risk för överbryggning av spänning till spänningslös kontaktledning.
+	c. Minskad farbarhet, vägskyddsanläggningar och andra säkerhetsfaktorer.
+	d. Alla deltagare ska dokumentera samrådet.
+11. Hur skyddas samtidig växling?
+	a. Samtidiga växlingssätt ska skyddas mot varandra genom låsta växlar, bromsslädar, signaler eller liknande.
+	b. Annars ska tillsyningsmännen komma överens om särskilda försiktighetsåtgärder.
+12. Vilka systemregler gäller för växling med småfordon?
+	a. Särskilda tillsyningsmansåtgärder gäller i både 10E och 10HMS.
+	b. Växlingssättet ska beaktas med hänsyn till risk att småfordon inte säkert kortsluter spårledning.
+13. Vad gäller vid stopp-, växlings- eller passagerestriktion?
+	a. Dvärgsignal, stopplykta eller huvudsignal som visar stopp ska hanteras enligt modulens särfall.
+	b. Obehörig passage ska stoppas och rapporteras enligt systemreglerna.
+14. Vilka systemtillägg finns i modul 10HMS?
+	a. System M har M-tillägg för passage av huvudsignal och växling utanför gränsen.
+	b. System S har S-tillägg för linjeplatser utan huvudspår.
+15. Hur avslutas växlingen i HMS?
+	a. På bevakad driftplats enligt 4.1.
+	b. På linjeplats enligt 4.2.
+	c. Avslutsanmälan görs enligt 4.3.

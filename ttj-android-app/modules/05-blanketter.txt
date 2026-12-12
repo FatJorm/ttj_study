@@ -1,0 +1,23 @@
+Modul 5 – Blanketter (fil: 05-blanketter.pdf; giltig från 1 juni 2025)
+
+	1. Vad innehåller modul 5 och vad är obligatoriskt i en blankett?
+		a. Modulen innehåller blanketter som kan användas för skriftliga meddelanden.
+		b. Blankettens innehåll är obligatoriskt, men sättet att presentera innehållet är inte obligatoriskt.
+	2. Vilken blankett avser passage av signal i stopp?
+		a. Blankett 21 – Passage av signal i ”stopp”.
+	3. Vilka slags användning anges för blankett 22?
+		a. Säkerhetsorder, begäran om hjälpfordon och körplan.
+		b. Blanketten har framsida och baksida enligt innehållsförteckningen.
+	4. Vilka blanketter anges som uppgift till förare?
+		a. Blankett 26 gäller uppgift till förare för ej resandetåg och finns med framsida och baksida.
+		b. Blankett 27 gäller uppgift till förare för resandetåg.
+	5. Vilken blankett anges som stöd vid evakuering av tåg?
+		a. Blankett 28 – Checklista vid evakuering av tåg.
+	6. Vilka blanketter i modulen avser spärrfärd eller skyddsplanering?
+		a. Blankett 29 är körplan för spärrfärd; blankett 30 är arbetsplan och blankett 31 är dispositionsplan.
+	7. Vad beskriver hel tid och delad tid enligt modulens exempel?
+		a. Hel tid innebär i exemplet en sammanhängande period över de angivna dagarna.
+		b. Delad tid innebär återkommande tidsperioder varje angiven dag, exempelvis kväll till morgon.
+	8. Vad kan sägas om ETCS-samlingsblanketten utifrån den extraherade källtexten?
+		a. Innehållsförteckningen anger tillstånd att passera EOA, fortsätta efter driftläge ”Nödstopp”, order om att stå stilla, upphävande av order, nedsatt hastighet och tillstånd att starta i driftläge ”särskilt ansvar” efter aktivering.
+		b. Detaljerna i blanketternas fält och ifyllnadsanvisningar går inte att läsa tillförlitligt i den extraherade texten; använd den aktuella blanketten.

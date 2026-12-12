@@ -1,0 +1,122 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309 
+Giltig från och med 1 juni 2022
+Modul 9S
+Spärrfärd - Tillägg för system S
+2    3
+ 9S Spärrfärd - Tillägg för system S
+TDOK 2016:0050 - Modul 9S Spärrfärd - Tillägg för system S, version 4
+  3
+ 9S Spärrfärd - Tillägg för system S 9S Spärrfärd - Tillägg för system S  
+Innehåll
+Inledning 5
+1 Planera spärrfärd 6
+1.7 FASTSTÄLLA HASTIGHET 6
+1.9 K16-NYCKEL 6
+2 Anordna spärrfärd 7
+2.4 STARTTILLSTÅND 7
+3 Genomföra spärrfärd 8
+3.1 SPÄRRFÄRDENS STÖRSTA TILLÅTNA HASTIGHET 8
+3.8 LINJEPLATS UTAN HUVUDSPÅR 8
+3.9 LINJE SOM ANSLUTER TILL SIDOSPÅR PÅ DRIFTPLATS 8
+4 Avsluta spärrfärd 9
+4.2 AVSLUTA SPÄRRFÄRD PÅ LINJEN 9
+4.3 AVSLUTSANMÄLAN 9
+5 Särfall 10
+5.3  ”STOPP” SIGNALERAS TILL SPÄRRFÄRDSSÄTTET 10
+4    5
+ 9S Spärrfärd - Tillägg för system S
+  5
+ 9S Spärrfärd - Tillägg för system S 9S Spärrfärd - Tillägg för system S  
+Inledning
+Spärrfärd i system S skiljer sig från spärrfärd i system H genom att 
+den bevakningssträcka som spärrfärdssättet ska färdas avspärras 
+med hjälp av manuella rutiner.
+Denna modul innehåller tillägg och ändringar för spärrfärd i system 
+S. I övrigt gäller samma regler som för spärrfärd i system H.
+6    7
+ 9S Spärrfärd - Tillägg för system S
+1 Planera spärrfärd
+1.7 FASTSTÄLLA HASTIGHET
+Spärrfärdssättets största tillåtna hastighet
+I system S är spärrfärdssättets största tillåtna hastighet aldrig högre 
+än 40 km/tim.
+1.9 K16-NYCKEL
+Om en K16-nyckel behöver hämtas ut ska detta göras av tillsynings-
+mannen. K16-nyckeln får inte användas innan tillsyningsmannen 
+har fått starttillstånd för spärrfärden. K16-nyckeln ska återlämnas 
+snarast och senast inom ett dygn efter att den inte längre behövs.
+Om en K16-nyckel inte har återlämnats när spärrfärden avslutas ska 
+tillsyningsmannen anmäla att K16-nyckeln inte längre används. In-
+frastrukturförvaltaren får i sina säkerhetsbestämmelser föreskriva 
+att K16-nyckeln i särskilt angivna fall får återlämnas senare än efter 
+ett dygn.
+  7
+ 9S Spärrfärd - Tillägg för system S 9S Spärrfärd - Tillägg för system S  
+2 Anordna spärrfärd
+2.4 STARTTILLSTÅND
+Kravet på kortslutning då fordon ska föras upp på linjen från sidan 
+gäller inte i system S.
+8    9
+ 9S Spärrfärd - Tillägg för system S
+3 Genomföra spärrfärd
+3.1 SPÄRRFÄRDENS STÖRSTA TILLÅTNA HASTIGHET
+Uppsikt i rörelseriktningen och hastighetsrestriktioner
+Ett spärrfärdssätt i system S ska kunna stanna vid en huvudsignal-
+tavla även om den inte är försignalerad.
+3.8 LINJEPLATS UTAN HUVUDSPÅR
+Ett spärrfärdssätt som kommer till en linjeplats utan huvudspår 
+ska stanna vid huvudsignaltavlan. Om tillsyningsmannen inte kan 
+se några rörelser med spårfordon på linjeplatsens sidospår får 
+spärrfärdsättet föras vidare förbi huvudsignaltavlan. Om det pågår 
+växling på linjeplatsen ska personal vid växlingssättet visa signal 
+”framåt” eller ”klart” innan spärrfärdssättet förs förbi huvudsignal-
+tavlan. Spärrfärdssättet får inte överskrida halv siktfart på linjeplat-
+sens sidospår. Tillsyningsmannen ska kontrollera växellägen och att 
+spåret är fritt från hinder enligt de regler som gäller vid växling.
+3.9 LINJE SOM ANSLUTER TILL SIDOSPÅR PÅ DRIFTPLATS
+Om linjen ansluter till ett sidospår på en driftplats gäller följande 
+för infart till driftplatsen: Om huvudsignaltavlan vid driftplatsgrän-
+sen är kompletterad med en medgivandetavla får tillsyningsman-
+nen föra spärrfärdssättet förbi huvudsignaltavlan enligt samma 
+regler som på en linjeplats utan huvudspår, enligt 3.8 Linjeplats 
+utan huvudspår. 
+Om huvudsignaltavlan vid driftplatsgränsen är kompletterad med 
+en medgivandedvärgsignal får huvudsignaltavlan passeras om med-
+givandedvärgsignalen visar ”rörelse tillåten”.
+Om huvudsignaltavlan vid driftplatsgränsen inte är kompletterad 
+med en medgivandetavla eller medgivandedvärgsignal, ska tillsy-
+ningsmannen sedan spärrfärdssättet har stannat vid huvudsignal-
+tavlan inhämta muntligt stoppassagemedgivande från tågklareraren 
+för att få passera den. Medgivandet formuleras: Huvudsignaltavlan 
+vid infarten till A-stad får passeras.
+  9
+ 9S Spärrfärd - Tillägg för system S 9S Spärrfärd - Tillägg för system S  
+4 Avsluta spärrfärd
+4.2 AVSLUTA SPÄRRFÄRD PÅ LINJEN
+Innan en spärrfärd får avslutas på linjen ska tillsyningsmannen 
+se till att alla fordon i spärrfärdssättet har förts bort från bevak-
+ningssträckans huvudspår. Fordonen ska stå hinderfritt och vara 
+säkrade mot rullning enligt reglerna i modul 11 Broms. Om det finns 
+spårspärrar eller skyddsväxlar ska dessa läggas så att de hindrar 
+uppställda fordon att rulla ut i huvudspår.
+På en linjeplats utan huvudspår får spärrfärden avslutas så snart 
+som hela spärrfärdssättet har kommit innanför linjeplatsens grän-
+ser. Om det finns spårspärrar eller skyddsväxlar ska dessa läggas så 
+att de hindrar uppställda fordon att rulla ut i huvudspåret.
+4.3 AVSLUTSANMÄLAN
+När tillsyningsmannen anmäler spärrfärden avslutad ska hen även 
+anmäla att de K16-nycklar som inte har återlämnats inte används: 
+K16 är i förvar. 
+10    11
+ 9S Spärrfärd - Tillägg för system S
+5 Särfall
+5.3  ”STOPP” SIGNALERAS TILL SPÄRRFÄRDSSÄTTET
+Ett spärrfärdssätt som framförs i säkrad rörelse ska kunna stanna 
+före en huvudsignaltavla eller före infartssignalen till gränsdrift-
+platsen, även om dessa inte är försignalerade. 
+  11
+ 9S Spärrfärd - Tillägg för system S 9S Spärrfärd - Tillägg för system S  
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

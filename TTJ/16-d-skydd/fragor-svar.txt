@@ -1,0 +1,24 @@
+Modul 16 – D-skydd – system E2, E3, H, M och S – giltig från 1 juni 2025
+
+1. Vad innebär ett D-skydd?
+	a. Ett område på huvudspår upplåts för flera skyddsformer och färder; tågfärder får inte förekomma. Huvudtillsyningsmannen övertar samordningen av trafikverksamheterna när skyddet anordnats.
+2. Vilket område kan omfattas av D-skydd?
+	a. Ett sammanhängande område inom en tågklarerares övervakningsområde och ett trafikeringssystem. Det får omfatta bevakningssträckor och driftplatser eller delar av driftplatser.
+3. Vad ska dispositionsarbetsplanen ange?
+	a. Berörda spår och platser, yttre gränspunkter, start- och sluttid, växlar som ska låsas samt platser för hindertavlor.
+	b. Den anger även delområden, vägskydd, skydd mot felaktig växling eller signalering och eventuella fordonsbegränsningar.
+4. Vad ansvarar huvudtillsyningsmannen för?
+	a. Trafiksäkerhet och samordning inom området samt kontakter med tågklareraren och trafikverksamheternas tillsyningsmän.
+5. Var får de yttre gränspunkterna ligga?
+	a. Endast på bevakade eller stängda driftplatser. Om en driftplats är stängd när skyddet anordnas får ingen del av den ingå, men dess infartssignal får utgöra yttre gränspunkt.
+6. Hur används delområden?
+	a. Om det underlättar samordningen kan området delas in. En trafikverksamhet kan omfatta ett eller flera delområden.
+7. Vilka trafikverksamheter får pågå när D-skyddet anordnas?
+	a. Inga, förutom ett A-skydd som överförs enligt modulens särskilda regler.
+8. Vad krävs före starttillstånd?
+	a. Tågklareraren kontrollerar att området är fritt från andra trafikverksamheter och avspärrar det. Huvudtillsyningsmannen repeterar och dokumenterar tillståndet, sätter ut planerade hindertavlor och ser till att växlar låses enligt planen.
+9. Vem beslutar vilka verksamheter som får bedrivas inom D-skyddet?
+	a. Huvudtillsyningsmannen, efter planering enligt reglerna för respektive trafikverksamhet. Avspärrning och planerade skyddsåtgärder ska upprätthållas utan avbrott.
+10. Vad ska kontrolleras före avslutsanmälan?
+	a. Alla trafikverksamheter ska vara avslutade, hindertavlor borttagna och låsta växlar återställda. Huvudtillsyningsmannen uppger eventuella avvikelser från linjeboken och om fordon står kvar.
+	b. Om berörd driftplats är stängd görs anmälan när den åter är bevakad, eller till i förväg angiven kontakttågklarerare.

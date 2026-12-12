@@ -1,0 +1,268 @@
+{
+  "modules": [
+    {
+      "id": "01-termer",
+      "code": "1",
+      "title": "Termer",
+      "subtitle": "Begrepp och roller",
+      "file": "./modules/01-termer.txt",
+      "questionCount": 69
+    },
+    {
+      "id": "02-introduktion",
+      "code": "2",
+      "title": "Introduktion",
+      "subtitle": "TTJ:s upplägg och trafikeringssystem",
+      "file": "./modules/02-introduktion.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "03-signaler-gemensamma-regler",
+      "code": "3",
+      "title": "Signaler – gemensamma regler",
+      "subtitle": "Grundläggande signalregler",
+      "file": "./modules/03-signaler-gemensamma-regler.txt",
+      "questionCount": 15
+    },
+    {
+      "id": "03e-signaler-system-e2-e3",
+      "code": "3E",
+      "title": "Signaler – system E2/E3",
+      "subtitle": "Signalregler för E2 och E3",
+      "file": "./modules/03e-signaler-system-e2-e3.txt",
+      "questionCount": 10
+    },
+    {
+      "id": "03hms-signaler-system-h-m-s",
+      "code": "3HMS",
+      "title": "Signaler – system H, M och S",
+      "subtitle": "Signalregler för H, M och S",
+      "file": "./modules/03hms-signaler-system-h-m-s.txt",
+      "questionCount": 10
+    },
+    {
+      "id": "03m-signaler-tillagg-system-m",
+      "code": "3M",
+      "title": "Signaler – tillägg system M",
+      "subtitle": "System M",
+      "file": "./modules/03m-signaler-tillagg-system-m.txt",
+      "questionCount": 10
+    },
+    {
+      "id": "03s-signaler-tillagg-system-s",
+      "code": "3S",
+      "title": "Signaler – tillägg system S",
+      "subtitle": "System S",
+      "file": "./modules/03s-signaler-tillagg-system-s.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "04-dialog-och-ordergivning",
+      "code": "4",
+      "title": "Dialog och ordergivning",
+      "subtitle": "Säkerhetskommunikation och order",
+      "file": "./modules/04-dialog-och-ordergivning.txt",
+      "questionCount": 12
+    },
+    {
+      "id": "05-blanketter",
+      "code": "5",
+      "title": "Blanketter",
+      "subtitle": "Formulär och säkerhetsmeddelanden",
+      "file": "./modules/05-blanketter.txt",
+      "questionCount": 8
+    },
+    {
+      "id": "06-fara-och-olycka",
+      "code": "6",
+      "title": "Fara och olycka",
+      "subtitle": "Fara, olyckor och evakuering",
+      "file": "./modules/06-fara-och-olycka.txt",
+      "questionCount": 12
+    },
+    {
+      "id": "07-vagvakt",
+      "code": "7",
+      "title": "Vägvakt",
+      "subtitle": "Vägskydd och vägvakt",
+      "file": "./modules/07-vagvakt.txt",
+      "questionCount": 10
+    },
+    {
+      "id": "08e-tagfard-system-e2-e3",
+      "code": "8E",
+      "title": "Tågfärd – system E2/E3",
+      "subtitle": "Grundregler för tågfärd",
+      "file": "./modules/08e-tagfard-system-e2-e3.txt",
+      "questionCount": 15
+    },
+    {
+      "id": "08hm-tagfard-system-h-m",
+      "code": "8HM",
+      "title": "Tågfärd – system H och M",
+      "subtitle": "Tågfärd",
+      "file": "./modules/08hm-tagfard-system-h-m.txt",
+      "questionCount": 223
+    },
+    {
+      "id": "08m-tagfard-tillagg-system-m",
+      "code": "8M",
+      "title": "Tågfärd – tillägg system M",
+      "subtitle": "System M",
+      "file": "./modules/08m-tagfard-tillagg-system-m.txt",
+      "questionCount": 12
+    },
+    {
+      "id": "09e-sparrfard-system-e2-e3",
+      "code": "9E",
+      "title": "Spärrfärd – system E2/E3",
+      "subtitle": "Grundregler för spärrfärd",
+      "file": "./modules/09e-sparrfard-system-e2-e3.txt",
+      "questionCount": 15
+    },
+    {
+      "id": "09hms-sparrfard-system-h-m-s",
+      "code": "9HMS",
+      "title": "Spärrfärd – system H, M och S",
+      "subtitle": "Spärrfärd",
+      "file": "./modules/09hms-sparrfard-system-h-m-s.txt",
+      "questionCount": 14
+    },
+    {
+      "id": "09m-sparrfard-tillagg-system-m",
+      "code": "9M",
+      "title": "Spärrfärd – tillägg system M",
+      "subtitle": "System M",
+      "file": "./modules/09m-sparrfard-tillagg-system-m.txt",
+      "questionCount": 12
+    },
+    {
+      "id": "09s-sparrfard-system-s",
+      "code": "9S",
+      "title": "Spärrfärd – tillägg system S",
+      "subtitle": "System S",
+      "file": "./modules/09s-sparrfard-system-s.txt",
+      "questionCount": 12
+    },
+    {
+      "id": "10e-vaxling-system-e2-e3",
+      "code": "10E",
+      "title": "Växling – system E2/E3",
+      "subtitle": "Grundregler för växling",
+      "file": "./modules/10e-vaxling-system-e2-e3.txt",
+      "questionCount": 15
+    },
+    {
+      "id": "10hms-vaxling-system-h-m-s",
+      "code": "10HMS",
+      "title": "Växling – system H, M och S",
+      "subtitle": "Växling",
+      "file": "./modules/10hms-vaxling-system-h-m-s.txt",
+      "questionCount": 15
+    },
+    {
+      "id": "11-broms",
+      "code": "11",
+      "title": "Broms",
+      "subtitle": "Bromssystem och bromsberäkning",
+      "file": "./modules/11-broms.txt",
+      "questionCount": 15
+    },
+    {
+      "id": "12-a-skydd",
+      "code": "12",
+      "title": "A-skydd",
+      "subtitle": "Arbete på huvudspår",
+      "file": "./modules/12-a-skydd.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "13-l-skydd",
+      "code": "13",
+      "title": "L-skydd",
+      "subtitle": "Arbete med lätta arbetsredskap",
+      "file": "./modules/13-l-skydd.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "14-e-skydd",
+      "code": "14",
+      "title": "E-skydd",
+      "subtitle": "Arbete vid kontaktledning",
+      "file": "./modules/14-e-skydd.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "15-s-skydd",
+      "code": "15",
+      "title": "S-skydd",
+      "subtitle": "Arbete i signalanläggning",
+      "file": "./modules/15-s-skydd.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "16-d-skydd",
+      "code": "16",
+      "title": "D-skydd",
+      "subtitle": "Samordnat skyddsområde",
+      "file": "./modules/16-d-skydd.txt",
+      "questionCount": 10
+    },
+    {
+      "id": "17e-trafikledning-system-e2-e3",
+      "code": "17E",
+      "title": "Trafikledning – system E2/E3",
+      "subtitle": "Tågväg och skyddssträcka",
+      "file": "./modules/17e-trafikledning-system-e2-e3.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "17hms-trafikledning-system-h-m-s",
+      "code": "17HMS",
+      "title": "Trafikledning – system H, M och S",
+      "subtitle": "Tågväg och skyddssträcka",
+      "file": "./modules/17hms-trafikledning-system-h-m-s.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "17r-trafikledning",
+      "code": "17R",
+      "title": "Trafikledning – system R",
+      "subtitle": "Trafikledning i system R",
+      "file": "./modules/17r-trafikledning.txt",
+      "questionCount": 8
+    },
+    {
+      "id": "18-trafikledning-enkla",
+      "code": "18M",
+      "title": "Trafikledning – enkla signalställverk",
+      "subtitle": "Tågväg och hinderfrihet",
+      "file": "./modules/18-trafikledning-enkla.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "19-trafikledning-obevakade",
+      "code": "19M",
+      "title": "Trafikledning – obevakade vänddriftplatser",
+      "subtitle": "Tåganmälan och bevakning",
+      "file": "./modules/19-trafikledning-obevakade.txt",
+      "questionCount": 9
+    },
+    {
+      "id": "20-sidospar",
+      "code": "20",
+      "title": "Sidospår",
+      "subtitle": "Regler för sidospår",
+      "file": "./modules/20-sidospar.txt",
+      "questionCount": 10
+    },
+    {
+      "id": "22-trafikverksamheter-system-r",
+      "code": "22",
+      "title": "Trafikverksamheter – system R",
+      "subtitle": "Trafikverksamhet i system R",
+      "file": "./modules/22-trafikverksamheter-system-r.txt",
+      "questionCount": 10
+    }
+  ]
+}

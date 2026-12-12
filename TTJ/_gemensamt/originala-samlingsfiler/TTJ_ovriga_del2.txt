@@ -1,0 +1,471 @@
+Detta är en svensk studietranskription av utvalda lokalt extraherade TTJ-moduler. Kontrollera alltid mot aktuella TTJ-bestämmelser och järnvägsföretagets/underhållsentreprenörens gällande järnvägsföretagsregler innan användning i trafiken.
+
+Modul 8E – Tågfärd – System E2 och E3
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad är en tågfärd?
+	a. Trafikverksamhet där storfordon normalt går i bestämd riktning från en driftplats eller driftplatsdel till en annan.
+2. Vilken rörelseform och säkerhet gäller normalt?
+	a. Säkrad rörelse.
+	b. Tågfärdens väg ska normalt vara säkrad mot konfliktfarliga färder och trafikverksamheter.
+3. När krävs körtillstånd?
+	a. Innan tåget får starta och för att fortsätta från den punkt där tidigare körtillstånd upphör.
+4. Hur planeras tågfärden?
+	a. Trafikledningen upprättar körplan på järnvägsföretagets beställning.
+5. Vilka centrala uppgifter ska finnas i körplanen?
+	a. Trafikledningens unika beteckning.
+	b. Start- och slutplats eller -driftplatsdel samt tid.
+	c. Passerade driftplatser och driftplatsdelar.
+	d. Uppehåll, tidpunkter och trafikutbyte.
+	e. Uppgift om resandetåg.
+	f. Specialtransportens största tillåtna hastighet och eventuell punktnedsättning.
+6. Vem bemannar tågfärden?
+	a. Järnvägsföretaget utser förare.
+	b. Vid resandetåg utses även en ombordansvarig med övergripande ansvar för de resande.
+	c. Föraren ansvarar för trafiksäkerheten.
+7. Vilka krav gäller för föraren?
+	a. Föraren ska ha tillräcklig geografisk kännedom för att kontrollera att körplanen stämmer med tågfärdvägen.
+	b. Ingen annan än tågets förare får färdas i förarhytten utan järnvägsföretagets medgivande.
+8. När ska extra person medfölja för punktnedsättning?
+	a. Om körplanen visar punktnedsättning och järnvägsföretaget bedömer att föraren inte lätt kan identifiera platsen, eller att det är för många punkter för säker följning.
+9. Vilka grundläggande krav ska föraren kontrollera före start?
+	a. Drivfordonet får gå på sträckan.
+	b. Radiokommunikation med radioblockcentralen är etablerad.
+	c. Tågskyddssystemet är verksamt på främsta fordonet och försett med rätta värden.
+	d. Säkerhetsgreppet fungerar.
+	e. Bromsen kan manövreras från förarplatsen och fungerar som avsett.
+	f. Tågsättet har frontsignal.
+10. Vad ska tågsättsklargöraren kontrollera?
+	a. Rätt sammansättning och rätt koppling av draginrättningar och förbindelser.
+	b. Fordon och laster.
+	c. Slutsignal.
+	d. Att uppgifter om tågsättet har upprättats.
+11. Hur fastställs tågsättets största tillåtna hastighet?
+	a. Den lägsta av drivfordonets hastighet, långsammaste fordons hastighet, sträckans hastighet med hänsyn till bromsförmågan, axellast, förarutbildning, säkerhetsorder och specialtransport.
+12. När ska tågsättets STH matas in i tågskyddssystemet?
+	a. Innan tågfärden påbörjas och när förutsättningarna ändras.
+	b. Punktnedsättning till följd av specialtransport kräver inte inmatning.
+13. Vad ska föraren ha tillgång till under färden?
+	a. Tågsättets längd, tågvikt, bromsvikt, bromsprocent, axellaster över 20 ton och hastighet för långsammaste fordonet.
+	b. Giltiga säkerhetsorder, aktuell tågorder, körplan, blanketter, linjebok och rätt klocka.
+14. När gäller ett körtillstånd längst?
+	a. På driftplats gäller det till nästa huvudsignal, dock längst till stoppbock, S-tavla eller slutpunktsstopplykta som är färdvägens slutpunkt.
+	b. Vid kortvarigt oplanerat stopp på driftplats fortsätter körtillståndet normalt.
+15. Hur ska föraren starta efter att tidigare körtillstånd upphört?
+	a. Med hel siktfart tills hen säkert kan se att nästa huvudsignal visar kör och att sträckan till den är fri från hinder och växlar eller att växlingsdvärgsignaler visar lodrät.
+
+Modul 8M – Tågfärd – Tillägg för system M
+Giltig i källtexten från och med 1 juni 2025.
+1. Hur skiljer sig system M från system H?
+	a. Bevakningssträckan säkras med manuella rutiner.
+	b. Obevakade driftplatser förekommer och ingår i bevakningssträckan; de hanteras som linje.
+	c. Detta är tillägg: i övrigt gäller system H:s regler för tågfärd.
+2. Vilka extra uppgifter ska körplanen innehålla i system M?
+	a. Obevakad vänddriftplats.
+	b. Vilka driftplatser som är obevakade.
+	c. Passerade bevakade och obevakade driftplatser samt tider.
+	d. Där tågklareraren ska ge handsignal körtillstånd.
+	e. Kontrollmöten med mötande tåg.
+3. Hur ges körtillstånd i system M?
+	a. På angivna bevakade driftplatser kan tågklareraren ge handsignal ”körtillstånd”.
+	b. En tågfärd som får handsignal får påbörjas som säkrad rörelse från platsen.
+4. Vad ska kontrolleras innan handsignal körtillstånd ges?
+	a. Tågfärdvägen är reserverad.
+	b. Närmaste huvudsignal visar kör, om signalen kan visa kör.
+	c. Vid växel mellan tåget och huvudsignal ska växeln ligga rätt och vara i kontroll.
+	d. Skyddande växlar/spårspärrar ska vara i skyddande läge, i kontroll och inte kunna läggas om oavsiktligt.
+5. När får stoppassagemedgivande vara nödvändigt?
+	a. Om huvudsignalen inte kan visa kör ska tågklareraren ha lämnat stoppassagemedgivande enligt modulens regler.
+6. När får handsignal körtillstånd ges muntligt?
+	a. Till stillastående tåg om driftplatsen har utfartssignal som gäller.
+	b. Till tåg i rörelse endast om särskilt angivet i infrastrukturförvaltarens säkerhetsbestämmelser och linjeboken.
+7. Vad gäller efter start med handsignal körtillstånd?
+	a. Tåget får framföras som säkrad rörelse.
+	b. Utan ATC-besked får hastigheten inte överstiga 40 km/tim genom växlar före närmaste huvudsignal eller, om utfartssignal saknas, före driftplatsgränsen.
+8. Hur kontrolleras ett kontrollmöte?
+	a. Föraren frågar om mötande tåg har kommit till angiven driftplats.
+	b. Tågklareraren kontrollerar och svarar att tåget eller tågen har kommit in.
+	c. Föraren får även se mötande tåget om detta bedöms ge tillräcklig säkerhet.
+9. Vad gäller vid stopp före mellansignal eller utfartssignal som visar stopp?
+	a. Om stoppet sker före platsen för handsignal körtillstånd upphör körtillståndet; nytt ges genom kör i signalen.
+	b. Om stoppet sker efter handsignal körtillstånd gäller motsvarande: körtillståndet upphör men nytt ges genom kör i signalen.
+10. Hur lämnas ankomstanmälan i system M?
+	a. Vid angiven linjeplats eller obevakad driftplats som inte är obevakad vänddriftplats efter att platsen har passerats.
+	b. Inga fordon får vara kvar på huvudspår på bevakningssträckan.
+11. När får växlar på linjeplats eller obevakad driftplats manövreras?
+	a. När tåget har uppehåll vid platsen och har stannat där.
+	b. En K16-nyckel ska hämtas vid behov och lämnas tillbaka vid nästa bevakade driftplats.
+12. Hur återtas körtillstånd eller signalbesked i akuta särfall?
+	a. Särfallen ska hanteras enligt de M-systemspecifika reglerna för återtag av körbesked, stoppsignal och övriga avvikelser i modulens kapitel 4.
+
+Modul 9E – Spärrfärd – System E2 och E3
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad är en spärrfärd?
+	a. Trafikverksamhet som möjliggör rörelser i valfri riktning på den sträcka som upplåtits för spärrfärden.
+	b. Den kan omfatta både storfordon och småfordon.
+2. Vad används främst en spärrfärd till?
+	a. Transporter i samband med arbeten.
+	b. Transport från driftplats till linje och tillbaka.
+	c. Transport som börjar eller slutar på linjen.
+	d. Vissa arbeten får bedrivas på spärrfärdssträckan.
+3. Hur anordnas en spärrfärd?
+	a. Tågklareraren avspärrar bevakningssträckan så att tåg inte får körtillstånd in mot spärrfärden.
+4. Hur planeras och hur lång får sträckan vara?
+	a. Järnvägsföretaget gör körplan i förväg som trafikledningen godkänner.
+	b. Akut planering kan ske som direktplanerad spärrfärd.
+	c. Sträckan får högst omfatta en bevakningssträcka.
+5. Vilka uppgifter ska körplanen innehålla?
+	a. Berörd bevakningssträcka och spår.
+	b. Gränspunkter.
+	c. Start- och slutplats samt start- och sluttid.
+	d. Småfordon eller enbart småfordon.
+	e. Om tillsyningsmannen även är förare.
+	f. Om resande ska medfölja.
+6. Hur beräknas planerad körtid?
+	a. Säkrad rörelse: minst 1 minut per kilometer.
+	b. Siktrörelse: minst 2 minuter per kilometer.
+7. Vilka roller ansvarar för spärrfärden?
+	a. Järnvägsföretaget utser tillsyningsman som ansvarar för trafiksäkerheten och kontakten med tågklareraren.
+	b. Föraren framför spärrfärdssättet.
+	c. Föraren får vara tillsyningsman om hen har uppsikt i rörelseriktningen.
+8. Hur ska spärrfärdssträckan avgränsas?
+	a. Gränspunkter ska vara entydiga.
+	b. I E-system får de endast utgöras av intilliggande driftplatsers infartstavlor.
+	c. Körplanen ska ange berört spår.
+9. Vilka grundläggande fordonsskontroller gäller?
+	a. Tillsyningsmannen ansvarar för löpduglighet, sammansättning, bromsfunktion och ljud-/ljussignaler.
+	b. Föraren kontrollerar att drivfordonet får gå på sträckan, radiokontakt finns, tågskyddsystemet är rätt inställt och bromsen fungerar.
+10. När krävs specialtransportstillstånd?
+	a. När fordon överskrider lastprofil, tillåten axellast eller hastighetsbegränsning med hänsyn till axellast på sträckan.
+11. Vad ska kontrolleras vid iordningställande?
+	a. Rätt sammansättning och koppling.
+	b. Fordon och laster.
+	c. Slutsignal vid nattsignaler.
+	d. Upprättade tågsättsuppgifter och bromsprov enligt modul 11.
+12. Hur fastställs spärrfärdssättets största tillåtna hastighet?
+	a. Högst 70 km/tim.
+	b. Den lägsta av det värdet, drivfordonets hastighet, långsammaste fordonets hastighet, bromsförmåga, axellast och säkerhetsordervärde.
+	c. Matning i tågskyddsystemet görs innan start och vid ändrade förutsättningar där systemet kräver det.
+13. Hur får en spärrfärd framföras på spärrfärdssträckan?
+	a. Med tekniskt körbesked eller driftläge skiftning.
+	b. Med tekniskt körbesked får den inte köras i valfri riktning utan i aktuell tågvägs riktning.
+14. När får resande medfölja?
+	a. Normalt inte.
+	b. Endast undantag med infrastrukturförvaltaren medges och villkoren i systemreglerna ska vara uppfyllda.
+15. Hur avslutas spärrfärden på linjen?
+	a. Tillsyningsmannen ska se till att fordon inte står i bevakningssträckans huvudspår.
+	b. Fordonen ska vara hinderfria och säkrade mot rullning enligt modul 11.
+	c. Avslutsanmälan görs till aktuell driftplats/tågklarerare enligt systemets regler.
+
+Modul 9HMS – Spärrfärd – System H, M och S
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad är gemensam syfte och omfattning för spärrfärd i HMS?
+	a. Att flytta stor- och småfordon i valfri riktning på den upplåtna sträckan.
+	b. Sträckan får högst omfatta en bevakningssträcka.
+	c. I spärrfärden ingår också rörelser på driftplats och upp-/nedförande från linjen.
+2. När krävs körplan?
+	a. Järnvägsföretaget ska planera i förväg och få trafikledningens godkännande.
+	b. Akut planering kan ske som direktplanerad spärrfärd.
+3. Vilka extra uppgifter behövs i körplanen i HMS?
+	a. Om en gränsdriftplats eller en stängd driftplats berörs.
+	b. Om flera eller enbart småfordon ingår.
+	c. Om tillsyningsmannen är förare.
+	d. Om resande medföljer.
+	e. Kontakttågklarare om båda gränsdriftplatserna är stängda eller en spärrfärd ska in till stängd driftplats.
+4. Vilka tidsreserver ska ingå i planeringen?
+	a. Minst 1 minut per kilometer vid säkrad rörelse.
+	b. Minst 2 minuter per kilometer vid siktrörelse.
+5. När kan arbete bedrivas utan A-skydd?
+	a. Om arbetet bedrivs intill spärrfärdssättet, på samma spår och tillsyningsmannen kan överblicka arbetsområdet.
+6. Vilken roll har tillsyningsmannen?
+	a. Ansvar för trafiksäkerheten och kontakt med tågklareraren samt andra tillsyningsmän.
+	b. God kännedom om sträckan och uppgifter i körplanen.
+7. När får föraren vara tillsyningsman?
+	a. Om föraren har uppsikt i rörelseriktningen.
+	b. Annars ska järnvägsföretaget utse separata roller enligt säkerhetsbestämmelserna.
+8. Vilka gränspunkter är tillåtna för spärrfärdssträckan?
+	a. Intilliggande driftplatsers infartssignaler eller linjeplatser på bevakningssträckan.
+	b. Om linjeplats är gränspunkt ingår den i spärrfärdssträckan.
+9. Vad ska tillsyningsmannen kontrollera på fordonssättet?
+	a. Löpduglighet.
+	b. Sammansättning.
+	c. Bromsfunktion.
+	d. Ljud- och ljussignaler enligt modul 3.
+10. Vad ska föraren kontrollera före start?
+	a. Drivfordonet får gå på sträckan.
+	b. Tågskyddssystemet är verksamt på främsta fordonet och rätt inställt om detta manövreras och är utrustat.
+	c. Bromsen fungerar.
+	d. Vid start i ATC-arbetsområde ska systemet vara avstängt tills området lämnas eller tåget stannar vid tavla ”starta ATC”.
+11. Hur fastställs hastigheten i system HMS?
+	a. Högst 70 km/tim.
+	b. Minsta värdet av 70 km/tim, drivfordon, långsammaste fordon, bromsförmåga, axellast och säkerhetsordervärde.
+12. Hur anordnas spärrfärden mot mötande trafik?
+	a. Tågklareraren avspärrar bevakningssträckan så att tåg inte får körsignal in mot den.
+	b. Om spärrfärdssättet består enbart av småfordon gäller särskilda regler i vissa situationer.
+13. Vad gäller vid uppställning/uppdelning och växling på linjen?
+	a. Detta ska ske enligt körplanens och tågklarerarens beslut.
+	b. På linje får växling hanteras enligt systemets särskilda regler och den anvisade växlingen.
+14. Hur avslutas spärrfärd på driftplats respektive linje?
+	a. På driftplats enligt anvisad avslutsrut.
+	b. På linjen ska samtliga fordon tas bort från huvudspår och säkras; därefter görs avslutsanmälan enligt modulens regler.
+
+Modul 9M – Spärrfärd – Tillägg för system M
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad skiljer system M från system H för spärrfärd?
+	a. Bevakningssträckan avspärras med manuella rutiner.
+	b. Huvudspår kan sakna hinderfrihetskontroll eller huvudsignaler.
+	c. Driftplatser kan vara obevakade.
+	d. Obevakade driftplatser ingår i bevakningen och hanteras som linje.
+2. Vilken extra körplanuppgift gäller obevakad gränspunkt?
+	a. Körplanen ska ange att driftplatsen är obevakad.
+	b. En obevakad driftplats som är gränspunkt ingår i spärrfärdssträckan.
+3. Vem hämtar och ansvarar för K16-nyckel?
+	a. Tillsyningsmannen.
+	b. Nyckeln får inte användas förrän starttillstånd har erhållits.
+	c. Den ska återlämnas snarast och senast inom ett dygn efter att den inte längre behövs.
+	d. Om den är ute när färden avslutas ska tillsyningsmannen anmäla att den ”inte används” och är i förvar.
+4. Hur avspärras sträckan innan starttillstånd i system M?
+	a. Tågklareraren ska avspärra bevakningssträckan.
+	b. Tågklarerarens kontroll av frihet från tåg gäller inte vid spärrfärd efter tåg.
+	c. Kortslutningskravet vid uppförande från sidan gäller inte i system M.
+5. När gäller halv siktfart vid obevakad gemensam gränspunkt?
+	a. Vid en obevakad driftplats som är gemensam gränspunkt för en annan spärrfärd.
+6. När får växlar på obevakad driftplats manövreras?
+	a. När spärrfärdssättet finns vid driftplatsen och det är angivet i linjeboken.
+7. När ska en linjeplatssignal som visar stopp inte anmälas?
+	a. Om det är en linjeplatssignal ska tillsyningsmannen inte göra anmälan om stopsignalen.
+8. Hur får en obevakad driftplats passeras efter stoppassagemedgivande?
+	a. Vid huvudsignal som visar stopp får medgivandet i angivet fall gälla samtliga signaler på platsen.
+	b. Föraren ska röra sig i krypfart på driftplatsen och kontrollera växellägen.
+	c. I avsnitt utan växlar eller spårspärrar får halv siktfart användas tills nästa huvudsignal visar kör eller driftplatsgränsen nås.
+9. Vad gäller vid utfartssignal med linjeplatsfunktion som visar stopp?
+	a. Halv siktfart vid den berörda linjeplatsen.
+	b. Tillsyningsmannen kontrollerar växellägen eller brosignal.
+	c. Kontrollen får ske under gång om tillsyningsmannen tydligt ser anordningen.
+10. Vad gäller vid linjeplatssignal som visar stopp?
+	a. Efter stopp får spärrfärden passera med halv siktfart till berörd växel eller bro har passerats.
+	b. Efter passagen får föraren stanna på lämplig plats och starta om tågskyddssystemet.
+11. Vilka restriktioner gäller vid obevakad gränspunkt eller oplanerad rörelse?
+	a. Oplanerad rörelse utan uppsikt får inte ske vid en obevakad driftplats som utgör gränspunkt för en annan spärrfärd.
+12. Hur ska hjälpfordon och kvarvarande tågfärd hanteras?
+	a. Körplanen ska ange mellan vilka driftplatser/linjeplatser eller på vilken obevakad plats tågfärden finns.
+	b. Den exakta positionen får inte anges närmare.
+	c. Till hållplatsen får högst hel siktfart användas.
+
+Modul 9S – Spärrfärd – Tillägg för system S
+Källtexten är äldre: giltig från och med 1 juni 2022.
+1. Hur skiljer sig system S från system H?
+	a. Bevakningssträckan avspärras med manuella rutiner.
+	b. Modulen är tillägg; i övrigt gäller reglerna för spärrfärd i system H.
+2. Vilken högsta hastighet gäller i system S?
+	a. Aldrig högre än 40 km/tim.
+3. Vad gäller för stopp framför huvudsignaltavla?
+	a. Ett spärrfärdssätt i säkrad rörelse ska kunna stanna före huvudsignaltavla eller infartssignal till gränsdriftplats, även utan försignalering.
+4. Vem ansvarar för och när får K16-nyckel tas?
+	a. Tillsyningsmannen hämtar nyckeln.
+	b. Den får inte användas före starttillstånd.
+	c. Den ska återlämnas snarast och senast inom ett dygn efter att den inte behövs.
+	d. Om den inte återlämnas vid avslut ska tillsyningsmannen anmäla att den är i förvar.
+5. Gäller kortslutningskravet vid uppförande från sidan?
+	a. Nej, kravet gäller inte i system S.
+6. Vad gäller vid linjeplats utan huvudspår?
+	a. Tågsättet ska stanna vid huvudsignaltavlan.
+	b. Om tillsyningsmannen ser att sidospåret är fritt får det passeras.
+	c. Vid pågående växling ska personal visa signal ”framåt” eller ”klart” innan passagen.
+	d. Halv siktfart får inte överskridas på sidospåret.
+	e. Tillsyningsmannen kontrollerar växellägen och hinderfrihet.
+7. Hur får infart till sidospår på driftplats ske vid anslutande linje?
+	a. Med medgivandetavla får tillsyningsmannen passera enligt linjeplatsreglerna.
+	b. Med medgivandedvärgsignal får huvudsignaltavlan passeras om signalen visar rörelse tillåten.
+	c. Utan tavla eller dvärgsignal ska tillsyningsmannen stanna och inhämta muntligt stoppassagemedgivande.
+8. Vad ska sägas i muntligt stoppassagemedgivande vid driftplats?
+	a. ”Huvudsignaltavlan vid infarten till A-stad får passeras.”
+9. Hur avslutas en spärrfärd på linjen i system S?
+	a. Alla fordon ska vara bortförda från bevakningssträckans huvudspår.
+	b. De ska stå hinderfritt och säkrade mot rullning enligt modul 11.
+	c. Spårspärrar eller skyddsväxlar ska hindra uppställda fordon från att rulla ut i huvudspåret.
+10. Vad gäller avslut på linjeplats utan huvudspår?
+	a. Spärrfärden får avslutas när hela spärrfärdssättet är innanför linjeplatsens gräns.
+	b. Eventuella spårspärrar eller skyddsväxlar ska hindra rullning mot huvudspåret.
+11. Hur ska avslutsanmälan kompletteras?
+	a. Tillsyningsmannen ska ange att uteblivet återlämnade K16-nycklar inte används och att ”K16 är i förvar”.
+12. Vilken uppsikt gäller under färd i system S?
+	a. Uppsikt i rörelseriktningen och förmågan att stanna i systemets särskilda signalfall ska följas.
+
+Modul 10E – Växling – System E2 och E3
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad används växling till?
+	a. Huvudsakligen att flytta spårfordon inom driftplatser, på huvud- och sidospår.
+	b. All växling ska ske som siktrörelse.
+2. Hur planeras växlingen?
+	a. Järnvägsföretaget gör växlingsplan som trafikledningen godkänner.
+	b. Växling som kräver starttillstånd men avviker från planen hanteras genom muntlig överenskommelse.
+	c. Sidospår utan tågklarerarövervakning och utanför planen hanteras enligt särfall.
+3. Vilka uppgifter ska växlingsplanen innehålla?
+	a. Beteckning.
+	b. Växlingsområde.
+	c. Syfte.
+	d. I vilken utsträckning vägväxling eller tågvägsväxling används.
+	e. Tidpunkt.
+4. Hur utses och vilken roll har tillsyningsmannen?
+	a. Järnvägsföretaget utser tillsyningsman för trafiksäkerheten.
+	b. Om inget annat anges är föraren tillsyningsman.
+	c. Tillsyningsmannen ansvarar för kontakt med tågklareraren och andra tillsyningsmän.
+5. Vilka funktioner ska finnas vid växling?
+	a. Tillsyningsmannen bestämmer vem som beslutar om igångsättning och vem som håller uppsikt.
+	b. Det kan vara tillsyningsmannen, föraren eller en signalgivare som tillsyningsmannen utser.
+	c. Föraren manövrerar drivfordonet.
+	d. Järnvägsföretaget kan kräva fler funktioner.
+6. Vad är ett växlingsområde?
+	a. Det sammanhängande område som upplåts för växling.
+	b. Normalt en driftplats eller del av driftplats.
+	c. Vid vägväxling är området den låsta växlingsvägen.
+	d. Vid tågvägsväxling är området den låsta normala tågvägen.
+7. Var ligger växlingsgränsen normalt?
+	a. Vid innersta av tavla ”gräns för växling”, utfartstavla, utfartsblocksignal eller driftplatsgräns mot linjen.
+8. Vilka grundkrav ska föraren kontrollera?
+	a. Utrustning och fungerande broms.
+	b. Fram-/bakändessignal och ljudsignaler.
+	c. Radiokontakt med radioblockcentralen.
+	d. Tågskyddssystemet tillslaget och rätt inställt.
+9. Vilka ansvar gäller tillsyningsmannen för växlingssättet?
+	a. Fordon får framföras på avsedda spår och ska vara rörliga.
+	b. Fungerande broms på andra fordon ska finnas om modul 11 kräver det.
+	c. Tillsyningsmannen ska ha växlingsplanen och, där det krävs, blankett ETCS 02.
+10. När ska muntlig överenskommelse användas?
+	a. Om det saknas växlingsplan.
+	b. Om planen ska kompletteras eller korrigeras.
+	c. Om växlingen innehåller småfordon.
+	d. Om tillsyningsmannen saknar nödvändig kännedom.
+11. Vad ska växlingssättets hastighet vara?
+	a. All växling sker som siktrörelse.
+	b. Vid tågvägsväxling ska lägsta av växlingssättets STH och 30 km/tim matas in innan start.
+12. Hur ska man hantera väg- och tågvägsväxling?
+	a. Växlingsområdet och växlingsvägen ska vara låsta enligt den avsedda formen.
+	b. Tågvägsväxling får inte användas om infrastrukturförvaltarens bestämmelser förbjuder den.
+13. När krävs särskilt medgivande att växla utanför gränsen?
+	a. Växling utanför växlingsgränsen får endast ske efter särskilt medgivande av tågklareraren.
+14. Vilka åtgärder gäller vid förändrat växlingsområde, stopp eller fel?
+	a. Ändring under pågående växling ska hanteras enligt modulens särfallsregler.
+	b. Vid driftläge nödstopp används ETCS 02 enligt modulens regler.
+	c. Fel på fordon och tågskyddssystem ska hanteras enligt avsedda E-systemregler.
+15. Hur avslutas växlingen?
+	a. Tillsyningsmannen gör avslutsanmälan enligt 4.1 när växlingssättet lämnar området eller växlingen avslutas.
+
+Modul 10HMS – Växling – System H, M och S
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad används växling till i H, M och S?
+	a. Att flytta spårfordon inom trafikplatser på huvud- och sidospår.
+	b. Den kan även flytta fordon på huvudspår på linjen under uppehåll för tågfärd eller spärrfärd.
+	c. All växling ska ske som siktrörelse.
+2. Hur skiljs växlingsplanen i HMS från 10E?
+	a. Den ska ange beteckning, område, syfte, i vilken utsträckning vägväxling används och när den ska utföras.
+	b. Växlingsplanen godkänns av trafikledningen.
+3. Vilka roller utses i HMS?
+	a. Järnvägsföretaget utser tillsyningsman.
+	b. Om inget annat anges är föraren tillsyningsman.
+	c. Tillsyningsmannen ansvarar för trafiksäkerhet och kontakt med tågklarerare och andra tillsyningsmän.
+	d. Tillsyningsmannen ska instruera föraren och signalgivaren.
+4. Vad får tillsyningsmannen bestämma?
+	a. Vem som beslutar om igångsättning.
+	b. Vem som håller uppsikt i rörelseriktningen.
+	c. Det kan vara tillsyningsmannen, föraren eller utsedd signalgivare.
+5. När behöver tillsyningsmannen begränsad eller utökad kännedom?
+	a. Vid normal växling krävs normal god kännedom om området.
+	b. Vid vägväxling krävs begränsad kännedom.
+	c. Om nödvändig kännedom saknas ska detta meddelas tågklareraren.
+6. Vad är växlingsområdet i HMS?
+	a. Ett sammanhängande område som normalt är en bevakad driftplats eller del av den.
+	b. Det kan omfatta sidospår vid linjeplats.
+	c. Vid underordnad växling under tågfärd/spärrfärd kan huvudspår på bevakningssträcka ingå.
+7. Vilken är normal växlingsgräns på driftplats?
+	a. Vid innersta av tavla gräns för växling, utfartsblocksignal eller driftplatsgränsen mot linjen.
+8. Vilka grundkrav gäller för drivfordonet?
+	a. Egen utrustning enligt järnvägsföretagets bestämmelser.
+	b. Fungerande broms.
+	c. Fram- och bakändessignal samt ljudsignaler.
+	d. Tillsyningsmannen ansvarar för fordonens löpduglighet och broms enligt modul 11.
+9. När ska muntlig överenskommelse användas?
+	a. Om växlingen saknar växlingsplan.
+	b. Om planen ska kompletteras eller korrigeras.
+	c. Om den innehåller småfordon.
+	d. Om tillsyningsmannen saknar kännedom om området.
+10. Vad ska samråd behandla?
+	a. Trafikverksamheters art, sluttider och positioner.
+	b. Risk för överbryggning av spänning till spänningslös kontaktledning.
+	c. Minskad farbarhet, vägskyddsanläggningar och andra säkerhetsfaktorer.
+	d. Alla deltagare ska dokumentera samrådet.
+11. Hur skyddas samtidig växling?
+	a. Samtidiga växlingssätt ska skyddas mot varandra genom låsta växlar, bromsslädar, signaler eller liknande.
+	b. Annars ska tillsyningsmännen komma överens om särskilda försiktighetsåtgärder.
+12. Vilka systemregler gäller för växling med småfordon?
+	a. Särskilda tillsyningsmansåtgärder gäller i både 10E och 10HMS.
+	b. Växlingssättet ska beaktas med hänsyn till risk att småfordon inte säkert kortsluter spårledning.
+13. Vad gäller vid stopp-, växlings- eller passagerestriktion?
+	a. Dvärgsignal, stopplykta eller huvudsignal som visar stopp ska hanteras enligt modulens särfall.
+	b. Obehörig passage ska stoppas och rapporteras enligt systemreglerna.
+14. Vilka systemtillägg finns i modul 10HMS?
+	a. System M har M-tillägg för passage av huvudsignal och växling utanför gränsen.
+	b. System S har S-tillägg för linjeplatser utan huvudspår.
+15. Hur avslutas växlingen i HMS?
+	a. På bevakad driftplats enligt 4.1.
+	b. På linjeplats enligt 4.2.
+	c. Avslutsanmälan görs enligt 4.3.
+
+Modul 11 – Broms
+Giltig i källtexten från och med 1 juni 2025.
+1. Vilka trafikverksamheter omfattar bromsmodulen?
+	a. Broms vid tågfärd, spärrfärd och växling samt säkrande av stillastående fordon.
+2. Vilka grundkrav gäller vid tågfärd?
+	a. Främsta och sista fordonet ska vara bromsade av huvudbromssystemet.
+	b. Med undantag får loket vara bromsat av annan broms om fordonet närmast bakom är bromsat av huvudbromssystem från drivfordonet.
+	c. Endast lok med högst sex axlar eller motorvagn med högst sex axlar får ersätta huvudbromssystemet med annat.
+3. Vilka bromsregler gäller vid spärrfärd med storfordon?
+	a. Samma huvudbromskrav som vid tågfärd.
+	b. Sista obromsade fordonsgrupp får tas med om tillräcklig bromsprocent uppnås, hastigheten högst 40 km/tim och huvudledningen kopplas till sista fordonet om möjligt.
+	c. Samma villkor gäller främst om spärrfärdssättet skjuts.
+	d. Om bara arbetsfordon ingår får annat bromssystem användas.
+4. Vad gäller för spärrfärd med enbart småfordon?
+	a. Annat bromssystem än huvudbromssystem får användas.
+5. Vilka bromskrav gäller vid växling?
+	a. Om resande medföljer eller infrastrukturförvaltaren så anger ska minst en fjärdedel av fordonen vara bromsade med huvudbromssystem.
+	b. Infrastrukturens bestämmelser kan kräva huvudbroms för längre växling eller mellan driftplatsdelar.
+	c. Annars får växlingssättet bromsas av drivfordonets broms, om inte järnvägsföretaget kräver annat.
+6. Vad är ett huvudbromssystem?
+	a. Ett genomgående bromssystem som automatiskt tillsätter broms om huvudledningen går av.
+7. Vilka bromskategorier finns för normal tryckluftbroms?
+	a. R-broms: snabb tillsättning/lossning och hög bromskraft.
+	b. P-broms: snabb tillsättning/lossning och lägre bromskraft.
+	c. G-broms: långsam tillsättning/lossning och lägre bromskraft.
+8. Vilka bromsgrupper finns?
+	a. P/R, G eller Ö.
+	b. P/R krävs om alla inkopplade bromsar är P/R eller om mindre antal G-fordon främst kompletteras av P-fordon.
+	c. G används om samtliga inkopplade fordon har G-broms.
+	d. Ö används om villkoren för P/R eller G inte uppfylls.
+	e. Resandetåg ska ha bromsgrupp P/R.
+9. Hur räknas tågvikt och bromsvikt?
+	a. Tågvikt: totalvikt för vagnar plus dynamisk vikt för drivfordon.
+	b. Tågvikt avrundas till helt ton: minst 0,5 ton uppåt.
+	c. Bromsvikt: summan av bromsvikter för fordon med inkopplad broms.
+	d. G-bromsvikt i P/R eller Ö multipliceras med 0,8 innan addition.
+10. Hur beräknas bromsprocenten?
+	a. Beräknad bromsvikt dividerad med tågvikt, multiplicerad med 100.
+	b. Resultatet avrundas nedåt till närmaste lägre heltal.
+11. Vilken hastighet gäller per bromsgrupp?
+	a. Bromsgrupp G: högst 80 km/tim.
+	b. Bromsgrupp Ö: högst 40 km/tim.
+	c. P/R-hastighet och längd fastställs från bromsprocenttabellerna.
+12. Vilken längd gäller för bromsgrupp Ö?
+	a. Högst 300 m.
+13. Vilka typer av bromsprov finns?
+	a. Grundprov.
+	b. Genomslagsprov.
+	c. Förkortat genomslagsprov.
+	d. Separatprov.
+	e. Kontrollbromsprov.
+14. Vad ska ett bromsprov säkerställa?
+	a. Huvudledningen är öppen och styr huvudbromssystemet genom fordonssättet.
+	b. Huvudbromssystemet fungerar på varje fordon med inkopplad broms.
+	c. Huvudledningen är tillräckligt tät vid normal tryckluftbroms.
+15. Hur ska stillastående fordon säkras?
+	a. Säkring ska göras enligt modulens parkeringsspår, uppställningsbroms, förarövervakning och tågskyddsövervakning.
+	b. På linje i system S ska fordon stå hinderfritt och spårspärrar/skyddsväxlar hindra rullning in i huvudspåret.

@@ -1,0 +1,52 @@
+Modul 8E – Tågfärd – System E2 och E3
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad är en tågfärd?
+	a. Trafikverksamhet där storfordon normalt går i bestämd riktning från en driftplats eller driftplatsdel till en annan.
+2. Vilken rörelseform och säkerhet gäller normalt?
+	a. Säkrad rörelse.
+	b. Tågfärdens väg ska normalt vara säkrad mot konfliktfarliga färder och trafikverksamheter.
+3. När krävs körtillstånd?
+	a. Innan tåget får starta och för att fortsätta från den punkt där tidigare körtillstånd upphör.
+4. Hur planeras tågfärden?
+	a. Trafikledningen upprättar körplan på järnvägsföretagets beställning.
+5. Vilka centrala uppgifter ska finnas i körplanen?
+	a. Trafikledningens unika beteckning.
+	b. Start- och slutplats eller -driftplatsdel samt tid.
+	c. Passerade driftplatser och driftplatsdelar.
+	d. Uppehåll, tidpunkter och trafikutbyte.
+	e. Uppgift om resandetåg.
+	f. Specialtransportens största tillåtna hastighet och eventuell punktnedsättning.
+6. Vem bemannar tågfärden?
+	a. Järnvägsföretaget utser förare.
+	b. Vid resandetåg utses även en ombordansvarig med övergripande ansvar för de resande.
+	c. Föraren ansvarar för trafiksäkerheten.
+7. Vilka krav gäller för föraren?
+	a. Föraren ska ha tillräcklig geografisk kännedom för att kontrollera att körplanen stämmer med tågfärdvägen.
+	b. Ingen annan än tågets förare får färdas i förarhytten utan järnvägsföretagets medgivande.
+8. När ska extra person medfölja för punktnedsättning?
+	a. Om körplanen visar punktnedsättning och järnvägsföretaget bedömer att föraren inte lätt kan identifiera platsen, eller att det är för många punkter för säker följning.
+9. Vilka grundläggande krav ska föraren kontrollera före start?
+	a. Drivfordonet får gå på sträckan.
+	b. Radiokommunikation med radioblockcentralen är etablerad.
+	c. Tågskyddssystemet är verksamt på främsta fordonet och försett med rätta värden.
+	d. Säkerhetsgreppet fungerar.
+	e. Bromsen kan manövreras från förarplatsen och fungerar som avsett.
+	f. Tågsättet har frontsignal.
+10. Vad ska tågsättsklargöraren kontrollera?
+	a. Rätt sammansättning och rätt koppling av draginrättningar och förbindelser.
+	b. Fordon och laster.
+	c. Slutsignal.
+	d. Att uppgifter om tågsättet har upprättats.
+11. Hur fastställs tågsättets största tillåtna hastighet?
+	a. Den lägsta av drivfordonets hastighet, långsammaste fordons hastighet, sträckans hastighet med hänsyn till bromsförmågan, axellast, förarutbildning, säkerhetsorder och specialtransport.
+12. När ska tågsättets STH matas in i tågskyddssystemet?
+	a. Innan tågfärden påbörjas och när förutsättningarna ändras.
+	b. Punktnedsättning till följd av specialtransport kräver inte inmatning.
+13. Vad ska föraren ha tillgång till under färden?
+	a. Tågsättets längd, tågvikt, bromsvikt, bromsprocent, axellaster över 20 ton och hastighet för långsammaste fordonet.
+	b. Giltiga säkerhetsorder, aktuell tågorder, körplan, blanketter, linjebok och rätt klocka.
+14. När gäller ett körtillstånd längst?
+	a. På driftplats gäller det till nästa huvudsignal, dock längst till stoppbock, S-tavla eller slutpunktsstopplykta som är färdvägens slutpunkt.
+	b. Vid kortvarigt oplanerat stopp på driftplats fortsätter körtillståndet normalt.
+15. Hur ska föraren starta efter att tidigare körtillstånd upphört?
+	a. Med hel siktfart tills hen säkert kan se att nästa huvudsignal visar kör och att sträckan till den är fri från hinder och växlar eller att växlingsdvärgsignaler visar lodrät.

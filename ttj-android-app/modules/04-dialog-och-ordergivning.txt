@@ -1,0 +1,35 @@
+Modul 4 – Dialog och ordergivning (fil: 04-dialog-och-ordergivning.pdf; giltig från 1 juni 2025)
+
+	1. Vad är syftet med reglerna för säkerhetskommunikation?
+		a. Att styra utväxlingen av säkerhetsmeddelanden och minska risken för missförstånd. Samtalen ska vara kortfattade och entydiga och använda TTJ:s termer.
+	2. Hur ska parterna inleda ett säkerhetssamtal?
+		a. Utom vid nödmeddelande ska parterna identifiera sig och kontrollera att de har kontakt med rätt part. Efter ett avbrott identifierar de sig på nytt.
+		b. Den som tar emot samtalet identifierar sig först; initiativtagaren bekräftar mottagarens identitet och anger sin egen, varefter mottagaren bekräftar den andres identitet.
+	3. Vad ska man göra om ett meddelande inte uppfattas eller är oklart?
+		a. Be motparten repetera eller tala långsamt. Den som är osäker på innebörden ska be om ett förtydligande.
+		b. Använd ”Rätt uppfattat” för att bekräfta, eller ”Fel, jag repeterar” för att rätta en repetition.
+	4. Hur ska bokstäver och siffror läsas när tydlighet kräver det?
+		a. Bokstavera med de fastställda orden, exempelvis Alpha, Bravo och Charlie.
+		b. Läs uttryck med siffror siffra för siffra; tågnummer anges normalt i tiotalsgrupper, men kan vid behov läsas siffra för siffra.
+	5. Vad är ett nödmeddelande och vilka minimikrav gäller?
+		a. Det ger besked om brådskande åtgärder. Det får sändas under färd och behöver inte föregås av identifiering.
+		b. Mottagaren ska omedelbart upprepa meddelandet; avsändaren ska upprepa den exakta ordalydelsen en gång och komplettera med uppgifter så snart som möjligt.
+	6. Vilka typer av nödmeddelanden nämns i modulen?
+		a. Meddelande om att samtliga tåg ska stanna, att ett visst tåg eller en spärrfärd ska stanna samt att kontaktledningsspänningen ska brytas.
+	7. Vad måste en säkerhetsorder minst innehålla?
+		a. Ett identifikationsnummer, uppgift om var ordern gäller och spårangivelse när den inte gäller alla huvudspår, samt de uppgifter som är specifika för ordertypen.
+		b. Platser och kilometertal anges i den ordning färden kommer till dem.
+	8. Hur ska mottagaren kvittera en säkerhetsorder?
+		a. Efter kontroll att den är komplett, begriplig och gäller för den aktuella färden ska mottagaren kvittera till ordergivaren.
+		b. En order som tas ut från ett tekniskt system med personlig inloggning kräver ingen ytterligare kvittering.
+	9. Hur går ordergivning med diktamen till?
+		a. Båda parter dokumenterar ordern i särskild blankett. Tågklareraren fyller i sin blankett innan ordern dikteras.
+		b. Mottagaren dokumenterar och repeterar angivna delar; ordergivaren bekräftar eller rättar, och båda dokumenterar de uppgifter och kvittenser som krävs.
+	10. Vem ansvarar för att ha aktuella order för tågfärd respektive spärrfärd?
+		a. Föraren ska inför tågfärd ha så aktuell tågorder som möjligt; vid förarbyte lämnas giltiga säkerhetsorder över till den tillträdande föraren.
+		b. Tillsyningsmannen ska inför spärrfärd ha så aktuell sträckorder som möjligt och stämma av den hos tågklareraren innan spärrfärden påbörjas.
+	11. Vad innebär informationsmeddelanden och hur bekräftas de?
+		a. De informerar om förhållanden som berör trafikverksamhet eller fordonens/infrastrukturens tekniska status.
+		b. De föregås av identifiering, anger plats och hålls korta. Mottagaren repeterar innehållet och avsändaren bekräftar att det uppfattats rätt.
+	12. Vad ska föraren göra om hen saknar tågorder med körplan?
+		a. Kontakta tågklareraren och meddela detta. Innan tåget fortsätter ska föraren ha delgetts en tågorder med körplan.

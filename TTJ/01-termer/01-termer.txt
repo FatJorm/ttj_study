@@ -1,0 +1,1448 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+Modul 1
+Termer
+2  
+1 Termer
+TDOK 2016:0037 - Modul 1 Termer, version 8
+3
+1 Termer
+Innehåll
+1 Aktörer  6
+2 Banan 7
+2.1 BANANS INDELNING 7
+2.2 SPÅR 8
+2.3 VÄXLAR OCH SPÅRSPÄRRAR 9
+2.4 SIGNALANLÄGGNINGAR, ALLMÄNT 11
+2.5 SIGNALANLÄGGNINGAR, SIGNALER 12
+2.6 SIGNALANLÄGGNINGAR, SIGNALSTÄLLVERK 13
+ 2.7 SIGNALANLÄGGNINGAR, TÅGSKYDDSSYSTEM 15
+2.8 BANAN, ÖVRIGT 19
+3 Fordon 20
+3.1 SPÅRFORDON, FORDONSSÄTT OCH ARBETSREDSKAP 20
+3.2 VIKT, BROMS 21
+4 Trafikledning och övervakning 24
+4.1 TRAFIKLEDNING, ALLMÄNT 24
+4.2 TRAFIKERINGSSYSTEM 26
+5 Rörelseformer och hastigheter 28
+6 Trafikverksamheter 30
+6.1 TRAFIKVERKSAMHET, ALLMÄNT 30
+6.2 VÄXLING 32
+6.3 TÅGFÄRD 33
+6.4 SPÄRRFÄRD 34
+ 6.5 SKYDDSFORMER 35
+Alfabetiskt register 37
+4  
+1 Termer
+5
+1 Termer
+ Inledning
+I denna modul förklaras sådana termer som har en särskild betydelse eller vars 
+betydelse i bestämmelserna inte helt sammanfaller med den allmänna betydel-
+sen.
+Listan är inte alfabetisk utan termerna är istället grupperade under huvudom-
+råden efter sin betydelse. Även inom huvudområdena är termerna grupperade 
+efter betydelse så att termer som har samband med varandra finns placerade 
+intill varandra. Till exempel är termerna uppspår och nedspår placerade intill 
+varandra.
+I slutet av modulen finns ett alfabetiskt register där samtliga termer är sorte- 
+rade i bokstavsordning. För varje term finns en hänvisning till det avsnitt där 
+termen förklaras.
+6  
+1 Termer
+1 Aktörer
+spårentreprenör den som på uppdrag av infrastrukturförvaltaren 
+  bedriver arbeten i järnvägsinfrastrukturen. Med 
+ spårentreprenör avses i trafikbestämmelserna   
+ även infrastrukturförvaltare som utför arbete på  
+ egen järvägsinfrastruktur.
+trafikledningen den utpekade funktion hos infrastrukturför- 
+ valtaren som svarar för den operativa trafikled- 
+ ningen. 
+7
+1 Termer
+2 Banan
+2.1 BANANS INDELNING
+banan hela spåranläggningen, inklusive banunder- 
+ byggnad, banöverbyggnad, kontaktledningsan- 
+ läggningar och signalanläggningar. Banan indelas 
+ i linjen och driftplatser.
+trafikplats gemensam term för driftplats, driftplatsdel, lin- 
+ jeplats, hållplats och hållställe. Varje trafikplats 
+ har ett fastställt namn som anges i linjeboken.
+linjen banan utanför driftplatsernas gränser.
+driftplats ett från linjen avgränsat område av banan som 
+ kan övervakas av tågklarerare mer detaljerat än 
+ vad som krävs för linjen.
+driftplatsdel avgränsad del av en driftplats. Uppdelningen av 
+ en driftplats i driftplatsdelar förekommer i regel 
+ bara där det finns trafiktekniska behov av att dela 
+ upp driftplatsen i flera namngivna delar.
+driftplatsgräns gräns mellan en driftplats och linjen. Kan även 
+ utgöra gränsen mellan två driftplatser som grän- 
+ sar direkt till varandra. Driftplatsgränsen mot 
+ linjen går omedelbart utanför infartssignalen 
+ eller motsvarande signaltavla.
+hållställe plats med särskilt namn inom en driftplats av-  
+ sedd för av- och påstigning.
+linjeplats plats på linjen med minst en växel eller rörlig 
+ bro i huvudspåret. En linjeplats kan även vara   
+ avsedd för av- och påstigning. I system S finns 
+ linjeplatser utan huvudspår, där huvudspåret 
+ övergår i sidospår vid linjeplatsens gräns och där 
+ alla växlar finns innanför gränsen.
+hållplats plats på linjen, avsedd för av- och påstigning,   
+ men utan att det finns någon växel eller rörlig 
+ bro i huvudspåret.
+8  
+1 Termer
+blocksträcka del av huvudspåret på linjen i system H, E2 och 
+ E3 som begränsas av två på varandra följande 
+ huvudsignaler eller signalpunktstavlor. När en 
+ blocksträcka börjar vid en utfartsblocksignal  
+ eller utfartstavla som är placerad innanför drift- 
+ platsgränsen, omfattar blocksträckan en del av 
+ huvudspåret på driftplatsen. Indelningen i 
+ blocksträckor kan vara olika i linjens olika rikt- 
+ ningar.
+2.2 SPÅR
+huvudspår spår som är avsett för säkrad rörelse.
+sidospår annat spår än huvudspår.
+normalhuvudspåret det huvudspår på en driftplats som från drift- 
+ platsgränsen leder genom växlar i normalläge.   
+ Vid en obevakad driftplats är det normalhuvud- 
+ spåret som används vid säkrad rörelse.
+avvikande huvudspår annat huvudspår på en driftplats än normal– 
+ huvudspåret.
+enkelspår sträcka med endast ett huvudspår på linjen mel- 
+ lan två angränsande driftplatser.
+dubbelspår sträcka med två huvudspår på linjen mellan två 
+ angränsande driftplatser.
+nedspåret det vänstra spåret i den riktning på linjen i vil- 
+ ken tåg med udda nummer går vid dubbelspår.
+uppspåret det vänstra spåret i den riktning på linjen i vil- 
+ ken tåg med jämna nummer går vid dubbelspår.
+flerspår sträcka med tre eller flera huvudspår på linjen 
+ mellan två angränsande driftplatser.
+första nedspåret beteckningar för huvudspåren på flerspår,  
+andra nedspåret enligt definition i linjeboken. 
+första uppspåret  
+andra uppspåret 
+o.s.v.
+signalkontrollerat sidospår som kan ingå i en växlingsväg. 
+sidospår
+9
+1 Termer
+2.3 VÄXLAR OCH SPÅRSPÄRRAR
+växel anordning som gör det möjligt att framföra spår- 
+ fordon från ett spår till ett annat. Vardera änden 
+ med växeltungor i en korsningsväxel  betraktas 
+ som en egen växel. 
+huvudspårsskiljande växel en motväxel eller medväxel som skiljer eller 
+ förenar två huvudspår.
+skyddsväxel växel som i skyddande läge hindrar spårfordon 
+ från att komma in i ett visst spår.
+motväxel växel betraktad i den riktning där ett spår för- 
+ grenar sig i två spår.
+medväxel växel betraktad i den riktning där två spår leder 
+ samman i ett spår.
+normalläge ett på förhand bestämt läge för en växel eller 
+ spårspärr. Kallas även plusläge.
+omlagt läge det läge för en växel eller spårspärr som inte är 
+ normalläget. Kallas även minusläge.
+högerläge läge för en växel, när den i motväxelriktningen 
+ leder ett spårfordon till det högra spåret.
+vänsterläge läge för en växel, när den i motväxelriktningen 
+ leder ett spårfordon till det vänstra spåret.
+spårspärr anordning som med en kloss på rälen förhin- 
+ drar rörelse förbi platsen.
+påläge läge för en spårspärr, när spårspärrklossen lig- 
+ ger på rälen.
+avläge läge för en spårspärr, när spårspärrklossen lig- 
+ ger vid sidan av rälen.
+hinderfrihetspunkt den punkt där hinderfrihet råder vid en växel 
+ eller spårkorsning. Anger hur nära växeln eller 
+ spårkorsningen ett spårfordon får finnas utan att 
+ inkräkta på det fria rummet för det anslutande 
+ eller korsande spåret.
+skyddande läge det läge för en växel eller spårspärr som hin- 
+ drar spårfordon att komma in i det spår som ska 
+ skyddas.
+10  
+1 Termer
+växel som sluter växel vars anliggande tunga sluter väl mot sin 
+ stödräl och vars frånliggande tunga ligger på till- 
+ räckligt avstånd från sin stödräl. För en växel 
+ som har rörlig korsningsspets krävs också att 
+ denna befinner sig i farbart läge.
+låst växel växel som uppfyller något av följande:
+• ingår i en låst normal tågväg, särskild tågväg 
+eller växlingsväg
+• är i kontroll och är spärrad
+• är låst med en låsanordning i signalanläggning-
+en eller med ett kontrollås
+•  sluter och är säkrad med en låst växelklove 
+eller ett hänglås.
+låst spårspärr spårspärr som uppfyller något av följande:
+• ingår i en låst normal tågväg, särskild tågväg 
+eller växlingsväg
+•  är låst med en låsanordning i signalanlägg-
+ningen eller med ett kontrollås.
+bevakad växel växel som sluter utan att vara låst, men som är 
+ övervakad så att obehörig omläggning inte kan 
+ ske. Övervakningen sker
+• från ställverket, om växeln är centralt omlägg-
+bar men inte är lokalfrigiven
+• av en person på plats, om växeln är lokalt 
+omläggbar.
+växel i kontroll växel som sluter och vars läge bekräftas av sig- 
+ nalanläggningen.
+spårspärr i kontroll spårspärr som ligger i rätt läge och vars läge 
+ bekräftas av signalanläggningen.
+rörlig bro i kontroll rörlig bro som medger järnvägstrafik och vars  
+ läge bekräftas av signalanläggningen.
+lokalfrigiven växel lokalt omläggbar växel som för tillfället kan läg- 
+ gas om på plats.
+lokalfrigiven spårspärr lokalt omläggbar spårspärr som för tillfället kan 
+ läggas om på plats.
+K16-nyckel nyckel till K16-lås.
+K16-lås lås för växlar på linjeplatser och obevakade drift- 
+ platser i system M.
+11
+1 Termer
+2.4 SIGNALANLÄGGNINGAR, ALLMÄNT
+kontrollbekräftad växel, växel vars rätta läge  och låsning bekräftas för 
+spårspärr resp.  rörlig bro  föraren genom ”kör” i en huvudsignal (eller mot- 
+ svarande ATC-besked) eller tekniskt körbesked.
+hinderfrihetsspårledning spårledning som kontrollerar om ett visst spår- 
+ avsnitt är fritt från storfordon.
+signalställverk signalanläggning i system E2 och E3 samt för 
+ en driftplats i system H eller system M. Signal- 
+ ställverket kontrollerar bl.a. växlar, huvudsig- 
+ naler och tågvägar.
+linjeblockering signalanläggning för linjen i system H. Är base- 
+ rad på hinderfrihetsspårledningar.
+vägskyddsanläggning signalanläggning, avsedd att skydda trafiken vid 
+ en plankorsning.
+FK-låda särskild frånkopplingsanordning för vägskydds- 
+ anläggningar.
+avregistrering en funktion i system E2 och E3 med vilken tåg- 
+ klareraren kan ta bort en färd från radioblock- 
+ centralen.
+automatmarkering en markering i system E3 av att ett spåravsnitt 
+ är upptaget som sker automatiskt genom posi- 
+ tionsrapport från en färd.
+lokalreservering funktion i system E2 och E3 för att reservera ett 
+ valt område för växling eller spärrfärd.
+radioblockcentral den del av signalanläggningen i system E2 och 
+ E3 varifrån en viss sträcka övervakas.
+externmarkering en manöver i system E3 med en särskild utrust- 
+ ning där någon annan än tågklareraren kan mar- 
+ kera att ett valt spåravsnitt är upptaget.
+separatmarkering en manöver i system E3 med vilken tågklarera- 
+ ren kan markera att ett valt spåravsnitt är upp- 
+ taget.
+signalpunkt punkt som avgränsar signalsträckor i system E2 
+ och E3 och som utmärks med en signalpunkts- 
+ tavla eller huvudsignal. Kan vara en infartssig- 
+ nalpunkt, mellansignalpunkt, utfartssignal-  
+ punkt eller linjesignalpunkt.
+12  
+1 Termer
+backningsområde spåravsnitt i system E2, varifrån rörelse kan ske 
+ i driftläge ”nödbackning”. Förekommer i långa 
+ tunnlar och på långa broar.
+skyddsmarkering åtgärd som vidtas av en tillsyningsman och som 
+ ska förhindra att körtillstånd ges till en färd över 
+ ett visst spåravsnitt. Åtgärden kan bestå av kort 
+ slutning av spårledning för hinderfrihetskont- 
+ roll eller externmarkering.
+2.5 SIGNALANLÄGGNINGAR, SIGNALER
+signal i trafikreglerna fastställt budskap som av trafik- 
+ säkerhetsskäl eller driftskäl överförs till en sig- 
+ nalmottagare. Även kortform för signalbesked, 
+ signalbild och signalinrättning.
+dagsignal form av visuell signal som är avsedd att använ- 
+ das vid dagsljus eller motsvarande goda ljusför- 
+ hållanden.
+nattsignal form av visuell signal som är avsedd att använ- 
+ das när dagsignal inte kan ses tydligt.
+handsignal visuell signal som ges med händerna eller ett 
+ signalredskap som bärs eller hålls av en person.
+muntlig signal signal som ersätter en handsignal och som ges 
+ genom att säga dess signalbesked.
+yttre signalering signaler som finns utefter banan. 
+hyttsignalering information från tågskyddssystemet som ges 
+ via förarpanelen i förarhytten.
+signalbesked fastställd benämning på ett signalbudskap
+besked kortform för signalbesked.
+signalmedel anordning eller medel som används för att ge sig- 
+ nal. Indelas i visuella signalmedel och ljudsig- 
+ nalmedel.
+signalinrättning fast placerat yttre signalmedel vars signalbe- 
+ sked kan variera. Indelas i ljussignal, tablåsig- 
+ nal  och mekanisk signal.
+ljussignal signalinrättning som visar signal med ett eller 
+ flera ljussken.
+13
+1 Termer
+tablåsignal signalinrättning som visar signal med en eller   
+ flera lysande bokstäver, siffror eller andra tecken.
+mekanisk signal signalinrättning som förmedlar signalbesked 
+ med skärmar eller liknande i olika positioner.
+signalbild utseendet av ett visst signalbesked från en sig- 
+ nalinrättning och det namn på denna som anges i 
+ trafikbestämmelserna.
+signaltavla yttre signalmedel med oföränderligt utseende 
+ och som därmed kan ge endast ett signalbud- 
+ skap. Består av en skylt eller en kombination av 
+ skyltar.
+tavla kortform för signaltavla.
+signalredskap visuellt signalmedel avsett att bäras av en per- 
+ son som handsignallykta, signalflagga eller sig- 
+ nalstav.
+fordonssignalmedel fast eller flyttbart visuellt signalmedel, placerat 
+ på eller i spårfordon, i form av
+•  strålkastare, signallampa, eller skärm, placerad  
+på spårfordons utsida för att ge signaler
+ eller
+•  indikeringslampa eller dylikt, för överföring 
+av signaler från förare till tågpersonal eller 
+omvänt.
+2.6 SIGNALANLÄGGNINGAR, SIGNALSTÄLLVERK
+K15-nyckel nyckel som används för att låsa en normal tåg- 
+ väg och för att ställa huvudsignal till ”kör”.
+tågväg gemensam term för normal tågväg, särskild tåg- 
+ väg, förenklad tågväg och backningstågväg. En 
+ tågväg kan kontrolleras och låsas av signalställ- 
+ verket och har en börjanpunkt och en slutpunkt.
+normal tågväg tågväg för färd som ska signaleras med ”kör” i en 
+ huvudsignal eller som framförs i driftläge ”full 
+ övervakning” eller driftläge ”på sikt”.
+särskild tågväg tågväg i system E2 och E3 för färd som ska fram- 
+ föras utan verksamt tågskyddssystem.
+14  
+1 Termer
+förenklad tågväg tågväg för färd som antingen ska framföras 
+ förbi en huvudsignal i ”stopp” eller förbi en sig- 
+ nalpunktstavla med verksamt tågskyddssystem 
+ men utan tekniskt körbesked.
+backningstågväg tågväg i system E3, avsedd för backning vid tåg- 
+ färd.
+upplåsningsspärrad tågväg funktion som förhindrar att en normal tågväg 
+ låses upp utan att tågklareraren utför en sär- 
+ skild manöver.
+skyddssträcka den sträcka som finns närmast efter en tågvägs 
+(för tågväg) slutpunkt och som kan utnyttjas av ett fordon 
+ som inte har kunnat stanna vid slutpunkten och 
+ som därför ska vara hinderfri.
+sidoskydd skydd som ska hindra spårfordon från att kom- 
+ ma in i en tågväg eller växlingsväg från sidan.
+frontskydd skydd som ska hindra spårfordon från att kom- 
+ ma in i en tågväg vid dess slutpunkt, eller på 
+  tågvägens skyddssträcka.
+växlingsväg spåravsnitt på en driftplats, avsett för sikt- 
+ rörelse. Kontrolleras och kan låsas i signalställ- 
+ verket. En låst växlingsväg bekräftas genom  
+ signalbeskedet ”rörelse tillåten, fri väg” eller  
+ ”rörelse  tillåten, hinder finns” från en  
+ dvärgsignal. 
+magasinering funktion för att ställa kommandon till signal- 
+ ställverk i kö i väntan på att villkor för verkstäl- 
+ lelse uppfylls, till exempel magasinering av en 
+ normal tågväg.
+spärrning av huvudsignal manöver och funktion i signalställverk. Förhin- 
+ drar att huvudsignalen kan ställas till ”kör”.  
+ I vissa signalställverk kan spärrningen dessutom 
+ innebära att andra huvudsignaler inte kan visa 
+ ”kör” till en tågväg som i motsatt riktning leder 
+ förbi den spärrade huvudsignalen.
+spärrning av signalpunkt manöver och funktion i signalställverk i system 
+ E2 och E3. Förhindrar att tekniskt körbesked kan 
+ ges förbi signalpunkten.
+spärrning av spåravsnitt manöver och funktion i signalställverk. För- 
+ hindrar att en huvudsignal kan ställas till ”kör” 
+ eller att ett tekniskt körbesked kan ges för en 
+ tågväg där det spärrade spåravsnittet ingår.
+15
+1 Termer
+spärrning av linjeblock manöver och funktion i signalställverk. Förhin- 
+ drar att utfartsblocksignalerna mot den berörda 
+ bevakningssträckan kan visa ”kör”. Även vissa 
+ mellanblocksignaler förhindras att visa ”kör”.
+spärrning av växel manöver och funktion i signalställverk. Förhin- 
+ drar att växeln läggs om.
+obevakad drift funktion i signalställverk i system M. Används 
+ när driftplatsen är obevakad. Medger att huvud- 
+ signaler kan visa ”kör” i båda riktningar till 
+ normalhuvudspåret och säkerställer att vissa 
+ krav för att driftplatsen ska få vara obevakad är 
+ uppfyllda.
+ 2.7 SIGNALANLÄGGNINGAR, TÅGSKYDDSSYSTEM
+tågskyddssystem tekniskt system för övervakning och presenta- 
+ tion av signal- och hastighetsbesked. Utgörs av 
+ ban- och ombordutrustning för systemet ATC 
+ eller systemet ETCS.
+ETCS-STM ombordutrustning för ETCS som är komplet- 
+ terad med en enhet, STM, som läser informa- 
+ tion från ATC-baliser och översätter mottagen 
+ information till ombordutrustningen.
+ETCS-område område utrustat med balisgrupper för ETCS.
+ATC-område område där vissa signalinrättningar och signal- 
+ tavlor på huvudspår är utrustade med baliser för 
+ ATC.
+ATC-arbetsområde del av ATC-område, där tågskyddssystemet av 
+ tekniska skäl inte ska behandla den ATC-infor- 
+ mation som tas emot.
+område utan ATC område i andra trafikeringssystem än E2 och E3 
+ som inte är ATC-område.
+balis enhet som ligger i spåret och som vid förfrågan 
+ sänder information till passerande spårfordon.
+balisgrupp grupp om två eller flera baliser.
+repeterbaliser balisgrupp avsedd att uppdatera redan tidigare 
+ lämnad ATC-information (försignaleringsinfor- 
+ mation).
+ATC-information information som lämnas från en balisgrupp till 
+ ett tillslaget tågskyddssystem.
+16  
+1 Termer
+tillslaget tågskyddssystem tågskyddssystemet är tillslaget och det så  
+ kallade starttestet är genomfört.
+verksamt tågskyddsystem tågskyddssystem som är tillslaget och har tåg- 
+ data inmatade i systemet.
+tågdata data om tågsättet eller spärrfärdssättet. Matas in 
+ i spårfordonets tågskyddssystem.
+tågegenskap egenskap hos vissa tågsätt eller spärrfärdssätt 
+ som matas in i spårfordonets tågskyddssystem 
+ som tågdata
+förarpanel panel i förarhytten på spårfordon som lämnar 
+ information samt möjliggör inställning av tåg- 
+ data i tågskyddssystemet.
+förindikator indikator på förarpanelen i ombordutrustning - 
+ för ATC eller ETCS-STM. Kan visa ATC-be- 
+ sked
+huvudindikator indikator på förarpanelen i ombordutrustning 
+ för ATC eller ETCS-STM. Kan visa ATC-be- 
+ sked.
+tågövervakning övervakningsgrad som innebär att ombordut- 
+ rustning för ATC eller ETCS-STM övervakar 
+ inmatade tågdata.
+delövervakning övervakningsgrad som innebär att ombordut- 
+ rustning för ATC eller ETCS-STM övervakar in- 
+ matade tågdata och ATC-information från 
+ huvudsignaler (eller motsvarande ATC-infor- 
+ mation).
+fullständig övervakning övervakningsgrad som innebär att ombordut- 
+ rustning för ATC eller ETCS-STM övervakar   
+ inmatade tågdata, ATC-information från hu- 
+ vudsignaler (eller motsvarande ATC-informa- 
+ tion) samt fullständig ATC-information från 
+ hastighetstavlor (eller motsvarande ATC-infor- 
+ mation).
+frisläppningshastighet den hastighet till vilken tågskyddssystemet 
+ övervakar bromsningen när målhastigheten är 
+ 0 km/tim.
+17
+1 Termer
+40-övervakning övervakning av bromsningen efter mottagen 
+10-övervakning ATC-information eller ETCS-information 
+ ”vänta stopp” (eller motsvarande), när frisläpp- 
+ ningshastigheten är angiven hastighetsnivå i 
+ km/tim. I ETCS kan även andra nivåer än 40 och 
+ 10 förekomma.
+ATC-besked besked i förarpanelen i ombordutrustning för  
+ ATC eller ETCS-STM om
+• en längre fram gällande största tillåtna hastig-
+het för färden (ATC-förbesked)
+ eller
+•  den för tillfället gällande största tillåtna hastig-
+heten för färden (ATC-huvudbesked)
+körning med ATC-besked körning när ATC-besked visas i huvud- 
+ indikatorn.
+körning utan ATC-besked körning i ATC-område när ATC-besked inte 
+ visas i huvudindikatorn samt körning i område 
+ utan ATC.
+ETCS-besked besked i förarpanelen i ombordutrustning för  
+ ETCS om bland annat systemnivå, driftläge,  
+ tekniskt körbesked, tillåten hastighet, målhas- 
+ tighet, målavstånd.
+bortflyttad målpunkt målpunkt för ATC-information från en för- 
+ signal (eller motsvarande ATC-information).  
+ Ligger bortom nästa huvudsignal eller motsva- 
+ rande signalpunkt.
+A-bortflyttning förekomst av en bortflyttad målpunkt som lig- 
+ ger bortom nästa huvudsignal men före den 
+ därpå följande huvudsignalen.
+P-bortflyttning förekomst av en bortflyttad målpunkt som lig- 
+ ger bortom nästa huvudsignal, vid någon av de  
+ följande huvudsignalerna.
+halvutrustad nedsättning hastighetsnedsättning som är ATC-utrustad 
+ utan att det finns någon balisgrupp vid hastig- 
+ hetsnedsättningens början och slut. Ingår i  
+ tågskyddssystemet endast genom att ATC-in- 
+ formation lämnas från en balisgrupp som ligger 
+ före hastighetsnedsättningens början.
+18  
+1 Termer
+helutrustad nedsättning hastighetsnedsättning som är ATC-utrustad 
+ med balisgrupper vid hastighetsnedsättningens 
+ början och slut.
+balisinformationsfel fel i överföringen av ATC-information. Leder till  
+ balisfelslarm i förarpanelen.
+balisöverensstämmelsefel fel som innebär att ATC-information ”stopp” 
+ lämnas vid en signal som visar ”kör” eller att  
+ ATC-information ”vänta stopp” lämnas vid en 
+ signal som visar ”vänta kör”.
+balisläsningsfel fel i överföringen av ETCS-information från  
+ baliser. Kan leda till ett textmeddelande i förar- 
+ panelen.
+balisfel gemensam term för balisinformationsfel och 
+ balisläsningsfel.
+systemnivå en teknisk tillämpningsnivå för ETCS. Kan vara 
+ nivå 3, nivå 2, nivå 1, nivå 0 eller nivå NTC.
+teknisk hastighets- en hastighetsnedsättning som finns i system E2 
+nedsättning och E3 och som övervakas av ETCS.
+driftläge ett läge som tågskyddssystem ETCS intar och 
+ som bestämmer vilken information som syste- 
+ met ska ta emot och vilka av systemets funktio- 
+ ner som ska vara aktiva, passiva eller avstängda.
+tekniskt körbesked, (MA) ETCS-besked som visar att fordonssättet befin- 
+ ner sig i driftläge ”full övervakning” (FS) eller 
+ driftläge ”på sikt” (OS) med högre tillåten has-- 
+  tighet än 0 km/tim.
+slutpunkt för tekniskt punkt till vilken en färd har tekniskt kör- 
+körbesked (EOA) besked och där målhastigheten är 0 km/tim.
+2.8 BANAN, ÖVRIGT
+plankorsning korsning i samma plan mellan spår på egen ban- 
+ vall och en väg.
+plattformsövergång korsning i samma plan mellan en gångväg, be- 
+ lägen vid eller intill en plattform, och spår på 
+ egen banvall. En plattformsövergång kan vara 
+ avsedd även för trafik med vägfordon till och 
+ från plattformen.
+19
+1 Termer
+gångvägskorsning korsning i samma plan mellan en gångväg och 
+ spår på egen banvall, dock inte en korsning som 
+ är en plattformsövergång.
+nedsänkt spår spår där rälernas överkant är nedsänkt till sam- 
+ ma nivå som det omkringliggande markplanet. 
+ Som nedsänkt spår räknas dock inte spår vid 
+ plankorsningar, plattformsövergångar och gång- 
+ vägskorsningar.
+linjebok sammanställning av uppgifter om allmänna 
+ trafikförutsättningar, lutningar samt en linjebe- 
+ skrivning som beskriver banans indelning, 
+ banans största tillåtna hastighet, vissa signalers 
+ och tavlors placering med mera.
+20  
+1 Termer
+3 Fordon
+3.1 SPÅRFORDON, FORDONSSÄTT OCH ARBETSREDSKAP
+spårfordon järnvägsfordon som kräver godkännande av till- 
+ synsmyndigheten. Spårfordon indelas dels i  
+ storfordon och småfordon och dels i drivfordon 
+ och vagnar. En fordonsenhet som består av fast 
+ sammankopplade delar betraktas som endast ett 
+ spårfordon.
+arbetsredskap maskin eller redskap som inte är spårfordon.  
+ Arbetsredskap kan vara spårgående eller icke  
+ spårgående.
+fordon kortform för spårfordon.
+löpdugligt fordon fordon som kan tillåtas att rulla på egna hjul 
+ utan fara för trafiksäkerheten.
+storfordon spårfordon som med säkerhet kortsluter spår- 
+ ledningar.
+småfordon spårfordon som inte med säkerhet kortsluter 
+ spårledningar.
+drivfordon spårfordon som har egen framdrivningsutrust- 
+ ning.
+manövervagn storfordon som är försett med förarplats men  
+ saknar egen framdrivningsutrustning
+lok drivfordon utan särskilt utrymme för resande, 
+ gods eller arbetsutrustning. Ett lok är inte fast 
+ sammankopplat med någon vagn.
+motorvagn drivfordon med särskilt utrymme för resande, 
+ gods eller arbetsutrustning, inklusive motor- 
+ vagnsenhet som består av flera fast samman- 
+ kopplade delar
+verksamt drivfordon drivfordon som framförs med den egna fram- 
+ drivningsutrustningen.
+vagn spårfordon som inte har egen framdrivningsut- 
+ rustning.
+fordonssätt ett eller flera sammankopplade spårfordon som 
+ används vid tågfärd, spärrfärd eller växling. 
+ Gemensam term för tågsätt, spärrfärdssätt och 
+ växlingssätt.
+21
+1 Termer
+tågsätt det fordonssätt som används vid tågfärd.
+tåg kortform för tågsätt. Termen tåg är också kort-- 
+ form för tågfärd. Termen tåg får bara användas 
+ om det inte finns risk för missförstånd.
+spärrfärdssätt det fordonssätt som används vid spärrfärd.
+loktåg fordonssätt som framdrivs av ett eller flera lok 
+ samt övriga tågsammansättningar som inte är  
+ motorvagnståg.
+motorvagnståg fordonssätt som består av en eller flera motor- 
+ vagnar samt till motorvagnen särskilt avpassade 
+ vagnar.
+växlingssätt det fordonssätt som används vid växling.
+skjuts det växlingssätt som förflyttas genom skjuts- 
+ ning.
+släpp det växlingssätt som förflyttas genom släpp- 
+ ning.
+lätt arbetsredskap arbetsredskap som inklusive last väger högst 
+ 120 kg.
+tungt arbetsredskap arbetsredskap som inte är ett lätt arbetsred- 
+ skap.
+3.2 VIKT, BROMS
+tågvikt den sammanlagda vikten av ett fordonssätt. 
+ Mäts i ton.
+vagnvikt tågvikten minskad med vikten av verksamma  
+ drivfordon. Mäts i ton.
+bromsvikt det värde som anger bromsverkan hos ett spår- 
+ fordon eller ett fordonssätt. Uttrycks i ton.
+dynamisk vikt värde som vid beräkning av bromsprocenten an- 
+ vänds för drivfordon när tågvikten ska fram- 
+ ställas, istället för drivfordonets verkliga vikt.  
+ Uttrycks i ton.
+bromsprocent det tal som anger bromsvikten i procent av tåg- 
+ vikten.
+bromskategori kategori för broms i huvudbromssystemet, med 
+ avseende på tillsättningstid och lossningstid  
+ samt bromskraft.
+22  
+1 Termer
+bromsgrupp indelning som anger i vilken utsträckning det är 
+ tillåtet att i samma tågsätt eller spärrfärdssätt ha  
+ spårfordon med broms av olika bromskategorier.
+huvudbromssystem genomgående bromssystem i ett fordonssätt 
+ där broms tillsätts automatiskt om det uppstår 
+ ett brott på huvudledningen.
+driftbromsning en anpassad bromsning med huvudbromskon- 
+ trollern i driftbromsläge.
+fullbromsning en bromsning med huvudbromskontrollern i  
+ sista driftbromsläget.
+snabbromsning en bromsning med huvudbromskontrollern i 
+ snabbromsläget.
+nödbromsning bromsverkan genom att en nödbromsanordning 
+ används.
+systembromsning tågskyddssystemet åstadkommer en bromsning 
+ motsvarande driftbromsning eller fullbroms- 
+ ning.
+systemnödbromsning tågskyddssystemet åstadkommer en bromsning 
+ motsvarande snabbromsning.
+normal tryckluftbroms huvudbromssystem som utgörs av ett tryck- 
+ luftsystem, styrt av en huvudluftledning med 
+ normaltryck 5,0 bar.
+huvudledning genomgående ledning i ett fordonssätt för styr- 
+ ning av huvudbromssystemet. Utgörs av en hu- 
+ vudluftledning eller av en ledning för elektrisk  
+ styrning eller datakommunikation.
+huvudbromskontroller reglage med vilket föraren manövrerar huvud- 
+ bromssystemet. Vid normal tryckluftbroms finns 
+ det en huvudbromsventil som utgör huvud- 
+ bromskontrollern eller styrs av denna.
+tillsatsbroms bromssystem (annat än huvudbromssystemet), 
+ vars bromsverkan under vissa förhållanden får 
+ tillgodoräknas vid beräkning av bromsvikten.  
+ Kan utgöras av magnetskenbroms.
+direktbroms bromssystem (annat än huvudbromssystemet)  
+ som manövreras enbart av föraren och som ver- 
+ kar endast på drivfordonet eller manöver- 
+ vagnen.
+23
+1 Termer
+bromsprov funktionskontroll av huvudbromssystemet i ett 
+ fordonssätt.
+bromsprovare person som ansvarar för ett bromsprov och del- 
+ tar i dess genomförande.
+retardationskontroll kontroll eller bedömning, utförd av föraren, på 
+ ett tågsätt eller spärrfärdssätt i rörelse, av att den 
+ verkliga bromsförmågan motsvarar den fram- 
+ räknade bromsprocenten.
+handbroms mekanisk broms, avsedd att kunna säkra spår- 
+ fordonet mot oavsiktlig rullning, men även av- 
+ sedd att kunna användas av en person på fordo- 
+ net för att bromsa det när det är i rörelse.
+parkeringsbroms mekanisk broms, endast avsedd att kunna säkra 
+ spårfordonet mot oavsiktlig rullning.
+uppställningsbroms en tillsatt handbroms eller parkeringsbroms, 
+ eller annan anordning, för att kunna säkra for- 
+ don mot oavsiktlig rullning.
+parkeringsspår spår där lägre krav gäller för säkrande av spår- 
+ fordon mot rullning än vad som gäller på andra 
+ spår.
+24  
+1 Termer
+4 Trafikledning och övervakning
+4.1 TRAFIKLEDNING, ALLMÄNT
+tågledare person som övergripande övervakar trafikverk- 
+ samheterna på huvudspår.
+tågklarerare person som övervakar och leder trafikverksam- 
+ heterna på huvudspår och särskilt angivna sido- 
+ spår.
+lokaltågklarerare tågklarerare som tjänstgör på den bevakade 
+ driftplats som hen är tågklarerare för.
+fjärrtågklarerare tågklarerare som tjänstgör på en annan plats än 
+ de bevakade driftplatser och sträckor som hen är 
+ tågklarerare för.
+fjärrbevakningscentral det ställe där en fjärrtågklarerare tjänstgör. 
+distanstågklarerare tågklarerare som i system M deltar i övervak- 
+ ningen av en bevakningssträcka som avslutas 
+ med en obevakad driftplats vid banans slut.  
+ Övervakningen sker gemensamt med tågklare- 
+ raren för bevakningssträckans andra gränsdrift- 
+ plats.
+kontakttågklarerare tågklarerare som utför vissa tågklarerar- 
+ uppgifter för en stängd driftplats.
+eldriftingenjör person som övervakar och manövrerar anord- 
+ ningar för elförsörjning av trafiken.
+bevakad driftplats driftplats som för tillfället övervakas och leds 
+ av en tågklarerare.
+lokalbevakad driftplats bevakad driftplats som övervakas och leds av en 
+ lokaltågklarerare.
+fjärrbevakad driftplats bevakad driftplats som övervakas och leds av en 
+ fjärrtågklarerare.
+stängd driftplats driftplats som för tillfället inte övervakas och 
+ leds av en tågklarerare och som inte får trafik- 
+ eras av tåg.
+obevakad driftplats driftplats som för tillfället inte övervakas och 
+ leds av en tågklarerare men som kan trafikeras av 
+ tåg. Andra trafikverksamheter kan sträcka sig 
+ förbi driftplatsen.
+25
+1 Termer
+obevakad vänddriftplats obevakad driftplats som utgör slutplatsen eller 
+ utgångsplatsen för en tågfärd.
+bevakningssträcka linjen från gränsen för en bevakad eller stängd 
+ driftplats till gränsen för nästa bevakade eller 
+ stängda driftplats. Omfattar i förekommande fall 
+  även normalhuvudspåret på mellanliggande  
+ obevakade driftplatser.
+säkerhetsmeddelande meddelande mellan funktionärer i säkerhets- 
+ tjänst som har till syfte att vägleda mottagaren 
+  att utföra rätt åtgärd med inriktning på trafiksä- 
+ kerheten.
+säkerhetsorder säkerhetsmeddelande från tågklareraren till 
+ föraren på ett tåg eller till en tillsyningsman. 
+ Anger avvikelser från uppgifter i körplanen eller  
+ linjeboken och informerar om andra tra fiksäker- 
+ hetsrelaterade förhållanden.
+order kortform för säkerhetsorder.
+tågorder en sammanställning av de säkerhetsorder som 
+ gäller ett visst tåg och som har en begränsad 
+ giltighetstid.
+sträckorder en sammanställning av de säkerhetsorder som 
+ gäller för en viss sträcka.
+dygnsorder en särskild sträckorder som gäller ett kalender- 
+ dygn för de tåg och sträckor som trafikledning- 
+ en har bestämt.
+kontrolldriftplats den bevakade driftplats vars tågklarerare an- 
+ svarar för att kontrollera att ett tåg eller en  
+ spärrfärd får en viss säkerhetsorder.
+ordergivningsdriftplats den driftplats vars tågklarerare planenligt ska 
+ ge säkerhetsorder till tåg för en viss sträcka.
+tåganmälan anmälan mellan två tågklarerare för att reglera 
+ och säkra en tågfärd på en bevakningssträcka. 
+ I tåganmälan ingår klartanmälan eller då-klart- 
+ anmälan samt utanmälan och inanmälan.
+ankomstanmälan anmälan från en förare av ett tåg att tåget i sin  
+ helhet har kommit in på en bevakad driftplats,  
+ har kommit fram till en obevakad vänddriftplats  
+ eller har passerat en obevakad driftplats eller en  
+ linjeplats.
+26  
+1 Termer
+avspärrning åtgärd som utförs av tågklareraren för att för- 
+ hindra att ett tåg tillåts på en bevakningssträcka 
+ eller på ett spårområde på en bevakad drift- 
+ plats.
+avspärrningsanmälan anmälan mellan två tågklarerare för att upp- 
+ rätta en avspärrning av en bevakningssträcka.
+tågordning sammanställning av uppgifter från körplanen 
+ som gäller för en viss driftplats.
+tågklarerardokumentation de dokument som tågklareraren använder för 
+ övervakning av en bevakningssträcka och  
+ dokumentation av anordnade och inställda 
+ trafikverksamheter, behov av säkerhetsorder  
+ med mera.
+4.2 TRAFIKERINGSSYSTEM
+system E2 trafikeringssystem som baseras på att linjen och  
+ driftplatserna övervakas övervakas med signal- 
+ ställverk och radioblockcentral med hjälp av nivå 
+ 2 av systemet ETCS. Positionering av fordon sker 
+ utan hjälp av hinderfrihetsspårledningar.
+system E3 trafikeringssystem som baseras på att linjen och 
+ driftplatserna övervakas med signalställverk och 
+ radioblockcentral med hjälp av nivå 3 av syste- 
+ met ETCS. Driftplatserna är bevakade.
+system H trafikeringssystem som baseras på att det finns 
+ fullständiga signalställverk på driftplatserna och  
+ linjeblockering på linjen. Driftplatserna är an- 
+ tingen bevakade eller stängda.
+system M trafikeringssystem som baseras på att linjen 
+ övervakas av två tågklarerare utan hjälp av 
+ linjeblockering eller radioblockering. Driftplat- 
+ serna kan övervakas med manuella metoder med 
+ stöd av enkelt signalställverk men kan också ha  
+ fullständiga signalställverk. Det kan förekomma 
+ att driftplatser är obevakade, bevakade eller 
+ stängda.
+27
+1 Termer
+ system S trafikeringssystem som baseras på att linjen 
+ övervakas med manuella metoder av endast en 
+ tågklarerare. Inga driftplatser förekommer men 
+ däremot linjeplatser utan huvudspår. Dessa lin- 
+ jeplatsers gränser är markerade med tavlor.  
+ Innanför dessa tavlor är samtliga spår sidospår.  
+ Linjen i övrigt har huvudspår, även förbi andra  
+ linjeplatser. Inga tågfärder kan förekomma i  
+ system S utan alla rörelser på linjen ska ske som  
+ spärrfärd.
+system R trafikeringssystem som baseras på att linjen och 
+ driftplatserna övervakas av radioblockering. 
+ Driftplatserna är antingen bevakade eller  
+ stängda. 
+28  
+1 Termer
+5 Rörelseformer och 
+hastigheter
+säkrad rörelse rörelseform på huvudspår vid tågfärd eller spärr- 
+ färd. Förutsätter att färdvägen är iordningställd  
+ samt fri från trafikverksamheter och hinder.
+siktrörelse rörelseform på huvudspår eller sidospår. Inne- 
+ bär att hastigheten måste anpassas till sikt- 
+ sträckan.
+färdens största tillåtna den största tillåtna hastighet som det fordons- 
+hastighet sätt som används vid färden för tillfället får 
+ framföras med.
+fordonssättets största den största tillåtna hastighet som gäller för 
+tilllåtna hastighet fordonssättet. Här avses hastighetsbegränsning- 
+ ar som bestäms av fordonssättets samman- 
+ sättning etc.
+hel siktfart anpassad hastighet som används vid siktrörelse 
+  och som medger att fordonssättet kan stanna  
+ inom siktsträckan
+•  före ett stillastående spårfordon
+•  före en signalinrättning eller signaltavla som 
+visar ”stopp”
+•  före annat hinder (dock inte hinder som ovän-
+tat befinner sig i eller kommer in i spåret inom 
+siktsträckan).
+ Hastigheten får inte överstiga 40 km/tim på  
+ huvudspår på linjen och 30 km/tim i övrigt.
+halv siktfart anpassad hastighet som används vid siktrörelse 
+ och som medger att fordonssättet kan stanna  
+29
+1 Termer
+ inom halva siktsträckan
+•  så att kollision med ett mötande spårfordon 
+som också framförs i halv siktfart kan förhin-
+dras
+•  före ett stillastående spårfordon
+•  före en signalinrättning eller signaltavla som 
+visar ”stopp”
+•  före en medväxel i fel läge eller en spårspärr i 
+påläge
+•  före annat hinder (dock inte hinder som ovän-
+tat befinner sig i eller kommer in i spåret inom 
+siktsträckan).
+ Hastigheten får inte överstiga 40 km/tim på  
+ huvudspår på linjen och 30 km/tim i övrigt.
+krypfart anpassad hastighet som används vid siktrörelse 
+ och som medger att fordonssättet kan stanna
+•  som vid halv siktfart
+•  före en motväxel vars växeltungor inte sluter. 
+ Hastigheten får inte överstiga 10 km/tim.
+banans största tillåtna den högsta hastighet som är tillåten 
+hastighet på ett visst spåravsnitt. Anges i linjeboken. 
+ För sidospår är banans största tillåtna hastighet  
+ 30 km/tim, om inte annat anges av infrastruktur-  
+ förvaltaren.
+permanent hastighets- permanent begränsning av hastigheten till en 
+begränsning nivå som är lägre än banans största tillåtna 
+ hastighet och som av bantekniska skäl gäller på  
+ ett spåravsnitt för fordonssätt med vissa egen-  
+ skaper. Anges i linjeboken.
+hastighetsnedsättning tillfällig begränsning av hastigheten till en nivå 
+ som är lägre än banans största tillåtna hastig- 
+ het och som av bantekniska skäl gäller på ett  
+ spåravsnitt för alla eller vissa typer av fordons- 
+ sätt. Anges inte i linjeboken.
+30  
+1 Termer
+6 Trafikverksamheter
+6.1 TRAFIKVERKSAMHET, ALLMÄNT
+trafikverksamhet verksamhet som innebär att banan disponeras 
+ för framförande av spårfordon eller för ett  
+ ändamål som förhindrar eller inskränker rörelser 
+ med spårfordon. Trafikverksamheterna är väx- 
+ ling, tågfärd, spärrfärd, A-skydd, E-skydd,  
+ L-skydd, D-skydd och S-skydd.
+färd sammanfattande benämning för trafikverksam- 
+ heterna växling, tågfärd och spärrfärd.
+skyddsform sammanfattande benämning för trafikverksam- 
+ heterna A-skydd, E-skydd , L-skydd, D-skydd  
+ och S-skydd.
+växling trafikverksamhet för att förflytta spårfordon:
+• på sidospår
+• på huvudspår på en bevakad driftplats
+• på huvudspår omedelbart utanför en 
+ bevakad driftplats, i samband med växling på 
+ driftplatsen
+• på huvudspår på linjen eller på en obevakad 
+driftplats, vilket förutsätter att hela eller delar 
+av ett tågsätt eller spärrfärdssätt används.  I 
+detta fall är trafikverksamheten växling  
+underordnad den tågfärd eller spärrfärd som  
+pågår. 
+tågfärd trafikverksamhet för att framföra storfordon från  
+ en driftplats eller driftplatsdel till någon annan  
+ driftplats eller driftplatsdel.
+tåg kortform för tågfärd. Termen tåg är också kort-- 
+ form för tågsätt, se rubriken 3.1 Spårfordon,  
+ fordonssätt och arbetsredskap. Termen tåg får  
+ bara användas om det inte finns risk för miss- 
+ förstånd.
+31
+1 Termer
+spärrfärd trafikverksamhet för rörelser med spårfordon i  
+ valfri riktning på en avspärrad bevaknings-  
+ sträcka. I spärrfärden ingår också spärrfärds- 
+ sättets utfart från och infart till angränsande  
+ driftplatser.
+stoppassagemedgivande medgivande från tågklareraren till en färd att 
+ passera
+•  ”stopp” från en huvudsignal, huvudsignal-
+tavla, dvärgsignal, slutpunktsstopplykta eller 
+skyddsstopplykta, eller
+• en signalpunktstavla eller annan punkt i sys-
+tem E2 och E3 utan tekniskt körbesked.
+A-skydd trafikverksamhet för att förhindra eller be- 
+ gränsa rörelser med spårfordon inom ett bestämt  
+ område.
+E-skydd trafikverksamhet på huvudspår till skydd mot 
+ att spårfordon med uppfälld strömavtagare leder  
+ spänning till en kontaktledningssektion där 
+ arbete pågår.
+L-skydd trafikverksamhet för att förhindra eller begränsa 
+ rörelser med spårfordon på ett område på en 
+ bevakningssträcka, i de fall endast lätta arbets- 
+ redskap används.
+D-skydd trafikverksamhet som kan tillämpas vid omfat- 
+ tande arbeten när många trafikverksamheter 
+ (andra än tågfärd) ska befinna sig på samma 
+ bevakningssträcka och/eller inom samma drift- 
+ plats.
+S-skydd trafikverksamhet som används för ett säker- 
+ hetspåverkande arbete i en signalanläggning,  
+ såvida arbetet inte kräver A-skydd.
+resande personer som medföljer fordonssättet vid en 
+ tågfärd, spärrfärd eller växling, utom den tjänst- 
+ görande personalen.
+vägvakt den som bevakar en plankorsning eller tillfälligt 
+ manövrerar en vägskyddsanläggning.
+tågsättsklargörare person som ansvarar för kontroll av iordning- 
+ ställande av ett fordonssätt.
+32  
+1 Termer
+6.2 VÄXLING
+växlingsplan dokument som kan finnas för att beskriva plan- 
+ enliga växlingar på en driftplats.
+växlingsområde område som upplåts för en växling. 
+växlingsgränsen den gräns på huvudspår på en driftplats, utan- 
+ för vilken en växling bara undantagsvis får äga 
+ rum och bara efter särskilt tillstånd av tågklare- 
+ raren.
+tillsyningsman person som deltar i och ansvarar för genomför- 
+ andet av en växling.
+förare person som ansvarar för manövreringen av ett  
+ drivfordon vid en växling.
+signalgivare person som till föraren ger eller repeterar  
+ signaler.
+starttillstånd tillstånd från tågklareraren till tillsyningsman- 
+ nen att påbörja en växling. För en växling som  
+ äger rum på huvudspår på linjen eller på en 
+ obevakad driftplats ges starttillståndet till till- 
+ syningsmannen av den överordnade tågfärdens 
+ förare eller spärrfärdens tillsyningsman. Inom  
+ ett D-skydd är det huvudtillsyningsmannen som  
+ ger tillsyningsmannen ett starttillstånd.
+vägväxling växling som sker på en låst växlingsväg.
+tågvägsväxling växling som sker på en låst normal tågväg med  
+ tekniskt körbesked. Förekommer i system E2  
+ och E3.
+skjutsning växling som innebär att ett eller flera avkopp- 
+ lade spårfordon flyttas genom att ett drivfordon 
+ hastigt skjuter iväg dem.
+släppning växling som innebär att ett eller flera spårfor- 
+ don avsiktligt flyttas genom att de tillåts rulla av 
+ egen tyngd.
+6.3 TÅGFÄRD
+resandetåg tåg som är upplåtet för resande
+ordinarie tåg tågfärd som sker utan särskild order, enligt en 
+ planenlig körplan.
+33
+1 Termer
+extratåg tågfärd som anordnas på särskild order, enligt en 
+ planenlig körplan eller en tillfällig körplan.
+körplan plan som anger tågfärdens beteckning, sträcka, 
+ tidsangivelser och andra behövliga uppgifter.
+planenlig körplan körplan som för en bestämd planeringsperiod 
+ på förhand är fastställd av trafikledningen. 
+tillfällig körplan körplan som inte är en planenlig körplan.
+förare person som ansvarar för genomförandet av tåg- 
+ färden och som i regel manövrerar drivfordon i 
+ tåget.
+ombordansvarig person som på ett resandetåg har det över- 
+ gripande ansvaret för de resande
+avgångssignalerare person som vid uppehåll för trafikutbyte med 
+ resandetåg kontrollerar att trafikutbytet är av- 
+ slutat och ger signalen ”avgång”.
+körtillstånd tillstånd från tågklareraren till föraren att sätta 
+ ett tåg i rörelse eller att låta ett tåg fortsätta 
+  rörelsen enligt körplanen och signalbesked till  
+ tåget.
+muntligt körtillstånd körtillstånd som ges till föraren med ett munt- 
+ ligt besked som inte behöver skrivas ned.
+skriftligt körtillstånd körtillstånd som ges till föraren med ett munt- 
+ ligt besked som ska skrivas ner av föraren. Det 
+ kan utgöras av ett stoppassagemedgivande som  
+ ges skriftligt.
+uppehåll situation som innebär att ett tåg enligt körpla- 
+ nen eller en säkerhetsorder ska stanna vid  
+ trafikplatsen.
+uppehåll för trafikutbyte uppehåll avsett för järnvägsföretagets behov, 
+ till exempel av- och påstigning, av- eller till- 
+ koppling av fordon, förarbyte, säkerhetssyning.
+tekniskt uppehåll annat uppehåll än uppehåll för trafikutbyte.
+genomfartståg tåg som inte har uppehåll vid trafikplatsen.
+kontrollmöte situation som innebär att tåget inte får lämna en 
+ driftplats mot en sträcka i system M förrän för- 
+34  
+1 Termer
+ aren (för ett visst tåg) har kontrollerat att ett 
+ visst annat tåg i motsatt riktning har kommit dit.
+k-möte kortform för kontrollmöte.
+tågfärdväg de delar av huvudspår på en driftplats som ett 
+ tåg ska använda och som ställs i ordning för  
+ tåget. Tågfärdvägen har sin slutpunkt vid den  
+ första av följande punkter:
+•  en stoppbock
+• en S-tavla (dock ej i vissa fall, se modul 3M 
+Signaler - Tillägg för system M) 
+• en slutpunktsstopplykta eller huvudsignal i 
+”stopp”
+• en signalpunktstavla såvida inte tåget har ett 
+tekniskt körbesked som gäller förbi signal-
+punktstavlan
+• driftplatsgränsen mot linjen
+ skyddssträcka  spåravsnitt som ska hållas hinderfritt. Börjar  
+(för tågfärdväg)  omedelbart bortom slutpunkten för en  
+ tågfärdväg.
+6.4 SPÄRRFÄRD
+körplan plan som anger spärrfärdens identifierande  
+ beteckning, spärrfärdssträckan, tidsangivelser 
+ och andra behövliga uppgifter.
+spärrfärdssträcka den bevakningssträcka eller del av bevaknings- 
+ sträcka som en spärrfärd omfattar. Vid dubbel- 
+ spår eller flerspår är det också bestämt vilket av 
+ spåren som används.
+tillsyningsman person som ansvarar för genomförandet av 
+ spärrfärden. 
+förare person som ansvarar för manövrering av driv- 
+ fordon.
+starttillstånd tillstånd från tågklareraren till tillsyningsman- 
+ nen att påbörja en spärrfärd. Inom ett D-skydd 
+  är det huvudtillsyningsmannen som ger till- 
+ syningsmannen ett starttillstånd.
+spärrfärd efter tåg spärrfärd som påbörjas sedan ett tåg har passerat 
+  och medan tåget finns kvar på bevaknings- 
+ sträckan.
+35
+1 Termer
+ 6.5 SKYDDSFORMER
+arbetsplan plan som för ett A-skydd, E-skydd, L-skydd eller  
+ S- skydd  anger en identifierande beteckning,  
+ tidsangivelser samt A-skyddsområde, E-skydds- 
+ område, L-skyddsområde respektive de objekt  
+ ett S-skydd omfattar och andra behövliga upp- 
+ gifter.
+dispositionsarbetsplan plan som för ett D-skydd anger en identifierande  
+ beteckning, tidsangivelser samt D-skyddsområde 
+ och andra behövliga uppgifter.
+A-skyddsområde område som ett A-skydd omfattar. 
+E-skyddsområde område som ett E-skydd omfattar. 
+L-skyddsområde område som ett L-skydd omfattar. 
+D-skyddsområde område som ett D-skydd omfattar.
+tillsyningsman person som ansvarar för genomförandet av A- 
+ skyddet,  E-skyddet, L-skyddet eller S-skyddet.
+huvudtillsyningsman person som vid D-skydd övervakar, samordnar  
+ och traikleder de ingående trafikverksamhe- 
+ terna. Ansvarar för D-skyddet gentemot tåg- 
+ klareraren.
+starttillstånd tillstånd från tågklareraren till tillsyningsman- 
+ nen att på börja ett A-skydd, E-skydd, L-skydd, 
+  eller S-skydd samt till huvudtillsyningsmannen  
+ att påbörja ett D-skydd. Inom ett D-skydd är det  
+ huvudtillsyningsmannen som ger  tillsynings- 
+ mannen ett starttillstånd.
+A-skydd efter tåg A-skydd vars A-skyddsområde omfattar del av 
+ bevakningssträcka och som påbörjas sedan ett 
+  tåg har passerat arbetsplatsen men medan tåget 
+ fortfarande finns kvar påbevakningssträckan.
+L-skydd efter tåg L-skydd vars L-skyddsområde omfattar del av  
+ bevakningssträcka och som påbörjas sedan ett  
+ tåg har passerat arbetsplatsen men medan tåget  
+ fortfarande finns kvar på bevakningssträckan.
+36  
+1 Termer
+Alfabetiskt register
+Detta alfabetiska register innehåller alla termer som förklaras i denna modul. 
+För varje term ges en hänvisning till vilket avsnitt termen förklaras i, till 
+exempel säger sjunde raden att termen arbetsplan förklaras i avsnitt 6.5 
+Skyddsformer.
+37
+1 Termer
+40-övervakning, 10 övervakning 2.7 Signalanläggningar, tågskyddssystem 
+A-bortflyttning 2.7 Signalanläggningar, tågskyddssystem
+andra nedspåret 2.2 Spår
+andra uppspåret 2.2 Spår
+ankomstanmälan 4.1 Trafikledning, allmänt
+arbetsplan 6.5 Skyddsformer  
+(för ett A-skydd, E-skydd, 
+L-skydd eller S-skydd)
+arbetsredskap 3.1 Spårfordon, fordonssätt och arbetsredskap
+A-skydd 6.1 Trafikverksamhet, allmänt
+A-skydd efter tåg 6.5 Skyddsformer
+A-skyddsområde 6.5 Skyddsformer
+ATC 2.7 Signalanläggningar, tågskyddssystem
+ATC-arbetsområde 2.7 Signalanläggningar, tågskyddssystem
+ATC-besked 2.7 Signalanläggningar, tågskyddssystem
+ATC-förbesked 2.7 Signalanläggningar, tågskyddssystem
+ATC-huvudbesked 2.7 Signalanläggningar, tågskyddssystem
+ATC-information 2.7 Signalanläggningar, tågskyddssystem
+ATC-område 2.7 Signalanläggningar, tågskyddssystem
+automatmarkering 2.4 Signalanläggningar, allmänt
+avgångssignalerare 6.3 Tågfärd
+avläge 2.3 Växlar och spårspärrar
+avregistrering 2.4 Sginalanläggningar, allmänt
+avspärrning 4.1 Trafikledning, allmänt
+avspärrningsanmälan 4.1 Trafikledning, allmänt
+avvikande huvudspår 2.2 Spår
+backningsområde 2.4 Signalanläggningar, allmänt
+backningstågväg 2.6 Signalanläggningar, signalställverk
+balis 2.7 Signalanläggningar, tågskyddssystem
+balisfel 2.7 Signalanläggningar, tågskyddssystem
+balisgrupp 2.7 Signalanläggningar, tågskyddssystem
+balisinformationsfel 2.7 Signalanläggningar, tågskyddssystem
+balisöverensstämmelsefel 2.7 Signalanläggningar, tågskyddssystem
+banan 2.1 Banans indelning
+banans största tillåtna hastighet 5 Rörelseformer och hastigheter 
+38  
+1 Termer
+besked 2.5 Signalanläggningar, signaler
+bevakad driftplats 4.1 Trafikledning, allmänt
+bevakad växel 2.3 Växlar och spårspärrar
+bevakningssträcka 4.1 Trafikledning, allmänt
+blocksträcka 2.1 Banans indelning
+bortflyttad målpunkt 2.7 Signalanläggningar, tågskyddssystem
+bromsgrupp 3.2 Vikt, broms
+bromskategori 3.2 Vikt, broms
+bromsprocent 3.2 Vikt, broms
+bromsprov 3.2 Vikt, broms
+bromsprovare 3.2 Vikt, broms
+bromsvikt 3.2 Vikt, broms
+dagsignal 2.5 Signalanläggningar, signaler
+delövervakning 2.7 Signalanläggningar, tågskyddssystem
+direktbroms 3.2 Vikt, broms
+dispositionsarbetsplan 6.5 Skyddsformer
+distanstågklarerare 4.1 Trafikledning, allmänt
+driftbromsning 3.2 Vikt, broms
+driftläge 2.7 Signalanläggningar, tågskyddssystem
+driftplats 2.1 Banans indelning
+driftplatsdel 2.1 Banans indelning
+driftplatsgräns 2.1 Banans indelning
+drivfordon 3.1 Spårfordon, fordonssätt och arbetsredskap
+D-skydd 6.1 Trafikverksamhet, allmänt
+D-skyddsområde 6.5 Skyddsformer
+dubbelspår 2.2 Spår
+dygnsorder 4.1 Trafikledning, allmänt
+eldriftingenjör 4.1 Trafikledning, allmänt
+enkelspår 2.2 Spår
+E-skydd 6.1 Trafikverksamhet, allmänt
+E-skyddsområde 6.5 Skyddsformer
+ETCS 2.7 Signalanläggningar, tågskyddssystem
+ETCS-besked 2.7 Signalanläggningar, tågskyddssystem
+ETCS-information 2.7 Signalanläggningar, tågskyddssystem
+ETCS-område 2.7 Signalanläggningar, tågskyddssystem
+39
+1 Termer
+ETCS-STM 2.7 Signalanläggningar, tågskyddssystem
+externmarkering 2.4 Signalanläggingar, allmänt
+extratåg 6.3 Tågfärd
+fjärrbevakad driftplats 4.1 Trafikledning, allmänt
+fjärrbevakningscentral 4.1 Trafikledning, allmänt
+fjärrtågklarerare 4.1 Trafikledning, allmänt
+FK-låda 2.4 Signalanläggningar, allmänt
+flerspår 2.2 Spår
+fordon 3.1 Spårfordon, fordonssätt och arbetsredskap
+fordonssignalmedel 2.5 Signalanläggningar, signaler
+fordonssätt 3.1 Spårfordon, fordonssätt och arbetsredskap 
+fordonssättets största tillåtna 5 Rörelseformer och hastigheter 
+hastighet
+frisläppningshastighet 2.7 Signalanläggningar, tågskyddssystem
+frontskydd (för tågväg) 2.6 Signalanläggningar, signalställverk
+fullbromsning 3.2 Vikt, broms
+fullständig övervakning 2.7 Signalanläggningar,tågskyddssystem
+färd 6.1 Trafikverksamhet, allmänt
+färdens största tillåtna hastighet 5 Rörelseformer och hastigheter 
+förare (vid spärrfärd) 6.4 Spärrfärd
+förare (vid tågfärd) 6.3 Tågfärd
+förare (vid växling) 6.2 Växling
+förarpanel 2.7 Signalanläggningar, tågskyddssystem
+förenklad tågväg 2.6 Signalanläggningar, signalställverk
+förindikator 2.7 Signalanläggningar, tågskyddssystem
+första nedspåret 2.2 Spår
+första uppspåret 2.2 Spår
+genomfartståg (vid en trafikplats) 6.3 Tågfärd gångvägskorsning 
+gångvägskorsning 2.8 Banan övrigt
+halv siktfart 5 Rörelseformer och hastigheter
+halvutrustad nedsättning 2.7 Signalanläggningar, tågskyddssystem
+handbroms 3.2 Vikt, broms
+handsignal 2.5 Signalanläggningar, signaler
+hastighetsnedsättning 5  Rörelseformer och hastigheter
+40  
+1 Termer
+hel siktfart 5  Rörelseformer och hastigheter
+helutrustad nedsättning 2.7 Signalanläggningar, tågskyddssystem
+hinderfrihetspunkt 2.3 Växlar och spårspärrar
+hinderfrihetsspårledning 2.4 Signalanläggningar, allmänt
+huvudbromskontroller 3.2 Vikt, broms
+huvudbromssystem 3.2 Vikt, broms
+huvudindikator 2.7 Signalanläggningar, tågskyddssystem
+huvudledning 3.2 Vikt, broms
+huvudspår 2.2 Spår
+huvudtillsyningsman 6.5 Skyddsformer
+hyttsignalering 2.5 Signalanläggningar, signaler
+hållplats 2.1 Banans indelning
+hållställe 2.1 Banans indelning
+högerläge 2.3 Växlar och spårspärrar
+K15-nyckel 2.6 Signalanläggningar, signalställverk
+K16-lås 2.3 Växlar och spårspärrar
+K16-nyckel 2.3 Växlar och spårspärrar
+k-möte 6.3 Tågfärd
+kontakttågklarerare 4.1 Trafikledning, allmänt
+kontrollbekräftad växel, 2.4 Signalanläggningar, allmänt  
+spårspärr eller rörlig bro
+kontrolldriftplats 4.1 Trafikledning, allmänt
+kontrollmöte 6.3 Tågfärd
+krypfart 5 Rörelseformer och hastigheter 
+körning med ATC-besked 2.7 Signalanläggningar, tågskyddssystem 
+körning utan ATC-besked 2.7 Signalanläggningar, tågskyddssystem 
+körplan (för en spärrfärd) 6.4 Spärrfärd
+körplan (för en tågfärd) 6.3 Tågfärd
+körtillstånd 6.3 Tågfärd
+linjeblockering 2.4 Signalanläggningar, allmänt
+linjebok 2.8 Banan övrigt
+linjen 2.1 Banans indelning
+linjeplats 2.1 Banans indelning
+ljussignal 2.5 Signalanläggningar, signaler
+lok 3.1 Spårfordon, fordonssätt och arbetsredskap
+41
+1 Termer
+lokalbevakad driftplats 4.1 Trafikledning, allmänt
+lokalfrigiven spårspärr 2.3 Växlar och spårspärrar
+lokalfrigiven växel 2.3 Växlar och spårspärrar
+lokalreservering 2.4 Signalanläggningar, allmänt
+lokaltågklarerare 4.1 Trafikledning, allmänt
+loktåg 3.1 Spårfordon, fordonssätt och arbetsredskap
+L-skydd 6.1 Trafikverksamhet, allmänt
+L-skydd efter tåg 6.5 Skyddsformer
+L- skyddsområde 6.5 Skyddsformer
+låst spårspärr 2.3 Växlar och spårspärrar
+låst växel 2.3 Växlar och spårspärrar
+lätt arbetsredskap 3.1 Spårfordon, fordonssätt och arbetsredskap
+löpdugligt fordon 3.1 Spårfordon, fordonssätt och arbetsredskap
+magasinering 2.6 Signalanläggningar, signalställverk
+manövervagn 3.1 Spårfordon, fordonssätt och arbetsredskap
+medväxel 2.3 Växlar och spårspärrar
+mekanisk signal 2.5 Signalanläggningar, signaler
+motorvagn 3.1 Spårfordon, fordonssätt och arbetsredskap
+motorvagnsenhet 3.1 Spårfordon, fordonssätt och arbetsredskap
+motorvagnståg 3.1 Spårfordon, fordonssätt och arbetsredskap
+motväxel 2.3 Växlar och spårspärrar
+muntlig signal 2.5 Signalanläggningar, signaler
+muntligt körtillstånd 6.3 Tågfärd
+nattsignal 2.5 Signalanläggningar, signaler
+nedspåret 2.2 Spår
+nedsänkt spår 2.8 Banan övrigt
+normal tryckluftbroms 3.2 Vikt, broms
+normal tågväg 2.6 Signalanläggningar, signalställverk
+normalhuvudspåret 2.2 Spår
+normalläge (för växel eller spårspärr) 2.3 Växlar och spårspärrar 
+nödbromsning 3.2 Vikt, broms
+obevakad drift 2.6 Signalanläggningar, signalställverk
+obevakad driftplats 4.1 Trafikledning, allmänt
+obevakad vänddriftplats 4.1 Trafikledning, allmänt
+42  
+1 Termer
+ombordansvarig 6.3 Tågfärd
+omlagt läge (för växel eller spårspärr) 2.3 Växlar och spårspärrar
+område utan ATC 2.7 Signalanläggningar, tågskyddssystem
+order 4.1 Trafikledning, allmänt
+ordergivningsdriftplats 4.1 Trafikledning, allmänt
+ordinarie tåg 6.3 Tågfärd
+parkeringsbroms 3.2 Vikt, broms
+parkeringsspår 3.2 Vikt, broms
+P-bortflyttning 2.7 Signalanläggningar, tågskyddssystem 
+permanent hastighetsbegränsning 5 Rörelseformer och hastigheter 
+planenlig körplan 6.3 Tågfärd
+plankorsning 2.8 Banan övrigt
+plattformsövergång 2.8 Banan övrigt
+påläge 2.3 Växlar och spårspärrar
+radioblockcentral 2.4 Signalanläggningar, allmänt
+repeterbaliser 2.7 Signalanläggningar, tågskyddssystem
+resande 6.1 Trafikverksamhet, allmänt
+resandetåg 6.3 Tågfärd
+retardationskontroll 3.2 Vikt, broms
+rörlig bro i kontroll 2.3 Växlar och spårspärrar
+separatmarkering 2.4 Signalanläggningar, allmänt
+sidoskydd (för tågväg) 2.6 Signalanläggningar, signalställverk
+sidospår 2.2 Spår
+signal 2.5 Signalanläggningar, signaler
+signalbesked 2.5 Signalanläggningar, signaler
+signalbild 2.5 Signalanläggningar, signaler
+signalgivare (vid växling) 6.2 Växling
+signalinrättning 2.5 Signalanläggningar, signaler
+signalkontrollerat sidospår 2.2 Spår
+signalmedel 2.5 Signalanläggningar, signaler
+signalpunkt 2.4 Signalanläggningar, allmänt
+signalredskap 2.5 Signalanläggningar, signaler
+signalställverk 2.4 Signalanläggningar, allmänt
+signaltavla 2.5 Signalanläggningar, signaler
+43
+1 Termer
+siktrörelse 5 Rörelseformer och hastigheter
+skjuts 3.1 Spårfordon, fordonssätt och arbetsredskap
+skjutsning 6.2 Växling
+skriftligt körtillstånd 6.3 Tågfärd
+skyddande läge (för växel eller 2.3 Växlar och spårspärrar  
+spårspärr)
+skyddsform 6.1 Trafikverksamhet, allmänt
+skyddsmarkering 2.4 Signalanläggingar, allmänt
+skyddssträcka (för tågfärdväg) 6.3 Tågfärd
+skyddssträcka (för tågväg) 2.6 Signalanläggningar, signalställverk 
+skyddsväxel 2.3 Växlar och spårspärrar
+slutpunkt för tekniskt körbesked (EOA) 2.7 Signalanläggningar, tågskyddssystem 
+släpp 3.1 Spårfordon, fordonssätt och arbetsredskap
+släppning 6.2 Växling
+småfordon 3.1 Spårfordon, fordonssätt och arbetsredskap
+snabbromsning 3.2 Vikt, broms
+spårentreprenör 1 Aktörer
+spårfordon 3.1 Spårfordon, fordonssätt och arbetsredskap
+spårspärr 2.3 Växlar och spårspärrar
+spårspärr i kontroll 2.3 Växlar och spårspärrar
+spärrfärd 6.1 Trafikverksamhet, allmänt
+spärrfärd efter tåg 6.4 Spärrfärd
+spärrfärdssträcka 6.4 Spärrfärd
+spärrfärdssätt 3.1 Spårfordon, fordonssätt och arbetsredskap
+spärrning av linjeblock 2.6 Signalanläggningar, signalställverk
+spärrning av huvudsignal 2.6 Signalanläggningar, signalställverk
+spärrning av spåravsnitt 2.6 Signalanläggningar, signalställverk
+spärrning av växel 2.6 Signalanläggningar, signalställverk
+S-skydd 6.1 Trafikverksamhet, allmänt 
+starttillstånd (för en skyddsform) 6.5 Skyddsformer 
+starttillstånd (för en spärrfärd) 6.4 Spärrfärd
+starttillstånd (för en växling) 6.2 Växling
+stoppassagemedgivande 6.1 Trafikverksamhet, allmänt
+storfordon 3.1 Spårfordon, fordonssätt och arbetsredskap
+sträckorder 4.1 Trafikledning, allmänt
+stängd driftplats 4.1 Trafikledning, allmänt
+system E2 4.2 Trafikeringssystem
+44  
+1 Termer
+system E3 4.2 Trafikeringssystem
+system H 4.2 Trafikeringssystem
+system M 4.2 Trafikeringssystem
+system R 4.2 Trafikeringssystem
+system S 4.2 Trafikeringssystem
+systembromsning 3.2 Vikt, broms
+systemnivå 2.7 Signalanläggningar, tågskyddssystem
+systemnödbromsning 3.2 Vikt, broms
+säkerhetsmeddelande 4.1 Trafikledning, allmänt
+säkerhetsorder 4.1 Trafikledning, allmänt
+säkrad rörelse 5 Rörelseformer och hastigheter
+särskild tågväg 2.6 Signalanläggningar, signalställverk
+tablåsignal 2.5 Signalanläggningar, signaler
+tavla 2.5 Signalanläggningar, signaler
+teknisk hastighetsnedsättning 2.7 Signalanläggningar, tågskyddssysstem
+tekniskt körbesked (MA) 2.7 Signalanläggningar, tågskyddssystem
+tekniskt uppehåll 6.2 Tågfärd
+tillfällig körplan 6.3 Tågfärd
+tillsatsbroms 3.2 Vikt, broms
+ tillslaget tågskydssystem 2.7 Signalanläggningar, tågskyddssystem 
+tillsyningsman (för en spärrfärd) 6.4 Spärrfärd
+tillsyningsman (för en växling) 6.2 Växling 
+tillsyningsman (för ett A-skydd 6.5 Skyddsformer  
+E-skydd, L-skydd eller S-skydd)
+trafikledningen 1 Aktörer
+trafikplats 2.1 Banans indelning
+trafikverksamhet 6.1 Trafikverksamhet, allmänt
+tungt arbetsredskap 3.1 Spårfordon, fordonssätt och arbetsredskap
+tåg (1) 3.1 Spårfordon, fordonssätt och arbetsredskap
+tåg (2) 6.1 Trafikverksamhet, allmänt
+tåganmälan 4.1 Trafikledning, allmänt
+tågdata 2.7 Signalanläggningar, tågskyddssystem
+tågegenskap 2.7 Signalanläggningar, tågskyddssystem
+tågfärd 6.1 Trafikverksamhet, allmänt
+tågfärdväg (för ett visst tåg) 6.3 Tågfärd
+tågvägsväxling 6.2 Växling
+45
+1 Termer
+tågklarerardokumentation 4.1 Trafikledning, allmänt
+tågklarerare 4.1 Trafikledning, allmänt
+tågledare 4.1 Trafikledning, allmänt
+tågorder 4.1 Trafikledning, allmänt
+tågordning 4.1 Trafikledning, allmänt
+tågskyddssystem 2.7 Signalanläggningar, tågskyddssystem
+tågsätt 3.1 Spårfordon, fordonssätt och arbetsredskap
+tågsättsklargörare 6.1 Trafikverksamhet, allmänt
+tågvikt 3.2 Vikt, broms
+tågväg 2.6 Signalanläggningar, signalställverk
+tågövervakning 2.7 Signalanläggningar, tågskyddssystem
+uppehåll (vid trafikplats) 6.3 Tågfärd
+uppehåll för trafikutbyte 6.3 Tågfärd
+upplåsningsspärrad tågväg 2.6 Signalanläggningar, signalställverk 
+uppspåret 2.2 Spår
+uppställningsbroms 3.2 Vikt, broms
+vagn 3.1 Spårfordon, fordonssätt och arbetsredskap
+vagnvikt 3.2 Vikt, broms
+verksamt drivfordon 3.1 Spårfordon, fordonssätt och arbetsredskap 
+verksamt tågskyddssystem 2.7 Signalanläggningar, tågskyddssystem 
+vägskyddsanläggning 2.4 Signalanläggningar, allmänt
+vägvakt 6.1 Trafikverksamhet, allmänt
+vägväxling 6.2 Växling
+vänsterläge 2.3 Växlar och spårspärrar
+växel 2.3 Växlar och spårspärrar
+växel i kontroll 2.3 Växlar och spårspärrar
+växel som sluter 2.3 Växlar och spårspärrar
+växling 6.1 Trafikverksamhet, allmänt
+växlingsgränsen 6.2 Växling
+ växlingsområde 6.2 Växling
+växlingsplan 6.2 Växling
+växlingssätt 3.1 Spårfordon, fordonssätt och arbetsredskap
+växlingsväg 2.6 Signalanläggningar, signalställverk
+yttre signalering 2.5 Signalanläggningar, signaler
+46  
+1 Termer
+47
+1 Termer
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

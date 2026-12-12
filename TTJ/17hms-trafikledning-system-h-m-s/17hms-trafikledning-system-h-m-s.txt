@@ -1,0 +1,2446 @@
+Trafikbestämmelser för järnväg
+Modul 17HMS
+Trafikledning – System H, M och S
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+2  17HMS Trafikledning – System H, M och S
+TDOK 2016:0058 – Modul 17HMS Trafikledning - System H, M och S, version 9
+317HMS Trafikledning – System H, M och S
+Innehåll
+Inledning 7
+A Fullständiga signalställverk 9
+1 Reservera tågväg 10
+2 Upprätthålla skyddssträcka 11
+C Bevakning av driftplatser 13
+1 Allmänna regler 14
+1.1 TRAFIKSÄKERHETSDOKUMENT 14
+1.2 ANGRÄNSANDE BEVAKNINGSSTRÄCKOR SOM HÖR TILL SYSTEM M 14
+1.3 AVLÖSNING AV TÅGKLARERARE 14
+1.4 UPPGIFTER SOM SKA DOKUMENTERAS 14
+1.5 KONTAKTTÅGKLARERARE  14
+2 Driftplatser i system H 16
+2.1 ÄNDRA FRÅN FJÄRRBEVAKAD TILL LOKALBEVAKAD 16
+2.2 ÄNDRA FRÅN LOKALBEVAKAD TILL FJÄRRBEVAKAD 16
+2.3 ÄNDRA FRÅN BEVAKAD TILL STÄNGD  17
+2.4 ÄNDRA FRÅN STÄNGD TILL BEVAKAD  17
+3 Driftplatser i system M 18
+3.1 ÄNDRA FRÅN OBEVAKAD TILL BEVAKAD 18
+3.2 ÄNDRA FRÅN BEVAKAD TILL OBEVAKAD 20
+3.3 ÄNDRA FRÅN BEVAKAD TILL STÄNGD 24
+3.4 TRAFIKVERKSAMHET MELLAN TVÅ STÄNGDA DRIFTPLATSER 25
+3.5 ÄNDRA FRÅN STÄNGD TILL BEVAKAD 25
+4 Särfall 26
+4.1 TA UPP BEVAKNING MED TÅG PÅ BEVAKNINGSSTRÄCKAN 26
+D Avspärrning 29
+1 Kontroll före avspärrning 30
+2 Avspärrning på bevakad driftplats 31
+2.1 UTFÖRA AVSPÄRRNING  31
+2.2 TRAFIKVERKSAMHETER AVSLUTAS 31
+2.3 UPPHÄVA AVSPÄRRNING  31
+3 Avspärrning av bevakningssträcka i system H 32
+3.1 UTFÖRA AVSPÄRRNING  32
+3.2 TRAFIKVERKSAMHETER AVSLUTAS  34
+3.3 UPPHÄVA AVSPÄRRNING  34
+4  17HMS Trafikledning – System H, M och S
+4 Avspärrning av bevakningssträcka i system M 35
+4.1 UTFÖRA AVSPÄRRNING  35
+4.2 TRAFIKVERKSAMHETER AVSLUTAS 36
+4.3 UPPHÄVA AVSPÄRRNING 37
+5 Avspärrning av bevakningssträcka i system S 38
+5.1 UTFÖRA AVSPÄRRNING 38
+5.2 TRAFIKVERKSAMHETER AVSLUTAS 38
+5.3 UPPHÄVA AVSPÄRRNING  38
+6 Särfall 39
+6.1 ÄNDRADE SPÄRRÅTGÄRDER 39
+6.2 SPÄRRÅTGÄRDER VID ÅTERGÅENDE PÅLOK 39
+6.3 AVSPÄRRA BEVAKNINGSSTRÄCKA I SYSTEM M UTAN  
+ ATT UTVÄXLA AVSPÄRRNINGSANMÄLAN 39
+F Signal i stopp 41
+1 Kontrollera spåravsnitt 42
+1.1 TÅGFÄRD 42
+1.2 SPÄRRFÄRD 42
+1.3 VÄXLING 43
+2 Reservera spåravsnitt 44
+3 Återta ett reserverat spåravsnitt 45
+4 Kontroller om spåravsnittet inte kan reserveras 46
+4.1 UPPRÄTTHÅLLA SKYDDSSTRÄCKA 46
+4.2 INFARTSSIGNAL OCH MELLANSIGNAL  46
+4.3 UTFARTSSIGNAL 49
+4.4 UTFARTSBLOCKSIGNAL 49
+4.5 MELLANBLOCKSIGNAL 49
+4.6 VÄXLINGSDVÄRGSIGNAL OCH STOPPLYKTA 50
+G Ställverksindikeringar 53
+1 Tillförlitliga ställverksindikeringar 54
+2 Indikeringsstörningar 55
+3 Omstart av datorställverk 56
+3.1 MEDGIVANDE OCH TILLSTÅND 56
+3.2 EFTER OMSTART 56
+I Ordergivning 57
+1 Ordergivningsdriftplats och kontrolldriftplats 58
+1.1 ORDERGIVNINGSDRIFTPLATSEN 58
+1.2 KONTROLLDRIFTPLATSEN 58
+517HMS Trafikledning – System H, M och S
+2 Tillfällig körplan eller inställt tåg 60
+2.1 TÅGLEDARENS ORDER OM TILLFÄLLIG KÖRPLAN ELLER INSTÄLLT TÅG 60
+2.2 TÅGKLARERARENS KVITTERING  60
+2.3 TÅGLEDARENS KONTROLL AV TÅGKLARERARENS KVITTERING 61
+3  Säkerhetsorder 62
+3.1 TÅGLEDARENS ÅTGÄRDER VID SÄKERHETSORDER 62
+3.2 TÅGKLARERARENS ÅTGÄRDER VID SÄKERHETSORDER 62
+4 Tåg utan giltig tågorder 64
+J Tågföljd och kontrollmöte 65
+1 Planerad och ändrad trafikering 66
+1.1 KONTROLLMÖTE 66
+1.2 ÄNDRAD TÅGFÖLJD OCH ORDERGIVNING 66
+2 Nya, flyttade och slopade kontrollmöten 67
+2.1 TÅGKLARERARENS PÅMINNELSEÅTGÄRDER 67
+2.2 EXTRATÅG 67
+2.3 INSTÄLLT TÅG 68
+2.4 TÅG SOM GÅR TIDIGARE ÄN PLANERAT 70
+2.5 FÖRSENAT TÅG 71
+3 Särfall 79
+3.1 PLANERAD MÖTESDRIFTPLATS ÄR OBEVAKAD 79
+K Tåganmälan 83
+1 Dokumentation 84
+2 Klartanmälan 85
+3 Utanmälan 86
+4 Inanmälan 87
+5 Då-klart-anmälan 88
+6 Särfall 89
+6.1 ÅTERKALLA TÅGANMÄLAN 89
+6.2 TÅGANMÄLAN VID SPÄRRFÄRD MED HJÄLPFORDON  89
+6  17HMS Trafikledning – System H, M och S
+717HMS Trafikledning – System H, M och S
+Inledning
+Den här modulen innehåller regler för tågledare och tågklarerare. Reglerna 
+anger hur och under vilka villkor olika åtgärder för färder och skydd ska utföras. 
+Till exempel bestämmelser för att avspärra olika typer av driftplatser och be-
+vakningssträckor eller vilka kontroller som tågklareraren ska göra innan hen får 
+medge en färd att passera en signal i ”stopp”. 
+Varje kapitel har en kort egen inledning. Sedan beskrivs åtgärden i ett antal olika 
+grundfall. Eventuella särfall beskrivs sist i varje kapitel. 
+Modulen innehåller regler för trafikeringssystemen H, M och S. Regler som är 
+gemensamma för systemen kommer normalt först och regler för system H kom-
+mer normalt före reglerna för system M och S. 
+8  17HMS Trafikledning – System H, M och S
+917HMS Trafikledning – System H, M och S, A Fullständiga signalställverk
+A Fullständiga signalställverk
+Den här regelmodulen utgår från att driftplatser har fullständiga signalställverk.
+Detta kapitel anger vilka kontroller och åtgärder vid driftplatser med fullständiga 
+signalställverk som utförs av signalställverket utan att tågklareraren speciellt 
+behöver undersöka förhållandet.
+10  17HMS Trafikledning – System H, M och S, A Fullständiga signalställverk
+1 Reservera tågväg
+När tågklareraren reserverar en normal tågväg utför signalställverket föl-
+jande moment:
+• kontrollerar att tågvägen är hinderfri samt att tågvägen är skyddad från 
+sidan
+• kontrollerar att tågvägens skyddssträcka är hinderfri 
+• kontrollerar att växlar och spårspärrar intar de avsedda lägena och är i 
+kontroll
+• kontrollerar att andra otillåtna tågvägar inte är låsta
+• reserverar tågfärdvägen genom att låsa motsvarande tågväg
+• aktiverar vägskyddsanläggningar i tågfärdvägen som måste vara aktive-
+rade för att huvudsignalen ska kunna ställas till ”kör”.
+När tågklareraren reserverar en förenklad tågväg utför signalställverket 
+följande moment:
+• kontrollerar att inte andra otillåtna tågvägar är låsta
+• reserverar tågfärdvägen genom att låsa motsvarande tågväg.
+I de fall som ett signalställverk inte har en funktion som kontrollerar hinder-
+friheten på en eller flera tågvägars skyddssträcka ska infrastrukturförvalta-
+rens säkerhetsbestämmelser ange hur kontrollen ska utföras.
+Magasinering av en tågväg och den automatiserade läggningen av tågvägar 
+jämställs med att lämna körtillstånd. Magasinering av en tågväg får emeller-
+tid göras trots att tågvägsreservering inte kan göras om hindret för körtill-
+stånd endast består i att
+• tågvägen eller blocksträckan inte är fri från storfordon
+• tågvägen har ett gemensamt spåravsnitt med en annan reserverad 
+tågväg eller växlingsväg.
+Vid vissa situationer får dock inte magasinering av en tågväg ske och den au-
+tomatiserade läggningen av tågvägar får inte vara inkopplad. När så är fallet 
+framgår av reglerna för respektive situation.
+1117HMS Trafikledning – System H, M och S, A Fullständiga signalställverk
+2 Upprätthålla skyddssträcka
+Ett fullständigt signalställverk kontrollerar att tillräcklig skyddssträcka upp-
+rätthålls för en trafikverksamhet när tågvägen den använder är låst. I vissa 
+fall ska tågklareraren själv upprätthålla skyddssträckan på samma sätt som 
+signalställverket skulle ha gjort om signalen hade visat ”kör”. När så är fallet 
+framgår av reglerna för att lämna stoppassagemedgivande, i kapitel F.
+12  17HMS Trafikledning – System H, M och S
+1317HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+C Bevakning av driftplatser
+Detta kapitel beskriver hur tågklarerare ska genomföra ändringar i bevakningen 
+av driftplatser så att trafiksäkerheten upprätthålls. En driftplats i system H kan 
+vara bevakad eller stängd, medan en driftplats i system M kan vara bevakad, 
+obevakad eller stängd. 
+14  17HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+1 Allmänna regler
+1.1 TRAFIKSÄKERHETSDOKUMENT
+Tågklareraren ska ha omedelbar tillgång till de handlingar som rör trafiksä-
+kerhetstjänsten. Infrastrukturförvaltarens säkerhetsbestämmelser ska ange 
+vilka trafiksäkerhetsdokument som ska finnas tillgängliga och hur de ska 
+förvaras.
+Tågklareraren ska ta del av och känna till de säkerhetsbestämmelser som gäl-
+ler för de spår som hen övervakar.
+1.2 ANGRÄNSANDE BEVAKNINGSSTRÄCKOR SOM HÖR TILL SYSTEM M
+Om det finns angränsande bevakningssträckor som hör till system M, ska 
+lokaltågklareraren snarast anmäla förändrad bevakning till tågklareraren för 
+driftplatsen i bevakningssträckans andra ände.
+1.3 AVLÖSNING AV TÅGKLARERARE
+Om en tågklarerare ska ta över bevakningen av en eller flera driftplatser 
+från en annan tågklarerare, ska uppgifter av betydelse för trafiksäkerheten 
+överlämnas muntligt och genom att den tillträdande tågklareraren tar del av 
+tågklarerardokumentationen. Om överlämningen inte kan ske muntligt ska 
+aktuella uppgifter vara skriftligt dokumenterade. 
+Den tillträdande tågklareraren ska sätta sig in i situationen och kontrollera 
+att eventuella spärråtgärder och påminnelseåtgärder har utförts.
+1.4 UPPGIFTER SOM SKA DOKUMENTERAS
+Uppgifter som ska dokumenteras i samband med anmälan, avlösning eller 
+annan form av överlämning ska alltid dokumenteras med tidpunkt och signa-
+tur. 
+Avlösning och anmälan om ändrad bevakning ska alltid dokumenteras av 
+båda parter. Ytterligare uppgifter som ska dokumenteras i samband med 
+avlösning eller anmälan anges särskilt.
+1517HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+1.5 KONTAKTTÅGKLARERARE 
+En kontakttågklarerare får utses för att utföra vissa tågklareraruppgifter för 
+en stängd driftplats. Infrastrukturförvaltarens säkerhetsbestämmelser ska 
+ange vilken funktion inom trafikledningen som ska utse kontakttågklarera-
+ren. 
+Kontakttågklareraren ska:
+• dokumentera uppgifter om pågående trafikverksamheter
+• dokumentera eventuella överenskommelser som hen har gjort med 
+tågklareraren för driftplatsen innan den stängdes
+• vara larmmottagare
+• ta emot, dokumentera och vidarebefordra anmälningar om avslutade 
+trafikverksamheter
+• ge medgivande till en spärrfärd att passera de signaler som tågklarera-
+ren för den nu stängda driftplatsen angav innan den stängdes.
+16  17HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+2 Driftplatser i system H
+Driftplatser i system H kan vara bevakade eller stängda. Bevakade driftplat-
+ser i system H kan vara fjärrbevakade eller lokalbevakade.
+Om en driftplats bevakas av fler än en tågklarerare ska ansvarsfördelningen 
+dem emellan anges i infrastrukturförvaltarens säkerhetsbestämmelser.
+Om en driftplats inte kan manövreras mot en angränsande bevakningssträcka 
+i system M ska driftplatsen vara stängd mot bevakningssträckan. 
+2.1 ÄNDRA FRÅN FJÄRRBEVAKAD TILL LOKALBEVAKAD
+Om en driftplats ska övergå från att vara fjärrbevakad till att vara lokalbeva-
+kad, ska fjärrtågklareraren överlämna följande uppgifter till lokaltågklarera-
+ren:
+• vilka trafikverksamheter och avspärrningar som finns på driftplatsen
+• vilka tåg som finns på de angränsande bevakningssträckorna
+• eventuella avspärrningar av angränsande bevakningssträckor
+• orsaken till avspärrningen om bevakningssträckan tillhör system M
+• övriga uppgifter av betydelse för trafiksäkerheten, till exempel spårfel 
+eller ordergivning.
+2.2 ÄNDRA FRÅN LOKALBEVAKAD TILL FJÄRRBEVAKAD
+Om en driftplats ska övergå från att vara lokalbevakad till att vara fjärrbe-
+vakad, ska lokaltågklareraren överlämna uppgifter till fjärrtågklareraren 
+om de trafikverksamheter och avspärrningar som finns på driftplatsen och 
+övriga uppgifter av betydelse för trafiksäkerheten, till exempel spårfel eller 
+ordergivning.
+Om driftplatsen gränsar mot en bevakningssträcka i system M, ska lokaltåg-
+klareraren överlämna följande uppgifter till fjärrtågklareraren:
+• vilka trafikverksamheter som pågår på bevakningssträckan
+• vilka avspärrningar som finns på bevakningssträckan och orsaken till 
+avspärrningarna
+• vilken ordergivning som gäller för bevakningssträckan.
+Om driftplatsen gränsar mot bevakningssträckor som övervakas av någon an-
+nan fjärrtågklarerare ska lokaltågklareraren överlämna följande uppgifter till 
+fjärrtågklareraren om dessa bevakningssträckor:
+• om någon bevakningssträcka är avspärrad
+• den eventuella ordergivning som gäller för bevakningssträckorna
+• eventuella andra förhållanden av betydelse för säkerheten, till exempel 
+spärrfärder eller ändrad tågföljd.
+1717HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+2.3 ÄNDRA FRÅN BEVAKAD TILL STÄNGD 
+En driftplats i system H får stängas oplanerat eller planerat. Tidpunkterna 
+för planerad stängning ska anges i infrastrukturförvaltarens säkerhetsbe-
+stämmelser.
+Om en driftplats ska stängas ska tågklareraren för driftplatsen anmäla att 
+driftplatsen stängs till tågklarerarna för de angränsande bevakade driftplat-
+serna. Om det ska förekomma trafikverksamhet på den stängda driftplatsen 
+ska en kontakttågklarerare utses.
+Trafikverksamhet på stängd driftplats
+Tågklareraren för en driftplats som ska stängas men där en trafikverksamhet 
+är planerad, ska förbereda för trafikverksamheten på den stängda driftplat-
+sen genom att utföra följande åtgärder:
+1. lokalfrige växlarna eller lägga växlarna enligt överenskommelse med 
+tillsyningsmannen 
+2. meddela kontakttågklareraren vilka huvudsignaler och dvärgsignaler 
+som hen får lämna stoppassagemedgivande för. Bägge tågklarerarna 
+ska dokumentera meddelandet.
+2.4 ÄNDRA FRÅN STÄNGD TILL BEVAKAD 
+Om bevakningen av en stängd driftplats i system H ska tas upp, ska tågklare-
+raren för den stängda driftplatsen kontakta den eventuella kontakttågklare-
+raren för driftplatsen och inhämta samt dokumentera uppgifter av betydelse 
+för trafiksäkerheten. Tågklareraren för den stängda driftplatsen ska anmäla 
+till tågklarerarna för angränsande bevakade driftplatser att bevakningen har 
+tagits upp.
+18  17HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+3 Driftplatser i system M
+Driftplatser i system M kan vara bevakade, obevakade eller stängda.
+Om en driftplats bevakas av fler än en tågklarerare ska ansvarsfördelningen 
+dem emellan anges i infrastrukturförvaltarens säkerhetsbestämmelser.
+Infrastrukturförvaltarens säkerhetsbestämmelser ska ange mellan vilka 
+tidpunkter driftplatserna ska vara bevakade, obevakade eller stängda. Tåg-
+ledaren beslutar om ändrad bevakning av driftplatser och orderger berörda 
+tågklarerare.
+Om det finns tåg på en bevakningssträcka får inte sträckans båda angräns-
+ande driftplatser samtidigt vara stängda.
+Om en driftplats är bevakad för ett tåg ska den vara bevakad även när tåget 
+finns på en intilliggande bevakningssträcka. Infrastrukturförvaltarens säker-
+hetsbestämmelser får ange att driftplatsen får vara stängd och bevakningen 
+tas upp när tåget finns på bevakningssträckan om klartanmälan har lämnats 
+innan driftplatsen har stängts. Infrastrukturförvaltarens säkerhetsbestäm-
+melser får ange att en driftplats får stänga när tåget har lämnat driftplatsen 
+om inanmälan kan erhållas när bevakningen åter tas upp.
+I detta avsnitt betecknar B-stad en driftplats där bevakningen ska ändras. 
+A-stad och C-stad betecknar närmast angränsande bevakade eller stängda 
+driftplatser.
+En driftplats får ha olika status i förhållande till de bevakningssträckor som 
+ansluter till driftplatsen. Exempelvis får driftplatsen B-stad på sträckan A-
+stad till C-stad vara obevakad samtidigt som den är stängd mot en driftplats 
+D-stad, se figur 1.
+Figur 1. I detta exempel får B-stad lämnas obevakad bara om B-stad är stängd mot D-stad.
+  2120    21 17HMS Trafikledning - System H, M och S, C Bevakning av driftplatser
+3 Driftplatser i system M
+Driftplatser i system M kan vara bevakade, obevakade eller stängda.
+Om en driftplats bevakas av fler än en tågklarerare ska ansvarsför-
+delningen dem emellan anges i infrastrukturförvaltarens säkerhets-
+bestämmelser.
+Infrastrukturförvaltarens säkerhetsbestämmelser ska ange mellan 
+vilka tidpunkter driftplatserna ska vara bevakade, obevakade eller 
+stängda. Tågledaren beslutar om ändrad bevakning av driftplatser 
+och orderger berörda tågklarerare.
+Om det finns tåg på en bevakningssträcka får inte sträckans båda 
+angränsande driftplatser samtidigt vara stängda.
+Om en driftplats är bevakad för ett tåg ska den vara bevakad även 
+när tåget finns på en intilliggande bevakningssträcka. Infrastruk-
+turförvaltarens säkerhetsbestämmelser får ange att driftplatsen 
+får vara stängd och bevakningen tas upp när tåget finns på bevak-
+ningssträckan om klartanmälan har lämnats innan driftplatsen har 
+stängts. Infrastrukturförvaltarens säkerhetsbestämmelser får ange 
+att en driftplats får stänga när tåget har lämnat driftplatsen om 
+inanmälan kan erhållas när bevakningen åter tas upp.
+I detta avsnitt betecknar B-stad en driftplats där bevakningen ska 
+ändras. A-stad och C-stad betecknar närmast angränsande beva-
+kade eller stängda driftplatser.
+En driftplats får ha olika status i förhållande till de bevaknings-
+sträckor som ansluter till driftplatsen. Exempelvis får driftplatsen 
+B-stad på sträckan A-stad till C-stad vara obevakad samtidigt som 
+den är stängd mot en driftplats D-stad, se figur 1.
+Figur 1. I detta exempel får B-stad lämnas obevakad bara om B-stad är stängd mot D-stad.
+A-stad
+B-stad
+stängd 
+mot D-stad
+D-stad
+C-stad
+1917HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+3.1 ÄNDRA FRÅN OBEVAKAD TILL BEVAKAD
+Driftplatserna A-stad och C-stad ska normalt vara bevakade och bevaknings-
+sträckan A-stad till C-stad fri, då B-stad är obevakad och bevakningen ska tas 
+upp. Se figur 2.
+  21  2117HMS Trafikledning - System H, M och S, C Bevakning av driftplatser 
+3.1 ÄNDRA FRÅN OBEVAKAD TILL BEVAKAD
+Driftplatserna A-stad och C-stad ska normalt vara bevakade och 
+bevakningssträckan A-stad till C-stad fri, då B-stad är obevakad och 
+bevakningen ska tas upp. Se figur 2.
+Figur 2. Om bevakningen av en driftplats ska tas upp ska normalt sett de omgivande 
+driftplatserna vara bevakade.
+En av driftplatserna A-stad eller C-stad får dock vara stängd under 
+förutsättning att följande fyra villkor är uppfyllda:
+• En inanmälan har gjorts för det tåg som senast har gått på bevak-
+ningssträckan.
+• En klartanmälan eller då-klart-anmälan har inte gjorts för nästa 
+tåg på bevakningssträckan.
+• Bevakningssträckan är inte avspärrad.
+• Tågklareraren för den stängda driftplatsen (A-stad eller C-stad) 
+känner till att bevakningen av B-stad ska tas upp.
+Tågklareraren ska kontrollera att bevakningssträckan A-stad till C-
+stad är fri från trafikverksamheter och att den inte är avspärrad och 
+utföra följande tre åtgärder:
+1. kontrollera uppgiften om att bevakningssträckan är fri
+2. ställa driftplatsens huvudsignaler till stopp
+3. anmäla till tågklarerarna för A-stad och C-stad att B-stad  
+ är bevakad.
+Om det finns tåg på bevakningssträckan och det ändå är nödvändigt 
+att ta upp bevakningen i B-stad,  tillämpas reglerna under rubriken 
+4.1. Ta upp bevakning med tåg på bevakningssträckan.
+A-stad
+bevakad
+B-stad
+obevakad
+bevakning 
+skall tas upp
+C-stad
+bevakad
+Figur 2. Om bevakningen av en driftplats ska tas upp ska normalt sett de omgivande 
+driftplatserna vara bevakade.
+En av driftplatserna A-stad eller C-stad får dock vara stängd under förutsätt-
+ning att följande fyra villkor är uppfyllda:
+• En inanmälan har gjorts för det tåg som senast har gått på bevaknings-
+sträckan.
+• En klartanmälan eller då-klart-anmälan har inte gjorts för nästa tåg på 
+bevakningssträckan.
+• Bevakningssträckan är inte avspärrad.
+• Tågklareraren för den stängda driftplatsen (A-stad eller C-stad) känner 
+till att bevakningen av B-stad ska tas upp.
+Tågklareraren ska kontrollera att bevakningssträckan A-stad till C-stad är fri 
+från trafikverksamheter och att den inte är avspärrad och utföra följande tre 
+åtgärder:
+1. kontrollera uppgiften om att bevakningssträckan är fri
+2. ställa driftplatsens huvudsignaler till stopp
+3. anmäla till tågklarerarna för A-stad och C-stad att B-stad  är bevakad.
+Om det finns tåg på bevakningssträckan och det ändå är nödvändigt att ta 
+upp bevakningen i B-stad,  tillämpas reglerna under rubriken 4.1. Ta upp 
+bevakning med tåg på bevakningssträckan.
+Spärrfärd på bevakningssträckan
+Om det finns en spärrfärd på bevakningssträckan A-stad till C-stad, får spärr-
+färdssträckan inte sträcka sig förbi den obevakade driftplatsen B-stad när 
+bevakningen av B-stad ska tas upp.
+20  17HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+Om spärrfärden är begränsad av driftplatserna A-stad och B-stad, ska tåg-
+klareraren för B-stad utföra följande åtgärder för att ta upp bevakningen av 
+B-stad:
+1. underrätta spärrfärdens tillsyningsman om att driftplatsen ska  bli 
+bevakad och få besked från hen om var spärrfärden befinner sig i för-
+hållande till B-stad
+2. ställa huvudsignalerna till stopp och utföra spärråtgärder för sträckan 
+B-stad till A-stad 
+3. anmäla till tågklareraren för C-stad att B-stad är bevakad samt överta 
+och dokumentera avspärrningsanmälan för spärrfärden från tågklare-
+raren för C-stad
+4. anmäla till tågklareraren för A-stad att B-stad är bevakad och att den 
+tidigare avspärrningsanmälan för spärrfärden på sträckan A-stad till 
+C-stad ska gälla sträckan A-stad till B-stad.
+Tågklarerarna för A-stad och C-stad ska dokumentera att avspärrningen är 
+förändrad.
+A-skydd, E-skydd eller L-skydd på bevakningssträckan
+Om det finns ett A-skydd, E-skydd eller L-skydd på bevakningssträckan gäl-
+ler motsvarande regler som när en spärrfärd finns på bevakningssträckan.
+3.2 ÄNDRA FRÅN BEVAKAD TILL OBEVAKAD
+För att tågklareraren för B-stad ska få lämna B-stad obevakad ska följande 
+villkor vara uppfyllda (se figur 3):
+• På sträckan A-stad till C-stad får det inte finnas fler än ett tåg.
+• Om det finns ett tåg på sträckan A-stad till C-stad ska det ha passerat 
+B-stad.
+• B-stad får inte vara gränsen för ett D-skydd.
+• Om någon av driftplatserna A-stad eller C-stad är stängd, ska tågklare-
+raren för den stängda driftplatsen känna till och ha dokumenterat att 
+B-stad kommer att lämnas obevakad.
+• Om det finns trafikverksamhet mellan A-stad och C-stad ska både A-
+stad och C-stad vara bevakade.
+• Tågklareraren för B-stad ansvarar för ordergivning om ändrad bevak-
+ning av B-stad till de eventuella tåg som B-stad skulle ha varit bevakat 
+för att kontrolldriftplatsen underrättas.
+2117HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+Åtgärder inför övergång till obevakad drift
+Med obevakad drift av en driftplats i system M menas att tåg och spärrfärder 
+kan passera driftplatsen med beskedet ”kör” i huvudsignalerna utan att en 
+tågklarerare behöver ställa signalerna till ”kör” för varje tåg eller spärrfärd.
+Först sedan tågklareraren för en bevakad driftplats har förvissat sig om att 
+villkoren för att lämna driftplatsen obevakad är uppfyllda, ska tågklareraren 
+förbereda en tågväg genom driftplatsen genom att utföra följande åtgärder:
+1. förvissa sig om att den avsedda tågvägen är hinderfri
+2. se till att uppställda fordon inte kan komma ut i tågvägen genom att 
+lägga och låsa skyddsväxlar i skyddande läge och låsa skyddande 
+spårspärrar i påläge
+3. ställa ställverket för obevakad drift enligt instruktionen för ställverkets 
+manövrering.
+Om tågklareraren på grund av fel i anläggningen inte kan få huvudsignalen 
+att visa ”kör”, ska tågklareraren kontakta tågledaren, som får besluta att 
+driftplatsen trots detta får lämnas obevakad.
+Bevakningssträckan är fri
+Om sträckan A-stad till C-stad är fri från tåg och inte är avspärrad, ska tågkla-
+reraren för B-stad utföra följande åtgärder för att göra driftplatsen obevakad:
+1. kontrollera i tågklarerardokumentationen att bevakningssträckan A-
+stad till C-stad är fri
+2. utföra de åtgärder som beskrivs under rubriken Åtgärder inför över-
+gång till obevakad drift
+3. anmäla till tågklarerarna för A-stad och C-stad att B-stad är obevakad.
+Figur 3. Flera villkor måste uppfyllas för att driftplatsen B-stad i detta exempel ska få 
+lämnas obevakad.
+  23  2317HMS Trafikledning - System H, M och S, C Bevakning av driftplatser 
+Figur 3. Flera villkor måste uppfyllas för att driftplatsen B-stad i detta exempel ska få 
+lämnas obevakad.
+Åtgärder inför övergång till obevakad drift
+Med obevakad drift av en driftplats i system M menas att tåg och 
+spärrfärder kan passera driftplatsen med beskedet ”kör” i huvud-
+signalerna utan att en tågklarerare behöver ställa signalerna till 
+”kör” för varje tåg eller spärrfärd.
+Först sedan tågklareraren för en bevakad driftplats har förvissat sig 
+om att villkoren för att lämna driftplatsen obevakad är uppfyllda, 
+ska tågklareraren förbereda en tågväg genom driftplatsen genom 
+att utföra följande åtgärder:
+1. förvissa sig om att den avsedda tågvägen är hinderfri
+2. se till att uppställda fordon inte kan komma ut i tågvägen  
+ genom att lägga och låsa skyddsväxlar i skyddande läge och låsa 
+ skyddande spårspärrar i påläge
+3. ställa ställverket för obevakad drift enligt instruktionen för 
+ ställverkets manövrering.
+Om tågklareraren på grund av fel i anläggningen inte kan få huvud-
+signalen att visa ”kör”, ska tågklareraren kontakta tågledaren, som 
+får besluta att driftplatsen trots detta får lämnas obevakad.
+Bevakningssträckan är fri 
+Om sträckan A-stad till C-stad är fri från tåg och inte är avspärrad, 
+ska tågklareraren för B-stad utföra följande åtgärder för att göra 
+driftplatsen obevakad:
+1. kontrollera i tågklarerardokumentationen att bevaknings-
+ sträckan A-stad till C-stad är fri
+2. utföra de åtgärder som beskrivs under rubriken Åtgärder inför 
+ övergång till obevakad drift
+3. anmäla till tågklarerarna för A-stad och C-stad att B-stad är 
+ obevakad.
+A-stad
+bevakad
+B-stad
+bevakad
+skall lämnas 
+obevakad
+C-stad
+bevakad
+22  17HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+Tåg på bevakningssträckan
+Om det finns ett tåg (tåg 11) men ingen avspärrning på sträckan A-stad till 
+C-stad, ska tågklareraren för B-stad utföra följande åtgärder för att göra 
+driftplatsen obevakad:
+1. kontrollera i tågklarerardokumentationen att tåg 11 har lämnat B-stad
+2. utföra de åtgärder inför övergången till obevakad drift som  beskrivs 
+under rubriken Åtgärder inför övergång till obevakad drift
+3. anmäla till tågklarerarna för A-stad och C-stad att B-stad är obevakad 
+och att tåg 11 finns på bevakningssträckan A-stad till C-stad.
+Tågklarerarna för A-stad och C-stad ska dokumentera att det finns tåg på 
+bevakningssträckan.
+Bevakningssträckan är avspärrad
+Om sträckan B-stad till A-stad är avspärrad för en spärrfärd (se figur 4), ska 
+tågklareraren för B-stad utföra följande åtgärder för att göra driftplatsen 
+obevakad:
+1. underrätta tillsyningsmannen för spärrfärden om att driftplatsen ska 
+bli obevakad
+2. överlämna uppgifter om avspärrningen till tågklareraren för C-stad och 
+flytta avspärrningsanmälan från B-stad till C-stad
+3. anmäla till tågklareraren för A-stad att avspärrningsanmälan för be-
+vakningssträckan A-stad till B-stad ska ändras till att gälla bevaknings-
+sträckan A-stad till C-stad
+4. utföra de åtgärder inför övergången till obevakad drift som beskrivs 
+under rubriken Åtgärder inför övergång till obevakad drift.
+5. anmäla till tågklarerarna för A-stad och C-stad att B-stad är obevakad.
+Figur 4. Om det finns en avspärrning på en bevakningssträcka med B-stad som gränsdriftplats krävs 
+det särskilda åtgärder i samband med att B-stad ska lämnas obevakad.
+  2524    25 17HMS Trafikledning - System H, M och S, C Bevakning av driftplatser
+Tåg på bevakningssträckan
+Om det finns ett tåg (tåg 11) men ingen avspärrning på sträckan 
+A-stad till C-stad, ska tågklareraren för B-stad utföra följande 
+åtgärder för att göra driftplatsen obevakad:
+1. kontrollera i tågklarerardokumentationen att tåg 11 har lämnat 
+ B-stad
+2. utföra de åtgärder inför övergången till obevakad drift som 
+ beskrivs under rubriken Åtgärder inför övergång till obevakad 
+ drift
+3. anmäla till tågklarerarna för A-stad och C-stad att B-stad är 
+ obevakad och att tåg 11 finns på bevakningssträckan A-stad till 
+ C-stad.
+Tågklarerarna för A-stad och C-stad ska dokumentera att det finns 
+tåg på bevakningssträckan.
+Bevakningssträckan är avspärrad
+Om sträckan B-stad till A-stad är avspärrad för en spärrfärd (se 
+figur 4), ska tågklareraren för B-stad utföra följande åtgärder för att 
+göra driftplatsen obevakad:
+1. underrätta tillsyningsmannen för spärrfärden om att driftplat- 
+ sen ska bli obevakad
+2. överlämna uppgifter om avspärrningen till tågklareraren för 
+ C-stad och flytta avspärrningsanmälan från B-stad till C-stad
+3. anmäla till tågklareraren för A-stad att avspärrningsanmälan 
+ för bevakningssträckan A-stad till B-stad ska ändras till att gälla 
+ bevakningssträckan A-stad till C-stad
+4. utföra de åtgärder inför övergången till obevakad drift som 
+  beskrivs under rubriken Åtgärder inför övergång till obevakad 
+  drift.
+5. anmäla till tågklarerarna för A-stad och C-stad att B-stad är 
+ obevakad.
+Figur 4. Om det finns en avspärrning på en bevakningssträcka med B-stad som 
+gränsdriftplats krävs det särskilda åtgärder i samband med att B-stad ska lämnas 
+obevakad.
+A-STAD
+B-STAD
+C-STAD
+Spärrfärd yy eller
+skyddsform, zz
+obevakadbevakad
+2317HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+Tågklarerarna för A-stad och C-stad ska dokumentera att avspärrningen av 
+bevakningssträckan är ändrad. Tågklareraren för C-stad ska dokumentera 
+orsaken till avspärrningen.
+Om sträckan B-stad till A-stad är avspärrad för en skyddsform gäller motsva-
+rande regler som om den är avspärrad för en spärrfärd.
+Om spärrfärder förekommer på båda sidor om B-stad och därmed får en 
+gemensam gräns vid driftplatsen B-stad när den blir obevakad, ska tågkla-
+reraren dessutom uppmana tillsyningsmännen för spärrfärderna till samråd 
+och få bekräftat att samråd har skett innan tågklareraren lämnar B-stad obe-
+vakad. Tågklareraren för B-stad ska dokumentera att samråd har skett och 
+underrätta tågklarerarna för A-stad och C-stad om att samråd har skett. 
+Tåg och avspärrning på bevakningssträckan
+Det finns flera möjliga situationer när en driftplats ska lämnas obevakad på 
+en bevakningssträcka där det finns både tåg och avspärrning. Dessa situatio-
+ner kräver att regler för flera fall kombineras. Ett exempel på kombinationer 
+av flera regler ges i det följande.
+Om B-stad lämnas obevakad när det finns avspärrning på ena sidan B-stad 
+och tåg på den andra sidan på väg bort från B-stad, kommer den nya bevak-
+ningssträckan A-stad till C-stad att rymma både tåg och avspärrning. Se figur 
+5.
+Figur 5. Om det finns både ett tåg och en avspärrning på en bevakningssträcka med B-stad som gräns-
+driftplats krävs det särskilda åtgärder i samband med att B-stad ska lämnas obevakad.
+  25  2517HMS Trafikledning - System H, M och S, C Bevakning av driftplatser 
+Tågklarerarna för A-stad och C-stad ska dokumentera att avspärr-
+ningen av bevakningssträckan är ändrad. Tågklareraren för C-stad 
+ska dokumentera orsaken till avspärrningen.
+Om sträckan B-stad till A-stad är avspärrad för en skyddsform gäl-
+ler motsvarande regler som om den är avspärrad för en spärrfärd.
+Om spärrfärder förekommer på båda sidor om B-stad och där-
+med får en gemensam gräns vid driftplatsen B-stad när den blir 
+obevakad, ska tågklareraren dessutom uppmana tillsyningsmännen 
+för spärrfärderna till samråd och få bekräftat att samråd har skett 
+innan tågklareraren lämnar B-stad obevakad. Tågklareraren för B-
+stad ska dokumentera att samråd har skett och underrätta tågklare-
+rarna för A-stad och C-stad om att samråd har skett. 
+Tåg och avspärrning på bevakningssträckan
+Det finns flera möjliga situationer när en driftplats ska lämnas obe-
+vakad på en bevakningssträcka där det finns både tåg och avspärr-
+ning. Dessa situationer kräver att regler för flera fall kombineras. 
+Ett exempel på kombinationer av flera regler ges i det följande.
+Om B-stad lämnas obevakad när det finns avspärrning på ena sidan 
+B-stad och tåg på den andra sidan på väg bort från B-stad, kommer 
+den nya bevakningssträckan A-stad till C-stad att rymma både tåg 
+och avspärrning. Se figur 5.
+Figur 5. Om det finns både ett tåg och en avspärrning på en bevakningssträcka med 
+B-stad som gränsdriftplats krävs det särskilda åtgärder i samband med att B-stad ska 
+lämnas obevakad.
+Att driftplatsen lämnas obevakad får inte medföra att spärrfärden 
+blir spärrfärd efter tåg på en sträcka där det är förbjudet. Motsva-
+rande gäller för A-skydd och L-skydd.
+De åtgärder som beskrivs nedan är en kombination av åtgärder för 
+dels fallet med avspärrning, dels fallet med ett tåg som har passerat 
+B-stad.
+A-STAD
+B-STAD
+C-STAD
+Spärrfärd yy eller
+skyddsform, zz
+obevakadbevakad
+11
+Att driftplatsen lämnas obevakad får inte medföra att spärrfärden blir 
+spärrfärd efter tåg på en sträcka där det är förbjudet. Motsvarande gäller för 
+A-skydd och L-skydd.
+De åtgärder som beskrivs nedan är en kombination av åtgärder för dels fallet 
+med avspärrning, dels fallet med ett tåg som har passerat B-stad.
+24  17HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+Om bevakningssträckan B-stad till A-stad är avspärrad för en spärrfärd (eller 
+en skyddsform) och tåg 11 färdas från B-stad mot C-stad, ska tågklareraren 
+för B-stad utföra följande åtgärder för att göra driftplatsen obevakad:
+1. underrätta tillsyningsmannen för spärrfärden om att driftplatsen ska 
+lämnas obevakad, vilket innebär att spärrfärden kommer att vara spärr-
+färd efter tåg men att tåg 11 kommer att ha lämnat B-stad
+2. genom att granska tågklarerardokumentationen förvissa sig om att tåg 
+11 har lämnat B-stad
+3. överlämna uppgifter om avspärrningen till tågklareraren för C-stad och 
+flytta avspärrningsanmälan från B-stad till C-stad 
+4. anmäla till tågklareraren för A-stad att avspärrningsanmälan för be-
+vakningssträckan A-stad till B-stad ska ändras till att gälla bevaknings-
+sträckan A-stad till C-stad
+5. utföra de åtgärder inför övergång till obevakad drift som beskrivs un-
+der rubriken Åtgärder inför övergång till obevakad drift
+6. anmäla till tågklarerarna för A-stad och C-stad att B-stad är obevakad 
+och att tåg 11 finns på bevakningssträckan A-stad till C-stad.
+Tågklarerarna för A-stad och C-stad ska dokumentera att det finns tåg på 
+sträckan och att avspärrningen av bevakningssträckan är ändrad. Tågklarera-
+ren för C-stad ska dokumentera orsaken till avspärrningen.
+3.3 ÄNDRA FRÅN BEVAKAD TILL STÄNGD
+En driftplats i system M får stängas oplanerat eller planerat. Tidpunkterna 
+för planerad stängning ska anges i infrastrukturförvaltarens säkerhetsbe-
+stämmelser.
+Om en driftplats ska stängas ska tågklareraren för driftplatsen anmäla att 
+driftplatsen stängs till tågklarerarna för de angränsande bevakade driftplat-
+serna. 
+Om det ska förekomma trafikverksamhet på en stängd driftplats ska en kon-
+takttågklarerare för driftplatsen utses.
+Planerad stängning får inte genomföras
+Även om det är planerat att en driftplats ska stängas finns det situationer där 
+trafiksäkerheten kräver att bevakningen av driftplatsen upprätthålls.
+Tågklareraren för C-stad har tagit emot en klartanmälan eller då-klart-an-
+mälan för tåg 12 och sedan stängt C-stad. Tågklareraren för B-stad planerar 
+att stänga B-stad men får kännedom om ett spårfel på bevakningssträckan 
+B-stad till C-stad. Se figur 6.
+2517HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+I denna situation får tågklareraren för B-stad inte stänga driftplatsen förrän 
+hen har återkallat klartanmälan eller då-klart-anmälan och utväxlat avspärr-
+ningsanmälan med tågklareraren för C-stad. 
+Trafikverksamhet på stängd driftplats
+Tågklareraren för en driftplats som ska stängas men där en trafikverksamhet 
+är planerad, ska förbereda för trafikverksamheten på den stängda driftplat-
+sen genom att utföra följande åtgärder:
+1. lokalfrige växlarna eller lägga växlarna enligt överenskommelse med 
+tillsyningsmannen
+2. meddela kontakttågklareraren vilka huvudsignaler och dvärgsignaler 
+hen får lämna stoppassagemedgivande för.
+Bägge tågklarerarna ska dokumentera meddelandet.
+3.4 TRAFIKVERKSAMHET MELLAN TVÅ STÄNGDA DRIFTPLATSER
+Om en spärrfärd eller skyddsform ska pågå mellan två stängda driftplatser 
+ska det vara planerat i förväg. Uppgifter om stängningen och kontakttågkla-
+rerare ska anges i körplanen för spärrfärden eller i arbetsplanen eller disposi-
+tionsarbetsplanen för skyddsformen.
+Tågklareraren för den driftplats som stängs sist ska lämna information till 
+kontakttågklareraren om de trafikverksamheter som finns på bevaknings-
+sträckan mellan de stängda driftplatserna.
+3.5 ÄNDRA FRÅN STÄNGD TILL BEVAKAD
+Om bevakningen av en stängd driftplats i system M ska tas upp, ska tågklare-
+raren för den stängda driftplatsen kontakta den eventuella kontakttågklare-
+raren för driftplatsen och inhämta samt dokumentera uppgifter av betydelse 
+för trafiksäkerheten. Tågklareraren för den stängda driftplatsen ska anmäla 
+till tågklarerarna för angränsande bevakade driftplatser att bevakningen har 
+tagits upp.
+  27  2717HMS Trafikledning - System H, M och S, C Bevakning av driftplatser 
+Figur 6. Ett behov av akut avspärrning kan leda till att en planerad stängning av en 
+driftplats måste skjutas upp.
+I denna situation får tågklareraren för B-stad inte stänga driftplat-
+sen förrän hen har återkallat klartanmälan eller då-klart-anmälan 
+och utväxlat avspärrningsanmälan med tågklareraren för C-stad. 
+Trafikverksamhet på stängd driftplats
+Tågklareraren för en driftplats som ska stängas men där en trafik-
+verksamhet är planerad, ska förbereda för trafikverksamheten på 
+den stängda driftplatsen genom att utföra följande åtgärder:
+1. lokalfrige växlarna eller lägga växlarna enligt överenskommelse 
+ med tillsyningsmannen
+2. meddela kontakttågklareraren vilka huvudsignaler och dvärg- 
+ signaler hen får lämna stoppassagemedgivande för. 
+Bägge tågklarerarna ska dokumentera meddelandet.
+3.4 TRAFIKVERKSAMHET MELLAN TVÅ STÄNGDA 
+DRIFTPLATSER
+Om en spärrfärd eller skyddsform ska pågå mellan två stängda 
+driftplatser ska det vara planerat i förväg. Uppgifter om stängning-
+en och kontakttågklarerare ska anges i körplanen för spärrfärden 
+eller i arbetsplanen eller dispositionsarbetsplanen för skyddsfor-
+men.
+Tågklareraren för den driftplats som stängs sist ska lämna informa-
+tion till kontakttågklareraren om de trafikverksamheter som finns 
+på bevakningssträckan mellan de stängda driftplatserna.
+3.5 ÄNDRA FRÅN STÄNGD TILL BEVAKAD 
+Om bevakningen av en stängd driftplats i system M ska tas upp, ska 
+tågklareraren för den stängda driftplatsen kontakta den eventuella 
+kontakttågklareraren för driftplatsen och inhämta samt dokumen-
+tera uppgifter av betydelse för trafiksäkerheten. Tågklareraren för 
+den stängda driftplatsen ska anmäla till tågklarerarna för angräns-
+ande bevakade driftplatser att bevakningen har tagits upp.
+B-STAD
+C-STAD
+spårfel
+stängd
+planerad att stänga
+11
+12
+Figur 6. Ett behov av akut avspärrning kan leda till att en planerad stängning av en driftplats måste 
+skjutas upp.
+26  17HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+4 Särfall
+4.1 TA UPP BEVAKNING MED TÅG PÅ BEVAKNINGSSTRÄCKAN
+Om det finns ett tåg (tåg 11) på bevakningssträckan på väg från A-stad till 
+C-stad men tågklareraren för B-stad ändå måste ta upp bevakningen där, ska 
+tågklareraren för B-stad kontrollera var på bevakningssträckan tåget finns. 
+Kontrollen kan göras genom att tågklareraren ser tåget med slutsignal eller 
+får besked från föraren om var tåget finns. Om tåget har passerat eller finns 
+i B-stad ska tågklareraren få bekräftat att inga fordon har lämnats kvar på 
+sträckan mellan A-stad och B-stad.
+De åtgärder som tågklareraren för B-stad ska utföra skiljer sig åt beroende på 
+om tåg 11 har passerat B-stad, befinner sig på driftplatsen B-stad eller ännu 
+inte har kommit fram till B-stad.
+Tåg 11 har passerat B-stad
+Om tåg 11 har passerat B-stad och är på väg mot C-stad ska tågklareraren för 
+B-stad utföra följande åtgärder för att ta upp bevakningen av B-stad:
+1. dokumentera att tåg 11 har passerat B-stad och befinner sig  mellan 
+B-stad och C-stad
+2. ställa huvudsignalerna till stopp
+3. anmäla till tågklarerarna för A-stad och C-stad att B-stad är  bevakad 
+4. göra inanmälan för tåg 11 till tågklareraren för A-stad.
+Tåg 11 befinner sig i B-stad
+Om tåg 11 befinner sig i B-stad ska tågklareraren för B-stad utföra följande 
+åtgärder för att ta upp bevakningen av B-stad:
+1. dokumentera att tåg 11 finns i B-stad
+2. ställa huvudsignalerna till stopp
+3. orderge tåg 11 om att B-stad är bevakad
+4. anmäla till tågklarerarna för A-stad och C-stad att B-stad är bevakad
+5. göra inanmälan för tåg 11 till tågklareraren för A-stad
+6. anmäla till tågklareraren för C-stad att tåg 11 finns i B-stad.
+Därefter ska tågklareraren för C-stad dokumentera att klartanmälan för tåg 
+11 har upphört att gälla.
+2717HMS Trafikledning – System H, M och S, C Bevakning av driftplatser
+Tåg 11 befinner sig mellan A-stad och B-stad
+Om tåg 11 befinner sig mellan A-stad och B-stad, på väg mot B-stad, ska 
+tågklareraren för B-stad utföra följande åtgärder för att  ta upp bevakningen 
+av B-stad:
+1. dokumentera att tåg 11 finns mellan A-stad och B-stad
+2. ställa huvudsignalerna till stopp
+3. orderge tåg 11 om att B-stad är bevakad
+4. anmäla till tågklarerarna för A-stad och C-stad att B-stad är bevakad 
+5. anmäla till tågklareraren för C-stad att tåg 11 inte har passerat B-stad.
+Därefter ska tågklareraren för C-stad dokumentera att klartanmälan för tåg 
+11 har upphört att gälla.
+28  17HMS Trafikledning – System H, M och S, 
+2917HMS Trafikledning – System H, M och S, D Avspärrning
+D Avspärrning
+En avspärrning består av tågklarerardokumentation och spärråtgärder. Tågkla-
+reraren utför avspärrningen för att förhindra att ett tåg tillåts på en bevaknings-
+sträcka eller på ett spårområde på en bevakad driftplats. 
+Det avspärrade området får omfatta en bevakningssträcka eller ett spårområde 
+på en bevakad driftplats. Området får även omfatta en eller flera bevaknings-
+sträckor i kombination med ett spårområde på angränsande driftplatser.
+Avspärrningen av en bevakningssträcka sker på olika sätt, främst beroende på 
+vilket trafikeringssystem bevakningssträckan tillhör. På driftplatser får olika 
+spärråtgärder användas beroende på vilken typ av ställverk driftplatsen har och 
+vad som anges i infrastrukturförvaltarens säkerhetsbestämmelser.
+30  17HMS Trafikledning – System H, M och S, D Avspärrning
+1 Kontroll före avspärrning
+Om spårområdet måste vara fritt från tåg eller andra trafikverksamheter 
+innan tågklareraren avspärrar, ska tågklareraren säkerställa detta genom att 
+granska tågklarerardokumentationen och eventuella ställverksindikeringar.
+Om ställverksindikeringarna inte säkert återger de verkliga förhållandena i 
+signalanläggningen, får tågklareraren lita på en indikeringsförändring endast 
+om den utgör ett svar på en utsänd manöver, till exempel indikering på låst 
+tågväg som svar på manöver om låsning av tågvägen. Tågklareraren får lita 
+på en indikering av var ett fordonssätt finns endast om hen har iakttagit en 
+logisk förflyttning av var fordonssättet finns.
+3117HMS Trafikledning – System H, M och S, D Avspärrning
+2 Avspärrning på bevakad 
+driftplats
+En avspärrning av ett spårområde på en bevakad driftplats ska förhindra att 
+en tågfärd förs in på det avspärrade området och att en spärrfärd eller väx-
+ling förs in dit oavsiktligt. 
+2.1 UTFÖRA AVSPÄRRNING 
+Tågklareraren ska utföra avspärrningen genom att dokumentera vilket spår-
+område som hen avspärrar och orsaken till avspärrningen samt förhindra 
+att huvudsignal visar ”kör” eller dvärgsignal visar signalbild ”lodrätt” till det 
+avspärrade området genom att vidta en eller flera spärråtgärder.
+Följande spärråtgärder är tillåtna:
+• spärra spåravsnitt
+• spärra huvudsignaler eller dvärgsignaler
+• låsa växlar i skyddande läge
+• använda påminnelseskylt i K15-lås
+• använda påminnelseskylt på ställare till huvudsignal, växlingsdvärgsig-
+nal eller växel
+• andra spärråtgärder enligt infrastrukturförvaltarens säkerhetsbestäm-
+melser.
+2.2 TRAFIKVERKSAMHETER AVSLUTAS
+Tågklareraren ska dokumentera när varje trafikverksamhet anmäls avslutad. 
+Tågklareraren ska också dokumentera när andra orsaker till avspärrningen 
+faller bort.
+2.3 UPPHÄVA AVSPÄRRNING 
+Sedan tågklareraren har förvissat sig om att alla trafikverksamheter har an-
+mälts avslutade och att andra eventuella orsaker till avspärrningen är borta, 
+får hen ta bort spärråtgärderna.
+32  17HMS Trafikledning – System H, M och S, D Avspärrning
+3 Avspärrning av 
+bevakningssträcka i system H
+En avspärrning av en bevakningssträcka i system H ska förhindra att signal-
+beskedet ”kör” visas i utfartsblocksignalerna till det avspärrade spåret.
+3.1 UTFÖRA AVSPÄRRNING 
+Tågklareraren för bevakningssträckan ska utföra avspärrningen dels genom 
+att dokumentera vilken bevakningssträcka och vilket spår det gäller samt or-
+saken till avspärrningen, dels genom att spärra utfartsblocksignalerna i båda 
+ändar av bevakningssträckan om inte annat anges nedan.
+Spärråtgärder för en spärrfärd som startar från en driftplats 
+Om en avspärrning gäller en enda spärrfärd som ska starta från en driftplats 
+med ”kör” i utfartsblocksignalen, räcker det att spärra denna utfartsblock-
+signal. Detta gäller även för en spärrfärd som startar när det finns tåg på 
+bevakningssträckan. Om bevakningssträckan saknar mellanblocksignaler ska 
+tågklareraren dock spärra utfartsblocksignalerna i sträckans båda ändar så 
+snart spärrfärden har passerat utfartsblocksignalen. 
+Om utfartsblockssignalen inte kan visa ”kör” när en spärrfärd ska starta från 
+en driftplats, ska tågklareraren spärra båda utfartsblocksignalerna. Därefter 
+får tågklareraren ge spärrfärden medgivande att passera utfartsblocksignalen 
+enligt reglerna för att passera signal i ”stopp”.
+Spärråtgärder för en spärrfärd som startar från en linjeplats
+Om en spärrfärd ska starta från en linjeplats ska tågklareraren spärra utfarts-
+blocksignalerna i båda ändar av bevakningssträckan så snart linjeplatsens 
+växel har frigivits.
+Spärråtgärder vid växling utanför utfartsblocksignalen
+Om en utfartsblocksignal inte kan ställas till ”kör” för en växling som ska ske 
+utanför utfartsblocksignalen mot en sträcka som har mellanblocksignaler, 
+och växlingen ska ske efter ett tåg på sträckan, gäller följande. Utfartsblock-
+signalen ska spärras när tåget har passerat den, men den utfartsblocksignal 
+som finns i bevakningssträckans andra ände ska spärras först omedelbart 
+efter att tåget har lämnat bevakningssträckan.
+3317HMS Trafikledning – System H, M och S, D Avspärrning
+Anmäla avspärrning till angränsande driftplats
+Om den bevakningssträcka som tågklareraren ska avspärra gränsar mot en 
+driftplats (A-stad) som tågklareraren för bevakningssträckan inte bevakar 
+ska hen snarast anmäla avspärrningen till tågklareraren för A-stad. Tågkla-
+reraren för bevakningssträckan ska göra en enda anmälan om avspärrning, 
+även om flera trafikverksamheter kommer att pågå inom samma avspärrade 
+område.
+ 
+Tågklareraren för bevakningssträckan
+• kontaktar tågklareraren för A-stad och meddelar:  
+Sträckan A-stad till B-stad avspärras
+• anger vilket spår som avspärras
+• uppger sin signatur.
+Tågklareraren för A-stad
+• repeterar och dokumenterar avspärrningen
+• dokumenterar signaturen.
+Tågklareraren för bevakningssträckan
+• bekräftar att anmälan är rätt uppfattad.
+Om driftplatsen A-stad är stängd får avspärrningen ändå utföras. Om bevak-
+ningen återupptas medan avspärrningen pågår ska dock tågklareraren för 
+bevakningssträckan anmäla utförd avspärrning omedelbart efter att driftplat-
+sen åter har blivit bevakad.
+Tågklareraren för bevakningssträckan ska underrätta tågklareraren för A-
+stad om varje spärrfärd som ska föras in till driftplatsen A-stad.
+Spärrning utförs av en annan tågklarerare
+Om tågklareraren inte själv kan spärra utfartsblocksignalen vid driftplat-
+sen A-stad ska hen begära att tågklareraren för A-stad utför en spärråtgärd. 
+Begäran om en spärråtgärd ska göras direkt efter det att tågklareraren för 
+bevakningssträckan har bekräftat att anmälan om avspärrning är rätt uppfat-
+tad. Om A-stad är stängd och tågklareraren för bevakningssträckan inte själv 
+kan spärra utfartsblocksignalen där ska hen, så snart A-stad åter är bevakad, 
+begära att tågklareraren för A-stad utför en spärråtgärd.
+34  17HMS Trafikledning – System H, M och S, D Avspärrning
+ 
+Tågklareraren för bevakningssträckan
+• begär att utfartsblocksignalen vid A-stad ska spärras:  
+Spärra utfartsblocksignalen vid A-stad i riktning mot B-stad
+• anger vilket spår som avses.
+Tågklareraren för A-stad
+• spärrar utfartsblocksignalen i riktning mot B-stad
+• bekräftar åtgärden: Utfartsblocksignalen i riktning 
+mot B-stad är spärrad.
+• anger vilket spår som har spärrats
+• uppger sin signatur.
+Tågklareraren för bevakningssträckan
+• repeterar och dokumenterar spärråtgärden
+• dokumenterar signaturen.
+3.2 TRAFIKVERKSAMHETER AVSLUTAS 
+Tågklareraren ska dokumentera när varje trafikverksamhet anmäls avslutad. 
+Tågklareraren ska också dokumentera när andra orsaker till avspärrningen 
+faller bort.
+3.3 UPPHÄVA AVSPÄRRNING 
+När tågklareraren har förvissat sig om att alla trafikverksamheter har an-
+mälts avslutade och att andra eventuella orsaker till avspärrningen är borta, 
+får tågklareraren ta bort spärråtgärderna.
+Anmäla upphävd avspärrning till angränsande driftplats
+Om den avspärrade bevakningssträckan gränsar mot en driftplats (A-stad) 
+som tågklareraren för bevakningssträckan inte bevakar, ska hen anmäla till 
+tågklareraren för A-stad att avspärrningen är upphävd. Tågklareraren för A-
+stad ska dokumentera anmälan.
+Spärrning tas bort av en annan tågklarerare
+Om tågklareraren för bevakningssträckan inte själv kan ta bort spärren för 
+utfartsblocksignalen vid driftplatsen A-stad, ska hen uppmana tågklareraren 
+för A-stad att göra detta innan tågklareraren för bevakningssträckan anmäler 
+att avspärrningen är upphävd. Tågklareraren för A-stad ska bekräfta att spär-
+ren har tagits bort.
+3517HMS Trafikledning – System H, M och S, D Avspärrning
+4 Avspärrning av 
+bevakningssträcka  
+i system M
+En avspärrning av en bevakningssträcka i system M ska förhindra att sig-
+nalbeskedet ”kör” ges i utfartssignalerna till det avspärrade spåret. Om det 
+saknas utfartssignal mot bevakningssträckan ska tågklareraren utföra andra 
+spärråtgärder som kan förhindra att föraren oavsiktligt för ut något spårfor-
+don på den avspärrade bevakningssträckan.
+Anmälan om avspärrning och om att upphäva en avspärrning får göras 
+muntligt eller elektroniskt. När tågklarerarna dokumenterar anmälan ska de 
+använda det formulär som infrastrukturförvaltaren har fastställt.
+Varje anmälan om avspärrning eller om att upphäva en avspärrning ska do-
+kumenteras. Dokumentationen ska innehålla följande uppgifter:
+• vilka bevakningssträckans gränsdriftplatser är
+• mellan vilka tågklarerare som anmälan har utförts
+• eventuella besked som någon av tågklarerarna ger om K16-nycklar
+• tidpunkten när en trafikverksamhet har avslutats eller en annan orsak 
+till avspärrning har fallit bort 
+• upphävd avspärrning.
+Det ska framgå av tågklarerardokumentationen vilken eller vilka orsaker som 
+föranleder avspärrningen.
+4.1 UTFÖRA AVSPÄRRNING 
+En bevakningssträcka i system M får normalt bara avspärras om båda drift-
+platserna som omger bevakningssträckan är bevakade. Vid akuta händelser 
+får dock bevakningssträckan avspärras trots att den ena driftplatsen är 
+stängd, se 6.3 Avspärrning av bevakningssträcka i system M utan utväxling av 
+avspärrningsanmälan.
+Tågklarerarna för de driftplatser (A-stad och B-stad) som omger bevak-
+ningssträckan ska utväxla endast en anmälan om avspärrning även om flera 
+orsaker finns.
+Om en tågklarerare har lämnat ut en K16-nyckel till tillsyningsmannen för en 
+trafikverksamhet, ska tågklareraren meddela detta till bevakningssträckans 
+andre tågklarerare i samband med avspärrningsanmälan.
+Muntlig avspärrningsanmälan formuleras enligt följande exempel: Sträckan 
+A-stad till B-stad avspärras.
+36  17HMS Trafikledning – System H, M och S, D Avspärrning
+Spärråtgärder 
+Omedelbart sedan tågklarerarna har utväxlat avspärrningsanmälan ska var 
+och en utföra någon av följande spärråtgärder på respektive driftplats enligt 
+följande prioritetsordning:
+1. spärra utfartssignalen
+2. använda påminnelseskylt i K15-låset eller på ställaren till utfartssigna-
+len
+3. placera hindertavlor på normalhuvudspåret enligt anvisningar i infra-
+strukturförvaltarens säkerhetsbestämmelser.
+Om en spärrfärd ska föras ut med ”kör” i utfartssignalen får spärråtgärden 
+tillfälligt hävas.
+Om tågklareraren som spärråtgärd placerar en hindertavla på normalhuvud-
+spåret får växlarna i spåret inte ändras från normalläget så länge avspärr-
+ningen varar.
+Om en spärråtgärd på en stängd driftplats kan tas bort av någon obehörig, ska 
+även hindertavlor placeras ut enligt anvisningar i infrastrukturförvaltarens 
+säkerhetsbestämmelser.
+Om trafikverksamheter som kräver en avspärrning är planerade till en 
+tidpunkt då en av de angränsande driftplatserna kommer att vara stängd ska 
+tågklarerarna utföra avspärrningen innan driftplatsen stängs.
+4.2 TRAFIKVERKSAMHETER AVSLUTAS
+Tågklarerarna för de driftplatser som omger bevakningssträckan ska under-
+rätta varandra så snart de har tagit emot en anmälan om avslutad tra-
+fikverksamhet. Om avspärrningen har skett av någon annan orsak än att en 
+trafikverksamhet har anordnats, ska tågklarerarna underrätta varandra när 
+denna orsak har fallit bort.
+Underrättelsen ska innehålla uppgifter om vilken trafikverksamhet som har 
+avslutats eller vilken annan orsak till avspärrning som har fallit bort samt 
+vid vilken tidpunkt. Om en av tågklarerarna tar emot en K16-nyckel eller får 
+besked om att tillsyningsmannen har den i förvar, ska den andre tågklarera-
+ren underrättas om det.
+Muntlig underrättelse om att en orsak till avspärrning har fallit bort formu-
+leras enligt följande exempel: A-skydd xx på sträckan A-stad till B-stad är 
+avslutat klockan...
+3717HMS Trafikledning – System H, M och S, D Avspärrning
+4.3 UPPHÄVA AVSPÄRRNING
+Innan avspärrningen får upphävas ska tågklarerarna var för sig granska sin 
+tågklarerardokumentation för att kontrollera att alla trafikverksamheter 
+har anmälts avslutade och att andra eventuella orsaker till avspärrningen 
+har fallit bort. Tågklarerarna ska också kontrollera att eventuella utlämnade 
+K16-nycklar har återlämnats eller att tillsyningsmannen har anmält: K16 är i 
+förvar. Därefter upphävs avspärrningen på initiativ av den tågklarerare som 
+först konstaterar att det kan ske.
+Avspärrningen får bara upphävas när bevakningssträckans båda driftplatser 
+är bevakade.
+Muntlig upphävning av avspärrningen formuleras enligt följande exempel: 
+Kan avspärrningen A-stad till B-stad upphävas? Tågklareraren i B-stad ska 
+bekräfta att avspärrningen upphävts enligt följande exempel: Avspärrningen 
+A-stad till B-stad upphävs klockan…
+Ta bort spärråtgärder
+Omedelbart efter att tågklarerarna har utväxlat anmälan om att avspärrning-
+en ska upphävas ska var och en av tågklarerarna ta bort de utförda spärråt-
+gärderna.
+38  17HMS Trafikledning – System H, M och S, D Avspärrning
+5 Avspärrning av 
+bevakningssträcka i system S
+En avspärrning av en bevakningssträcka i system S ska förhindra att signal-
+beskedet ”kör” ges i utfartssignalen mot bevakningssträckan. Om det saknas 
+utfartssignal mot bevakningssträckan ska tågklareraren utföra andra åtgärder 
+som förhindrar att tågklareraren felaktigt lämnar starttillstånd.
+5.1 UTFÖRA AVSPÄRRNING
+Tågklareraren för bevakningssträckan ska utföra avspärrningen genom 
+att dokumentera vilken bevakningssträcka som avspärras och orsaken till 
+avspärrningen. 
+Om det på en angränsande driftplats finns en ytterplacerad utfartssignal mot 
+bevakningssträckan, ska tågklareraren spärra signalen.
+Om en spärrfärd ska föras ut med ”kör” i utfartssignalen får spärråtgärden 
+tillfälligt hävas.
+I övriga fall ska tågklareraren utföra spärråtgärder enligt infrastrukturförval-
+tarens säkerhetsbestämmelser.
+5.2 TRAFIKVERKSAMHETER AVSLUTAS
+Tågklareraren ska dokumentera när varje trafikverksamhet anmäls avslutad. 
+Tågklareraren ska också dokumentera när andra orsaker till avspärrningen 
+faller bort.
+5.3 UPPHÄVA AVSPÄRRNING 
+När tågklareraren har förvissat sig om att alla trafikverksamheter har an-
+mälts avslutade och att andra eventuella orsaker till avspärrningen är borta, 
+får tågklareraren ta bort spärråtgärderna.
+3917HMS Trafikledning – System H, M och S, D Avspärrning
+6 Särfall
+6.1 ÄNDRADE SPÄRRÅTGÄRDER
+Om spärråtgärderna behöver ändras under en avspärrning ska tågklareraren 
+utföra de nya spärråtgärderna innan hen tar bort de gamla.
+6.2 SPÄRRÅTGÄRDER VID ÅTERGÅENDE PÅLOK
+När tågklareraren avspärrar en bevakningssträcka på grund av ett återgående 
+pålok ska hen utföra spärråtgärderna så snart tåget med pålok har förts ut på 
+sträckan.
+6.3 AVSPÄRRA BEVAKNINGSSTRÄCKA I SYSTEM M UTAN ATT 
+UTVÄXLA AVSPÄRRNINGSANMÄLAN
+I följande fall får en bevakningssträcka i system M avspärras trots att den ena 
+av de driftplatser som omger bevakningssträckan är stängd:
+• när en olycka har skett
+• när ett A-skydd för åtgärder vid en olycka anordnas
+• när tågklareraren får en anmälan om ett ofarbart spår
+• när en spärrfärd med hjälpfordon anordnas.
+Om ingen klartanmälan eller då-klart-anmälan har gjorts från den driftplats 
+som är stängd ska tågklareraren för den bevakade driftplatsen dokumen-
+tera avspärrningen och utföra spärråtgärder. Detta görs enligt reglerna för 
+avspärrning av bevakningssträcka i system M.
+Avspärrningsanmälan ska utväxlas så snart bevakningen av den stängda drift-
+platsen har återupptagits. Tågklareraren för den driftplats som åter har blivit 
+bevakad ska därefter omedelbart utföra spärråtgärder.
+Återta klartanmälan eller då-klart-anmälan
+Om en klartanmälan eller då-klart-anmälan har gjorts för ett tåg på den 
+bevakningssträcka som akut ska avspärras, ska klartanmälan respektive då-
+klart-anmälan återkallas innan avspärrningen får utföras. När en av drift-
+platserna är stängd ska tågklareraren för den bevakade driftplatsen återkalla 
+klartanmälan respektive då-klart-anmälan enligt det följande exemplet:
+40  17HMS Trafikledning – System H, M och S, D Avspärrning
+Exempel: Att återta en klartanmälan eller en då-klart-anmälan när driftplat-
+sen A-stad är stängd
+I exemplet har tågklareraren för A-stad gjort en klartanmälan eller då-
+klart-anmälan för tåg 11 till A-stad. När tågklareraren för B-stad beslutar att 
+bevakningssträckan ska avspärras är dock driftplatsen A-stad stängd. Då ska 
+tågklareraren för B-stad först dokumentera att klartanmälan respektive då-
+klart-anmälan inte längre är giltig och därefter avspärra bevakningssträckan 
+B-stad till A-stad på följande sätt:
+1. dokumentera avspärrningen
+2. utföra spärråtgärder.
+Så snart bevakningen av A-stad har återupptagits ska tågklareraren för B-
+stad se till att klartanmälan respektive då-klart-anmälan för tåget återkallas. 
+Därefter ska tågklarerarna utväxla avspärrningsanmälan och tågklareraren 
+för A-stad ska utföra spärråtgärder.
+4117HMS Trafikledning – System H, M och S, F Signal i stopp
+F Signal i stopp
+Tågklareraren får lämna ett stoppassagemedgivande till en färd 
+om trafiksäkerheten tillåter det och trafiksituationen inte går att 
+lösa på annat sätt. I detta kapitel beskrivs vilka kontroller och 
+åtgärder som tågklareraren ska utföra innan hen lämnar ett stop-
+passagemedgivande. 
+När tågklareraren lämnar ett stoppassagemedgivande innebär 
+det att tågklareraren själv tar över delar av de säkerhetskon-trol-
+ler som signalanläggningen normalt utför. Signalanlägg-ningen 
+ska dock användas så långt det är möjligt.
+42  17HMS Trafikledning – System H, M och S, F Signal i stopp
+1 Kontrollera spåravsnitt
+Tågklareraren ska innan hen lämnar ett stoppassagemedgivande kontrol-
+lera förutsättningarna genom att granska tågklarerardokumentationen och 
+ställverksindikeringarna.
+Om ställverksindikeringarna inte säkert återger de verkliga förhållandena i 
+signalanläggningen, får tågklareraren lita på en indikeringsförändring endast 
+om den utgör ett svar på en utsänd manöver, till exempel indikering på låst 
+tågväg som svar på manöver om låsning av tågvägen. Tågklareraren får lita 
+på en indikering av var ett fordonssätt finns endast om hen har iakttagit en 
+logisk förflyttning av var fordonssättet finns.
+1.1 TÅGFÄRD
+Om tågklareraren ska ge en tågfärd ett stoppassagemedgivande, ska ska hen 
+först kontrollera att sträckan fram till den följande huvudsignalen uppfyller 
+följande krav:
+• Sträckan är fri från andra trafikverksamheter.
+• Sträckan är fri från andra fordon; på driftplats får dock avsiktligt upp-
+ställda fordon finnas.
+Utöver detta får det på sträckan inte finnas några andra spårbeläggningar än 
+sådana som tågklareraren har bedömt vara felaktiga.
+Om tågklareraren ska lämna ett stoppassagemedgivande till en tågfärd för  
+en utfartsblocksignal eller en utfartssignal, ska hen dessutom kontrollera 
+att inga andra trafikverksamheter har fått körtillstånd eller starttillstånd för 
+bevakningssträckan.
+1.2 SPÄRRFÄRD
+Om tågklareraren ska ge en spärrfärd stoppassagemedgivande, ska hen först 
+kontrollera att sträckan fram till den följande huvudsignalen uppfyller föl-
+jande krav:
+•  Inga andra trafikverksamheter pågår på sträckan än sådana som är 
+avsedda att pågå samtidigt. 
+• Sträckan är fri från andra fordon än avsiktligt uppställda.
+Utöver detta får det på sträckan inte finnas några andra spårbeläggningar än 
+sådana som tågklareraren har bedömt vara felaktiga.
+Om tågklareraren ska ge en spärrfärd ett stoppassagemedgivande för en 
+utfartsblocksignal eller mellanblocksignal, ska hen dessutom kontrollera att 
+bevakningssträckan är  fri från tåg. För spärrfärd med hjälpfordon gäller dock 
+andra villkor för tågklarerarens medgivande, enligt reglerna för spärrfärd 
+med hjälpfordon.
+Om tågklareraren ska ge en spärrfärd ett stoppassagemedgivande för en ut-
+fartssignal behöver hen inte göra några ytterligare kontroller än de som krävs 
+för att lämna starttillstånd för färden.
+4317HMS Trafikledning – System H, M och S, F Signal i stopp
+1.3 VÄXLING
+Om tågklareraren ska ge en växling ett stoppassagemedgivande, ska ska hen 
+först kontrollera att färdvägen är fri från tåg, spärrfärd och vägväxlingar samt 
+att inga andra trafikverksamheter än sådana som är planerade att pågå samti-
+digt som växlingen pågår på spåravsnittet.
+44  17HMS Trafikledning – System H, M och S, F Signal i stopp
+2 Reservera spåravsnitt
+Tågklareraren ska om det är möjligt reservera ett spåravsnitt för att skydda 
+den rörelse som ska ha ett  stoppassagemedgivande. Detta kan hen göra ge-
+nom att använda en tågväg eller en växlingsväg, beroende på vilka förutsätt-
+ningar som gäller för situationen. Om tågklareraren ska ge ett medgivande att 
+passera en signal i stopp för en färd på linjen, ska spåravsnittet reserveras för 
+sträckan fram till nästa driftplats.
+Tågklareraren får återta en reservering när villkoren i avsnitt 3 Återta ett 
+reserverat spåravsnitt är uppfyllda.
+Om det inte går att reservera berört spåravsnitt, gäller reglerna i avsnitt 4 
+Kontroller om spåravsnittet inte kan reserveras.
+Om förenklad tågväg används för reserveringen, gäller följande:
+• Andra tågvägar eller växlingsvägar får inte magasineras.
+• Automatisk läggning av tågvägar och växlingsvägar ska vara urkopplad.
+Om det finns en normal tågväg eller en växlingsväg, ska tågklareraren lämna 
+beskedet växlarna ligger rätt. Om tågklareraren har reserverat en förenk-
+lad tågväg, ska hen lämna beskedet växlarna ligger rätt, om alla växlar och 
+spårspärrar i den avsedda färdvägen för färden är låsta i rätt läge eller beva-
+kade i rätt läge och i kontroll, annars beskedet kontrollera växlarna.
+4517HMS Trafikledning – System H, M och S, F Signal i stopp
+3 Återta ett reserverat 
+spåravsnitt
+Tågklareraren får återta reserveringen av ett spåravsnitt för en färd som har 
+fått ett medgivande att passera en signal i stopp först efter att hen har förvis-
+sat sig om att färden i sin helhet har lämnat aktuellt spåravsnitt eller har 
+avslutats.
+Om tågklareraren vill återta reserveringen av ett spåravsnitt och färden inte 
+har lämnat det reserverade spåravsnittet, måste tågklareraren försäkra sig 
+om att färden står stilla genom samtal med föraren eller tillsyningsmannen 
+innan hen får återta reserveringen.
+46  17HMS Trafikledning – System H, M och S, F Signal i stopp
+4 Kontroller om spåravsnittet 
+inte kan reserveras
+4.1 UPPRÄTTHÅLLA SKYDDSSTRÄCKA
+När tågklareraren lämnar ett stoppassagemedgivande till en färd, ska tågkla-
+reraren upprätthålla samma skyddssträckor som signalsäkerhetssystemet 
+skulle ha upprätthållit om signalen hade visat ”kör”. Om det är svårt att 
+avgöra skyddssträckans normala längd, ska i stället 200 meters skyddssträcka 
+tillämpas. Tågklareraren ska upprätthålla skyddssträckor för samtliga rörel-
+ser som riskerar att komma i konflikt med varandra, och det ska tågklarera-
+ren göra tills något av följande alternativ inträffar:
+ y Föraren eller tillsyningsmannen anmäler efter uppmaning från tågkla-
+reraren att den trafikverksamhet som har fått medgivande att passera 
+signal i stopp står stilla vid färdvägens slutpunkt.
+ y Det har gått minst fem minuter sedan trafikverksamheten passerade 
+den signal som visade ”stopp”.
+ y En huvudsignal visar ”kör” till den sträcka som utgör skyddssträcka för 
+det spåravsnitt som tåget ska framgå på efter passage av en signal som 
+visar ”stopp”.
+4.2 INFARTSSIGNAL OCH MELLANSIGNAL 
+För att avgöra om en färd får passera en infartssignal eller mellansignal som 
+visar ”stopp” ska tågklareraren utföra ett antal kontroller och åtgärder.
+Tåg och spärrfärd
+Tågklareraren ska kontrollera att sträckan fram till nästa huvudsignal är fri 
+från andra färder genom att först utföra följande åtgärder:
+1. kontrollera tågklarerardokumentationen
+2. kontrollera eventuella ställverksindikeringar
+3. vid fjärrbevakade driftplatser, kontrollera vilka tåg som fått körtillstånd 
+från de driftplatser eller driftplatsdelar som gränsar till tågklarerarens 
+eget övervakningsområde samt var de tågen befinner sig.
+Om det är ett tåg som står vid signalen ska tågklareraren dessutom kontrol-
+lera att inga andra trafikverksamheter på sträckan fram till nästa huvudsignal 
+har fått  starttillstånd.
+Om signalen visar stopp på grund av ett känt hinder ska kontrollen av hinder-
+frihet gälla eventuella andra hinder. 
+Tågklareraren får inte magasinera tåg- eller växlingsvägar. Tågklareraren ska 
+förvissa sig om att den automatiserade läggningen av tåg- och växlingsvägar 
+är urkopplad.
+4717HMS Trafikledning – System H, M och S, F Signal i stopp
+Om det inte förekommer och inte förväntas förekomma något annat tåg eller 
+någon annan spärrfärd på driftplatsen eller om tågklareraren konstaterar att 
+det inte finns risk för konflikt med andra tåg eller spärrfärder, får tågklarera-
+ren lämna stoppassagemedgivande för signalen.
+Om det däremot finns risk för konflikt med andra tåg eller spärrfärder på 
+driftplatsen, ska tågklareraren förhindra att ett tåg (tåg 11) eller en spärrfärd 
+(spärrfärd yy) kommer i konflikt med dessa rörelser innan tågklareraren får 
+lämna ett stoppassagemedgivande för signalen  till tåget eller spärrfärden. 
+Tågklareraren ska förhindra konflikten genom att lägga motväxlarna i den 
+avsedda färdvägen för tåg 11 eller spärrfärd yy i lägen som skyddar de andra 
+rörelserna och om möjligt säkerställa att de blir låsta.
+Om någon av motväxlarna i den avsedda färdvägen för tåg 11 eller spärrfärd 
+yy inte kan låsas, ska tågklareraren skydda de andra rörelserna från tåg 11 
+eller spärrfärd yy på följande sätt: I varje möjlig väg genom vilken tåg 11 eller 
+spärrfärd yy kan nå de andra rörelserna ska tågklareraren lägga minst en 
+motväxel i skyddande läge och säkerhetsälla att den blir låst.
+Figur 1. Bilden visar ett exempel på hur kravet på motväxlarna kan uppfyllas. För att tåg 11 ska få pas-
+sera signalen som visar ”stopp” ska dels växel 7, dels minst en av växlarna 1, 3 och 5 ligga i ett läge som 
+skyddar andra tåg eller spärrfärder (annan rörelse). De skyddande växlarna ska också vara låsta.
+  4948    49 17HMS Trafikledning - System H, M och S, F Signal i stopp
+Om det inte förekommer och inte förväntas förekomma något annat 
+tåg eller någon annan spärrfärd på driftplatsen eller om tågklare-
+raren konstaterar att det inte finns risk för konflikt med andra tåg 
+eller spärrfärder, får tågklareraren lämna stoppassagemedgivande 
+för signalen.
+Om det däremot finns risk för konflikt med andra tåg eller spärr-
+färder på driftplatsen, ska tågklareraren förhindra att ett tåg (tåg 
+11) eller en spärrfärd (spärrfärd yy) kommer i konflikt med dessa 
+rörelser innan tågklareraren får lämna ett stoppassagemedgivande 
+för signalen  till tåget eller spärrfärden. Tågklareraren ska förhindra 
+konflikten genom att lägga motväxlarna i den avsedda färdvägen 
+för tåg 11 eller spärrfärd yy i lägen som skyddar de andra rörelserna 
+och om möjligt säkerställa att de blir låsta.
+Om någon av motväxlarna i den avsedda färdvägen för tåg 11 eller 
+spärrfärd yy inte kan låsas, ska tågklareraren skydda de andra rö-
+relserna från tåg 11 eller spärrfärd yy på följande sätt: I varje möjlig 
+väg genom vilken tåg 11 eller spärrfärd yy kan nå de andra rörelser-
+na ska tågklareraren lägga minst en motväxel i skyddande läge och 
+säkerhetsälla att den blir låst.
+Figur 1. Bilden visar ett exempel på hur kravet på motväxlarna kan uppfyllas. För att tåg 
+11 ska få passera signalen som visar ”stopp” ska dels växel 7, dels minst en av växlarna 
+1, 3 och 5 ligga i ett läge som skyddar andra tåg eller spärrfärder (annan rörelse). De 
+skyddande växlarna ska också vara låsta.
+vxl 6
+vxl 4
+vxl 8vxl 2
+vxl 1
+vxl 3
+vxl 5
+vxl 7
+slutpunktTåg11
+Annan rörelse
+Annan rörelse
+signal i stopp
+48  17HMS Trafikledning – System H, M och S, F Signal i stopp
+Besked om växlarnas lägen
+För att tågklareraren ska få lämna beskedet växlarna ligger rätt ska följande 
+villkor vara uppfyllda:
+• Alla växlar och spårspärrar i den avsedda färdvägen för tåg 11 eller 
+spärrfärd yy ska vara antingen låsta i rätt läge eller bevakade i rätt läge 
+och i kontroll. Infrastrukturförvaltarens säkerhetsbestämmelser kan 
+dock ange att växlar och spårspärrar ska vara låsta.
+• Om växling pågår eller kan påbörjas på driftplatsen, ska den avsedda 
+färdvägen för tåg 11 eller spärrfärd yy skyddas mot rörelser från sidan 
+eller i motsatt riktning. Skyddet ska bestå av signaler som visar stopp 
+eller skyddsväxlar eller spårspärrar som är låsta i skyddande läge.
+Om villkoren för att lämna beskedet växlarna ligger rätt inte är uppfyllda, ska 
+tågklareraren lämna beskedet kontrollera växlarna.
+Växling
+Tågklareraren ska förvissa sig om att sträckan fram till nästa huvudsignal 
+är fri från tåg, spärrfärder eller vägväxlingar genom att först utföra följande 
+åtgärder:
+1. kontrollera tågklarerardokumentationen
+2. kontrollera eventuella ställverksindikeringar
+3. vid fjärrbevakade driftplatser, kontrollera vilka tåg som fått  körtill-
+stånd från de driftplatser eller driftplatsdelar som gränsar  till tågklare-
+rarens eget övervakningsområde samt var de tågen befinner sig. 
+Tågklareraren får inte magasinera tåg- eller växlingsvägar. Tågklareraren ska 
+förvissa sig om att den automatiserade läggningen av tåg- och växlingsvägar 
+är urkopplad.
+Om det inte förekommer och inte förväntas förekomma någon tågfärd, spärr-
+färd eller vägväxling på driftplatsen eller om tågklareraren konstaterar att 
+det inte finns risk för konflikt med sådana rörelser får tågklareraren lämna 
+stoppassagemedgivande till växlingen.
+Om det däremot finns risk för konflikt med tåg, spärrfärder eller vägväx-
+lingar på driftplatsen ska tågklareraren förhindra att växlingen kommer 
+i konflikt med dessa rörelser innan tågklareraren får medge att växlingen 
+passerar signalen. Det gör tågklareraren genom att vidta minst en av följande 
+två åtgärder:
+• Tågklareraren ska lägga motväxlarna i växlingens färdväg i lägen som 
+skyddar de andra rörelserna och säkerställa att de blir låsta.
+• Om någon av motväxlarna i växlingens färdväg inte kan låsas, ska 
+tågklareraren skydda de andra rörelserna från växlingen på följande 
+sätt: I varje möjlig väg som växlingen kan nå de andra rörelserna ska 
+tågklareraren lägga minst en motväxel i skyddande läge och säkerställa 
+att den blir låst.
+4917HMS Trafikledning – System H, M och S, F Signal i stopp
+4.3 UTFARTSSIGNAL
+Om ett tåg eller en spärrfärd står vid en utfartssignal som visar ”stopp” får 
+tågklareraren lämna stoppassagemedgivande till tåget eller spärrfärden utan 
+att hen behöver göra några ytterligare kontroller än de som krävs för att 
+lämna körtillstånd eller starttillstånd för färden. 
+För en innerplacerad utfartssignal gäller dessutom reglerna för mellansignal.
+4.4 UTFARTSBLOCKSIGNAL
+För att avgöra om ett tåg eller en spärrfärd kan lämnas ett stoppassagemed-
+givande för en utfartsblocksignal, ska tågklareraren för bevakningssträckan 
+utföra ett antal kontroller och åtgärder.
+Sträckan från utfartsblocksignalen till driftplatsgränsen
+Tågklareraren ska kontrollera att sträckan från utfartsblocksignalen till 
+driftplatsgränsen är fri från tåg. Om det är ett tåg som står vid utfartsblock-
+signalen; ska tågklareraren dessutom kontrollera att sträckan fram till drift-
+platsgränsen är hinderfri och inte reserverad för någon annan trafikverksam-
+het. Om det behövs ska hen ta hjälp av tågklareraren för den driftplats där 
+utfartsblocksignalen är placerad för att utföra dessa kontroller.
+Bevakningssträckan
+Tågklareraren ska förvissa sig om vilka tåg som skulle kunna befinna sig på 
+bevakningssträckan genom att först utföra följande åtgärder:
+1. undersöka tågklarerardokumentationen över vilka tåg som planenligt 
+ska befinna sig på eller i närheten av bevakningssträckan
+2. undersöka vilka tåg som inkommit och fått körtillstånd från de drift-
+platser som gränsar till tågklarerarens eget övervakningsområde.
+Tågklareraren ska sedan kontrollera var de tåg som skulle kunna befinna sig 
+på bevakningssträckan verkligen befinner sig, genom att samtala med förarna 
+och stämma av förarnas uppgift om position mot aktuella ställverksindike-
+ringar samt tågklarerardokumentationen. Om en förare inte kan nås och 
+tåget förväntas ha nått sin slutdestination, får tågklareraren säkerställa detta 
+genom att ta kontakt med berört järnvägsföretag.
+Kontroller för tåg
+Om det är ett tåg som står vid utfartsblocksignalen ska tågklareraren dess-
+utom kontrollera att inga andra trafikverksamheter på bevakningssträckan 
+har fått körtillstånd eller starttillstånd. Om blockriktningen är motsatt tågets 
+färdriktning ska tågklareraren spärra utfartsblocksignalen på den driftplats 
+varifrån blockriktningen är vänd.
+50  17HMS Trafikledning – System H, M och S, F Signal i stopp
+4.5 MELLANBLOCKSIGNAL
+För att avgöra om ett tåg eller en spärrfärd kan lämnas ett stoppassagemed-
+givande för en mellanblocksignal, ska tågklareraren för bevakningssträckan 
+förvissa sig om att närmast föregående tåg har lämnat bevakningssträckan. 
+Tågklareraren ska göra detta genom att samtala med förarna och stämma av 
+förarens uppgift om position mot aktuella ställverksindikeringar samt tågkla-
+rerardokumentationen. Om en förare inte kan nås och tåget förväntas ha nått 
+sin slutdestination, får tågklareraren säkerställa detta genom att ta kontakt 
+med berört järnvägsföretag.
+4.6 VÄXLINGSDVÄRGSIGNAL OCH STOPPLYKTA
+För att avgöra om en färd kan lämnas ett stoppassagemedgivande för en väx-
+lingsdvärgsignal, slutpunktsstopplykta eller skyddsstopplykta, ska tågklare-
+raren utföra ett antal kontroller och åtgärder.
+Tåg och spärrfärd
+Tågklareraren ska förvissa sig om att sträckan fram till nästa huvudsignal 
+eller växlingsdvärgsignal är fri från andra färder genom att först utföra föl-
+jande åtgärder:
+1. kontrollera tågklarerardokumentationen
+2. kontrollera eventuella ställverksindikeringar
+3. vid fjärrbevakade driftplatser, kontrollera vilka tåg som fått körtillstånd 
+från de driftplatser eller driftplatsdelar som gränsar till tågklarerarens 
+eget övervakningsområde samt var de tågen befinner sig.
+Om det är ett tåg som står vid signalen ska tågklareraren dessutom kontrol-
+lera att inga andra trafikverksamheter på sträckan fram till nästa huvudsignal 
+har fått  starttillstånd.
+Om det förekommer eller förväntas förekomma andra tåg eller spärrfärder 
+på driftplatsen, ska de motväxlar som kan leda in tåg 11 eller spärrfärd yy i 
+någon av dessa andra rörelser ligga i ett läge som skyddar de andra rörelserna 
+och vara låsta.
+Om tågklareraren ska låsa växlarna genom klovning eller med kontrollås, ska 
+infrastrukturförvaltaren ha medgivit detta och det ska anges i infrastruktur-
+förvaltarens säkerhetsbestämmelser.
+5117HMS Trafikledning – System H, M och S, F Signal i stopp
+Växling
+Tågklareraren ska förvissa sig om att sträckan fram till nästa huvudsignal 
+eller växlingsdvärgsignal är fri från tåg, spärrfärder eller vägväxlingar genom 
+att först utföra följande åtgärder:
+1. kontrollera tågklarerardokumentationen
+2. kontrollera eventuella ställverksindikeringar
+3. vid fjärrbevakade driftplatser, kontrollera vilka tåg som fått körtillstånd 
+från de driftplatser eller driftplatsdelar som gränsar till tågklarerarens 
+eget övervakningsområde samt var de tågen befinner sig.
+Om det förekommer eller förväntas förekomma tåg eller spärrfärder på 
+driftplatsen, ska de motväxlar som kan leda in växlingen i någon av dessa 
+andra rörelser ligga i ett läge som skyddar de andra rörelserna och vara låsta. 
+Under dessa förutsättningar får tågklareraren lämna stoppassagemedgivande 
+till växlingen. Om tågklareraren ska låsa växlarna genom klovning eller med 
+kontrollås, ska infrastrukturförvaltaren ha medgivit detta och det ska anges i 
+infrastrukturförvaltarens säkerhetsbestämmelser.
+52  17HMS Trafikledning – System H, M och S
+5317HMS Trafikledning – System H, M och S, G Ställverksindikeringar
+G Ställverksindikeringar
+Detta kapitel beskriver när tågklareraren får lita på ställverksin-
+dikeringar och hur tågklareraren ska agera när hen konstaterar 
+indikeringsstörningar.
+54  17HMS Trafikledning – System H, M och S,  G Ställverksindikeringar
+1 Tillförlitliga 
+ställverksindikeringar
+Tågklareraren får lita på en indikeringsförändring endast om den utgör ett 
+svar på en utsänd manöver, till exempel indikering på låst tågväg som svar på 
+manöver om låsning av tågvägen. Tågklareraren får lita på en indikering av 
+var ett fordonssätt finns endast om hen har iakttagit en logisk förflyttning av 
+var fordonssättet finns.
+5517HMS Trafikledning – System H, M och S,  G Ställverksindikeringar
+2 Indikeringsstörningar
+Om tågklareraren upptäcker att indikeringarna inte visar de verkliga förhål-
+landena, ska hen kontrollera följande uppgifter i dokumentationen:
+• vilka tåg som finns på den sträcka som berörs och på vilken driftplats 
+eller bevakningssträcka som varje tåg finns
+• vilka bevakningssträckor eller spåravsnitt på en driftplats som är av-
+spärrade och orsaken till det
+• vilka spåravsnitt som har upplåsningsspärrad tågväg
+• vilka områden som är lokalfrigivna.
+När det är indikeringsstörningar får tågklareraren lämna stoppassagemedgi-
+vande först sedan hen har konstaterat orsaken till störningarna. 
+Infrastrukturförvaltarens säkerhetsbestämmelser innehåller ytterligare reg-
+ler för att lämna stoppassagemedgivande vid indikeringsstörningar.
+56  17HMS Trafikledning – System H, M och S,  G Ställverksindikeringar
+3 Omstart av datorställverk
+Vid omstart av ett datorställverk gäller särskilda regler.
+3.1 MEDGIVANDE OCH TILLSTÅND
+Under tiden som ett datorställverk startas om får tågklareraren inte ge 
+medgivande eller tillstånd till något som kräver en manöver eller kontroll av 
+indikering i ställverket.
+3.2 EFTER OMSTART
+När ställverket åter fungerar efter omstart ska tågklareraren med ledning av 
+dokumentationen snarast vidta följande åtgärder:
+• kontrollera att sträckor eller objekt som ska vara spärrade är det
+• kontrollera att de områden som ska vara lokalfrigivna är det
+• kontrollera att nödstoppsområden som ska vara etablerade är det
+• kontrollera att upplåsningsspärrade tågvägar som ska vara etablerade  
+är det
+• identifiera var varje tåg eller spärrfärd på berörd sträcka befinner sig 
+och vid behov reservera tågväg för dessa.
+Om systemet kräver att tågklareraren ska kvittera omstarten, får hen göra det 
+först efter att ha genomfört kontrollerna och åtgärdat eventuella brister.
+5717HMS Trafikledning – System H, M och S, I Ordergivning
+I Ordergivning
+Detta kapitel beskriver hur tågledare och tågklarerare ska göra 
+för att order som har betydelse för trafiksäkerheten ska nå mot-
+tagarna.
+De typer av order som behandlas är order om tillfällig körplan 
+för tåg och sådana säkerhetsorder till tåg och spärrfärd som inte 
+ingår i en tågorder.
+Tågklarerare har olika funktioner för ordergivningen, beroende 
+på om de är tågklarerare för en ordergivningsdriftplats eller en 
+kontrolldriftplats. 
+58  17HMS Trafikledning – System H, M och S, I Ordergivning
+1 Ordergivningsdriftplats och 
+kontrolldriftplats
+I trafikledningens ordergivning till tåg deltar i regel två tågklarerare för två 
+olika driftplatser: tågklareraren för ordergivningsdriftplatsen och tågklarera-
+ren för kontrolldriftplatsen. De båda funktionerna kan även sammanfalla. För 
+spärrfärder ges alla säkerhetsorder av tågklareraren för kontrolldriftplatsen.
+En tågklarerare som får kännedom om en uppgift om en avvikelse från 
+körplanen, en avvikelse från linjeboken eller någon annan uppgift som har 
+betydelse för trafiksäkerheten ska underrätta tågklarerarna för de berörda 
+ordergivningsdriftplatserna och kontrolldriftplatserna samt tågledaren. 
+Uppgiften ska dokumenteras. Tågklarerarna ska efter samråd med tågleda-
+ren orderge berörda tåg och spärrfärder även innan tågledaren har utfärdat 
+säkerhetsordern.
+1.1 ORDERGIVNINGSDRIFTPLATSEN
+I de fall trafikledningen har utsett ordergivningsdriftplatser med ordergiv-
+ningssträckor finns dessa angivna i infrastrukturförvaltarens säkerhetsbe-
+stämmelser.
+Tågklareraren för ordergivningsdriftplatsen ska orderge förarna på tågen för 
+ordergivningssträckan. 
+Tågklareraren för ordergivningsdriftplatsen ska ha tillgång till 
+• alla säkerhetsorder för ordergivningssträckan
+• körplaner för alla tåg som ska trafikera ordergivningssträckan.
+1.2 KONTROLLDRIFTPLATSEN
+Kontrolldriftplats är den bevakade driftplats där säkerhetsordern gäller el-
+ler som närmast föregår den bevakningssträcka där säkerhetsordern gäller. 
+Tågklareraren för kontrolldriftplatsen ska kontrollera att tågets förare eller 
+spärrfärdens tillsyningsman har tagit emot säkerhetsordern innan färden 
+kommer in på den driftplats eller den bevakningssträcka där säkerhetsordern 
+gäller.
+Tågklareraren för kontrolldriftplatsen ska ha tillgång till samtliga säker-
+hetsorder som gäller den egna driftplatsen och de angränsande bevaknings-
+sträckorna.
+5917HMS Trafikledning – System H, M och S, I Ordergivning
+Ny kontrolldriftplats
+När en ny driftplats ska bli kontrolldriftplats gäller följande:
+1. Tågklareraren för den tidigare kontrolldriftplatsen ska kontakta tågkla-
+reraren för den nya kontrolldriftplatsen och underrätta hen om vilken 
+ordergivning som behöver kontrolleras. Tågklareraren för den nya 
+kontrolldriftplatsen ska dokumentera vilka säkerhetsorder som gäller 
+och båda tågklarerarna ska dokumentera överlämnandet. 
+2. Tågklareraren för den tidigare kontrolldriftplatsen ska kontakta tåg-
+klareraren för ordergivningsdriftplatsen och underrätta hen om vilken 
+den nya kontrolldriftplatsen är. Bägge parter ska dokumentera uppgif-
+ten om ny kontrolldriftplats.
+60  17HMS Trafikledning – System H, M och S, I Ordergivning
+2 Tillfällig körplan eller  
+inställt tåg
+När tågföljden ändras till följd av ett extratåg eller ett inställt tåg, ska tågleda-
+ren se till att tågklarerarna vid kontrolldriftplatserna och ordergivningsdrift-
+platserna får del av uppgifterna.
+2.1 TÅGLEDARENS ORDER OM TILLFÄLLIG KÖRPLAN ELLER INSTÄLLT 
+TÅG
+Järnvägsföretaget kan hos trafikledningen beställa en tillfällig körplan eller 
+begära att ett tåg ska ställas in. Om trafiksituationen och trafiksäkerheten 
+medger det får tågledaren göra en tillfällig körplan eller ställa in tåget på den 
+begärda sträckan.
+När det i system M ställs in ett tåg eller anordnas ett extratåg kan det kräva 
+ordergivning om kontrollmöten. Se även kapitlet Tågföljd och kontrollmöte.
+När tågledaren anordnar ett extratåg ska hen delge körplanen till tågklare-
+rarna för de driftplatser som ska vara bevakade för extratåget och berörda 
+ordergivningsdriftplatser.
+När tågledaren ställer in ett tåg ska hen delge säkerhetsordern om inställt tåg 
+till tågklarerarna för de bevakade driftplatser som tåget skulle ha trafikerat 
+och de berörda ordergivningsdriftplatserna.
+2.2 TÅGKLARERARENS KVITTERING 
+När tågklareraren tar emot en körplan för ett extratåg eller en order om ett 
+inställt tåg, ska hen dokumentera detta. Dokumentationen ska innehålla 
+tågets beteckning, vilken sträcka och vilket datum det gäller samt vilka 
+säkerhetsorder om kontrollmöten som körplanen anger. De dokumenterade 
+uppgifterna ska om möjligt kontrolleras av en annan tågklarerare. Den som 
+har gjort kontrollen ska snarast kvittera säkerhetsordern till tågledaren. In-
+frastrukturförvaltarens säkerhetsbestämmelser får medge att tågklareraren 
+inte behöver dokumentera uppgifterna.
+Kvitteringen av körplanen ska ha kommit in till tågledaren innan tågklarera-
+ren skickar iväg eller tar emot extratåget.
+Infrastrukturförvaltarens säkerhetsbestämmelser får ange att en tågklarerare 
+för en annan driftplats ska kvittera för en driftplats som är planenligt stän-
+digt obevakad. Infrastrukturförvaltarens säkerhetsbestämmelser får medge 
+att tågklareraren inte behöver kvittera de körplaner eller order om inställt 
+tåg som hen tar emot.
+6117HMS Trafikledning – System H, M och S, I Ordergivning
+2.3 TÅGLEDARENS KONTROLL AV TÅGKLARERARENS KVITTERING
+Tågledaren ska kontrollera att de tågklarerare som ska kvittera en körplan 
+för ett extratåg eller en order om ett inställt tåg kvitterar denna och att detta 
+görs i tid.
+62  17HMS Trafikledning – System H, M och S, I Ordergivning
+3  Säkerhetsorder
+Om förhållanden som har betydelse för trafiksäkerheten ändras, ska tågleda-
+ren och tågklarerarna samverka för att orderge förare av tåg och tillsynings-
+män för spärrfärder så att trafiksäkerheten kan upprätthållas.
+3.1 TÅGLEDARENS ÅTGÄRDER VID SÄKERHETSORDER
+När tågledaren tar emot en uppgift om en avvikelse från körplanen, en 
+avvikelse från linjeboken eller någon annan uppgift som har betydelse för 
+trafiksäkerheten, ska tågledaren utfärda de säkerhetsorder som krävs för att 
+upprätthålla trafiksäkerheten. Därefter ska tågledaren delge säkerhetsor-
+derna till tågklarerarna för ordergivningsdriftplatserna och kontrolldriftplat-
+serna.
+Tågledaren ska kontrollera att tågklarerarna kvitterar varje säkerhetsorder. 
+Om kvittering från någon tågklarerare inte når tågledaren (efter att tågklare-
+raren har fått rimlig tid att dokumentera och kontrollera införandet av säker-
+hetsordern), ska tågledaren kontakta tågklareraren och begära kvittering.
+3.2 TÅGKLARERARENS ÅTGÄRDER VID SÄKERHETSORDER
+När tågklareraren tar emot en säkerhetsorder ska hen kontrollera om hen 
+behöver orderge något tåg. Om det behövs ska tågklareraren dokumentera 
+i tågklarerardokumentationen vilka tåg som ska orderges. Tågklareraren 
+ska också dokumentera vilken ordergivning som krävs för spärrfärder. De 
+dokumenterade uppgifterna ska kontrolleras, om möjligt av en annan tågkla-
+rerare. Den som har gjort kontrollen ska snarast kvittera säkerhetsordern till 
+tågledaren. Kvitteringen ska innehålla säkerhetsorderns nummer eller dess 
+huvudsakliga innehåll.
+Om tågklareraren för en ordergivningsdriftplats inte kan delge en säkerhets-
+order till föraren för ett tåg, ska hen begära att tågklareraren för en annan 
+driftplats gör det. Denna begäran ska dokumenteras av båda tågklarerarna.
+En säkerhetsorder för ett tåg ska om möjligt delges föraren innan tåget når 
+kontrolldriftplatsen.
+När en tågklarerare har ordergivit föraren för tåget, ska tågklareraren under-
+rätta tågklareraren för kontrolldriftplatsen om detta. Det gäller oberoende av 
+om det är tågklareraren för ordergivningsdriftplatsen eller en tågklarerare 
+för en annan driftplats som har givit säkerhetsordern.
+6317HMS Trafikledning – System H, M och S, I Ordergivning
+Tågklareraren för kontrolldriftplatsen ska ha fått bekräftat att säkerhetsor-
+dern har givits innan tågklareraren ger föraren körtillstånd in till driftplatsen 
+eller till den bevakningssträcka där säkerhetsordern gäller.
+ 
+Tågklareraren för ordergivningsdriftplatsen
+• kontaktar tågklareraren för kontrolldriftplatsen och 
+ meddelar: Tåg 11 har delgivits säkerhetsorder xx
+• uppger sin signatur.
+Tågklareraren för kontrolldriftplatsen
+• repeterar och dokumenterar meddelandet
+• dokumenterar signaturen
+• uppger sin signatur.
+Tågklareraren för ordergivningsdriftplatsen
+• bekräftar att meddelandet är rätt uppfattat
+• dokumenterar signaturen.
+Tåg 11 är tågets beteckning.
+xx är säkerhetsorderns  
+nummer.
+64  17HMS Trafikledning – System H, M och S, I Ordergivning
+4 Tåg utan giltig tågorder
+Om en tågfärd behöver framföras utan giltig tågorder en viss sträcka, ska tåg-
+klareraren för den driftplats (A-stad) som tåget går från utan giltig tågorder 
+underrätta tågklarerarna för övriga driftplatser längs tågets färdväg och tåg-
+klareraren för ordergivningsdriftplatsen om att tåget saknar giltig tågorder. 
+Tågklareraren för ordergivningsdriftplatsen ska delge tågklareraren för A-
+stad de säkerhetsorder som gäller för tåget. Tågklarerarna ska dokumentera 
+uppgiften om att tåget framförs utan giltig tågorder.
+Om tågklareraren för A-stad underrättar tågklarerarna skriftligt ska dessa 
+kvittera underrättelsen.
+Tågklareraren för ordergivnings- respektive kontrolldriftplatsen ansvarar 
+för all tillkommande ordergivning till tåget för den sträcka som det framförs 
+utan giltig tågorder.
+ 
+Tågklareraren för A-stad
+• kontaktar tågklareraren för B-stad och meddelar:  
+Tåg 11 saknar giltig tågorder på sträckan A-stad till D-stad
+• uppger sin signatur.
+Tågklareraren för B-stad
+• repeterar och dokumenterar meddelandet
+• dokumenterar signaturen
+• uppger sin signatur.
+Tågklareraren för A-stad
+• bekräftar att meddelandet är rätt uppfattat
+• dokumenterar att tågklareraren för B-stad har fått 
+uppgifterna
+• dokumenterar signaturen.
+Tåg 11 är tågets beteckning.
+Tågets färdväg är A-stad 
+till D-stad. B-stad är en av 
+driftplatserna längs  
+färdvägen.
+6517HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+J Tågföljd och kontrollmöte
+Detta kapitel beskriver hur tågledare och tågklarerare hanterar 
+ändrade tågföljder och nya, flyttade och slopade kontrollmöten.
+Ett kontrollmöte innebär att tåget inte får lämna en driftplats 
+förrän föraren har kontrollerat att ett visst annat tåg i motsatt 
+riktning har kommit dit.
+66  17HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+1 Planerad och ändrad 
+trafikering
+Tåg ska ankomma till och avgå från driftplatser enligt en planerad tågföljd 
+som anges i en tågordning för driftplatsen.
+Tågklareraren ska underrätta tågledaren om avvikelser från den planerade 
+trafikeringen.
+1.1 KONTROLLMÖTE
+Ett tåg har kontrollmöte med ett mötande tåg om följande två förutsättningar 
+är uppfyllda:
+• Tåget ska ut på en sträcka i system M inom 60 minuter från det att det 
+mötande tåget har kommit in till driftplatsen från sträckan.
+• Tåget har inte haft kontrollmöte med det mötande tåget vid en tidigare 
+driftplats.
+Kontrollmöten anges i driftplatsens tågordning och tågens körplaner. De kan 
+också anges i säkerhetsorder.
+1.2 ÄNDRAD TÅGFÖLJD OCH ORDERGIVNING
+I system M ska tågledaren besluta om ändrad tågföljd, inställda tåg och 
+extratåg och ta hänsyn till följderna i form av flyttade, nya eller slopade kon-
+trollmöten. Tågledaren ska orderge de berörda tågklarerarna om kontrollmö-
+ten som avviker från körplaner och tågordning. I system H ska tågklareraren 
+besluta om ändrad tågföljd och meddela denna till andra berörda tågklare-
+rare.
+Om ändringen innebär en säkerhetsorder för ett tåg ska den i enlighet med 
+kapitlet Ordergivning så långt möjligt delges föraren innan tåget når kontroll-
+driftplatsen.
+6717HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+2 Nya, flyttade och slopade 
+kontrollmöten
+Nya, flyttade och slopade kontrollmöten kan uppkomma till följd av förse-
+nade tåg, tåg som går tidigare än planerat, tåg som ställs in på en hel sträcka 
+eller en delsträcka eller för att extratåg anordnas.
+Om den planerade trafikeringen ändras så att tiden mellan mötande tåg som 
+inte har planerade kontrollmöten med varandra blir 60 minuter eller mindre, 
+ska tågledaren orderge tågklareraren för den nya mötesdriftplatsen om nytt 
+kontrollmöte.
+Om den planerade trafikeringen ändras så att planerade kontrollmöten behö-
+ver flyttas från en driftplats till en annan, ska tågledaren orderge tågklarera-
+ren för den nya mötesdriftplatsen om flyttat kontrollmöte.
+2.1 TÅGKLARERARENS PÅMINNELSEÅTGÄRDER
+Tågklareraren ska ordna en påminnelse för att förhindra att ett tåg av misstag 
+ges körtillstånd innan dess förare har ordergivits om nya eller flyttade kon-
+trollmöten. Detta gör tågklareraren genom att spärra utfartssignalen eller 
+använda en påminnelseskylt på ställaren till utfartssignalen eller i K15-låset. 
+På de driftplatser som saknar utfartssignal ska tågklareraren fästa en påmin-
+nelseanordning på signalstaven eller handsignallyktan.
+Tågklareraren får inte ta bort påminnelsen förrän tågets förare har ordergi-
+vits, annat än tillfälligt om det krävs för att kunna ge körtillstånd till ett tåg på 
+en annan bevakningssträcka.
+2.2 EXTRATÅG
+Om ett extratåg ska anordnas kan det leda till nya kontrollmöten.
+Tågledarens och tågklarerarens åtgärder framgår av följande exempel.
+Exempel 
+Grundförutsättning: Tåg 14 har inga kontrollmöten angivna i sin körplan för 
+bevakningssträckan C-stad till A-stad.
+Ändrad trafikering: Ett extratåg (tåg 13) ska köras från A-stad till C-stad. Se 
+figur 1.
+68  17HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+Innebär för kontrollmöten: Tåg 13 och tåg 14 ska kontrollmöta varandra i 
+B-stad.
+Tågledaren ska i körplanen för extratåget (tåg 13) ange dess kontrollmöte 
+med tåg 14 i B-stad.
+Tågledaren ska orderge tågklareraren för B-stad om att tåg 14 ska kontroll-
+möta tåg 13 i B-stad, om inte tågledaren konstaterar att körplanen för tåg 14 
+innehåller en uppgift om kontrollmöte med tåg 13 i B-stad.
+Tågklareraren för B-stad ska antingen förvissa sig om att föraren av tåg 14 
+har ordergivits om det nya kontrollmötet i B-stad eller i samtal med föraren 
+konstatera att körplanen innehåller en uppgift om kontrollmöte med tåg 13 i 
+B-stad, annars ordna en påminnelse för tåg 14 enligt reglerna under rubriken 
+2.1. Tågklarerarens påminnelseåtgärder. Först därefter får tågklareraren för 
+B-stad göra en klartanmälan för tåg 13.
+2.3 INSTÄLLT TÅG
+Om ett tåg ställs in på en hel sträcka eller en delsträcka, kan det leda till att 
+planerade kontrollmöten ska slopas eller flyttas eller att ett nytt kontrollmöte 
+uppstår.
+Slopat kontrollmöte
+Om ett tåg (tåg 11) ställs in och ett annat tåg (tåg 12) har ett planerat kon-
+trollmöte med tåg 11 på en driftplats (B-stad), ska tågklareraren för B-stad 
+orderge föraren av tåg 12 om att kontrollmötet med tåg 11 ska slopas om inte 
+tågklareraren kan konstatera att körplanen för tåg 12 har uppdaterats så att 
+kontrollmötet har slopats.
+Nytt kontrollmöte
+Om ett tåg ställs in på en sträcka i början av den planerade färden kan det 
+leda till att ett nytt kontrollmöte uppkommer. Tågledarens och tågklarera-
+rens åtgärder framgår av följande exempel.
+  6968    69 17HMS Trafikledning - System H, M och S, J Tågföljd och kontrollmöte
+Figur 1. Ett extratåg leder till nya kontrollmöten.
+Innebär för kontrollmöten: Tåg 13 och tåg 14 ska kontrollmöta 
+varandra i B-stad.
+Tågledaren ska i körplanen för extratåget (tåg 13) ange dess kon-
+trollmöte med tåg 14 i B-stad.
+Tågledaren ska orderge tågklareraren för B-stad om att tåg 14 ska 
+kontrollmöta tåg 13 i B-stad, om inte tågledaren konstaterar att 
+körplanen för tåg 14 innehåller en uppgift om kontrollmöte med tåg 
+13 i B-stad.
+Tågklareraren för B-stad ska antingen förvissa sig om att föraren 
+av tåg 14 har ordergivits om det nya kontrollmötet i B-stad eller 
+ordna en påminnelse för tåg 14 enligt reglerna under rubriken 2.1. 
+Tågklarerarens påminnelseåtgärder. Först därefter får tågklareraren 
+för B-stad göra en klartanmälan för tåg 13.
+2.3 INSTÄLLT TÅG
+Om ett tåg ställs in på en hel sträcka eller en delsträcka, kan det 
+leda till att planerade kontrollmöten ska slopas eller flyttas eller att 
+ett nytt kontrollmöte uppstår.
+Slopat kontrollmöte
+Om ett tåg (tåg 11) ställs in och ett annat tåg (tåg 12) har ett planerat 
+kontrollmöte med tåg 11 på en driftplats (B-stad), ska tågklareraren 
+för B-stad orderge föraren av tåg 12 om att kontrollmötet med tåg 
+11 ska slopas om inte tågklareraren kan konstatera att körplanen för 
+tåg 12 har uppdaterats så att kontrollmötet har slopats.
+Nytt kontrollmöte
+Om ett tåg ställs in på en sträcka i början av den planerade färden 
+kan det leda till att ett nytt kontrollmöte uppkommer.
+Tågledarens och tågklarerarens åtgärder framgår av följande exem-
+pel.
+A-STAD
+B-STAD
+C-STAD
+14
+Figur 1. Ett extratåg leder till nya kontrollmöten.
+6917HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+Exempel 
+Grundförutsättning: Tåg 12 ska kontrollmöta tåg 11 i C-stad.
+Ändrad trafikering: Tåg 12 ställs in på bevakningssträckan C-stad till B-stad. 
+Se figur 2.
+  69  6917HMS Trafikledning - System H, M och S, J Tågföljd och kontrollmöte 
+Exempel
+Grundförutsättning: Tåg 12 ska kontrollmöta tåg 11 i C-stad.
+Ändrad trafikering: Tåg 12 ställs in på bevakningssträckan C-stad 
+till B-stad. Se figur 2.
+Figur 2. När tåg 12 ställs in flyttas tågets kontrollmöte från C-stad till B-stad.
+Innebär för kontrollmöten: Tåg 12 ska kontrollmöta tåg 11 i B-stad, 
+förutsatt att tåg 12 ska lämna B-stad inom 60 minuter från det att 
+tåg 11 har ankommit till B-stad.
+Tågledaren ska orderge tågklareraren för B-stad om att tåg 12 ska 
+kontrollmöta tåg 11 i B-stad, om inte tågledaren konstaterar att kör-
+planen för tåg 12 innehåller en uppgift om kontrollmöte med tåg 11 i 
+B-stad. Tågklareraren ska dokumentera och kvittera ordern.
+Tågklareraren för B-stad ska antingen förvissa sig om att föraren 
+av tåg 12 har ordergivits om det nya kontrollmötet i B-stad eller 
+ordna en påminnelse för tåg 12 enligt reglerna under rubriken 2.1. 
+Tågklarerarens påminnelseåtgärder. Först därefter får tågklareraren 
+för B-stad göra en klartanmälan för tåg 11.
+Flyttat kontrollmöte
+Om ett tåg ställs in på en sträcka i slutet av den planerade färden 
+kan det leda till att ett planerat kontrollmöte måste flyttas.
+Tågledarens och tågklarerarens åtgärder framgår av följande exem-
+pel.
+Exempel
+Grundförutsättning: Tåg 12 ska kontrollmöta tåg 11 i C-stad.
+Ändrad trafikering: Tåg 11 ställs in på bevakningssträckan B-stad till 
+C-stad. Se figur 3.
+A-STAD
+B-STAD
+C-STAD
+inställt
+1211
+Figur 2. När tåg 12 ställs in flyttas tågets kontrollmöte från C-stad till B-stad.
+Innebär för kontrollmöten: Tåg 12 ska kontrollmöta tåg 11 i B-stad, förutsatt 
+att tåg 12 ska lämna B-stad inom 60 minuter från det att tåg 11 har ankommit 
+till B-stad.
+Tågledaren ska orderge tågklareraren för B-stad om att tåg 12 ska kontroll-
+möta tåg 11 i B-stad, om inte tågledaren konstaterar att körplanen för tåg 12 
+innehåller en uppgift om kontrollmöte med tåg 11 i B-stad. Tågklareraren ska 
+dokumentera och kvittera ordern.
+Tågklareraren för B-stad ska antingen förvissa sig om att föraren av tåg 12 
+har ordergivits om det nya kontrollmötet i B-stad eller i samtal med föraren 
+konstatera att körplanen innehåller en uppgift om kontrollmöte med tåg 11 i 
+B-stad, annars ordna en påminnelse för tåg 12 enligt reglerna under rubriken 
+2.1. Tågklarerarens påminnelseåtgärder. Först därefter får tågklareraren för 
+B-stad göra en klartanmälan för tåg 11.
+Flyttat kontrollmöte
+Om ett tåg ställs in på en sträcka i slutet av den planerade färden kan det leda 
+till att ett planerat kontrollmöte måste flyttas.
+Tågledarens och tågklarerarens åtgärder framgår av följande exempel.
+Exempel 
+Grundförutsättning: Tåg 12 ska kontrollmöta tåg 11 i C-stad.
+70  17HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte   7170    71 17HMS Trafikledning - System H, M och S, J Tågföljd och kontrollmöte
+Figur 3. När tåg 11 ställs in flyttas kontrollmötet för tåg 12 från C-stad till B-stad.
+Innebär för kontrollmöten: Kontrollmötet för tåg 12 flyttas från 
+C-stad till B-stad, förutsatt att tåg 12 ska lämna B-stad inom 60 
+minuter från det att tåg 11 har ankommit till B-stad.
+Tågledaren ska orderge tågklarerarna för B-stad och för C-stad om 
+att tåg 12 ska kontrollmöta tåg 11 i B-stad i stället för i C-stad, om 
+inte tågledaren konstaterar att körplanen för tåg 12 innehåller en 
+uppgift om kontrollmöte med tåg 11 i B-stad. Inga påminnelseåtgär-
+der behövs.
+Om tågklareraren för C-stad har fått order om att tåg 12 ska kon-
+trollmöta tåg 11 i B-stad ska tågklareraren orderge föraren av tåg 12 
+om att kontrollmötet är flyttat till B-stad.
+2.4 TÅG SOM GÅR TIDIGARE ÄN PLANERAT
+Ett tåg får inte avgå tidigare än planerat om det skulle leda till ett 
+flyttat kontrollmöte.
+Om ett tåg skulle avgå tidigare än planerat utan att det uppstår nya 
+kontrollmöten får tågklareraren, i samråd med övriga tågklarerare 
+på tågets färdsträcka, besluta att tåget ska gå tidigare.
+Om ett tåg (tåg 12) avgår tidigare än planerat från en driftplats 
+(B-stad) och det leder till ett nytt kontrollmöte för tåg 12 i B-stad 
+gäller följande villkor: Endast om det mötande tåget (tåg 11) har 
+kommit till B-stad får tågledaren besluta att tåg 12 ska avgå tidigare. 
+Tågledaren ska orderge tågklareraren för B-stad om att tåg 12 ska 
+kontrollmöta tåg 11 i B-stad. Se figur 4.
+A-STAD
+B-STAD
+C-STAD
+12
+11
+inställt
+Figur 3. När tåg 11 ställs in flyttas kontrollmötet för tåg 12 från C-stad till B-stad.
+Ändrad trafikering: Tåg 11 ställs in på bevakningssträckan B-stad till C-stad. 
+Se figur 3.
+Innebär för kontrollmöten: Kontrollmötet för tåg 12 flyttas från C-stad till 
+B-stad, förutsatt att tåg 12 ska lämna B-stad inom 60 minuter från det att tåg 
+11 har ankommit till B-stad.
+Tågledaren ska orderge tågklarerarna för B-stad och för C-stad om att tåg 12 
+ska kontrollmöta tåg 11 i B-stad i stället för i C-stad, om inte tågledaren kon-
+staterar att körplanen för tåg 12 innehåller en uppgift om kontrollmöte med 
+tåg 11 i B-stad. Inga påminnelseåtgärder behövs.
+Om tågklareraren för C-stad har fått order om att tåg 12 ska kontrollmöta tåg 
+11 i B-stad ska tågklareraren orderge föraren av tåg 12 om att kontrollmötet är 
+flyttat till B-stad.
+2.4 TÅG SOM GÅR TIDIGARE ÄN PLANERAT
+Ett tåg får inte avgå tidigare än planerat om det skulle leda till ett flyttat 
+kontrollmöte.
+Om ett tåg skulle avgå tidigare än planerat utan att det uppstår nya kontroll-
+möten får tågklareraren, i samråd med övriga tågklarerare på tågets färd-
+sträcka, besluta att tåget ska gå tidigare.
+Om ett tåg (tåg 12) avgår tidigare än planerat från en driftplats (B-stad) och 
+det leder till ett nytt kontrollmöte för tåg 12 i B-stad gäller följande villkor: 
+Endast om det mötande tåget (tåg 11) har kommit till B-stad får tågledaren 
+  71  7117HMS Trafikledning - System H, M och S, J Tågföljd och kontrollmöte 
+Figur 4. Tågledaren ska invänta att tåg 11 har kommit till B-stad innan hen beslutar om att 
+tåg 12 får avgå tidigare än planerat, om tidigare avgång leder till ett nytt kontrollmöte för 
+tåg 12.
+2.5 FÖRSENAT TÅG
+Om ett tåg blir försenat kan det leda till att tågledaren måste or-
+derge om nya eller flyttade kontrollmöten.
+Nytt kontrollmöte
+Om ett tåg blir försenat kan det leda till att nya kontrollmöten 
+uppstår.
+Tågledarens och tågklarerarens åtgärder framgår av följande  
+exempel.
+Exempel
+Grundförutsättning: Tåg 12 ska lämna C-stad i riktning mot A-stad 
+mer än 60 minuter efter det att tåg 11 har avslutat sin färd i C-stad.
+Ändrad trafikering: Tåg 11 blir försenat och beräknas ankomma till 
+C-stad 60 minuter, eller mindre, innan tåg 12 ska avgå.
+Innebär för kontrollmöten: Tåg 12 ska kontrollmöta tåg 11 i C-stad.
+Tågledaren ska orderge tågklareraren för C-stad om att tåg 12 ska 
+kontrollmöta tåg 11 i C-stad.
+A-STAD
+11
+12
+B-STAD
+111009
+12 
+tidigt 
+Tågledaren
+• kontaktar tågklareraren för C-stad och meddelar: 
+Tåg 12 ska k-möta tåg 11 i C-stad
+• uppger sitt namn.
+Tågklareraren för C-stad
+• repeterar och dokumenterar ordern
+• dokumenterar namnet
+• uppger sin signatur.
+Figur 4. Tågledaren ska invänta att tåg 11 har kommit till B-stad innan hen beslutar om att tåg 12 får 
+avgå tidigare än planerat, om tidigare avgång leder till ett nytt kontrollmöte för tåg 12.
+7117HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+besluta att tåg 12 ska avgå tidigare. Tågledaren ska orderge tågklareraren för 
+B-stad om att tåg 12 ska kontrollmöta tåg 11 i B-stad. Se figur 4.
+2.5 FÖRSENAT TÅG
+Om ett tåg blir försenat kan det leda till att tågledaren måste orderge om nya 
+eller flyttade kontrollmöten.
+Nytt kontrollmöte
+Om ett tåg blir försenat kan det leda till att nya kontrollmöten uppstår.
+Tågledarens och tågklarerarens åtgärder framgår av följande exempel.
+Exempel 
+Grundförutsättning: Tåg 12 ska lämna C-stad i riktning mot A-stad mer än 60 
+minuter efter det att tåg 11 har avslutat sin färd i C-stad.
+Ändrad trafikering: Tåg 11 blir försenat och beräknas ankomma till C-stad 60 
+minuter, eller mindre, innan tåg 12 ska avgå.
+Innebär för kontrollmöten: Tåg 12 ska kontrollmöta tåg 11 i C-stad.
+ 
+Tågledaren
+• kontaktar tågklareraren för C-stad och meddelar:  
+Tåg 12 ska k-möta tåg 11 i C-stad
+• uppger sitt namn.
+Tågklareraren för C-stad
+• repeterar och dokumenterar ordern
+• dokumenterar namnet
+• uppger sin signatur.
+Tågledaren
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar ordergivningen och signaturen.
+Tågledaren ska orderge tågklareraren för C-stad om att tåg 12 ska kontroll-
+möta tåg 11 i C-stad.
+Innan tågklareraren för C-stad lämnar klart för tåg 11, eller om tåg 11 redan 
+finns på bevakningssträckan B-stad till C-stad, ska tågklareraren ordna en 
+påminnelse för tåg 12 enligt reglerna under rubriken 2.1. Tågklarerarens 
+72  17HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+påminnelseåtgärder. Påminnelsen ska finnas kvar till dess att föraren av tåg 12 
+har ordergivits om det nya kontrollmötet.
+Flyttat kontrollmöte 
+Om den planerade trafikeringen ändras så att ett planerat kontrollmöte behö-
+ver flyttas från en driftplats till en annan ska tågledaren orderge tågklarera-
+ren för den nya mötesdriftplatsen om att kontrollmötet flyttas.
+I många situationer där kontrollmöten flyttas för ett tåg kommer det att med-
+föra ett nytt eller flyttat kontrollmöte även för det mötande tåget.
+Tågledaren ska orderge tågklareraren för den nya mötesdriftplatsen om att 
+det försenade eller mest försenade tåget ska hållas kvar på driftplatsen och 
+där kontrollmöta det andra tåget. Tågklareraren för den nya mötesdriftplat-
+sen ska orderge tågklareraren för den tidigare mötesdriftplatsen om flyttat 
+kontrollmöte.
+Tågledarens och tågklarerarens åtgärder framgår av följande exempel.
+Exempel 
+Grundförutsättning: Tåg 12 ska kontrollmöta tåg 11 i C-stad.
+  73  7317HMS Trafikledning - System H, M och S, J Tågföljd och kontrollmöte 
+ 
+Figur 5. Försenade tåg kan leda till både nya och flyttade kontrollmöten.
+Innebär för kontrollmöten: Tåg 12 ska kontrollmöta tåg 11 i B-stad 
+i stället för C-stad och tåg 11 ska kontrollmöta tåg 12 i B-stad (nytt 
+kontrollmöte). Tågledaren beslutar om flyttat kontrollmöte och 
+orderger tågklareraren för B-stad om detta.
+Tågklareraren för B-stad ska antingen förvissa sig om att föraren av 
+tåg 11 har ordergivits om det nya kontrollmötet i B-stad eller ordna 
+en påminnelse för tåg 11 enligt reglerna under rubriken 2.1. Tågkla-
+rerarens påminnelseåtgärder. Därefter ska tågklareraren för B-stad 
+orderge tågklareraren för C-stad om att kontrollmötet för tåg 12 är 
+flyttat till B-stad.
+A-STAD
+B-STAD
+C-STAD
+14131211
+12
+11
+försenat 
+11
+Tågledaren
+• kontaktar tågklareraren för B-stad och meddelar: 
+Tåg 11 ska hållas kvar i B-stad och där k-möta tåg 12 
+Tåg 12 ska k-möta tåg 11 i B-stad. Tidigare mötesdriftplats är C-stad
+• uppger sitt namn.
+Tågklareraren för B-stad
+• repeterar och dokumenterar ordern
+• dokumenterar namnet
+• uppger sin signatur.
+Tågledaren
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar ordergivningen och signaturen.
+Figur 5. Försenade tåg kan leda till både nya och flyttade kontrollmöten.
+Ändrad trafikering: Tåg 11 blir försenat. Därför flyttas kontrollmötet till B-
+stad. Se figur 5.
+Innebär för kontrollmöten: Tåg 12 ska kontrollmöta tåg 11 i B-stad i stället 
+för C-stad och tåg 11 ska kontrollmöta tåg 12 i B-stad (nytt kontrollmöte). 
+7317HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+ 
+Tågledaren
+• kontaktar tågklareraren för B-stad och meddelar:  
+Tåg 11 ska hållas kvar i B-stad och där k-möta tåg 12  
+Tåg 12 ska k-möta tåg 11 i B-stad. Tidigare mötesdriftplats är 
+C-stad
+• uppger sitt namn.
+Tågklareraren för B-stad
+• repeterar och dokumenterar ordern
+• dokumenterar namnet
+• uppger sin signatur.
+Tågledaren
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar ordergivningen och signaturen.
+Tågledaren beslutar om flyttat kontrollmöte och orderger tågklareraren för 
+B-stad om detta.
+Tågklareraren för B-stad ska antingen förvissa sig om att föraren av tåg 11 har 
+ordergivits om det nya kontrollmötet i B-stad eller ordna en påminnelse för 
+tåg 11 enligt reglerna under rubriken 2.1. Tågklarerarens påminnelseåtgärder. 
+ 
+Tågklareraren för B-stad
+• kontaktar tågklareraren för C-stad och meddelar:  
+K-mötet för tåg 12 med tåg 11 är flyttat från C-stad till B-stad.
+• uppger sin signatur.
+Tågklareraren för C-stad
+• repeterar och dokumenterar ordern
+• dokumenterar signaturen
+• uppger sin signatur.
+Tågklareraren för B-stad
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar signaturen.
+74  17HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+Därefter ska tågklareraren för B-stad orderge tågklareraren för C-stad om att 
+kontrollmötet för tåg 12 är flyttat till B-stad.
+Om det finns bevakade driftplatser mellan B-stad och C-stad ska tågklarera-
+ren för B-stad även delge dessa ordern.
+Tågklareraren för C-stad ska orderge föraren för tåg 12 om flyttat kontroll-
+möte från C-stad till B-stad.
+När tågklareraren för B-stad gör en klartanmälan för tåg 12 ska tågklareraren 
+för B-stad meddela att tåg 11 har ordergivits om kontrollmöte eller att en 
+påminnelse har ordnats för tåg 11. Meddelandet får lämnas antingen muntligt 
+eller elektroniskt på formulär som infrastrukturförvaltaren har fastställt. 
+Tågklareraren för C-stad får inte godta klartanmälan om den inte följs av 
+ 
+Tågklareraren för B-stad
+• dokumenterar att det är klart för tåg 12
+• kontaktar tågklareraren för C-stad och meddelar:  
+Tåg 11 har fått order om k-möte 
+alternativt  
+Påminnelse ordnad för tåg 11  
+samt  
+Klart för tåg 12 till B-stad
+• uppger sin signatur.
+Tågklareraren för C-stad
+• repeterar och dokumenterar besked om ordergiv-
+ning eller påminnelse och om klartanmälan
+• dokumenterar signaturen
+• uppger sin signatur.
+Tågklareraren för B-stad
+• bekräftar att klartanmälan är rätt uppfattad
+• dokumenterar signaturen.
+ett besked om att tåg 11 har ordergivits eller att en påminnelse för tåg 11 har 
+ordnats.
+Om det finns en eller flera bevakade driftplatser mellan B-stad och C-stad, 
+7517HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+vänder sig tågklareraren för B-stad till tågklareraren för den närmaste beva-
+kade driftplatsen i riktning mot C-stad.
+Nytt och flyttat kontrollmöte
+Om ett tåg blir försenat och detta leder till att tågföljden ändraspå någon 
+driftplats och nya kontrollmöten uppstår, ska det nya kontrollmötet anord-
+nas i två steg (se figur 6). Steg 1 innebär att ett nytt (fiktivt) kontrollmöte 
+anordnas på den driftplats där mötet mellan tågen först skulle ha inträffat 
+Figur 6. En smärre försening av tåg 11 skulle först ha lett till ett kontrollmöte för tåg 12 i C-stad. Därför 
+anordnas ett nytt fiktivt kontrollmöte där. Sedan flyttas det till B-stad.
+  75  7517HMS Trafikledning - System H, M och S, J Tågföljd och kontrollmöte 
+Om det finns en eller flera bevakade driftplatser mellan B-stad och 
+C-stad, vänder sig tågklareraren för B-stad till tågklareraren för 
+den närmaste bevakade driftplatsen i riktning mot C-stad.
+Nytt och flyttat kontrollmöte
+Om ett tåg blir försenat och detta leder till att tågföljden ändras
+på någon driftplats och nya kontrollmöten uppstår, ska det nya kon-
+trollmötet anordnas i två steg (se figur 6). Steg 1 innebär att ett nytt 
+(fiktivt) kontrollmöte anordnas på den driftplats där mötet mellan 
+tågen först skulle ha inträffat om förseningen hade utvecklats suc-
+cessivt. Steg 2 innebär att det anordnade kontrollmötet flyttas till 
+den driftplats där mötet ska äga rum.
+Figur 6. En smärre försening av tåg 11 skulle först ha lett till ett kontrollmöte för tåg 12 i 
+C-stad. Därför anordnas ett nytt fiktivt kontrollmöte där. Sedan flyttas det till B-stad.
+Tågledarens och tågklarerarens åtgärder framgår av följande exem-
+pel.
+Exempel 
+Grundförutsättning: Inget av tågen 11 eller 12 ska ha kontrollmöte.
+Ändrad trafikering: Tåg 11 blir försenat, varför tågen ska ha kon-
+trollmöte i B-stad. Se figur 7.
+Tågklareraren för C-stad
+• repeterar och dokumenterar besked om order-
+givning eller påminnelse och om klartanmälan
+• dokumenterar signaturen
+• uppger sin signatur.
+ Tågklareraren för B-stad
+• bekräftar att klartanmälan är rätt uppfattad
+• dokumenterar signaturen.
+A-STAD
+B-STAD
+C-STAD
+16151411
+12
+11
+försenat 
+11
+försenat 
+11
+om förseningen hade utvecklats successivt. Steg 2 innebär att det anordnade 
+kontrollmötet flyttas till den driftplats där mötet ska äga rum.
+Tågledarens och tågklarerarens åtgärder framgår av följande exempel.
+Exempel 
+Grundförutsättning: Inget av tågen 11 eller 12 ska ha kontrollmöte. Ändrad 
+Figur 7. Förseningen av tåg 11 leder till att både tåg 11 och tåg 12 får kontrollmöte i B-stad.
+  7776    77 17HMS Trafikledning - System H, M och S, J Tågföljd och kontrollmöte
+Figur 7. Förseningen av tåg 11 leder till att både tåg 11 och tåg 12 får kontrollmöte i B-stad.
+Innebär för kontrollmöten: Tåg 12 ska kontrollmöta tåg 11 i B-stad 
+(nytt och flyttat kontrollmöte) och tåg 11 ska kontrollmöta tåg 12 i 
+B-stad (nytt kontrollmöte).
+Tågledaren ska orderge tågklareraren för C-stad om att tåg 12 ska 
+kontrollmöta tåg 11 i C-stad.
+Därefter beslutar tågledaren om flyttat kontrollmöte till B-stad och 
+orderger tågklareraren för B-stad om detta.
+Tågledaren
+• kontaktar tågklareraren för C-stad och meddelar: 
+Tåg 12 ska k-möta tåg 11 i C-stad
+• uppger sitt namn.
+Tågklareraren för C-stad
+• repeterar och dokumenterar ordern
+• dokumenterar tågledarens namn
+• uppger sin signatur.
+A-STAD
+B-STAD
+C-STAD
+18171611
+12
+11
+försenat 
+11
+Tågledaren
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar ordergivningen och signaturen.
+trafikering: Tåg 11 blir försenat, varför tågen ska ha kontrollmöte i B-stad. Se 
+figur 7.
+Innebär för kontrollmöten: Tåg 12 ska kontrollmöta tåg 11 i B-stad (nytt och 
+flyttat kontrollmöte) och tåg 11 ska kontrollmöta tåg 12 i B-stad (nytt kon-
+trollmöte).
+76  17HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+ 
+Tågledaren
+• kontaktar tågklareraren för C-stad och meddelar:  
+Tåg 12 ska k-möta tåg 11 i C-stad
+• uppger sitt namn.
+Tågklareraren för C-stad
+• repeterar och dokumenterar ordern
+• dokumenterar tågledarens namn
+• uppger sin signatur.
+Tågledaren
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar ordergivningen och signaturen.
+Tågledaren ska orderge tågklareraren för C-stad om att tåg 12 ska kontroll-
+möta tåg 11 i C-stad.
+ 
+Tågledaren
+• kontaktar tågklareraren för B-stad och meddelar:  
+Tåg 11 ska hållas kvar i B-stad och där k-möta tåg 12  
+Tåg 12 ska k-möta tåg 11 i B-stad. Tidigare mötesdriftplats är 
+C-stad
+• uppger sitt namn.
+Tågklareraren för B-stad
+• repeterar och dokumenterar ordern
+• dokumenterar tågledarens namn
+• uppger sin signatur.
+Tågledaren
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar ordergivningen och signaturen.
+Därefter beslutar tågledaren om flyttat kontrollmöte till B-stad och orderger 
+tågklareraren för B-stad om detta.
+Tågklareraren för B-stad ska antingen förvissa sig om att föraren av tåg 11 har 
+ordergivits om det nya kontrollmötet i B-stad eller ordna en påminnelse för 
+tåg 11 enligt reglerna under rubriken 2.1. Tågklarerarens påminnelseåtgärder. 
+7717HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+ 
+Tågklareraren för B-stad
+• kontaktar tågklareraren för C-stad och meddelar:  
+K-mötet för tåg 12 med tåg 11 är flyttat från C-stad till B-stad
+• uppger sin signatur.
+Därefter ska tågklareraren för B-stad orderge tågklareraren för C-stad om att 
+kontrollmötet för tåg 12 är flyttat till B-stad.
+ 
+Tågklareraren för C-stad
+• repeterar och dokumenterar ordern
+• dokumenterar signaturen
+• uppger sin signatur.
+Tågklareraren för B-stad
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar signaturen.
+Om det finns bevakade driftplatser mellan B-stad och C-stad ska även tågkla-
+rerarna där delges ordern.
+Tågklareraren för C-stad ska orderge föraren för tåg 12 om flyttat kontroll-
+möte från C-stad till B-stad.
+När tågklareraren för B-stad gör en klartanmälan för tåg 12, ska tågklarera-
+ren för B-stad meddela att tåg 11 har ordergivits om kontrollmöte eller att en 
+påminnelse har ordnats för tåg 11. Meddelandet får lämnas antingen muntligt 
+eller elektroniskt på formulär som infrastrukturförvaltaren har fastställt. 
+Tågklareraren för C-stad får inte godta klartanmälan om den inte följs av 
+78  17HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+ 
+Tågklareraren för B-stad
+• dokumenterar att det är klart för tåg 12
+• kontaktar tågklareraren för C-stad och meddelar:  
+Tåg 11 har fått order om k-möte 
+alternativt 
+Påminnelse ordnad för tåg 11  
+samt  
+Klart för tåg 12
+• uppger sin signatur.
+Tågklareraren för C-stad
+• repeterar och dokumenterar besked om ordergiv-
+ning eller påminnelse och om klartanmälan
+• dokumenterar signaturen
+• uppger sin signatur.
+Tågklareraren för B-stad
+• bekräftar att klartanmälan är rätt uppfattad
+• dokumenterar signaturen.
+ett besked om att tåg 11 har ordergivits eller att en påminnelse för tåg 11 har 
+ordnats.
+Om det finns en eller flera bevakade driftplatser mellan B-stad och C-stad, 
+7917HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+3 Särfall
+3.1 PLANERAD MÖTESDRIFTPLATS ÄR OBEVAKAD
+Om den avsedda mötesdriftplatsen inte kan bevakas för det planerade mötet, 
+måste kontrollmötet flyttas.
+Tågledarens och tågklarerarens åtgärder framgår av följande exempel.
+Exempel 
+Grundförutsättning: Tåg 11 och tåg 12 ska kontrollmöta varandra på driftplats 
+B-stad.
+Ändrad förutsättning: B-stad är oplanerat obevakad. Se figur 8.
+Figur 8. Om ett möte har planerats till en driftplats som sedan visar sig vara obevakad måste kontroll-
+mötet flyttas till en annan driftplats.
+Innebär för kontrollmöten: Tågen måste kontrollmötas på en annan driftplats 
+(A-stad eller C-stad). I detta exempel väljer tågledaren A-stad.
+Tågledaren ska orderge tågklarerarna för A-stad och C-stad om att B-stad är 
+obevakad.
+Tågledaren ska orderge tågklareraren för A-stad om att tåg 11 ska kontroll-
+möta tåg 12 i A-stad i stället för B-stad.
+För att förhindra att tåg 11 av misstag får körtillstånd i A-stad innan föraren 
+har ordergivits om flyttat kontrollmöte ska tågklareraren för A-stad ordna en 
+påminnelse enligt reglerna under rubriken 2.1. Tågklarerarens påminnelseåt-
+gärder.
+  79  7917HMS Trafikledning - System H, M och S, J Tågföljd och kontrollmöte 
+3 Särfall
+3.1 PLANERAD MÖTESDRIFTPLATS ÄR OBEVAKAD
+Om den avsedda mötesdriftplatsen inte kan bevakas för det plane-
+rade mötet, måste kontrollmötet flyttas.
+Tågledarens och tågklarerarens åtgärder framgår av följande exem-
+pel.
+Exempel
+Grundförutsättning: Tåg 11 och tåg 12 ska kontrollmöta varandra på 
+driftplats B-stad.
+Ändrad förutsättning: B-stad är oplanerat obevakad. Se figur 8.
+Figur 8. Om ett möte har planerats till en driftplats som sedan visar sig vara obevakad 
+måste kontrollmötet flyttas till en annan driftplats.
+Innebär för kontrollmöten: Tågen måste kontrollmötas på en annan 
+driftplats (A-stad eller C-stad). I detta exempel väljer tågledaren 
+A-stad.
+Tågledaren ska orderge tågklarerarna för A-stad och C-stad om att 
+B-stad är obevakad.
+Tågledaren ska orderge tågklareraren för A-stad om att tåg 11 ska 
+kontrollmöta tåg 12 i A-stad i stället för B-stad.
+För att förhindra att tåg 11 av misstag får körtillstånd i A-stad innan 
+föraren har ordergivits om flyttat kontrollmöte ska tågklareraren 
+för A-stad ordna en påminnelse enligt reglerna under rubriken 2.1. 
+A-STAD
+B-STAD
+C-STAD
+18171611
+12
+11obevakad
+försenat 
+11
+80  17HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+Genom att dokumentera signaturen dokumenterar tågklareraren för A-stad 
+att hen har tagit emot ordern.
+Tågklareraren för C-stad ska orderge föraren för tåg 12 om flyttat kontroll-
+möte från B-stad till A-stad.
+När tågklareraren för A-stad gör en klartanmälan för tåg 12 ska tågklareraren 
+för A-stad meddela att tåg 11 har ordergivits om kontrollmöte eller att en 
+påminnelse har ordnats för tåg 11. Meddelandet får lämnas antingen muntligt 
+eller elektroniskt på formulär som infrastrukturförvaltaren har fastställt. 
+Tågklareraren för C-stad får inte godta klartanmälan om den inte följs av 
+ett besked om att tåg 11 har ordergivits eller att en påminnelse för tåg 11 har 
+ordnats.
+ 
+Tågklareraren för A-stad
+• kontaktar tågklareraren för C-stad och meddelar:  
+K-mötet för tåg 12 med tåg 11 är flyttat från B-stad till A-stad.
+• uppger sin signatur.
+Tågklareraren för C-stad
+• repeterar och dokumenterar ordern
+• dokumenterar signaturen
+• uppger sin signatur.
+Tågklareraren för A-stad
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar signaturen.
+Tågklarerarens påminnelseåtgärder
+Sedan tågklareraren för A-stad antingen har dokumenterat att tåg 11 har 
+ordergivits eller utfört påminnelseåtgärder för att förhindra att tåg 11 av 
+misstag får körtillstånd i A-stad, ska tågklareraren för A-stad utfärda en order 
+om flyttat kontrollmöte för tåg 12 och delge den till C-stad.
+8117HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+ 
+Tågklareraren för A-stad
+• dokumenterar att det är klart för tåg 12
+• kontaktar tågklareraren för C-stad och meddelar: 
+Tåg 11 har fått order om k-möte 
+alternativt 
+Påminnelse ordnad för tåg 11 
+samt 
+Klart för tåg 12 till A-stad
+• uppger sin signatur.
+Tågklareraren för C-stad
+• repeterar och dokumenterar besked om ordergivning 
+eller påminnelse och om klartanmälan
+• dokumenterar signaturen
+• uppger sin signatur.
+Tågklareraren för A-stad
+• bekräftar att ordern är rätt uppfattad
+• dokumenterar signaturen.
+82  17HMS Trafikledning – System H, M och S, J Tågföljd och kontrollmöte
+8317HMS Trafikledning – System H, M och S, K Tåganmälan
+K Tåganmälan
+Tåganmälan används för att reservera en bevakningssträcka för 
+en tågfärd i system M.
+Tåganmälan utväxlas mellan tågklarerarna för de två driftplat-ser 
+som avgränsar bevakningssträckan.
+I en tåganmälan ingår klartanmälan, utanmälan och inanmälan. 
+Då-klart-anmälan är en variant av klartanmälan som bara får an-
+vändas för de driftplatser som anges i infrastrukturförvaltarens 
+säkerhetsbestämmelser.
+En tåganmälan får utföras muntligt eller elektroniskt. 
+I detta kapitel betecknar tåg 11 ett tåg som ska gå från en beva-
+kad driftplats A-stad till nästa bevakade driftplats B-stad, och 
+tåg 12 betecknar i avsnittet om då-klart-anmälan ett tåg som ska 
+gå från B-stad till A-stad före tåg 11. 
+84  17HMS Trafikledning – System H, M och S, K Tåganmälan
+1 Dokumentation
+En tåganmälan ska dokumenteras och innehålla följande uppgifter:
+• bevakningssträckans gränsdriftplatser
+• datum
+• tågets beteckning
+• vilket moment i tåganmälan det gäller
+• vilka tågklarerare som utväxlar tåganmälan
+• eventuell uppgift om att tåg 11 medför K16-nyckel 
+• eventuell uppgift om att tåg 11 har pålok
+• eventuell uppgift om återlämnad K16-nyckel för tåg 11
+• eventuell uppgift om att tåg 11:s pålok har kommit in.
+8517HMS Trafikledning – System H, M och S, K Tåganmälan
+2 Klartanmälan
+Innan tågklareraren för A-stad får ge körtillstånd till tåg 11 från A-stad till 
+B-stad, ska tågklareraren för B-stad ha lämnat en klartanmälan för tåg 11. 
+Tågklareraren för B-stad ska förvissa sig om att bevakningssträckan är fri 
+från tågfärd och att den inte är avspärrad innan hen lämnar en klartanmälan 
+för tåg 11. 
+Muntlig klartanmälan formuleras enligt följande exempel: Klart för tåg 11 till 
+B-stad.
+86  17HMS Trafikledning – System H, M och S, K Tåganmälan
+3 Utanmälan
+Tågklareraren för A-stad ska snarast lämna en utanmälan till tågklareraren 
+för B-stad när tåg 11 har avgått från A-stad.
+Muntlig utanmälan formuleras enligt följande exempel:  
+Tåg 11 ut från A-stad klockan ...  
+Om ett pålok ska medfölja tåg 11 formuleras utanmälan enligt följande exem-
+pel:  
+Tåg 11 med pålok ut från A-stad till B-stad klockan ...  
+eller 
+Tåg 11 med pålok ut från A-stad till x klockan ... (där x är en identifierbar 
+punkt på bevakningssträckan).
+8717HMS Trafikledning – System H, M och S, K Tåganmälan
+4 Inanmälan
+När tåg 11 har kommit in till B-stad ska tågklareraren för B-stad snarast läm-
+na en inanmälan till tågklareraren för A-stad. Innan tågklareraren för B-stad 
+lämnar inanmälan ska tågklareraren försäkra sig om att tågsättet i sin helhet, 
+inklusive eventuellt pålok, befinner sig inom driftplatsen B-stads gränser. 
+Hur detta görs beror på om B-stad är lokalbevakad eller fjärrbevakad.
+Om B-stad är lokalbevakad ska tågklareraren för B-stad försäkra sig om att 
+tåg 11 har inkommit på något av följande sätt:
+• granska ställverkets indikeringar
+• iaktta tågsättets läge på driftplatsen
+• ta emot förarens ankomstanmälan.
+Om B-stad är fjärrbevakad ska tågklareraren för B-stad försäkra sig om att 
+tåg 11 har inkommit på något av följande sätt:
+• granska tåg-in-utrustningens indikering
+• ta emot förarens ankomstanmälan.
+Om utanmälan för tåg 11 anger att föraren medför en K16-nyckel ska tåg-
+klareraren för B-stad även försäkra sig om att K16-nyckeln har återlämnats 
+innan tågklareraren får göra en inanmälan. 
+Muntlig inanmälan formuleras enligt följande exempel: Tåg 11 in till B-stad 
+klockan ... 
+Om ett pålok medföljer tåg 11 till B-stad lyder inanmälan: Tåg 11 med pålok in 
+till B-stad klockan ...
+88  17HMS Trafikledning – System H, M och S, K Tåganmälan
+5 Då-klart-anmälan
+Då-klart-anmälan är en villkorad klartanmälan och innebär att tågklareraren 
+för B-stad lämnar klart för tåg 11 redan innan tåg 12 har inkommit till A-stad.
+Då-klart-anmälan får endast användas för de driftplatser som infrastruktur-
+förvaltaren har beslutat. Vid en då-klart-anmälan får tåg 12 inte ha pålok och 
+inte medföra en K16-nyckel.
+Tågklareraren för B-stad ska förvissa sig om att bevakningssträckan endast 
+är upplåten för tåg 12 och att den inte är avspärrad, innan hen lämnar en då-
+klart-anmälan för tåg 11.
+Då-klart-anmälan för tåg 11 ska lämnas efter utanmälan för tåg 12. 
+Muntlig då-klart-anmälan formuleras enligt följande exempel:  
+Då tåg 12 har kommit in är det klart för tåg 11 till B-stad.
+8917HMS Trafikledning – System H, M och S, K Tåganmälan
+6 Särfall
+6.1 ÅTERKALLA TÅGANMÄLAN
+Tågklareraren kan behöva återkalla en klartanmälan, då-klart-anmälan eller 
+utanmälan. En klartanmälan återkallas antingen innan körtillståndet har 
+givits eller när körtillståndet har upphört att gälla.
+Om klartanmälan, då-klart-anmälan eller utanmälan har gjorts elektroniskt 
+ska återkallandet göras både elektroniskt och muntligt.
+Muntligt återkallande av klartanmälan formuleras enligt följande exempel: 
+Klartanmälan för tåg 11 till B-stad återkallas.
+Muntligt återkallande av då-klart-anmälan formuleras enligt följande exem-
+pel: Då-klart-anmälan för tåg 11 till B-stad återkallas.
+Muntligt återkallande av utanmälan formuleras enligt följande exempel:  
+Utanmälan för tåg 11 från A-stad återkallas eller Utanmälan för tåg 11 med 
+pålok från A-stad återkallas.
+6.2 TÅGANMÄLAN VID SPÄRRFÄRD MED HJÄLPFORDON 
+Om tåg 11:s tågsätt förs in till B-stad, samlat eller i delar, anses det ha gått 
+sträckan A-stad till B-stad. Tågklareraren för B-stad lämnar inanmälan när 
+hela tågsättet har kommit in till B-stad.
+Om hela eller delar av tåg 11:s tågsätt förs tillbaka in till A-stad anses det inte 
+ha gått sträckan A-stad till B-stad. Tågklareraren för A-stad återkallar utan-
+mälan när hela tågsättet har förts undan från bevakningssträckan.
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

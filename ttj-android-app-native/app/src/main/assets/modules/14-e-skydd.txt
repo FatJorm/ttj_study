@@ -1,0 +1,21 @@
+Modul 14 – E-skydd – system E2, H, M och S – giltig från 1 juni 2023
+
+1. Vad är syftet med E-skydd?
+	a. Att hindra spårfordon med uppfälld strömavtagare från att leda spänning till en kontaktledningssektion där arbete pågår. E-skydd förekommer inte i system E3.
+2. Vilka rörelser får inte förekomma inom E-skyddsområdet?
+	a. Tågfärder får inte förekomma. Spärrfärd eller växling kan förekomma efter samråd.
+3. Vilket spår får omfattas och vad ska arbetsplanen ange?
+	a. Endast huvudspår. Planen anger berörda driftplatser, bevakningssträckor och spår, gränspunkter samt start- och sluttid.
+	b. I förekommande fall anges kopplingsledare, driftorder, planerade arbetsuppehåll och kontakttågklarerare.
+4. Vilket ansvar har tillsyningsmannen?
+	a. Ansvarar för trafiksäkerheten och samordnar den med kopplingsledarens elsäkerhetsåtgärder samt sköter kontakterna med tågklareraren, kopplingsledaren och andra tillsyningsmän.
+5. Vad ska samråden särskilt hantera?
+	a. Trafikverksamheternas art, position och sluttid, risk för spänningsöverbryggning, farbarhet, vägskydd och andra trafiksäkerhetsfrågor. Samrådet dokumenteras.
+6. Vad stämmer tillsyningsmannen av med tågklareraren före start?
+	a. Att arbetsplanerna överensstämmer, berörda spår och gränspunkter är entydiga och området kan upplåtas. Gränspunkter får inte ändras utan ny planering.
+7. När får E-skyddet starta?
+	a. Omedelbart före start begär tillsyningsmannen starttillstånd. Om en växling eller spärrfärd berör området krävs samråd innan E-skyddet anordnas.
+8. Vilket besked krävs från kopplingsledaren före avslut?
+	a. Tillsyningsmannen ska ha fått och dokumenterat besked om att fordon med uppfälld strömavtagare får köras på de berörda spåren.
+9. Hur avslutas E-skyddet?
+	a. Tillsyningsmannen gör avslutsanmälan. Tågklareraren repeterar och dokumenterar den och häver avspärrningen om ingen annan trafikverksamhet pågår. Kvarstående brister hindrar avslut.

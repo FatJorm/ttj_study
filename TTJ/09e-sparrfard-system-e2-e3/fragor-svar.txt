@@ -1,0 +1,58 @@
+Modul 9E – Spärrfärd – System E2 och E3
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad är en spärrfärd?
+	a. Trafikverksamhet som möjliggör rörelser i valfri riktning på den sträcka som upplåtits för spärrfärden.
+	b. Den kan omfatta både storfordon och småfordon.
+2. Vad används främst en spärrfärd till?
+	a. Transporter i samband med arbeten.
+	b. Transport från driftplats till linje och tillbaka.
+	c. Transport som börjar eller slutar på linjen.
+	d. Vissa arbeten får bedrivas på spärrfärdssträckan.
+3. Hur anordnas en spärrfärd?
+	a. Tågklareraren avspärrar bevakningssträckan så att tåg inte får körtillstånd in mot spärrfärden.
+4. Hur planeras och hur lång får sträckan vara?
+	a. Järnvägsföretaget gör körplan i förväg som trafikledningen godkänner.
+	b. Akut planering kan ske som direktplanerad spärrfärd.
+	c. Sträckan får högst omfatta en bevakningssträcka.
+5. Vilka uppgifter ska körplanen innehålla?
+	a. Berörd bevakningssträcka och spår.
+	b. Gränspunkter.
+	c. Start- och slutplats samt start- och sluttid.
+	d. Småfordon eller enbart småfordon.
+	e. Om tillsyningsmannen även är förare.
+	f. Om resande ska medfölja.
+6. Hur beräknas planerad körtid?
+	a. Säkrad rörelse: minst 1 minut per kilometer.
+	b. Siktrörelse: minst 2 minuter per kilometer.
+7. Vilka roller ansvarar för spärrfärden?
+	a. Järnvägsföretaget utser tillsyningsman som ansvarar för trafiksäkerheten och kontakten med tågklareraren.
+	b. Föraren framför spärrfärdssättet.
+	c. Föraren får vara tillsyningsman om hen har uppsikt i rörelseriktningen.
+8. Hur ska spärrfärdssträckan avgränsas?
+	a. Gränspunkter ska vara entydiga.
+	b. I E-system får de endast utgöras av intilliggande driftplatsers infartstavlor.
+	c. Körplanen ska ange berört spår.
+9. Vilka grundläggande fordonsskontroller gäller?
+	a. Tillsyningsmannen ansvarar för löpduglighet, sammansättning, bromsfunktion och ljud-/ljussignaler.
+	b. Föraren kontrollerar att drivfordonet får gå på sträckan, radiokontakt finns, tågskyddsystemet är rätt inställt och bromsen fungerar.
+10. När krävs specialtransportstillstånd?
+	a. När fordon överskrider lastprofil, tillåten axellast eller hastighetsbegränsning med hänsyn till axellast på sträckan.
+11. Vad ska kontrolleras vid iordningställande?
+	a. Rätt sammansättning och koppling.
+	b. Fordon och laster.
+	c. Slutsignal vid nattsignaler.
+	d. Upprättade tågsättsuppgifter och bromsprov enligt modul 11.
+12. Hur fastställs spärrfärdssättets största tillåtna hastighet?
+	a. Högst 70 km/tim.
+	b. Den lägsta av det värdet, drivfordonets hastighet, långsammaste fordonets hastighet, bromsförmåga, axellast och säkerhetsordervärde.
+	c. Matning i tågskyddsystemet görs innan start och vid ändrade förutsättningar där systemet kräver det.
+13. Hur får en spärrfärd framföras på spärrfärdssträckan?
+	a. Med tekniskt körbesked eller driftläge skiftning.
+	b. Med tekniskt körbesked får den inte köras i valfri riktning utan i aktuell tågvägs riktning.
+14. När får resande medfölja?
+	a. Normalt inte.
+	b. Endast undantag med infrastrukturförvaltaren medges och villkoren i systemreglerna ska vara uppfyllda.
+15. Hur avslutas spärrfärden på linjen?
+	a. Tillsyningsmannen ska se till att fordon inte står i bevakningssträckans huvudspår.
+	b. Fordonen ska vara hinderfria och säkrade mot rullning enligt modul 11.
+	c. Avslutsanmälan görs till aktuell driftplats/tågklarerare enligt systemets regler.

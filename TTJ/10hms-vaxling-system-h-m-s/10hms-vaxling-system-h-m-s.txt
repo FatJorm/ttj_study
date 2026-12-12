@@ -1,0 +1,1113 @@
+Trafikbestämmelser för järnväg
+Modul 10HMS
+Växling – System H, M och S
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+2  
+10HMS Växling – System H, M och S
+TDOK 2016:0051 – Modul 10HMS Växling - System H, M och S, version 8
+3
+10HMS Växling – System H, M och S
+Innehåll
+Inledning 5
+A Gemensamma regler för system H, M och S 7
+1 Planera växling 8
+1.1 VÄXLINGSPLANEN 8
+1.2 VÄXLINGENS TILLSYNINGSMAN, FÖRARE OCH SIGNALGIVARE 8
+1.3 VÄXLINGSOMRÅDE 9
+1.4 GRUNDLÄGGANDE KRAV PÅ FORDON 10
+2 Anordna växling 11
+2.1 SAMTIDIGA TRAFIKVERKSAMHETER 11
+2.2 MUNTLIG ÖVERENSKOMMELSE 11
+2.3 SAMRÅD 12
+2.4 STARTTILLSTÅND 13
+3 Genomföra växling 17
+3.1 VÄXLINGENS STÖRSTA TILLÅTNA HASTIGHET 17
+3.2 IGÅNGSÄTTNING 17
+3.3 UPPSIKT I RÖRELSERIKTNINGEN 17
+3.4 PASSAGE AV PLANKORSNINGAR, PLATTFORMSÖVERGÅNGAR  
+ OCH NEDSÄNKTA SPÅR 18
+3.5 TILLSYNINGSMANNENS NÄRVARO 19
+3.6 TILLSYNINGSMANNENS ÅTGÄRDER VID VÄXLING MED SMÅFORDON 19
+3.7 SKJUTSNING OCH SLÄPPNING 19
+3.8 OMLÄGGNING AV VÄXLAR OCH SPÅRSPÄRRAR 21
+3.9 TILLFÄLLIG UPPSTÄLLNING AV SPÅRFORDON 22
+4 Avsluta växling 23
+4.1 AVSLUTA VÄXLING PÅ BEVAKAD DRIFTPLATS 23
+4.2 AVSLUTA VÄXLING PÅ LINJEPLATS 23
+4.3 AVSLUTSANMÄLAN 24
+5 Särfall 25
+5.1 VÄXLING PÅ SIDOSPÅR 25
+5.2 PASSAGE AV HUVUDSIGNALER VID VÄXLING 25
+5.3 DVÄRGSIGNAL ELLER STOPPLYKTA SOM VISAR ”STOPP” 27
+5.4 OBEHÖRIG PASSAGE AV SIGNAL SOM VISAR ”STOPP” 27
+5.5 ÄNDRING AV VÄXLINGSOMRÅDETS OMFATTNING 28
+5.6 VÄXLING UTANFÖR VÄXLINGSGRÄNSEN 29
+5.7 VÄXLING UTAN UPPSIKT I RÖRELSERIKTNINGEN 31
+5.8 VÄXLING ÖVER VÄXLINGSVALL 31
+5.9 VÄXLING MED REDSKAP SOM INTE ÄR SPÅRGÅENDE 31
+5.10 VÄXLING INOM ETT D-SKYDD 31
+4  
+10HMS Växling – System H, M och S
+B Tillägg för system M 33
+3 Genomföra växling 34
+3.6 TILLSYNINGSMANNENS ÅTGÄRDER VID VÄXLING MED SMÅFORDON 34
+5 Särfall 35
+5.2 PASSAGE AV HUVUDSIGNALER VID VÄXLING 35
+5.6 VÄXLING UTANFÖR VÄXLINGSGRÄNSEN 35
+C Tillägg för system S 37
+3 Genomföra växling 38
+3.6 TILLSYNINGSMANNENS ÅTGÄRDER VID VÄXLING MED SMÅFORDON 38
+5 Särfall 39
+5.11 LINJEPLATSER UTAN HUVUDSPÅR 39
+510HMS Växling – System H, M och S
+Inledning
+Växling används huvudsakligen för att flytta spårfordon inom trafikplatser – på 
+både huvudspår och sidospår. Växling kan också användas för att flytta spår-
+fordon på huvudspår på linjen under förutsättning att växlingen sker medan en 
+tågfärd eller en spärrfärd gör uppehåll på platsen. 
+All växling ska ske som siktrörelse.
+Om ett växlingssätt innehåller småfordon, och därför inte med säkerhet kortslu-
+ter spårledningen, gäller särskilda regler för vissa situationer.
+De regler som gäller för växling i system H kommer först i modulen. I slutet av 
+modulen finns tillägg och ändringar för växling i system M och S i egna avsnitt.
+6  10HMS Växling – System H, M och S
+710HMS Växling – System H, M och S A Gemensamma regler
+A Gemensamma regler  
+för system H, M och S
+8  10HMS Växling – System H, M och S, A Gemensamma regler
+1 Planera växling
+Järnvägsföretaget ska planera växlingen i en växlingsplan som trafikledning-
+en godkänner. Växling som kräver starttillstånd och som inte kan genom-
+föras enligt växlingsplanen ska planeras genom att tillsyningsmannen och 
+tågklareraren genomför en muntlig överenskommelse, enligt reglerna under 
+rubriken 2.2 Muntlig överenskommelse. 
+Växling på sidospår som inte övervakas av tågklarerare och som inte kan 
+genomföras enligt växlingsplanen ska planeras enligt reglerna under rubrik 
+5.1 Växling på sidospår.
+Ytterligare bestämmelser för växling på sidospår finns under rubrik 5.1 Väx-
+ling på sidospår.
+1.1 VÄXLINGSPLANEN
+Växlingsplanen ska innehålla följande uppgifter:
+• växlingens beteckning
+• växlingsområdet
+• växlingens syfte
+• i vilken utsträckning rörelsen ska framföras som vägväxling 
+• när växlingen ska utföras.
+1.2 VÄXLINGENS TILLSYNINGSMAN, FÖRARE OCH SIGNALGIVARE
+Järnvägsföretaget ska utse en tillsyningsman som ansvarar för trafiksäker-
+heten i samband med växlingen. Om inget annat har angetts så är föraren 
+tillsyningsman.
+Tillsyningsmannen ansvarar också för kontakten med tågklareraren och med 
+andra tillsyningsmän.
+Tillsyningsmannen ska ha tillgång till växlingsplanen där sådan finns.
+Tillsyningsmannen ska normalt ha god kännedom om växlingsområdets 
+spåranläggningar och tillräcklig geografisk kännedom för att kunna avgöra 
+att växlingsområdet stämmer överens med uppgifterna i växlingsplanen. 
+Tillsyningsmannen ska även ha god kännedom om de särskilda bestämmelser 
+som gäller för växlingsområdet och den aktuella växlingen. Om växlingen 
+genomförs som vägväxling behöver tillsyningsmannen endast ha begränsad 
+kännedom om anläggningen.
+Om tillsyningsmannen saknar nödvändig kännedom, ska hen meddela 
+detta till tågklareraren enligt reglerna under rubriken 2.2 Muntlig överens-
+kommelse. Växlingen får då ändå genomföras om tågklareraren ser till att 
+tillsyningsmannen får den kännedom som behövs för att kunna utföra den 
+aktuella växlingen. Tillsyningsmannen och tågklareraren ska då ta hänsyn till 
+tillsyningsmannens begränsade kännedom när växlingen genomförs.
+910HMS Växling – System H, M och S, A Gemensamma regler
+Tillsyningsmannen ska bestämma vem som ska besluta om igångsättning och 
+vem som ska hålla uppsikt i rörelseriktningen. Det kan vara tillsyningsman-
+nen, föraren eller en av tillsyningsmannen utsedd signalgivare som har dessa 
+arbetsuppgifter. Tillsyningsmannen ska instruera föraren och signalgivaren 
+om hur växlingen ska gå till.
+Föraren ansvarar för att manövrera drivfordonet vid växlingen. Föraren och 
+tillsyningsmannen får vara samma person om dessa båda roller går att förena.
+Järnvägsföretaget kan även bestämma att en växling ska bemannas med fler 
+funktioner som har arbetsuppgifter med betydelse för trafiksäkerheten. För-
+delningen av arbetsuppgifterna samt villkor för när flera funktioner behövs 
+ska järnvägsföretaget bestämma.
+1.3 VÄXLINGSOMRÅDE
+Ett växlingsområde är det sammanhängande område som upplåts för en 
+växling. Växlingsområdet omfattar normalt en bevakad driftplats eller en del 
+av denna. 
+Ett växlingsområde får också omfatta sidospår vid en linjeplats. 
+Om växlingen utgör en underordnad del av en tågfärd eller en spärrfärd får 
+även huvudspår på en bevakningssträcka ingå i växlingsområdet.
+Växlingsområdet behöver inte vara fullständigt geografiskt definierat. Vid 
+vägväxling utgörs växlingsområdet av den låsta växlingsväg som är avsedd 
+för växlingen.
+Växlingsområdet på en bevakad driftplats finns i normalfallet innanför väx-
+lingsgränsen som går vid den innersta av följande punkter:
+• tavla ”gräns för växling”
+• utfartsblocksignal
+• driftplatsgränsen mot linjen.
+Växling utanför växlingsgränsen får bara ske efter särskilt medgivande av 
+tågklareraren, enligt reglerna under rubriken 5.6 Växling utanför växlings-
+gränsen.
+Om ett växlingsområdes omfattning behöver ändras under pågående växling 
+som inte är vägväxling gäller reglerna under rubriken 5.5 Ändring av väx-
+lingsområdets omfattning.
+10  10HMS Växling – System H, M och S, A Gemensamma regler 
+1.4 GRUNDLÄGGANDE KRAV PÅ FORDON
+Innan växlingen får starta ska föraren förvissa sig om att drivfordonet
+• är utrustat enligt järnvägsföretagets bestämmelser
+• är utrustat med fungerande broms
+• är försett med fram- och bakändessignal samt utrustning för att kunna 
+ge de ljudsignaler som föreskrivs i modul 3 Signaler - Gemensamma 
+regler.
+Tillsyningsmannen ansvarar för att de fordon som följer med i växlingssättet 
+får framföras på de spår som ska användas och att fordonen är i sådant skick 
+att de kan flyttas.
+Tillsyningsmannen ansvarar även för att det finns fungerande broms på an-
+dra fordon i växlingssättet om det krävs enligt reglerna i modul 11 Broms.
+1110HMS Växling – System H, M och S, A Gemensamma regler
+2 Anordna växling
+Beroende på vilka förutsättningar som gäller för växlingen kan den anordnas 
+på olika sätt.
+2.1 SAMTIDIGA TRAFIKVERKSAMHETER
+Om växlingsområdet helt eller delvis är upplåtet för A-skydd eller E-skydd 
+får växlingen starta först efter samråd mellan tillsyningsmannen och de 
+andra trafikverksamheternas tillsyningsmän. 
+Om flera växlingssätt växlar samtidigt inom samma växlingsområde och 
+växlingssätten inte är skyddade mot varandra till exempel genom växlar som 
+är låsta i avvisande läge eller genom bromsslädar, signaler eller liknande, 
+ska tillsyningsmännen komma överens om särskilda försiktighetsåtgärder. 
+Tillsyningsmannen ska informera både föraren och eventuella signalgivare 
+om försiktighetsåtgärdena.
+2.2 MUNTLIG ÖVERENSKOMMELSE
+För växling som kräver starttillstånd ska tillsyningsmannen i följande fall 
+kontakta tågklareraren för en muntlig överenskommelse strax innan väx-
+lingen beräknas starta:
+• Det finns inte någon växlingsplan.
+• Tillsyningsmannen behöver komplettera eller korrigera växlings-
+planen.
+• Växlingen innehåller småfordon.
+• Tillsyningsmannen saknar nödvändig kännedom om växlingsområdet.
+Tillsyningsmannen
+• kontaktar tågklareraren och meddelar växlingens 
+beteckning samt hur hen kan nås under växlingen
+• meddelar om hen saknar nödvändig kännedom om 
+växlingsområdet.
+Tågklareraren
+• antecknar växlingens beteckning samt hur 
+ tillsyningsmannen kan nås under växlingen
+• ser till att tillsyningsmannen får den kännedom 
+som behövs för den aktuella växlingen.
+ 
+12  10HMS Växling – System H, M och S, A Gemensamma regler
+2.3 SAMRÅD
+Samråden ska klarlägga om andra trafikverksamheter kan påverka växlingen 
+och hur detta i så fall ska hanteras. Alla som deltar i ett samråd ska dokumen-
+tera samrådets innehåll.
+Samråden ska omfatta
+• avstämning av trafikverksamheternas art, sluttider och positioner
+• eventuella risker för överbryggning av spänning till en kontaktledning 
+som ska vara spänningslös, se figur 1
+• förhållanden som minskar banans farbarhet
+• hantering av vägskyddsanläggningar
+• andra faktorer som enligt tillsyningsmannens bedömning är av bety-
+delse för trafiksäkerheten.
+.
+Tillsyningsmannen
+• meddelar de nya förutsättningar som eventuellt gäl-
+ler jämfört med växlingsplanen
+• meddelar följande uppgifter om det inte finns någon 
+växlingsplan:
+ − växlingsområdet 
+ − växlingens syfte
+ − när växlingen ska utföras
+ − om ett eller flera småfordon ingår i växlings-
+sättet
+ − om enbart småfordon ingår i växlingssättet
+ − andra eventuella förutsättningar för växlingen.
+Tågklareraren
+• repeterar de uppgifter som tillsynings-
+mannen har meddelat
+• undersöker om det går att genomföra 
+ växlingen enligt de nya förutsättningarna
+• bekräftar att växlingen kan genomföras 
+enligt de nya förutsättningarna
+• meddelar om andra växlingar redan pågår 
+inom växlingsområdet
+• undersöker om det krävs samråd för 
+ växlingen.
+1310HMS Växling – System H, M och S, A Gemensamma regler
+ 
+Figur 1. Vid arbete på eller i närheten av kontaktledningen ska denna vara frånkopplad, spänningspro-
+vad och arbetsjordad för att inte orsaka livsfara. Men en spänningslös kontaktledning kan plötsligt 
+göras spänningssatt av ett elfordon genom överbryggning.
+Tågklareraren
+• uppmanar tillsyningsmannen till samråd
+• uppger de berörda tillsyningsmännens 
+namn och telefonnummer.
+Det är alltid den 
+senast tillkommande 
+ tillsyningsmannen som 
+kontaktar de övriga 
+ tillsyningsmännen för  
+samråd.
+Tillsyningsmannen
+• genomför samråden
+• dokumenterar samrådens innehåll.
+Om tillsyningsmannen för växlingen samtidigt är tillsyningsman för ett pågå-
+ende A-skydd eller E-skydd som berör växlingen krävs dock inte att samråd 
+genomförs och dokumenteras.
+2.4 STARTTILLSTÅND
+För att få starta en växling på huvudspår på en driftplats måste tillsynings-
+mannen få ett starttillstånd från tågklareraren. Ett starttillstånd gäller för 
+hela den växling som framgår av växlingsplanen eller den muntliga överens-
+kommelsen mellan tillsyningsmannen och tågklareraren. På sidospår krävs 
+starttillstånd om så anges i infrastrukturförvaltarens säkerhetsbestämmelser 
+och vid skjutsning i de fall som anges nedan.
+14  10HMS Växling – System H, M och S, A Gemensamma regler
+Hur starttillstånd ges
+Tågklareraren får ge växlingen starttillstånd antingen muntligt eller genom 
+signalbeskedet ”rörelse tillåten, fri väg” eller ”rörelse tilllåten, hinder finns” 
+i en dvärgsignal. Om det är angivet i infrastrukturförvaltarens säkerhetsbe-
+stämmelser får växlingen också ges starttillstånd genom signalbeskedet ”kör” 
+i en huvudsignal.
+Starttillstånd vid skjutsning
+Tillsyningsmannen ska ha fått ett muntligt starttillstånd från tågklareraren 
+innan skjutsning får utföras på ett spår som kan ansluta till ett huvudspår. 
+Infrastrukturförvaltarens säkerhetsbestämmelser  får dock ange att skjuts-
+ning kan få utföras utan muntligt starttillstånd från tågklareraren. Se även 
+reglerna under rubriken 3.7 Skjutsning och släppning.
+Underordnad del av färd 
+För växling som sker på linjen och utgör en underordnad del av en tågfärd 
+eller en spärrfärd krävs det starttillstånd från tågfärdens förare respektive 
+spärrfärdens tillsyningsman.
+Begära starttillstånd
+Om växlingen sker enligt en växlingsplan och inget behov av samråd eller 
+avstämning finns, får tågklareraren ge växlingen starttillstånd genom signal-
+beskedet ”rörelse tillåten, fri väg” eller ”rörelse tillåten, hinder finns” i en 
+dvärgsignal utan att tillsyningsmannen begär starttillstånd. I annat fall ska 
+tillsyningsmannen kontakta tågklareraren och begära starttillstånd omedel-
+bart innan växlingen ska starta.
+1510HMS Växling – System H, M och S, A Gemensamma regler 
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren, meddelar vilka samråd som 
+har hållits och begär starttillstånd för växlingen.
+Åtgärderna ska förhin-
+dra att en växel läggs 
+om under ett fordon 
+som inte  kortsluter 
+spårledningen.
+xx är växlingens  
+beteckning.
+Tågklareraren
+• stämmer av och dokumenterar att samtliga begärda 
+samråd har hållits
+• kontrollerar att växlingen kan genomföras
+• utför följande åtgärder om småfordon ingår i 
+växlingen:
+ − kopplar ur automatiserad läggning av tågvä-
+gar och växlingsvägar
+ − ser till att inga tågvägar eller växlingsvägar är 
+magasinerade
+• utför minst en av följande skyddsåtgärder om små-
+fordon ingår i växlingen:
+ − lokalfriger växlar
+ − avspärrar berörda spår
+ − lägger växlingsväg för växlingen
+• meddelar tillsyningsmannen
+ − för växling som ska ges starttillstånd genom 
+signalbesked i en dvärgsignal eller i en huvud-
+signal:  
+Avvakta signalbesked
+ − för växling som ska ges muntligt starttillstånd:  
+Växling xx får starta.
+Tillsyningsmannen
+• bekräftar starttillståndet om detta är muntligt.
+Har starttillståndet getts genom signalbeskedet ”rörelse tillåten, fri väg” eller ”rörelse tillåten, hin-
+der finns” och rörelsen därefter stannar bortom dvärgsignalen, gäller följande: Om växlingssättet 
+står  vid en dvärgsignal som visar ”rörelse tillåten”, får växlingen fortsätta inom det överenskomna 
+växlingsområdet. Om växlingssättet däremot har stannat till mer än kortvarigt på ett ställe där det 
+inte finns någon dvärgsignal, eller ska byta riktning vid ett sådant ställe, ska ett nytt starttillstånd 
+inhämtas.
+16  10HMS Växling – System H, M och S, A Gemensamma regler
+Rörelse i krypfart utan starttillstånd
+Även där det normalt sett krävs starttillstånd från tågklareraren får ett väx-
+lingssätt framföras i krypfart utan starttillstånd på en driftplats i system H, 
+med följande begränsningar. 
+Växlingssättet får inte framföras utan starttillstånd
+• förbi närmaste medriktade huvudsignal, stopplykta eller dvärgsignal 
+(oavsett vad dessa visar)
+• förbi punkten för någon motriktad huvudsignal, stopplykta, dvärgsig-
+nal eller dvärgsignalsluttavla.
+1710HMS Växling – System H, M och S, A Gemensamma regler
+3 Genomföra växling
+Växlingen startar när tillsyningsmannen får starttillstånd av tågklareraren.
+En växling som inte kräver starttillstånd startar när växlingssättet sätts i 
+rörelse.
+Växlingen ska ske med särskild försiktighet om växlingssättet medför en 
+vagn som är skadad eller vars last inte är fullt säkrad, till exempel en vagn 
+som inte är färdiglastad eller vagn med last som har kopplats ur ett tåg på 
+grund av lastförskjutning. Växling ska också ske med särskild försiktighet om 
+växlingen medför personer eller om den går mot fordon med personer.
+3.1 VÄXLINGENS STÖRSTA TILLÅTNA HASTIGHET
+Växlingens största tillåtna hastighet är den lägsta av följande hastigheter:
+• växlingssättets största tillåtna hastighet
+• spårets största tillåtna hastighet
+• halv eller hel siktfart, beroende på signalbesked.
+Hel siktfart får endast tillämpas om dvärgsignalen för dvärgsignalsträckan vi-
+sade signalbeskedet ”rörelse tillåten, fri väg” eller huvudljussignalen i system 
+H visade ”kör”. I övrigt gäller halv siktfart.
+Föraren ansvarar för att hastigheten anpassas till de förhållanden som föra-
+ren känner till samt att växlingssättet inte överskrider spårets eller växlings-
+sättets största tillåtna hastighet.
+3.2 IGÅNGSÄTTNING
+Ett växlingssätt får inte sättas igång utan att den som ska besluta om igång-
+sättning har gett signal eller lämnat motsvarande muntligt besked. Innan 
+växlingssättet sätts igång ska den som beslutar om det förvissa sig om att 
+igångsättningen kan ske utan fara. Personer som befinner sig i närheten av 
+växlingen ska vid behov varnas. Kranar, lastutrustning och liknande ska vara 
+i sådant läge att de inte hindrar växlingen. På fordon som medför personer 
+ska dörrarna vara stängda. 
+3.3 UPPSIKT I RÖRELSERIKTNINGEN
+Uppsikt ska hållas i rörelseriktningen både på området framför växlingssät-
+tet och på anslutande spår. Det finns dock undantag från kravet på uppsikt 
+i rörelseriktningen, se reglerna under rubriken 5.7 Växling utan uppsikt i 
+rörelseriktningen.
+Om föraren är främst i rörelseriktningen ska hen hålla uppsikt i rörelserikt-
+ningen vid en växling. Om det inte är möjligt för föraren att hålla uppsikt i 
+rörelseriktningen trots att hen befinner sig på drivfordonets främsta ände 
+ska hen meddela detta till tillsyningsmannen. Tillsyningsmannen eller en 
+särskild signalgivare ska då hålla uppsikt i rörelseriktningen.
+18  10HMS Växling – System H, M och S, A Gemensamma regler
+Den som håller uppsikt i rörelseriktningen ansvarar för att växlingssättet inte 
+överskrider halv eller hel siktfart beroende på signalbesked samt att andra 
+hastighetsbegränsningar inte överskrids. 
+Den som håller uppsikten ansvarar även för att växlar och spårspärrar 
+kontrolleras när så krävs samt att portar, grindar och liknande inte hindrar 
+växlingen.
+Kontakt med föraren
+Den som håller uppsikt i rörelseriktningen ska ha ständig kontakt med 
+föraren när växlingen är i rörelse. Om kontakten bryts ska föraren stanna 
+växlingssättet. Föraren behöver dock inte stanna växlingssättet om kontakten 
+bryts kortvarigt, till exempel vid koppling, gång i växelkurva eller passage av 
+föremål som tillfälligt skymmer sikten. Föraren behöver heller inte stanna 
+växlingssättet när kontakten bryts om den som håller uppsikt i rörelserikt-
+ningen har en signal- och bromsapparat eller motsvarande utrustning.
+Kontakten kan upprätthållas med en talförbindelse. Om ett radiosystem 
+används, ska det vara en sluten radioförbindelse. Kontakt anses vara upprätt-
+hållen med föraren om det finns tonsignalering eller motsvarande, eller om 
+föraren hör regelbundet tal från signalgivaren. 
+3.4 PASSAGE AV PLANKORSNINGAR, PLATTFORMSÖVERGÅNGAR OCH 
+NEDSÄNKTA SPÅR
+Den som håller uppsikt i rörelseriktningen ansvarar för att vägtrafikanter 
+och allmänhet varnas innan ett växlingssätt förs in i en plankorsning. Om det 
+finns en vägskyddsanläggning ska den spärra vägtrafiken. Om den är felaktig 
+eller om det saknas vägskyddsanläggning ska vägtrafikanterna varnas av en 
+vägvakt med en röd flagga eller en lampa med rött sken enligt vägmärkesför-
+ordningen (2007:90).
+Vid växling på nedsänkt spår på ett område dit allmänheten har tillträde ska 
+en vakt gå kort före växlingssättet och varna vägtrafikanterna med en utveck-
+lad röd signalflagga eller en lykta med rött sken. Infrastrukturförvaltarens 
+säkerhetsbestämmelser får ange att varning med vakt som går före växlings-
+sättet inte behövs.
+Om växlingen ska passera en plattformsövergång ansvarar den som hål-
+ler uppsikt för att övergången om möjligt är avspärrad eller bevakad innan 
+rörelsen förs över övergången. Om det inte är möjligt ska rörelsen stanna 
+omedelbart före övergången och får fortsätta sedan den som håller uppsikt 
+har kontrollerat att inget hindrar fortsatt rörelse.
+Det kan i infrastrukturförvaltarens säkerhetsbestämmelser finnas bestäm-
+melser för förenklad bevakning av en plankorsning. Något av följande alter-
+nativ ska anges:
+1910HMS Växling – System H, M och S, A Gemensamma regler 
+1. Vakt bevakar. 
+Plankorsningen ska bevakas av vakt. Vakten ska varna vägtrafikanterna 
+genom signal med utsträckt arm med en röd flagga eller lykta med rött 
+sken. För vissa plankorsningar kan det vara föreskrivet att det ska fin-
+nas vakt på båda sidor om spåret.
+2. Stopp före. 
+Rörelsen ska stanna omedelbart före plankorsningen. Den får fortsätta 
+först sedan den som svarar för uppsikten i rörelseriktningen har förvis-
+sat sig om att det inte finns något hinder. Främsta fordonet ska vara 
+bemannat.
+3. 10 km/tim. 
+Rörelsen får inte hålla högre hastighet än 10 km/tim över plankors-
+ningen. Främsta fordonet ska vara bemannat.
+4. Vakt går före. 
+Vakt ska gå kort före växlingssättet och varna vägtrafikanter genom 
+signal med utsträckt arm med en röd flagga eller lykta med rött sken.
+Det kan också anges att en plankorsning med förenklad bevakning är för-
+stärkt med ljussignaler mot vägen.
+3.5 TILLSYNINGSMANNENS NÄRVARO
+När växling pågår ska tillsyningsmannen befinna sig på eller intill växlings-
+sättet.
+3.6 TILLSYNINGSMANNENS ÅTGÄRDER VID VÄXLING MED 
+SMÅFORDON
+Om ett småfordon stannar och inte omedelbart kan föras vidare ska tillsy-
+ningsmannen säkerställa att spårledningen för hinderfrihetskontroll där 
+småfordonet finns är kortsluten. Kortslutningen kan ske med kontaktdon 
+eller storfordon.
+Om en växling måste avbrytas tillfälligt, till exempel för att ett tåg ska köra 
+in till driftplatsen, ska växlingen avslutas enligt reglerna under rubriken 4 
+Avsluta växling.
+3.7 SKJUTSNING OCH SLÄPPNING
+Följande regler som gäller vid skjutsning gäller även vid släppning. 
+Innan ett spårfordon får skjutsas ska den som beslutar om igångsättning 
+förvissa sig om att skjutsningen kan genomföras utan fara och att skjutsade 
+spårfordon inte kan komma ut i en tågfärdväg. När ett spårfordon har satts 
+i rörelse genom skjutsning behöver inte uppsikt längre hållas i rörelserikt-
+ningen för detta spårfordon.
+För skjutsning på huvudspår eller ett spår som kan ansluta till ett huvudspår 
+krävs ett muntligt starttillstånd av tågklareraren, om inte annat anges i infra-
+strukturförvaltarens säkerhetsbestämmelser.
+20  10HMS Växling – System H, M och S, A Gemensamma regler
+För skjutsning mot en signal i ”stopp” krävs ett särskilt medgivande av tåg-
+klareraren om vagnarna kan rulla mot och förbi signalen. 
+Vagnar med varningsetikett 15 (se figur 2) får inte skjutsas. Av hänsyn till 
+bland annat skaderisk på fordon, last och personer får följande fordonsty-
+per inte skjutsas eller följa med vid skjuts, oavsett märkning på fordon eller 
+vagnskort:
+• personvagn
+• vagn med en last som vilar även på en annan vagn
+• fordon som är kopplade med övergångskoppel
+• vagn med last vars läge kan medföra fara eller skada på godset
+• småfordon.
+20  10E Växling - System E2 och E3, A Gemensamma regler
+3.7 SKJUTSNING OCH SLÄPPNING
+Följande regler som gäller vid skjutsning gäller även vid släppning.
+Innan ett spårfordon får skjutsas ska den som beslutar om igång-
+sättning förvissa sig om att skjutsningen kan genomföras utan fara 
+och att skjutsade spårfordon inte kan komma ut i en tågväg. När ett 
+spårfordon har satts i rörelse genom skjutsning behöver inte upp-
+sikt längre hållas i rörelseriktningen för detta spårfordon.
+För skjutsning på huvudspår eller ett spår som kan ansluta till ett 
+huvudspår krävs ett muntligt starttillstånd av tågklareraren, om 
+inte annat anges i infrastrukturförvaltarens säkerhetsbestämmelser.
+För skjutsning mot en dvärgsignal i stopp eller en signalpunktstavla 
+som utgör gräns för växlingsområdet krävs ett särskilt medgivande 
+av tågklareraren om vagnarna kan rulla mot och förbi signalen eller 
+signalpunktstavlan.
+Vagnar med varningsetikett 15 (se figur 2) får inte skjutsas. Av 
+hänsyn till bland annat skaderisk på fordon, last och personer får 
+följande fordonstyper inte skjutsas eller följa med vid skjuts, oav-
+sett märkning på fordon eller vagnskort:
+• personvagn
+• vagn med en last som vilar även på en annan vagn
+• fordon som är kopplade med övergångskoppel
+• vagn med last vars läge kan medföra fara eller skada på godset
+• småfordon.
+Innan skjutsning sker i riktning mot ett fordon eller en fordons-
+grupp enligt uppräkningen ovan ska den som beslutar om igång-
+sättning se till att två bromsskor eller en bromssläde är utlagda på 
+ett sådant avstånd att det inte kan uppstå några stötar.
+ 
+Ytterligare restriktioner för skjutsning kan finnas i infrastruktur-
+förvaltarens eller järnvägsföretagets säkerhetsbestämmelser.
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 2. Varningsetikett nr 15Figur 2. Varningsetikett nr 15
+Innan skjutsning sker i riktning mot ett fordon eller en fordonsgrupp enligt 
+uppräkningen ovan ska den som beslutar om igångsättning se till att två 
+bromsskor eller en bromssläde är utlagda på ett sådant avstånd att det inte 
+kan uppstå några stötar.
+Ytterligare restriktioner för skjutsning kan finnas i infrastrukturförvaltarens 
+eller järnvägsföretagets säkerhetsbestämmelser.
+Försiktig skjutsning av vissa fordon
+Detta avsnitt behandlar fordon som ska skjutsas extra försiktigt. 
+Fordon med märkningen Skyddas för växlingsstötar (se figur 3) eller med var-
+ningsetikett för farligt gods ska handbromsas eller stoppas med två broms-
+skor.
+Om fordon med märkningen Får ej utsättas för stöt, Växlas försiktigt (VF), 
+Skyddas för växlingsstötar eller med varningsetikett 13 (se figur 4) för farligt 
+gods skjutsas eller medförs vid skjutsning, ska både kopplen mellan de for-
+don som ingår i skjutsen och kopplen mellan fordon i övriga växlingssättet 
+vara väl åtdragna.
+10E Växling - System E2 och E3, A Gemensamma regler   21
+Försiktig skjutsning av vissa fordon
+Detta avsnitt behandlar fordon som ska skjutsas extra försiktigt. 
+Fordon med märkningen Skyddas för växlingsstötar (se figur 3) eller 
+med varningsetikett för farligt gods ska handbromsas eller stoppas 
+med två bromsskor.
+Om fordon med märkningen Får ej utsättas för stöt, Växlas försiktigt 
+(VF), Skyddas för växlingsstötar eller med varningsetikett 13 (se 
+figur 4) för farligt gods skjutsas eller medförs vid skjutsning, ska 
+både kopplen mellan de fordon som ingår i skjutsen och kopplen 
+mellan fordon i övriga växlingssättet vara väl åtdragna.
+Innan en gasvagn eller ett fordon med varningsetikett nummer 1, 
+1.4, 1.5 eller 1.6 för farligt gods skjutsas ska föregående skjuts i sin 
+helhet ha passerat skiljeväxeln till sitt destinationsspår.
+Efter skjutsning med något av dessa fordon får en ny skjutsning inte 
+göras förrän skjutsen med det farliga godset i sin helhet har pas-
+serat skiljeväxeln till destinationsspåret.
+Vagnar som ska växlas extra försiktigt
+Vagnar med märkningen Skyddas för växlingsstötar eller med var-
+ningsetikett 15 får inte växlas på ett sådant vis att de kan stöta till 
+andra fordon eller stötas till av andra fordon.
+Vagnar med varningsetikett 15 får flyttas endast med tillkopplat 
+drivfordon.
+3.8 OMLÄGGNING AV VÄXLAR OCH SPÅRSPÄRRAR
+Den som lägger om en växel ansvarar för att växeln inte läggs om 
+under ett fordonssätt och att den sluter i det nya läget. Om en växel 
+som läggs om lokalt inte kan fås att sluta i det ena eller andra läget, 
+ska tillsyningsmannen innan platsen lämnas underrätta tågklare-
+raren. Övervakas området inte av någon tågklarerare, underrät-
+tas infrastrukturförvaltaren. Kan underrättelse inte lämnas, ska 
+tillsyningsmannen ombesörja att växeln skyddas från motväxelrikt-
+ningen med en hindertavla.
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 4. Varningsetikett nr 13
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 3. Skyddas för växlingsstötarFigur 3. Skyddas för växlingsstötar.
+2110HMS Växling – System H, M och S, A Gemensamma regler
+Innan en gasvagn eller ett fordon med varningsetikett nummer 1, 1.4, 1.5 el-
+ler 1.6 för farligt gods skjutsas ska föregående skjuts i sin helhet ha passerat 
+skiljeväxeln till sitt destinationsspår.
+Efter skjutsning med något av dessa fordon får en ny skjutsning inte göras 
+förrän skjutsen med det farliga godset i sin helhet har passerat skiljeväxeln 
+till destinationsspåret.
+10E Växling - System E2 och E3, A Gemensamma regler   21
+Försiktig skjutsning av vissa fordon
+Detta avsnitt behandlar fordon som ska skjutsas extra försiktigt. 
+Fordon med märkningen Skyddas för växlingsstötar (se figur 3) eller 
+med varningsetikett för farligt gods ska handbromsas eller stoppas 
+med två bromsskor.
+Om fordon med märkningen Får ej utsättas för stöt, Växlas försiktigt 
+(VF), Skyddas för växlingsstötar eller med varningsetikett 13 (se 
+figur 4) för farligt gods skjutsas eller medförs vid skjutsning, ska 
+både kopplen mellan de fordon som ingår i skjutsen och kopplen 
+mellan fordon i övriga växlingssättet vara väl åtdragna.
+Innan en gasvagn eller ett fordon med varningsetikett nummer 1, 
+1.4, 1.5 eller 1.6 för farligt gods skjutsas ska föregående skjuts i sin 
+helhet ha passerat skiljeväxeln till sitt destinationsspår.
+Efter skjutsning med något av dessa fordon får en ny skjutsning inte 
+göras förrän skjutsen med det farliga godset i sin helhet har pas-
+serat skiljeväxeln till destinationsspåret.
+Vagnar som ska växlas extra försiktigt
+Vagnar med märkningen Skyddas för växlingsstötar eller med var-
+ningsetikett 15 får inte växlas på ett sådant vis att de kan stöta till 
+andra fordon eller stötas till av andra fordon.
+Vagnar med varningsetikett 15 får flyttas endast med tillkopplat 
+drivfordon.
+3.8 OMLÄGGNING AV VÄXLAR OCH SPÅRSPÄRRAR
+Den som lägger om en växel ansvarar för att växeln inte läggs om 
+under ett fordonssätt och att den sluter i det nya läget. Om en växel 
+som läggs om lokalt inte kan fås att sluta i det ena eller andra läget, 
+ska tillsyningsmannen innan platsen lämnas underrätta tågklare-
+raren. Övervakas området inte av någon tågklarerare, underrät-
+tas infrastrukturförvaltaren. Kan underrättelse inte lämnas, ska 
+tillsyningsmannen ombesörja att växeln skyddas från motväxelrikt-
+ningen med en hindertavla.
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 4. Varningsetikett nr 13
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+! !
+!
+! ! ! !
+!
+Märkning ”Skyddas 
+för växlingsstötar”
+Varningsetikett nr 13
+Varningsetikett nr 15
+Figur 3. Skyddas för växlingsstötar
+Figur 4. Varningsetikett nr 13.
+Vagnar som ska växlas extra försiktigt
+Vagnar med märkningen Skyddas för växlingsstötar eller med varningsetikett 
+15 får inte växlas på ett sådant vis att de kan stöta till andra fordon eller stötas 
+till av andra fordon.
+Vagnar med varningsetikett 15 får flyttas endast med tillkopplat drivfordon.
+3.8 OMLÄGGNING AV VÄXLAR OCH SPÅRSPÄRRAR
+Den som lägger om en växel ansvarar för att växeln inte läggs om under ett 
+fordonssätt och att den sluter i det nya läget.  Om en växel som läggs om 
+lokalt inte kan fås att sluta i det ena eller andra läget, ska tillsyningsmannen 
+innan platsen lämnas underrätta tågklareraren. Övervakas området inte av 
+någon tågklarerare, underrättas infrastrukturförvaltaren. Kan underrättelse 
+inte lämnas, ska tillsyningsmannen ombesörja att växeln skyddas från mot-
+växelriktningen med en hindertavla.
+Växlar i ett huvudspår får inte läggas om förrän tillsyningsmannen har fått 
+starttillstånd eller ett särskilt medgivande för omläggningen från tågklarera-
+ren. Detta gäller också skyddsväxlar och spårspärrar på ett spår som ansluter 
+till ett huvudspår.
+Om en växling sker i närheten av en centralt omläggbar växel eller spårspärr 
+får central omläggning endast ske under någon av följande förutsättningar:
+• Den som lägger om växeln eller spårspärren kan överblicka området 
+vid växeln respektive spårspärren och därigenom förvissa sig om att 
+omläggningen kan ske utan fara.
+• En annan växel ligger i avvisande läge så att spårfordon hindras att 
+komma in i den växel eller spårspärr som läggs om.
+• En dvärgsignal före växeln har ställts till ”stopp” och tidsutlösningen 
+i ställverket har löpt ut. Om tidsutlösning saknas ska dvärgsignalen ha 
+visat ”stopp” i minst 30 sekunder.
+• Den som lägger om växeln eller spårspärren har tagit kontakt med till-
+syningsmannen som har bekräftat att omläggning kan ske utan fara.
+22  10HMS Växling – System H, M och S, A Gemensamma regler
+3.9 TILLFÄLLIG UPPSTÄLLNING AV SPÅRFORDON
+Om ett spårfordon ställs upp under pågående växling ansvarar den som stäl-
+ler upp spårfordonet för att det säkras så att det inte kommer i rullning.
+Om uppställda spårfordon lämnas utan tillsyn på en bevakad driftplats gäller 
+dessutom reglerna under rubriken 4.1 Avsluta växling på bevakad driftplats.
+Om småfordon ställs upp under pågående växling gäller dessutom reglerna 
+under rubriken 3.6 Tillsyningsmannens åtgärder vid växling med småfordon. 
+2310HMS Växling – System H, M och S, A Gemensamma regler
+4 Avsluta växling
+En växling avslutas genom att tillsyningsmannen utför de åtgärder som anges 
+nedan.
+När en växling avslutas ska uppställda spårfordon säkras mot rullning enligt 
+reglerna i modul 11 Broms. Om ett småfordon lämnas på ett spår med spårled-
+ning för hinderfrihetskontroll ska tillsyningsmannen dessutom säkerställa att 
+den är kortsluten, antingen med kontaktdon eller med ett storfordon.
+4.1 AVSLUTA VÄXLING PÅ BEVAKAD DRIFTPLATS
+För att spårfordon efter avslutad växling ska få lämnas på ett huvudspår på 
+en driftplats krävs det att uppställningen är förplanerad eller att tågklarera-
+ren har lämnat ett särskilt medgivande.
+Innan växlingen avslutas på en driftplats ska tillsyningsmannen se till att 
+uppställda spårfordon står hinderfritt för trafik på huvudspår.
+Om ett ensamt spårfordon oplanerat lämnas på ett spår med spårledning ska 
+tågklareraren underrättas om detta.
+4.2 AVSLUTA VÄXLING PÅ LINJEPLATS
+Innan en växling får avslutas på en linjeplats ska tillsyningsmannen se till att:
+• alla spårfordon som lämnas kvar är uppställda innanför en skyddsväxel 
+eller spårspärr som skyddar det huvudspår som ska trafikeras efter 
+växlingen 
+• växlarna i det huvudspår som ska trafikeras efter växlingen ligger i 
+normalläge
+• skyddsväxlarna och spårspärrarna som skyddar det huvudspår som ska 
+trafikeras efter växlingen ligger i normalläge
+• de huvudsignaler som ställdes till ”stopp” när växlingen påbörjades 
+visar eller kan visa ”kör”.
+24  10HMS Växling – System H, M och S, A Gemensamma regler
+4.3 AVSLUTSANMÄLAN
+Tillsyningsmannen ska anmäla växlingen avslutad till tågklareraren i föl-
+jande fall:
+• om tågklareraren har gett muntligt starttillstånd för växlingen
+• om tågklareraren har lämnat medgivande för skjutsning
+• om tågklareraren har lämnat muntligt medgivande för flera passager av 
+huvudsignal i ”stopp”
+• om ett eller flera småfordon har ingått i växling på en driftplats
+• om tågklareraren har uppmanat tillsyningsmannen att göra en avsluts-
+anmälan
+• om infrastrukturförvaltarens säkerhetsbestämmelser kräver att avslut-
+sanmälan görs.
+Om småfordon har ingått i växlingen får tågklareraren inte återta lokalfrigiv-
+ning eller häva avspärrningar förrän tillsyningsmannen har anmält växlingen 
+avslutad.
+Om växlingen har skett på linjen som en underordnad del av en tågfärd eller 
+spärrfärd ska tillsyningsmannen anmäla växlingen avslutad till tågets förare 
+respektive spärrfärdens tillsyningsman.
+Tillsyningsmannen
+• kontaktar tågklareraren, anger växlingens 
+ beteckning och anmäler växlingen avslutad.
+Tågklareraren
+• bekräftar tillsyningsmannens avslutsanmälan
+ 
+2510HMS Växling – System H, M och S, A Gemensamma regler 
+5 Särfall
+5.1 VÄXLING PÅ SIDOSPÅR
+Växling på sidospår ska planeras i en växlingsplan som godkänns av trafikled-
+ningen eller infrastrukturförvaltaren.
+På sidospår får växling genomföras utan muntlig överenskommelse eller 
+starttillstånd under förutsättning att det finns en skyddsväxel eller spårspärr 
+som skyddar intilliggande huvudspår. 
+Om det förekommer samtidiga trafikverksamheter inom växlingsområdet ska 
+tillsyningsmannen själv ansvara för att överenskommelser om försiktighets-
+åtgärder och samråd genomförs med de trafikverksamheter som krävs. 
+Om tillsyningsmannen saknar god kännedom om växlingsområdet och de 
+särskilda bestämmelser som gäller där ska tillsyningsmannen kontakta sin 
+arbetsledning.
+På sidospår där omfattningen av trafikverksamheterna motiverar det ska 
+infrastrukturförvaltaren se till att det finns en tågklarerare eller annan 
+funktion som kan upplysa om vilka växlingar och A-skydd som pågår. Det 
+ska framgå av infrastrukturförvaltarnas säkerhetsbestämmelser för vilka 
+sidospår infrastrukturförvaltaren har beslutat att en sådan funktion finns. 
+Vid växling på sådana sidospår ska tillsyningsmannen kontakta tågklareraren 
+eller den funktion som infrastrukturförvaltaren har utsett för att få upplys-
+ning om vilka växlingar och A-skydd som finns inom växlingsområdet samt 
+kontaktvägar till dem. Tillsyningsmannen ansvarar för att kontakta berörda 
+tillsyningsmän för överenskommelser eller samråd.
+Infrastrukturförvaltarens säkerhetsbestämmelser kan ange att muntliga 
+överenskommelser eller starttillstånd krävs även på sidospår. 
+Infrastrukturförvaltarens säkerhetsbestämmelser kan också ange vem som 
+får lämna medgivande att passera en dvärgsignal som visar ”stopp”. Om detta 
+inte anges i infrastrukturförvaltarens säkerhetsbestämmelser får tillsynings-
+mannen själv avgöra om dvärgsignalen kan passeras utan fara.
+5.2 PASSAGE AV HUVUDSIGNALER VID VÄXLING
+Ett växlingssätt får inte passera en huvudsignal i ”kör” utan att detta är an-
+givet i infrastrukturförvaltarens säkerhetsbestämmelser eller att det finns en 
+särskild överenskommelse mellan tillsyningsmannen och tågklareraren. 
+Ett växlingssätt får under de villkor som beskrivs nedan passera en huvudsig-
+nal i ”stopp” efter ett muntligt stoppassagemedgivande.
+26  10HMS Växling – System H, M och S, A Gemensamma regler
+ 
+Huvudljussignal i ”stopp” på linjen
+Vid växling på linjen krävs det stoppassagemedgivande för att växlingssättet 
+ska få passera en mellanblocksignal i ”stopp”.
+Huvudljussignal i ”stopp” på en driftplats
+Vid växling på en driftplats får en huvudljussignal i ”stopp” passeras under 
+förutsättning att det intill huvudljussignalen finns en medgivandetavla eller 
+en medgivandedvärgsignal som visar ”rörelse tillåten”.
+Om det inte finns någon medgivandetavla eller medgivandedvärgsignal som 
+visar ”rörelse tillåten” intill huvudljussignalen i ”stopp” och tågklareraren 
+inte tidigare har lämnat något stoppassagemedgivande ska växlingssättet 
+stannas framför huvudljussignalen. Tillsyningsmannen ska därefter anmäla 
+till tågklareraren att huvudljussignalen visar ”stopp”.
+Om infrastrukturförvaltarens säkerhetsbestämmelser så anger får ett stop-
+passagemedgivande gälla flera på varandra följande huvudljussignaler. 
+Tågklareraren ska i så fall ange beteckningen på alla huvudljussignaler som 
+medgivandet omfattar: Växlingen xx får passera huvudsignalerna yy och zz.
+Tillsyningsmannen
+• kontaktar tågklareraren:  
+Växling xx vid huvudsignal yy i ”stopp”.
+Tågklareraren
+• förvissar sig om att växlingssättet utan fara kan 
+fortsätta förbi huvudljussignalen i ”stopp”
+• meddelar tillsyningsmannen: 
+Växlingen xx får passera huvudsignal yy i ”stopp”.
+Tillsyningsmannen
+• repeterar medgivandet.
+xx är växlingens beteckning
+yy är huvudsignalens   
+beteckning
+Tillsyningsmannen
+• vidarebefordrar medgivandet till föraren och till 
+den som beslutar om igångsättning.
+Tågklareraren
+• bekräftar att medgivandet är rätt uppfattat.
+2710HMS Växling – System H, M och S, A Gemensamma regler
+Tågklarerarens stoppassagemedgivande får också omfatta samtliga mel-
+lansignaler på driftplatsen, under förutsättning att tågklareraren först har 
+förvissat sig om att det kan ske utan fara och att växlingsområdet är lokal-
+frigivet. Tågklareraren ger i så fall växlingen medgivandet: Växling tillåten 
+förbi alla mellansignaler i ”stopp”. Detta medgivande gäller för att passera 
+mellansignalerna upprepade gånger tills växlingen har avslutats och får även 
+innefatta innerplacerade utfartssignaler. 
+Om infrastrukturförvaltarens säkerhetsbestämmelser  så anger får tågklare-
+rarens stoppassagemedgivande för att passera mellansignaler flera gånger 
+begränsas till att omfatta endast en viss grupp mellansignaler på en driftplats. 
+Tågklareraren ska då i sitt medgivande precisera vilka mellansignaler som 
+avses, till exempel genom att ange vilket eller vilka spår det gäller: Växlingen 
+tillåten förbi mellansignalerna på spår x och y i ”stopp”.
+Om tågklareraren har lokalfrigett växlar i samband med ett stoppassagemed-
+givande får hen inte återta lokalfrigivningen förrän växlingen har anmälts av-
+slutad.  Vid utökning eller minskning av ett växlingsområde under pågående 
+växling gäller dock reglerna under rubriken 5.5 Ändring av växlingsområdets 
+omfattning. 
+5.3 DVÄRGSIGNAL ELLER STOPPLYKTA SOM VISAR ”STOPP”
+Om en dvärgsignal, en slutpunktstopplykta eller en skyddsstopplykta visar 
+”stopp” ska växlingssättet stannas före signalen. Tillsyningsmannen ska där-
+efter anmäla till tågklareraren att signalen visar ”stopp”. Tågklareraren kan 
+medge att växlingen får passera signalen genom att ge ett stoppassagemedgi-
+vande, enligt reglerna för passage av en huvudsignal i ”stopp”. 
+Ett medgivande från tågklareraren att passera en dvärgsignal, en slutpunkt-
+stopplykta eller en skyddsstopplykta i ”stopp” får endast omfatta en signal i 
+taget.
+5.4 OBEHÖRIG PASSAGE AV SIGNAL SOM VISAR ”STOPP”
+Om en växling utan medgivande har passerat en signal som visar ”stopp” 
+ska föraren omedelbart stanna växlingen. Därefter ska tillsyningsmannen 
+meddela tågklareraren: Växling xx har passerat signal yy som visade ”stopp”, 
+där yy är signalens beteckning eller en beskrivning av en signal som saknar 
+beteckning. Om tillsyningsmannen inte säkert vet signalens beteckning ska 
+hen så noggrant som möjligt ange vilken signal det gäller.
+För att växlingen ska få fortsätta ska den ha  ett stoppassagemedgivande en-
+ligt reglerna för passage av signal i ”stopp”. Reglerna tillämpas på samma sätt 
+som om växlingen hade stått vid den signal som passerades obehörigt.
+28  10HMS Växling – System H, M och S, A Gemensamma regler
+ 
+5.5 ÄNDRING AV VÄXLINGSOMRÅDETS OMFATTNING
+Om ett växlingsområdes omfattning behöver ändras under pågående växling 
+som inte är en vägväxling, ska växlingen först stannas och därefter ska tåg-
+klareraren och tillsyningsmannen stämma av uppgifter för det nya växlings-
+området.
+yy är det område som 
+inte längre ska ingå i 
+ växlingsområdet.
+Anges med beteckning för 
+lokalfrigivnings området  
+alternativt med spårnummer.
+Tillsyningsmannen
+• kontaktar tågklareraren och meddelar växlingens  beteckning
+• meddelar behov av utökning eller minskning av 
+ växlingsområdet 
+• meddelar att växlingen står stilla.
+Tågklareraren
+• meddelar, i förekommande fall, tillsyningsmannen 
+att ett tidigare lämnat stoppassagemedgivande inte 
+längre gäller för växlingen
+• återtar om så behövs tidigare lokalfrigivning för att 
+kunna anordna lokalfrigivning för det nya växlings-
+området.
+Om ändringen innebär en utökning av växlingsområdet ska ny muntlig 
+överenskommelse genomföras, enligt reglerna under rubriken 2.2 Muntlig 
+överenskommelse.
+Om ändringen innebär en minskning av växlingsområdet ska växlingen av-
+slutas för den del av området som inte längre ska ingå. Om fordon ska lämnas 
+kvar där ska tågklareraren ha medgett detta, och tillsyningsmannen ska se 
+till att fordonen står hinderfritt och säkrade mot rullning enligt reglerna i 
+modul 11 Broms. Om ett småfordon lämnas på ett spår med spårledning för 
+hinderfrihetskontroll ska tillsyningsmannen dessutom säkerställa att den är 
+kortsluten, antingen med kontaktdon eller med ett storfordon.
+För att fortsätta växlingen krävs därefter ett nytt starttillstånd från tågklare-
+raren. 
+ 
+Tillsyningsmannen
+• anmäler växlingen avslutad för det område som 
+inte längre ska ingå i växlingsområdet: 
+Växling inom yy avslutas.
+Tågklareraren
+• bekräftar tillsyningsmannens anmälan.
+2910HMS Växling – System H, M och S, A Gemensamma regler 
+ 
+För att växlingen ska få passera signaler i ”stopp” inom det nya växlings-
+området krävs, utöver starttillstånd, ett nytt stoppassagemedgivande enligt 
+reglerna i avsnitt Huvudljussignal i ”stopp” på en driftplats, under rubriken 
+5.2 Passage av huvudljussignal vid växling.
+5.6 VÄXLING UTANFÖR VÄXLINGSGRÄNSEN
+Växling utanför växlingsgränsen på en driftplats får bara ske om tågklarera-
+ren har lämnat ett medgivande för detta till tillsyningsmannen. 
+Om växlingen ska passera utfartsblocksignalen i ”stopp”, ska tillsyningsman-
+nen även ha ett stoppassagemedgivande. Om den ska passeras i ”kör”, ska 
+överenskommelse om detta ske med tågklareraren.
+Ett växlingssätt får inte förflyttas längre utanför växlingsgränsen än att det 
+sista spårfordonet finns omedelbart utanför driftplatsgränsen. Om det krävs 
+längre växlingsrörelser eller om spårfordon behöver ställas upp på linjen, ska 
+detta ske som spärrfärd.
+Om småfordon ingår i växlingssättet får tågklareraren endast i undantagsfall 
+lämna medgivande till växling utanför en sådan växlingsgräns som ligger 
+strax innanför driftplatsgränsen mot linjen. Ett växlingssätt med småfordon 
+får i dessa fall aldrig helt eller delvis föras utanför driftplatsgränsen. Dess-
+utom ska ett A-skydd först anordnas för området mellan växlingsgränsen 
+och driftplatsgränsen. A-skyddet anordnas som skydd för växlingen enligt 
+reglerna för A-skydd. Om småfordon behöver föras utanför driftplatsgränsen 
+ska detta ske som spärrfärd.
+Villkor för tågklarerarens medgivande
+I de fall som växlingsgränsen ligger strax innanför driftplatsgränsen mot 
+linjen gäller följande villkor för tågklarerarens medgivande:
+Tågklareraren får inte lämna medgivande till växling utanför växlingsgrän-
+sen om det finns tåg på bevakningssträckan på väg mot den driftplats där 
+växlingen sker. Detta gäller dock inte om tåget står vid infartssignalen till 
+driftplatsen och dess förare har underrättats om växlingen. 
+Tillsyningsmannen
+• begär starttillstånd för växling i det nya växlingsområdet.
+Tågklareraren
+• reserverar växlingsområdet
+• ger muntligt starttillstånd till växlingen.
+Tillsyningsmannen
+• bekräftar starttillståndet.
+30  10HMS Växling – System H, M och S, A Gemensamma regler
+Tågklareraren får inte lämna medgivande till växling utanför växlingsgrän-
+sen om driftplatsens infartssignal är gränspunkt för ett A-skyddsområde, 
+E-skyddsområde, L-skyddsområde, D-skyddsområde eller en spärrfärds-
+sträcka.
+Medgivande att växla utanför växlingsgränsen
+xx är växlingens beteckning.
+yy är signalens beteckning.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren, anger växlingens beteckning och 
+begär medgivande att växla utanför växlingsgränsen
+• anger om småfordon ingår i växlingssättet.
+Tågklareraren
+• påminner tillsyningsmannen, i de fall småfordon 
+ingår i växlingssättet, om att ett direktplanerat A-
+skydd ska anordnas innan medgivandet får lämnas
+• undersöker om växling utanför växlingsgränsen kan 
+medges utan fara
+• avspärrar den bevakningssträcka där växlingen ska 
+ske. Avspärrning krävs inte i system H om utfarts-
+blocksignalen ställs till ”kör” för växlingen
+• ger tillsyningsmannen medgivande att växla utanför 
+växlingsgränsen: Växling xx får växla utanför väx-
+lingsgränsen.
+• om huvudljussignal ska passeras i ”stopp”, lämnar 
+stoppassagemedgivande till växlingen: Växlingen xx 
+får passera huvudsignal yy.
+• om huvudljussignal ska passeras i ”kör”, överens-
+kommer om detta med tillsyningsmannen.
+Tillsyningsmannen
+• vidarebefordrar medgivandet till föraren och eventuella 
+signalgivare
+• genomför växlingen utanför växlingsgränsen
+• anmäler till tågklareraren så snart alla spårfordon har 
+kommit innanför växlingsgränsen igen. 
+Tågklareraren
+• häver avspärrningen.
+3110HMS Växling – System H, M och S, A Gemensamma regler
+5.7 VÄXLING UTAN UPPSIKT I RÖRELSERIKTNINGEN
+Infrastrukturförvaltarens säkerhetsbestämmelser får ange att växling utan 
+uppsikt i rörelseriktningen får bedrivas inom ett avgränsat spårområde om 
+följande villkor är uppfyllda:
+• Inga andra fordonsrörelser kan komma in i växlingsområdet.
+• Inom växlingsområdet får det inte finnas plankorsningar, plattformsö-
+vergångar, nedsänkta spår, gångvägskorsningar eller något annat 
+område dit allmänheten har tillträde.
+5.8 VÄXLING ÖVER VÄXLINGSVALL
+Infrastrukturförvaltarens och järnvägsföretagets säkerhetsbestämmelser ska 
+innehålla särskilda regler för växling över växlingsvall.
+5.9 VÄXLING MED REDSKAP SOM INTE ÄR SPÅRGÅENDE
+Vid växling med ett vägfordon eller redskap som inte går på spåret, till ex-
+empel en traktor eller ett linspel, får växlingens hastighet inte vara högre än 
+vanlig gånghastighet (cirka 3 km/tim eller 1 m/s). 
+5.10 VÄXLING INOM ETT D-SKYDD
+Ett D-skydd innebär att ett område på huvudspår upplåts för flera skyddsfor-
+mer och färder och att det inte får förekomma några tågfärder i området. Ett 
+D-skydd planeras av spårentreprenören i en dispositionsarbetsplan som ska 
+godkännas av trafikledningen. 
+När ett D-skydd har anordnats tar en huvudtillsyningsman över trafikled-
+ningen och beslutar med ledning av arbetsplanering och planeringssamtal 
+vilka trafikverksamheter som får genomföras inom D-skyddet.
+D-skyddsområdet får vara indelat i flera delområden. Delområdenas gräns-
+punkter ska framgå av dispositionsarbetsplanen.
+En växling får anordnas inom ett D-skydd. Växlingen trafikleds då av D-
+skyddets huvudtillsyningsman, som övertar tågklarerarens roll i de ordinarie 
+reglerna för växling. I övrigt gäller de ordinarie reglerna för växling med 
+nedanstående tillägg och ändringar.
+Växlingsområde
+En växling inom ett D-skydd får pågå inom den del av D-skyddet som är 
+inom en driftplats.
+Färddokumentation
+Tillsyningsmannen ska medföra dispositionsarbetsplanen. Om det har skett 
+ändringar i den ska huvudtillsyningsmannen meddela tillsyningsmannen om 
+dessa ändringar.
+32  10HMS Växling – System H, M och S, A Gemensamma regler
+Starttillstånd
+Huvudtillsyningsmannen får ge växlingen starttillstånd för ett delområde i 
+taget eller för flera delområden på samma gång. 
+Passera gräns in till D-skyddsområdet
+Innan en växling ska föras in till ett D-skydd ska tillsyningsmannen ha fått 
+starttillstånd av huvudtillsyningsmannen. Efter att växlingssättet i sin helhet 
+har förts in i D-skyddsområdet ska tillsyningsmannen anmäla till tågklarera-
+ren att färden fram till D-skyddsområdet är avslutad.
+Om gränspunkten utgörs av en signal som gäller för rörelse ut från D-skydds-
+området, får tågklareraren inte medge rörelse förbi den huvudsignal eller 
+dvärgsignal som finns närmast före gränspunkten förrän tillsyningsmannen 
+har bekräftat att hen har fått starttillstånd för växlingen av huvudtillsynings-
+mannen.
+Passera gräns ut från D-skyddsområdet
+Innan en växling förs ut ur D-skyddsområdet ska tillsyningsmannen ha fått 
+starttillstånd från tågklareraren för den fortsatta färden utanför D-skydds-
+området. När växlingssättet i sin helhet har förts ut ur D-skyddsområdet ska 
+tillsyningsmannen anmäla växlingen avslutad till huvudtillsyningsmannen.
+Passera gräns för delområde
+Ett starttillstånd för en växling innebär att gränspunkten där växlingssättet 
+står får passeras. Starttillståndet är samtidigt ett medgivande att passera en 
+eventuell huvudsignal eller dvärgsignal i gränspunkten. Om växlingen får 
+starttillstånd för flera delområden, får den passera mellanliggande gräns-
+punkter utan att stanna.
+Passera signaler inom ett delområde
+Huvudsignaler och dvärgsignaler som inte utgör gräns för ett delområde får 
+passeras oavsett signalbild.
+3310HMS Växling – System H, M och S, B Tillägg för system M
+B Tillägg för system M
+En driftplats kan vara obevakad i system M. En obevakad driftplats ingår i bevak-
+ningssträckan. För växling på en obevakad driftplats gäller samma regler som för 
+växling på en linjeplats. Reglerna som gäller för en driftplats i system H gäller för 
+en bevakad driftplats i system M.
+34  10HMS Växling – System H, M och S, B Tillägg för system M
+2 Anordna växling
+2.4  STARTILLSTÅND
+Rörelse i krypfart utan starttillstånd
+Även där det normalt sett krävs starttillstånd från tågklareraren får ett väx-
+lingssätt framföras i krypfart utan starttillstånd på en driftplats i system M, 
+med följande begränsningar.
+Växlingssättet får inte framföras utan starttillstånd
+• för något annat syfte än förflyttning en kort sträcka för till- eller från-
+koppling
+• förbi hinderfrihetspunkten för någon växel
+• förbi närmaste medriktade huvudsignal, stopplykta eller dvärgsignal 
+(oavsett dess signalbesked)
+• förbi punkten för någon motriktad huvudsignal, stopplykta, dvärgsig-
+nal eller dvärgsignalsluttavla.
+Om det är angivet i infrastrukturförvaltarens säkerhetsbestämmelser, får 
+dock i stället bestämmelserna i kapitel A om rörelse i krypfart utan starttill-
+stånd på en driftplats i system H tillämpas på en driftplats i system M.
+3510HMS Växling – System H, M och S, B Tillägg för system M
+3 Genomföra växling
+2.4  STARTILLSTÅND
+Rörelse i krypfart utan starttillstånd
+Även där det normalt sett krävs starttillstånd från tågklareraren får ett väx-
+lingssätt framföras i krypfart utan starttillstånd på en driftplats i system M, 
+med följande begränsningar.
+Växlingssättet får inte framföras utan starttillstånd
+• för något annat syfte än förflyttning en kort sträcka för till- eller från-
+koppling
+• förbi hinderfrihetspunkten för någon växel
+• förbi närmaste medriktade huvudsignal, stopplykta eller dvärgsignal 
+(oavsett dess signalbesked)
+• förbi punkten för någon motriktad huvudsignal, stopplykta, dvärgsig-
+nal eller dvärgsignalsluttavla.
+Om det är angivet i infrastrukturförvaltarens säkerhetsbestämmelser, får 
+dock i stället bestämmelserna i kapitel A om rörelse i krypfart utan starttill-
+stånd på en driftplats i system H tillämpas på en driftplats i system M.
+3.6 TILLSYNINGSMANNENS ÅTGÄRDER VID VÄXLING MED 
+SMÅFORDON
+Vid växling med småfordon behöver en spårledning kortslutas vid uppehåll 
+och uppställning bara i de fall som spåret har hinderfrihetsspårledning.
+36  10HMS Växling – System H, M och S
+5 Särfall
+5.2 PASSAGE AV HUVUDSIGNALER VID VÄXLING
+Vid växling på en linjeplats eller en obevakad driftplats i system M får hu-
+vudsignaler i ”stopp” passeras utan något stoppassagemedgivande.
+5.6 VÄXLING UTANFÖR VÄXLINGSGRÄNSEN
+Det som i system H gäller för stoppassagemedgivande för en utfartsblocksig-
+nal gäller i system M för att passera en ytterplacerad utfartssignal.
+3710HMS Växling – System H, M och S, C Tillägg för system S
+C Tillägg för system S
+I system S finns det inga driftplatser. Varje bana i system S utgör en bevaknings-
+sträcka.
+38  10HMS Växling – System H, M och S, C Tillägg för system S
+3 Genomföra växling
+3.6 TILLSYNINGSMANNENS ÅTGÄRDER VID VÄXLING MED 
+SMÅFORDON
+Vid växling med småfordon behövs ingen kortslutning av spårledning vid 
+uppehåll och uppställning. 
+3910HMS Växling – System H, M och S, C Tillägg för system S
+5 Särfall
+5.11 LINJEPLATSER UTAN HUVUDSPÅR
+I system S finns det linjeplatser utan huvudspår. Gränsen mot huvudspår 
+markeras med tavla ”gräns för  växling”. Innanför dessa tavlor får växling 
+pågå utan att den sker i samband med en spärrfärd och utan att tillsynings-
+mannen får  starttillstånd från tågklareraren eller en tillsyningsman för en 
+spärrfärd.
+När en spärrfärd kommer till en  linjeplats utan huvudspår ska spärrfärds-
+sättet föras in på platsen i halv siktfart. Om tillsyningsmannen eller föraren 
+för spärrfärden ser att växling pågår, ska spärrfärdssättet inte föras in på 
+linjeplatsen förrän personal vid växlingssättet visar ”framåt” eller ”klart”.
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

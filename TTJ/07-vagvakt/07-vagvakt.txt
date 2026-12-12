@@ -1,0 +1,160 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+Modul 7
+Vägvakt 
+  3
+ 7 Vägvakt
+TDOK 2016:0045 - Modul 7 Vägvakt, version 3
+  3
+ 7 Vägvakt 7 Vägvakt  
+Innehåll
+Inledning 7
+1 Vägvakter och vägskyddanläggningar 8
+1.1 FELAKTIG VÄGSKYDDSANLÄGGNING 8
+1.2 ARBETE SOM PÅVERKAR VÄGSKYDDSANLÄGGNING 8
+1.3 VÄGVAKTENS ANMÄLAN 9
+1.4 VÄGVAKTENS TJÄNSTGÖRING 10
+1.5 VÄGVAKTENS ÅTGÄRDER 10 
+  5
+ 7 Vägvakt
+  5
+ 7 Vägvakt 7 Vägvakt  
+Inledning
+Denna modul innehåller regler om vägvakt och regler för arbete som 
+påverkar en vägskyddsanläggning.
+Det kan finnas behov av att bevaka en plankorsning med vägvakt i 
+följande fall:
+• när en vägskyddsanläggning är felaktig (varnar inte när tåg 
+kommer eller varnar även om tåg inte kommer)
+• vid arbete på spåret som påverkar vägskyddsanläggningen
+• när det, till exempel på grund av en tillfällig ökning av vägtrafi-
+ken, behövs bevakning av en annars obevakad plankorsning.
+6    7
+ 7 Vägvakt
+1 Vägvakter och 
+vägskyddanläggningar
+Infrastrukturförvaltarens säkerhetsbestämmelser kan ange att fler 
+vägvakter än en ska bevaka en plankorsning. En av vägvakterna ska 
+ansvara för kontakterna med tågklareraren.
+Vägtrafikanterna varnas av en vägvakt med en röd flagga eller en 
+lampa med rött sken enligt vägmärkesförordningen (2007:90) 
+1.1 FELAKTIG VÄGSKYDDSANLÄGGNING
+Den tågklarerare som får kännedom om att det är något fel på en 
+vägskyddsanläggning ska genast anmäla detta till infrastrukturför-
+valtaren. 
+Vid fel på en vägskyddsanläggning ska infrastrukturförvaltaren 
+se till att plankorsningen bevakas av en vägvakt. Vid akuta fel ska 
+vägvakten vara på plats så snart som möjligt. 
+Tågfärder och spärrfärder ska ges order om felaktig vägskyddsan-
+läggning.
+1.2 ARBETE SOM PÅVERKAR VÄGSKYDDSANLÄGGNING
+Åtgärder vid en plankorsning med en vägskyddsanläggning och 
+eventuellt behov av vägvakt ska framgå av arbetsplanen förA-
+skyddet, S-skyddet, dispositionsarbetsplanen eller körplanen för 
+spärrfärden.
+Vägvakt behövs om rörelser ska gå över en plankorsning utan att 
+vägskyddsanläggningen kan varna eller om anläggningen kommer 
+att varna utan att rörelse ska korsa vägen. Om det finns en FK-låda 
+vid plankorsningen ska den användas. Om vägskyddsanläggningen 
+inte kan kopplas från med en FK-låda ska plankorsningen bevakas 
+av en vägvakt. Om vägskyddsanläggningen skyddar flera huvudspår 
+och A-skyddet eller spärrfärden inte berör samtliga, ska tågklarera-
+ren orderge tågfärder och spärrfärder på de trafikerade spåren på 
+samma sätt som för felaktiga vägskyddsanläggningar.
+Vägvakt behövs inte om följande villkor är uppfyllda:
+• Vägskyddsanläggningen har bommar.
+• Vägen korsar endast ett huvudspår.
+• Vägskyddsanläggningen finns inom A-skyddsområdet eller 
+spärrfärdssträckan.
+• Vägskyddsanläggningen ligger på linjen eller på en obevakad  
+driftplats.
+• Tillsyningsmannen för A-skyddet eller spärrfärden har sett 
+till att följande åtgärder har utförts:
+  7
+ 7 Vägvakt 7 Vägvakt  
+- säkrat bommarna i upplyft läge
+- täckt över ljussignalerna mot vägen
+- stoppat ljudsignaleringen
+- vid samråd underrättat tillsyningsmännen för de spärrfärder 
+som ska föras över plankorsningen om att vägvakt saknas.
+Vägskyddsanläggningen ska återställas innan A-skyddet eller spärr-
+färden anmäls avslutad. 
+1.3 VÄGVAKTENS ANMÄLAN
+När vägvakten har anlänt till plankorsningen ska hen omedelbart ta 
+kontakt med tågklareraren. Om en vägvakt ska bevaka en plankors-
+ning i samband med ett arbete ska hen istället utväxla motsvarande 
+uppgifter med A-skyddets, S-skyddets eller spärrfärdens tillsy-
+ningsman. 
+Inom ett D-skydd övertar huvudtillsyningsmannen tågklarerarens 
+arbetsuppgifter.
+Tågklareraren informerar därefter fortlöpande vägvakten om de 
+tågfärder och spärrfärder som ska passera plankorsningen.
+ Vägvakten
+• kontrollerar vilket namn plankorsningen har på anslag vid denna
+• anmäler till tågklareraren
+- namn på plankorsningen eller namn på omgivande driftplatser 
+samt kilometertal för korsningen
+- att denna korsning bevakas av en vägvakt.
+Tågklareraren
+• dokumenterar anmälan
+• ser till att tågfärder och spärrfärder orderges 
+• informerar vägvakten om vilka färder som 
+närmast ska passera plankorsningen.
+8    9
+ 7 Vägvakt
+1.4 VÄGVAKTENS TJÄNSTGÖRING
+Om vägskyddsanläggningen varnar vägtrafikanter även när ingen 
+rörelse närmar sig ska vägvakten tjänstgöra tills plankorsningen 
+fungerar normalt igen.
+Om vägskyddsanläggningen inte varnar vägtrafikanter trots att en 
+tågfärd eller spärrfärd närmar sig behöver vägvakten bara tjänst-
+göra när en tågfärd eller spärrfärd ska passera plankorsningen. Det 
+gäller också vid en tillfälligt anordnad plankorsning eller när en 
+vägvakt tillfälligt bevakar en plankorsning utan vägskyddsanlägg-
+ning.
+Byte av vägvakt
+Vid byte av vägvakt ska den frånträdande vägvakten informera den 
+tillträdande om 
+• orsaken till att plankorsningen bevakas av vägvakt samt om 
+vilka åtgärder som man har gjort med vägskyddsanläggningen
+• de underrättelser som vägvakten har fått och som fortfarande 
+är aktuella.
+1.5 VÄGVAKTENS ÅTGÄRDER
+När vägvakten påbörjar sin tjänstgöring vid plankorsningen ska hen 
+kontrollera att ordergivning sker. När detta är gjort ska vägvakten 
+frikoppla bommarna och lyfta dem för hand. Vägvakten ska också 
+stänga av ljudsignaleringen.
+När en tågfärd eller spärrfärd närmar sig plankorsningen ska 
+vägvakten om möjligt fälla bommarna och aktivera ljudsignalering. 
+Dessutom ska hen om möjligt se till att rött ljus visas mot vägen.
+Om inte varningssignaleringen kan användas på normalt sätt när  
+en tågfärd eller spärrfärd närmar sig, ska vägvakten varna vägtrafi-
+kanter.
+Vägvakten ska om möjligt ge handsignalen ”klart” till tågfärden 
+eller spärrfärden när vägtrafikanterna har varnats. Signalen ”klart” 
+innebär att vägvakten har vidtagit de åtgärder som har fastställts i 
+planeringen för att varna vägtrafikanterna och att föraren av tågfär-
+den eller spärrfärden inte behöver stanna rörelsen före plankors-
+ningen.
+  9
+ 7 Vägvakt 7 Vägvakt  
+Om tågklareraren meddelar vägvakten att det finns en tågfärd som 
+inte har fått order om att vägskyddsanläggningen är felaktig gäller 
+följande: 
+• Varningssignaleringen mot vägen ska vara igång. 
+• Bommarna ska vara nere.
+• Vägtrafikanter får inte släppas över förrän tåget har passerat 
+plankorsningen.
+Infrastrukturförvaltaren ska för en plankorsning med särskilt 
+bevärliga siktförhållanden bestämma att vägvakten ska kontrollera 
+tågläget omedelbart innan stora eller långsamtgående vägfordon 
+släpps över plankorsningen.
+ 
+10    11
+ 7 Vägvakt
+  11
+ 7 Vägvakt 7 Vägvakt  
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

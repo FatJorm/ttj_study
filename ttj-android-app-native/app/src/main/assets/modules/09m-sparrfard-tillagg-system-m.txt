@@ -1,0 +1,42 @@
+Modul 9M – Spärrfärd – Tillägg för system M
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad skiljer system M från system H för spärrfärd?
+	a. Bevakningssträckan avspärras med manuella rutiner.
+	b. Huvudspår kan sakna hinderfrihetskontroll eller huvudsignaler.
+	c. Driftplatser kan vara obevakade.
+	d. Obevakade driftplatser ingår i bevakningen och hanteras som linje.
+2. Vilken extra körplanuppgift gäller obevakad gränspunkt?
+	a. Körplanen ska ange att driftplatsen är obevakad.
+	b. En obevakad driftplats som är gränspunkt ingår i spärrfärdssträckan.
+3. Vem hämtar och ansvarar för K16-nyckel?
+	a. Tillsyningsmannen.
+	b. Nyckeln får inte användas förrän starttillstånd har erhållits.
+	c. Den ska återlämnas snarast och senast inom ett dygn efter att den inte längre behövs.
+	d. Om den är ute när färden avslutas ska tillsyningsmannen anmäla att den ”inte används” och är i förvar.
+4. Hur avspärras sträckan innan starttillstånd i system M?
+	a. Tågklareraren ska avspärra bevakningssträckan.
+	b. Tågklarerarens kontroll av frihet från tåg gäller inte vid spärrfärd efter tåg.
+	c. Kortslutningskravet vid uppförande från sidan gäller inte i system M.
+5. När gäller halv siktfart vid obevakad gemensam gränspunkt?
+	a. Vid en obevakad driftplats som är gemensam gränspunkt för en annan spärrfärd.
+6. När får växlar på obevakad driftplats manövreras?
+	a. När spärrfärdssättet finns vid driftplatsen och det är angivet i linjeboken.
+7. När ska en linjeplatssignal som visar stopp inte anmälas?
+	a. Om det är en linjeplatssignal ska tillsyningsmannen inte göra anmälan om stopsignalen.
+8. Hur får en obevakad driftplats passeras efter stoppassagemedgivande?
+	a. Vid huvudsignal som visar stopp får medgivandet i angivet fall gälla samtliga signaler på platsen.
+	b. Föraren ska röra sig i krypfart på driftplatsen och kontrollera växellägen.
+	c. I avsnitt utan växlar eller spårspärrar får halv siktfart användas tills nästa huvudsignal visar kör eller driftplatsgränsen nås.
+9. Vad gäller vid utfartssignal med linjeplatsfunktion som visar stopp?
+	a. Halv siktfart vid den berörda linjeplatsen.
+	b. Tillsyningsmannen kontrollerar växellägen eller brosignal.
+	c. Kontrollen får ske under gång om tillsyningsmannen tydligt ser anordningen.
+10. Vad gäller vid linjeplatssignal som visar stopp?
+	a. Efter stopp får spärrfärden passera med halv siktfart till berörd växel eller bro har passerats.
+	b. Efter passagen får föraren stanna på lämplig plats och starta om tågskyddssystemet.
+11. Vilka restriktioner gäller vid obevakad gränspunkt eller oplanerad rörelse?
+	a. Oplanerad rörelse utan uppsikt får inte ske vid en obevakad driftplats som utgör gränspunkt för en annan spärrfärd.
+12. Hur ska hjälpfordon och kvarvarande tågfärd hanteras?
+	a. Körplanen ska ange mellan vilka driftplatser/linjeplatser eller på vilken obevakad plats tågfärden finns.
+	b. Den exakta positionen får inte anges närmare.
+	c. Till hållplatsen får högst hel siktfart användas.

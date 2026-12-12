@@ -1,0 +1,28 @@
+Modul 2 – Introduktion (fil: 02-introduktion.pdf; giltig från 1 juni 2025)
+
+	1. Vilka huvudområden är TTJ-modulerna indelade i?
+		a. Generella trafikbestämmelser, färd, skydd och trafikledning.
+		b. Färdmodulerna behandlar bland annat tågfärd, spärrfärd och växling; skyddsmodulerna behandlar trafiksäkerhetspåverkande arbeten.
+	2. Vad kännetecknar system H?
+		a. Linjen har linjeblockering, driftplatserna har fullständiga signalställverk och driftplatserna är bevakade eller stängda.
+	3. Hur övervakas trafiken i system M?
+		a. Tågklarerarna vid bevakningssträckans gränsdriftplatser övervakar sträckan gemensamt med manuella rutiner. Driftplatser kan vara obevakade, bevakade eller stängda.
+	4. Vad är särskilt för system S enligt introduktionen?
+		a. Sträckan saknar driftplatser och signalställverk; linjeplatser utan huvudspår kan förekomma.
+		b. En tågklarerare övervakar sträckan manuellt. Systemet trafikeras enbart med spärrfärder och högsta tillåtna hastighet anges som 40 km/tim.
+	5. Vad skiljer system E2 från E3 i fråga om hinderfrihetskontroll?
+		a. I E2 finns hinderfrihetsspårledningar.
+		b. I E3 saknas hinderfrihetsspårledningar på linjen, men de kan finnas på driftplatser.
+		c. Båda använder ETCS nivå 2 och lämnar körtillstånd till tåg genom hyttsignalbesked, inte yttre signaler.
+	6. Hur ska regler för ett tilläggssystem läsas tillsammans med grundsystemets regler?
+		a. Reglerna för tilläggssystemet läses som tillägg till grundsystemet. Grundsystemets motsvarande regler gäller också om tillägget inte säger något annat.
+		b. Luckor i tilläggstextens avsnittsnumrering betyder inte i sig att grundsystemets regel har upphört att gälla.
+	7. I vilken ordning är moduler för färd och skydd i huvudsak uppbyggda?
+		a. Planera, anordna, genomföra och avsluta. Benämningarna kan variera mellan moduler.
+	8. Vad visar en dialogslinga och hur ska den användas?
+		a. Den visar i turordning vad respektive part ska göra och säga i ett samspel.
+		b. Läs kommentarer till slingan också; de kan innehålla förklaringar och anvisningar som behövs för rätt tillämpning.
+	9. Vad gäller om det är oklart vilken av flera regler som ska tillämpas?
+		a. Säkerhetsåtgärder ska planeras och genomföras i god tid och får inte åsidosättas på grund av tidsbrist.
+		b. Om regeln är oklar ska den bestämmelse som bedöms ge högst säkerhet följas.
+		c. Den som ansvarar för en åtgärd ska kontrollera att den blivit utförd när det inte framgår vem som utför den.

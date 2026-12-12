@@ -1,0 +1,31 @@
+Modul 7 – Vägvakt (fil: 07-vagvakt.pdf; giltig från 1 juni 2025)
+
+	1. I vilka situationer kan en plankorsning behöva bevakas av vägvakt?
+		a. När vägskyddsanläggningen är felaktig, vid arbete som påverkar anläggningen eller när tillfälliga förhållanden gör att en obevakad korsning behöver bevakas.
+	2. Vad ska tågklareraren göra när hen får veta att en vägskyddsanläggning är felaktig?
+		a. Omedelbart anmäla felet till infrastrukturförvaltaren.
+		b. Infrastrukturförvaltaren ska se till att korsningen bevakas av vägvakt; vid akut fel ska vägvakten vara på plats så snart som möjligt. Tågfärder och spärrfärder orderges om felet.
+	3. Var ska åtgärder vid en plankorsning som påverkas av arbete framgå?
+		a. Av arbetsplanen för A-skydd, S-skydd eller dispositionsarbetsplanen, alternativt spärrfärdens körplan.
+	4. När behövs vägvakt vid arbete som påverkar vägskyddsanläggningen?
+		a. När rörelser ska korsa vägen utan att anläggningen kan varna eller när den varnar utan att någon rörelse ska korsa vägen.
+		b. Om anläggningen inte kan kopplas från med FK-låda ska korsningen bevakas av vägvakt.
+	5. Under vilka villkor anger modulen att vägvakt inte behövs vid vissa arbeten?
+		a. Anläggningen har bommar, vägen korsar bara ett huvudspår och anläggningen ligger inom arbets- eller spärrfärdsområdet på linjen eller obevakad driftplats.
+		b. Tillsyningsmannen ska säkra bommarna i upplyft läge, täcka över ljussignaler mot vägen, stoppa ljudsignaleringen och vid samråd underrätta berörda spärrfärdstillsyningsmän. Anläggningen återställs innan arbetet eller spärrfärden anmäls avslutad.
+	6. Vad ska vägvakten göra när hen kommer till plankorsningen?
+		a. Omedelbart kontakta tågklareraren och anmäla korsningens namn (eller omgivande driftplatser och kilometertal) samt att korsningen bevakas av vägvakt.
+		b. Vid bevakning i samband med arbete utväxlas motsvarande uppgifter med arbetets eller spärrfärdens tillsyningsman.
+	7. Vad gör tågklareraren efter vägvaktens anmälan?
+		a. Dokumenterar anmälan, ser till att berörda tågfärder och spärrfärder orderges och informerar vägvakten om de färder som närmast ska passera.
+	8. Hur länge tjänstgör vägvakten vid olika typer av fel?
+		a. Om anläggningen varnar även när ingen rörelse närmar sig fortsätter vägvakten tills anläggningen fungerar normalt.
+		b. Om den inte varnar när en färd närmar sig behöver vägvakten tjänstgöra när en färd ska passera.
+	9. Vad gör vägvakten innan och när en färd närmar sig?
+		a. Vid tjänstgöringens början kontrolleras att ordergivning sker; därefter frikopplas och lyfts bommarna för hand och ljudsignaleringen stängs av.
+		b. När en färd närmar sig fälls bommar och ljudsignalering aktiveras om möjligt; vägvakten varnar vägtrafikanter om normal varning inte kan användas.
+	10. Vad betyder handsignalen ”klart” från vägvakten?
+		a. Vägvakten har vidtagit de planerade åtgärderna för att varna vägtrafikanterna och föraren behöver inte stanna före plankorsningen.
+		b. Om en färd inte fått order om felaktig anläggning ska varningssignaleringen vara igång, bommarna nere och vägtrafikanter får inte släppas över förrän tåget passerat.
+
+Källtextens begränsningar: Modul 5:s extraherade text visar blankettförteckningen och allmänna anvisningar, men inte tillförlitligt blankettillustrationernas fält eller ifyllnadsdetaljer. Signalbildernas illustrationer kan också vara ofullständiga i textuttaget; svaren ovan använder därför endast de uttryckliga textbeskrivningarna och hänvisar till aktuell källa där detaljer saknas.

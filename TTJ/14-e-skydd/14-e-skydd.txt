@@ -1,0 +1,435 @@
+Trafikbestämmelser för järnväg
+Modul 14
+E-skydd
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2023
+2  
+14 E-skydd
+TDOK 2016:0055 – Modul 14 E-skydd, version 5
+3
+14 E-skydd
+Innehåll
+Inledning 5
+A Gemensamma regler för system E2, H, M och S 7
+1 Planera E-skydd 8
+1.1 E-SKYDDETS ARBETSPLAN 8
+1.2 E-SKYDDETS TILLSYNINGSMAN 8
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER 9
+1.4 SKYDDSÅTGÄRDER 9
+2 Anordna E-skydd 10
+2.1 SAMTIDIGA TRAFIKVERKSAMHETER 10
+2.2 AVSTÄMNING 10
+2.3 SAMRÅD 11
+2.4 STARTTILLSTÅND 12
+3 Genomföra E-skydd 13
+3.1 TILLSYNINGSMANNENS NÄRVARO 13
+3.2 BYTE AV TILLSYNINGSMAN 13
+4 Avsluta E-skydd 14
+4.1 AVSLUTA E-SKYDD PÅ STÄNGD DRIFTPLATS 14
+5 Särfall 15
+5.1 DIREKTPLANERA E-SKYDD 15
+5.2 E-SKYDD INOM ETT D-SKYDD 16
+B Tillägg för system E2 17
+1 Planera E-skydd 18
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER 18
+D Tillägg för system H 19
+1 Planera E-skydd 20
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER 20
+E Tillägg för system M 21
+1 Planera E-skydd 22
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER 22
+4 Avsluta E-skydd 23
+4.2 AVSLUTA NÄR BEVAKNINGSSTRÄCKANS BÅDA  
+ GRÄNSDRIFTPLATSER ÄR STÄNGDA 23
+4  
+14 E-skydd
+F Tillägg för system S 25
+1 Planera E-skydd 26
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER 26
+4 Avsluta E-skydd 27
+4.2 AVSLUTA NÄR GRÄNSDRIFTPLATSEN ÄR STÄNGD 27
+5
+14 E-skydd
+Inledning
+E-skydd används på huvudspår för att förhindra att spårfordon med uppfälld 
+strömavtagare leder spänning till en kontaktledningssektion där arbete pågår.
+Tågfärder får inte förekomma inom ett E-skyddsområde. Spärrfärd eller växling 
+får förekomma efter samråd.
+E-skyddsområdet skyddas med åtgärder som ska förhindra signalbesked som 
+tillåter rörelser in mot området. Tågklareraren avspärrar det område som ska 
+skyddas.
+Först i modulen kommer de regler som gäller för E-skydd samtliga trafikerings-
+system. I slutet av modulen finns tillägg för respektive trafikeringssystem i egna 
+avsnitt. E-skydd förekommer inte i system E3.
+6  14 E-skydd
+714 E-skydd, A Gemensamma regler
+A Gemensamma regler för 
+system E2, H, M och S
+8  14 E-skydd, A Gemensamma regler
+1 Planera E-skydd
+Spårentreprenören ska planera E-skyddet i förväg och göra en arbetsplan 
+som ska godkännas av infrastrukturförvaltaren. Vid E-skydd som anordnas 
+med kort varsel får E-skyddet direktplaneras enligt reglerna under rubriken 
+5.1 Direktplanera E-skydd.
+Ett E-skyddsområde får endast omfatta huvudspår. Ett E-skyddsområde ska 
+vara sammanhängande och rymmas inom en och samma tågklarerares över-
+vakningsområde inom samma trafikeringssystem.
+1.1 E-SKYDDETS ARBETSPLAN
+Arbetsplanen ska innehålla uppgifter om
+• vilka driftplatser, vilka bevakningssträckor och vilket eller vilka spår på 
+bevakningssträckorna som berörs av E-skyddet
+• E-skyddsområdets gränspunkter
+• E-skyddets starttid och sluttid.
+Dessa uppgifter ska godkännas av infrastrukturförvaltaren. Infrastrukturför-
+valtaren ska också ge E-skyddet en unik beteckning och meddela denna till 
+spårentreprenören. 
+Arbetsplanen ska även innehålla de uppgifter som finns om
+• den som är kopplingsledare
+• beteckning för driftorder
+• planerade arbetsuppehåll
+• eventuell kontakttågklarerare.
+1.2 E-SKYDDETS TILLSYNINGSMAN
+Spårentreprenören ska utse en tillsyningsman som ansvarar för trafiksäker-
+heten inom E-skyddsområdet.
+Tillsyningsmannen ansvarar för
+• samordningen av trafiksäkerhetsåtgärderna med de elsäkerhetsåtgär-
+der som kopplingsledaren utför
+• kontakten med tågklareraren och kopplingsledaren
+• kontakterna med andra tillsyningsmän.
+Tillsyningsmannen ska ha god kännedom om E-skyddsområdets spåran-
+läggningar och tillräcklig geografisk kännedom för att kunna avgöra att E-
+skyddsområdet stämmer överens med uppgifterna i arbetsplanen.
+914 E-skydd, A Gemensamma regler
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER
+E-skyddsområdets gränspunkter ska vara entydigt definierade, och det ska 
+i förekommande fall klart framgå av arbetsplanen vilka spår på bevaknings-
+sträckorna som omfattas av E-skyddet.
+1.4 SKYDDSÅTGÄRDER
+E-skydd innebär att E-skyddsområdet är avspärrat.
+10  14 E-skydd, A Gemensamma regler
+2 Anordna E-skydd
+Innan E-skyddet anordnas ska tillsyningsmannen och tågklareraren kontrol-
+lera att de har samstämmiga uppgifter i sina arbetsplaner.
+2.1 SAMTIDIGA TRAFIKVERKSAMHETER
+Om en tågfärd pågår inom det avsedda E-skyddsområdet, får E-skyddet inte 
+anordnas. E-skyddet får anordnas på ett område som helt eller delvis är upp-
+låtet för en annan trafikverksamhet än tågfärd.
+Om en växling eller en spärrfärd berör E-skyddsområdet får E-skyddet en-
+dast anordnas efter samråd mellan E-skyddets tillsyningsman och den andra 
+trafikverksamhetens tillsyningsman. 
+2.2 AVSTÄMNING
+Tillsyningsmannen ska kontakta tågklareraren för en avstämning av arbets-
+planen strax innan E-skyddet beräknas starta.
+Gränspunkterna får inte ändras. En ny planering måste då göras. Övriga upp-
+gifter som har godkänts av infrastrukturförvaltaren får ändras efter överens-
+kommelse.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren och meddelar sin funktion, 
+sitt namn och sitt telefonnummer.
+Tågklareraren
+• repeterar och antecknar tillsyningsmannens namn 
+och telefonnummer.
+Tillsyningsmannen
+• uppger
+ − E-skyddets beteckning
+ − berörda driftplatser, bevakningssträckor och spår
+ − E-skyddsområdets gränspunkter med driftplatssignatur
+ − E-skyddets starttid och sluttid.
+Tågklareraren
+• kontrollerar att tillsyningsmannens uppgifter 
+ stämmer överens med tågklarerarens uppgifter
+• påtalar eventuella avvikelser och kommer överens 
+med tillsyningsmannen om vad som ska gälla
+• undersöker om E-skyddsområdet kan upplåtas för 
+E-skyddet.
+1114 E-skydd, A Gemensamma regler
+2.3 SAMRÅD
+Samråden ska klarlägga om andra trafikverksamheter kan påverka E-skyddet 
+och hur detta i så fall ska hanteras. Alla som deltar i ett samråd ska dokumen-
+tera samrådets innehåll.
+Samråden ska omfatta
+• avstämning av trafikverksamheternas art, sluttider och positioner
+• eventuella risker för överbryggning av spänning till en kontaktledning 
+som ska vara spänningslös, se figur 1
+• förhållanden som minskar banans farbarhet
+• hantering av vägskyddsanläggningar
+• andra faktorer som enligt tillsyningsmannens bedömning är av bety-
+delse för trafiksäkerheten.
+Figur 1. Vid arbete på eller i närheten av kontaktledningen ska denna vara frånkopplad, spänningspro-
+vad och arbetsjordad för att inte orsaka livsfara. Men en spänningslös kontaktledning kan plötsligt 
+göras spänningssatt av ett elfordon genom överbryggning
+
+12  14 E-skydd, A Gemensamma regler
+ 
+Tågklareraren
+• uppmanar tillsyningsmannen till samråd
+• uppger de berörda tillsyningsmännens namn 
+och telefonnummer.
+Tillsyningsmannen
+•  genomför samråden
+• dokumenterar samrådens innehåll.
+Det är alltid den 
+senast tillkommande 
+tillsyningsmannen som 
+kontaktar de övriga 
+tillsyningsmännen för 
+samråd.
+Om tillsyningsmannen för E-skyddet samtidigt är tillsyningsman för en pågå-
+ende växling eller spärrfärd som berör E-skyddet krävs dock inte att samråd 
+genomförs och dokumenteras.
+2.4 STARTTILLSTÅND
+Omedelbart innan E-skyddet startar ska tillsyningsmannen begära starttill-
+stånd från tågklareraren.
+Innan tågklareraren får ge E-skyddet starttillstånd ska E-skyddsområdet 
+avspärras.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren, meddelar vilka samråd som har 
+hållits och begär starttillstånd för E-skyddet.
+Tågklareraren
+• stämmer av och dokumenterar att samtliga begärda 
+samråd har hållits
+• kontrollerar att det område som ska avspärras är fritt 
+från tåg
+• avspärrar ett område som innefattar E-skyddsområ-
+det och meddelar tillsyningsmannen att så har skett
+• ger starttillstånd: 
+E-skydd xx får starta
+• dokumenterar starttillståndet.
+Tillsyningsmannen
+• repeterar och dokumenterar starttillståndet
+• utför de åtgärder som har överenskommits i samråden.
+xx är E-skyddets beteckning.
+1314 E-skydd, A Gemensamma regler
+3 Genomföra E-skydd
+E-skyddet startar när tillsyningsmannen får starttillstånd av tågklareraren.
+Avspärrningen ska upprätthållas utan avbrott tills E-skyddet avslutas.
+3.1 TILLSYNINGSMANNENS NÄRVARO
+Tillsyningsmannen ska vara anträffbar så länge E-skyddet är anordnat, oav-
+sett om arbete pågår eller inte.
+Undantag får bara medges efter överenskommelse med tågklareraren, och då 
+vid planerade arbetsuppehåll vars starttider och sluttider ska vara angivna i 
+arbetsplanen.
+3.2 BYTE AV TILLSYNINGSMAN
+Vid byte av tillsyningsman för ett E-skydd ska den frånträdande tillsynings-
+mannen informera den tillträdande om innehållet i arbetsplanen och de 
+samråd som har genomförts och som fortfarande är aktuella. Den tillträ-
+dande tillsyningsmannen ska dokumentera samrådens innehåll eller överta 
+gällande dokumentation. Båda tillsyningsmännen ska anteckna tidpunkten 
+för avlösningen.
+Den tillträdande tillsyningsmannen ska informera tågklareraren om bytet.
+Om den frånträdande tillsyningsmannen för E-skyddet samtidigt är tillsy-
+ningsman för en växling eller spärrfärd som hen ska fortsätta vara tillsy-
+ningsman för, gäller dessutom följande: Den tillträdande tillsyningsmannen 
+för E-skyddet och den som ska fortsätta vara tillsyningsman för växlingen 
+eller spärrfärden ska samråda med varandra, enligt reglerna under rubriken 
+2.3 Samråd. Den tillträdande tillsyningsmannen ska meddela tågklareraren 
+att samrådet har genomförts.
+ 
+Tillsyningsmannen
+• kontaktar vid sitt tillträde tågklareraren, uppger E-skyd-
+dets beteckning och meddelar att avlösning har skett
+• uppger sin funktion, sitt namn och sitt telefonnummer
+• meddelar i förekommande fall att samråd har genomförts.
+Tågklareraren
+•  repeterar och antecknar
+ − den tillträdande tillsyningsmannens namn och  
+  telefonnummer
+ −  uppgift om eventuellt samråd som har genom-
+förts.
+14  14 E-skydd, A Gemensamma regler
+4 Avsluta E-skydd
+E-skyddet avslutas genom att tillsyningsmannen gör en avslutsanmälan till 
+tågklareraren.
+Innan E-skyddet avslutas ska tillsyningsmannen ha fått uppgift från kopp-
+lingsledaren om att fordon med uppfälld strömavtagare får köras på de 
+berörda spåren.
+Om brister kvarstår får E-skyddet inte avslutas, utan tillsyningsmannen ska 
+kontakta infrastrukturförvaltaren för att få besked om vilka åtgärder som ska 
+utföras.
+ 
+Tillsyningsmannen
+• dokumenterar besked från kopplingsledaren om att 
+fordon med uppfälld strömavtagare får köras på spårav-
+snittet
+• kontaktar tågklareraren och anmäler:  
+E-skyddet xx har avslutats klockan...
+Tågklareraren
+• repeterar tillsyningsmannens avslutsanmälan
+• häver avspärrningen om inga andra trafikverksam-
+heter pågår inom det avspärrade området
+• dokumenterar vid vilken tidpunkt E-skyddet har 
+avslutats.
+Tillsyningsmannen
+• dokumenterar vid vilken tidpunkt E-skyddet har avslutats.
+xx är E-skyddets beteckning.
+4.1 AVSLUTA E-SKYDD PÅ STÄNGD DRIFTPLATS
+Om E-skyddet omfattar en driftplats som har stängts under pågående arbete 
+görs avslutsanmälan när driftplatsen åter är bevakad. Om så har planerats får 
+tillsyningsmannen dock göra avslutsanmälan till en kontakttågklarerare som 
+är angiven i arbetsplanen.
+1514 E-skydd, A Gemensamma regler
+5 Särfall
+5.1 DIREKTPLANERA E-SKYDD
+Om ett E-skydd behöver anordnas med kort varsel och därför inte kan förpla-
+neras får det direktplaneras. Direktplaneringen ska föregås av att tillsynings-
+mannen gör en arbetsplan enligt ordinarie regler. Arbetsplanens uppgifter 
+om E-skyddets gränspunkter samt starttid och sluttid bestäms i samtal mel-
+lan tillsyningsmannen och tågklareraren.
+Tågklareraren ska ge det direktplanerade E-skyddet en unik beteckning och 
+meddela tillsyningsmannen den.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren och meddelar sin funktion, 
+sitt namn och sitt telefonnummer.
+Tågklareraren
+• repeterar tillsyningsmannens namn och 
+ telefonnummer
+• antecknar tillsyningsmannens namn och 
+ telefonnummer.
+Tillsyningsmannen
+• begär direktplanering av E-skyddet
+• uppger
+ − berörda driftplatser, bevakningssträckor och spår
+ − E-skyddsområdets gränspunkter med driftplatssignatur
+ − önskemål om E-skyddets starttid och sluttid.
+Tågklareraren
+• repeterar de uppgifter som tillsyningsmannen har 
+uppgett
+• undersöker om och när E-skyddsområdet kan upplå-
+tas för E-skyddet
+• meddelar E-skyddets beteckning samt starttid och 
+sluttid
+• dokumenterar uppgifterna.
+16  14 E-skydd, A Gemensamma regler
+Tillsyningsmannen
+• repeterar de uppgifter som tågklareraren har uppgett
+• dokumenterar dessa uppgifter i arbetsplanen.
+Tågklareraren
+• bekräftar de repeterade uppgifterna.
+Det direktplanerade E-skyddet följer i övrigt de ordinarie reglerna för E-
+skydd, med samråd och starttillstånd som nästa moment.
+5.2 E-SKYDD INOM ETT D-SKYDD
+Ett D-skydd innebär att ett område på huvudspår upplåts för flera skyddsfor-
+mer och färder och att det inte får förekomma några tågfärder i området. Ett 
+D-skydd planeras av spårentreprenören i en dispositionsarbetsplan som ska 
+godkännas av infrastrukturförvaltaren.
+När ett D-skydd har anordnats tar en huvudtillsynsman över trafikledningen 
+och beslutar med ledning av arbetsplanering och planeringssamtal vilka 
+trafikverksamheter som får genomföras inom D-skyddet.
+D-skyddsområdet får vara indelat i flera delområden. Delområdenas gräns-
+punkter ska framgå av dispositionsarbetsplanen. Tillsyningsmannen ska 
+medföra denna dispositionsarbetsplanen vid arbetet.
+Ett E-skydd får anordnas inom ett D-skydd. E-skyddet trafikleds då av D-
+skyddets huvudtillsyningsman, som övertar tågklarerarens roll i de ordinarie 
+reglerna för E-skydd. Ett E-skydd inom ett D-skydd får omfatta ett eller flera 
+delområden. I övrigt gäller de ordinarie reglerna för E-skydd.
+1714 E-skydd, B Tillägg för system E2
+B Tillägg för system E2
+18  14 E-skydd, B Tillägg för system E2
+1 Planera E-skydd
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system E2 ska gränspunkterna på en driftplats utgöras av signalpunkter, 
+dvärgsignaler och stoppbockar.
+1914 E-skydd, D Tillägg för system H
+D Tillägg för system H
+20  14 E-skydd, D Tillägg för system H
+1 Planera E-skydd
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system H ska gränspunkterna på en driftplats utgöras av något av följande:
+• huvudsignaler
+• dvärgsignaler
+• slutpunktstavlor
+• stopplyktor
+• stoppbockar.
+Om trafiksäkerheten medger det får även hinderfrihetspunkten vid en växel 
+användas som gränspunkt på en driftplats, se figur 1.
+  2120   14 E-skydd, D Tillägg för system H
+1  Planera E-skydd
+1.3  E-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system H ska gränspunkterna på en driftplats utgöras av något av 
+följande:
+• huvudsignaler
+• dvärgsignaler
+• slutpunktstavlor
+• stopplyktor
+• stoppbockar.
+Om trafiksäkerheten medger det får även hinderfrihetspunkten vid 
+en växel användas som gränspunkt på en driftplats, se figur 2.
+ 
+Figur 2. Hinderfrihetspunkten vid en växel anger hur nära växeln ett spårfordon kan 
+befinna sig utan att fordonsrörelser på det anslutande spåret hindras.
+HINDERFRIHETSPUNKTEN
+Gräns för fria rummet
+Figur 1. Hinderfrihetspunkten vid en växel anger hur nära växeln ett spårfordon kan befinna sig utan att 
+fordonsrörelser på det anslutande spåret hindras.
+2114 E-skydd, E Tillägg för system M
+E Tillägg för system M
+22  14 E-skydd, E Tillägg för system M
+1 Planera E-skydd
+En driftplats kan vara obevakad i system M. En obevakad driftplats ingår i 
+bevakningssträckan och regler som gäller E-skydd på linjen gäller därför 
+även på en obevakad driftplats.
+Ett E-skydd på en obevakad driftplats ska begränsas av närmaste driftplats. 
+Ett E-skyddsområde får som mest omfatta en bevakningssträcka och en intil-
+liggande driftplats.
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system M ska gränspunkterna på en bevakad driftplats utgöras av något av 
+följande:
+• huvudsignaler
+• dvärgsignaler
+• slutpunktstavlor
+• stopplyktor
+• stoppbockar.
+Om trafiksäkerheten medger det får även hinderfrihetspunkten vid en växel 
+användas som gränspunkt på en driftplats, se figur 1.
+  2120   14 E-skydd, D Tillägg för system H
+1  Planera E-skydd
+1.3  E-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system H ska gränspunkterna på en driftplats utgöras av något av 
+följande:
+• huvudsignaler
+• dvärgsignaler
+• slutpunktstavlor
+• stopplyktor
+• stoppbockar.
+Om trafiksäkerheten medger det får även hinderfrihetspunkten vid 
+en växel användas som gränspunkt på en driftplats, se figur 2.
+ 
+Figur 2. Hinderfrihetspunkten vid en växel anger hur nära växeln ett spårfordon kan 
+befinna sig utan att fordonsrörelser på det anslutande spåret hindras.
+HINDERFRIHETSPUNKTEN
+Gräns för fria rummet
+Figur 1. Hinderfrihetspunkten vid en växel anger hur nära växeln ett spårfordon 
+kan befinna sig utan att fordonsrörelser på det anslutande spåret hindras.
+2314 E-skydd, E Tillägg för system M
+4 Avsluta E-skydd
+4.2 AVSLUTA NÄR BEVAKNINGSSTRÄCKANS BÅDA 
+GRÄNSDRIFTPLATSER ÄR STÄNGDA
+Om bevakningssträckans båda gränsdriftplatser har stängts under pågående 
+arbete görs en avslutsanmälan när en av driftplatserna åter är bevakad. Om 
+så har planerats får tillsyningsmannen dock göra avslutsanmälan till en kon-
+takttågklarerare som är angiven i arbetsplanen.
+24  14 E-skydd
+2514 E-skydd, F Tillägg för system S
+F Tillägg för system S
+26  14 E-skydd, F Tillägg för system S
+1 Planera E-skydd
+I system S finns inga driftplatser. Varje bana i system S utgör en bevaknings-
+sträcka.
+Ett E-skyddsområde i system S får endast omfatta hela banan.
+1.3 E-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system S ska gränspunkterna utgöras av banans ändpunkter. Gränspunkten 
+anges då som: Banans ändpunkt i A-stad.
+2714 E-skydd, F Tillägg för system S
+4 Avsluta E-skydd
+4.2 AVSLUTA NÄR GRÄNSDRIFTPLATSEN ÄR STÄNGD
+Om E-skyddets gränsdriftplats har stängts under pågående arbete görs en 
+avslutsanmälan när driftplatsen åter är bevakad. Om så har planerats får 
+tillsyningsmannen dock göra avslutsanmälan till en kontakttågklarerare som 
+är angiven i arbetsplanen.
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

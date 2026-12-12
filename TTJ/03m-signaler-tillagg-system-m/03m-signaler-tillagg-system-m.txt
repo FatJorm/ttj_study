@@ -1,0 +1,406 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+Modul 3M
+Signaler – tillägg för system M
+2  
+3M Signaler – tillägg för system M
+TDOK 2019:0055 – Modul 3M – tillägg för system M, version 4
+33M Signaler – tillägg för system M
+Innehåll
+Inledning 5
+B Tillåta och styra rörelser 7
+1 Huvudsignal och försignalering av huvudsignal 8
+1.1 OLIKA KATEGORIER AV HUVUDSIGNALER 8
+1.3 KONTROLLBEKRÄFTELSE AV LINJEPLATS 8
+1.4 HUVUDLJUSSIGNAL 8
+1.6 MÄRKSKYLT 9
+2 Signaler som ersätter eller kompletterar huvudsignaler 10
+2.3 SLUTPUNKTSTAVLA (S-TAVLA) 10
+2.7 HANDSIGNAL ”KÖRTILLSTÅND” 11
+2.8 UPPFATTAD HANDSIGNAL ”KÖRTILLSTÅND” 12
+3 Signaler som ersätter eller kompletterar försignalering av huvudsignaler 13
+3.1 ORIENTERINGSTAVLA FÖR HUVUDSIGNAL 13
+D Skydd av punkter på banan 15
+1 Signaler för vägskyddsanläggning 16
+6 Växelsignaler 17
+6.4 VÄXELLANTERNIN 17
+G Övrig information 19
+4 Signaler vid fara 20
+4.4 LJUDSIGNAL FARA 20
+H Äldre signaleringsformer 21
+1 Äldre signaleringsformer för att tillåta och styra  rörelser 22
+1.11 INNERPLACERAD UTFARTSSIGNAL 22
+1.12 ”TVÅ GRÖNA” OCH BEGRÄNSNING TILL 40 KM/TIM 22
+1.13 AVSAKNAD AV FÖRSIGNALERING 22
+4  3M Signaler – tillägg för system M
+53M Signaler – tillägg för system M
+Inledning
+Denna modul utgör tillägg till modul 3 Signaler - Gemensamma regler och till 
+modul 3 HMS Signaler - System H, M och S. 
+Den innehåller bestämmelser för signaler i system M
+6  3M Signaler – tillägg för system M
+73M Signaler – tillägg för system M, B Tillåta och styra rörelser
+B Tillåta och styra rörelser
+8  3M Signaler – tillägg för system M, B Tillåta och styra rörelser
+1 Huvudsignal och 
+försignalering av 
+huvudsignal
+1.1 OLIKA KATEGORIER AV HUVUDSIGNALER
+Utfartssignaler finns på driftplatser. De är ytterplacerade, det vill säga place-
+rade vid eller strax innanför driftplatsgränsen mot linje som tillhör system 
+M. Signalerna reglerar rörelser från driftplatsen ut på linjen. Det finns drift-
+platser som saknar utfartssignaler mot linje som tillhör system M.
+Utfartsblocksignaler finns på driftplatser i system M som gränsar mot linje 
+som tillhör system H.
+1.3 KONTROLLBEKRÄFTELSE AV LINJEPLATS
+En linjeplats i system M kan kontrollbekräftas av en linjeplatssignal eller i 
+närmast föregående utfartssignal. En sådan utfartssignal sägs ha linjeplats-
+funktion. Det kan också förekomma att växlar vid linjeplatser i system M inte 
+är kontrollbekräftade i någon huvudsignal.
+1.4 HUVUDLJUSSIGNAL
+Betydelse vid växling
+Vid växling i system M gäller inte en huvudljussignal och den får passeras, 
+oavsett om den visar ”stopp” eller ”kör”, i följande fall:
+• om signalen finns på en obevakad driftplats.
+• om signalen är en linjeplatssignal.
+På en bevakad driftplats gäller följande för huvudsignaler som visar ”kör” för 
+växling:
+• En infartssignal eller mellansignal får bara passeras av växlingssättet 
+om det är särskilt angivet i infrastrukturförvaltarens säkerhetsbestäm-
+melser eller efter särskild överenskommelse med tågklareraren. En 
+utfartssignal får inte ställas till ”kör” för växling.
+• Efter passagen gäller samma regler som efter en dvärgsignal som vi-
+sade signalbild ”snett höger”.
+ATC-information
+I system M kan målpunkten för ATC-informationen ”vänta stopp” vid signal-
+bilden ”en grön och grön blink” även vara en S-tavla med signalbaliser..
+93M Signaler – tillägg för system M, B Tillåta och styra rörelser
+1.6 MÄRKSKYLT
+I system M förekommer följande märkskyltar och tilläggsskyltar:
+Fyrkantig märkskylt Hoa A 1/2 
+Fyrkantig märkskylt
+Finns på infartssignaler och mellansigna-
+ler samt på utfartssignaler mot linje som 
+tillhör system M.
+Tilläggsskylt:  Kontrollbekräftar växel 
+Tilläggsskylt  
+”kontrollbekräftar 
+växel”
+Finns på linjeplatssignaler samt utfarts-
+signaler med linjeplatsfunktion om ”kör” 
+i signalen kontrollbekräftar en växel på 
+linjen.
+Tilläggsskylt:  Kontrollbekräftar rörlig bro 
+Tilläggsskylt  
+”kontrollbekräftar rörlig 
+bro”
+Finns på linjeplatssignaler samt utfarts-
+signaler med linjeplatsfunktion om ”kör” i 
+signalen kontrollbekräftar en rörlig bro på 
+linjen.
+10  3M Signaler – tillägg för system M, B Tillåta och styra rörelser
+2 Signaler som ersätter eller 
+kompletterar huvudsignaler
+2.3 SLUTPUNKTSTAVLA (S-TAVLA)
+S-tavlor kan i system M förekomma som markering av tågfärdvägens slut-
+punkt på fler platser än i system H.
+Tavla Betydelse
+S-tavla
+Vid en tågfärd gäller följande:
+• På en bevakad driftplats anger S-tavlan tågfärdvä-
+gens slutpunkt för ett ankommande tåg. Tavlan får 
+bara passeras om tågklareraren har gett handsignal 
+”körtillstånd”. Föraren på ett genomfartståg får räkna 
+med att tågklareraren kommer att ge handsignal 
+”körtillstånd” när infartssignalen eller mellansignalen 
+närmast före tågklarerarens expedition visar signalbild 
+”en grön och vit blink” eller signalbild ”en grön”.
+• På en obevakad driftplats som är tågfärdens slutplats 
+anger S-tavlan tågfärdvägens slutpunkt. Tavlan får inte 
+passeras.
+• På en obevakad driftplats som inte är tågfärdens slut-
+plats har S-tavlan ingen signalbetydelse.
+Vid en spärrfärd gäller följande:
+• På en bevakad driftplats får en S-tavla passeras först 
+när tågklareraren har gett starttillstånd.
+• På en obevakad driftplats, som är gränsplats för 
+spärrfärden, får en S-tavla passeras bara i form av 
+siktrörelse.
+• På en obevakad driftplats, som inte är gränsplats för 
+spärrfärden, har S-tavlan ingen signalbetydelse.
+S-tavla med signalbaliser
+Om en S-tavla har en tilläggsskylt finns det en balisgrupp för huvudsignal vid 
+S-tavlan. Det innebär att den punkt där S-tavlan finns är ATC-övervakad på 
+samma sätt som en huvudsignal. Detta förekommer på de driftplatser inom 
+ett ATC-område där tågfärdvägens slutpunkt är belägen vid en S-tavla före 
+en huvudspårsskiljande medväxel. Tilläggsskylten anger signalpunktens 
+beteckning.
+  1110    11 3M Signaler - Tillägg för system M, B Tillåta och styra rörelser
+2  Signaler som ersätter eller 
+kompletterar huvudsignaler
+2.3 SLUTPUNKTSTAVLA (S-TAVLA)
+S-tavlor kan i system M förekomma som markering av tågfärdvägens 
+slutpunkt på fler platser än i system H.
+ 
+Vid en tågfärd gäller följande:
+• På en bevakad driftplats anger S-tavlan tågfärdvägens slut- 
+ punkt för ett ankommande tåg. Tavlan får bara passeras om  
+ tågklareraren har gett handsignal ”körtillstånd”. Föraren på  
+ ett genomfartståg får räkna med att tågklareraren kommer  
+ att ge handsignal ”körtillstånd” när infartssignalen eller 
+ mellansignalen närmast före tågklarerarens expedition visar  
+ signalbild ”en grön och vit blink” eller signalbild ”en grön”.
+• På en obevakad driftplats som är tågfärdens slutplats anger  
+ S-tavlan tågfärdvägens slutpunkt. Tavlan får inte passeras.
+• På en obevakad driftplats som inte är tågfärdens slutplats  
+ har S-tavlan ingen signalbetydelse.
+Vid en spärrfärd gäller följande:
+• På en bevakad driftplats får en S-tavla passeras först när   
+ tågklareraren har gett starttillstånd.
+• På en obevakad driftplats, som är gränsplats för spärr-       
+ färden, får en S-tavla passeras bara i form av siktrörelse.
+• På en obevakad driftplats, som inte är gränsplats för spärr- 
+ färden, har S-tavlan ingen signalbetydelse.
+Betydelse
+S-tavla
+S-tavla med signalbaliser
+Om en S-tavla har en tilläggsskylt finns det en balisgrupp för huvud-
+signal vid S-tavlan. Det innebär att den punkt där S-tavlan finns är 
+ATC-övervakad på samma sätt som en huvudsignal. Detta förekommer 
+på de driftplatser inom ett ATC-område där tågfärdvägens slutpunkt är 
+belägen vid en S-tavla före en huvudspårsskiljande medväxel. Tilläggs-
+skylten anger signalpunktens beteckning.
+S-tavla med signalbaliser
+Xx
+1/5
+ATC
+S-tavla med signalbaliser
+113M Signaler – tillägg för system M, B Tillåta och styra rörelser
+ATC-information vid S-tavla med signalbaliser
+Om det finns en växlingsdvärgsignal invid en S-tavla med signalbaliser gäller föl-
+jande: När växlingsdvärgsignalen visar ”rörelse tillåten, fri väg” (signalbild ”lod-
+rätt”) lämnar balisgruppen ATC-information som innebär att ATC-huvudbesked 
+”kör …” ges sedan S-tavlan har passerats. Om det inte finns någon växlingsdvärg-
+signal lämnar balisgruppen denna ATC-information när växlarna i tågfärdvägen 
+ligger rätt och nästa huvudsignal visar ”kör”. I övriga fall lämnar balisgruppen 
+ATC-informationen ”stopp”.
+2.7 HANDSIGNAL ”KÖRTILLSTÅND”
+Vid vissa bevakade driftplatser i system M ger tågklareraren handsignal ”körtill-
+stånd” till tågfärder.
+  11  113M Signaler - Tillägg för system M, B Tillåta och styra rörelser  
+ATC-information vid S-tavla med signalbaliser
+Om det finn S en växlingsdvärgsignal invid en S-tavla med signalbaliser 
+gäller följande: När växlingsdvärgsignalen visar ”rörelse tillåten, fri 
+väg” (signalbild ”lodrätt”) lämnar balisgruppen ATC-information som 
+innebär att ATChuvudbesked ”kör …” ges sedan S-tavlan har passerats. 
+Om det inte finns någon växlingsdvärgsignal lämnar balisgruppen den-
+na ATC-information när växlarna i tågfärdvägen ligger rätt och nästa 
+huvudsignal visar ”kör”. I övriga fall lämnar balisgruppen ATC-infor-
+mationen ”stopp”.
+2.7 HANDSIGNAL ”KÖRTILLSTÅND”
+Vid vissa bevakade driftplatser i system M ger tågklareraren handsig-
+nal ”körtillstånd” till tågfärder.
+Betydelse
+Ett stillastående tåg får sättas igång. Säkrad rörelse gäller om inte tågklareraren 
+har angett något annat. Om det finns en S-tavla får den passeras. Den närmaste 
+huvudsignalen visar ”kör”. För stillastående tåg gäller detta inte om tågklareraren 
+har lämnat medgivande att passera den närmaste huvudsignalen i ”stopp”. På en 
+driftplats utan utfartssignal eller utfartsblocksignal betyder signalen dessutom att 
+tåget får lämna driftplatsen.
+Signalstav förs flera gånger fram och åter Lykta med grönt sken förs flera gånger 
+fram och åter
+Dagsignal Nattsignal
+”körtillstånd”
+Signalstaven förs flera gånger fram 
+och åter
+  11  113M Signaler - Tillägg för system M, B Tillåta och styra rörelser  
+ATC-information vid S-tavla med signalbaliser
+Om det finn S en växlingsdvärgsignal invid en S-tavla med signalbaliser 
+gäller följande: När växlingsdvärgsignalen visar ”rörelse tillåten, fri 
+väg” (signalbild ”lodrätt”) lämnar balisgruppen ATC-information som 
+innebär att ATChuvudbesked ”kör …” ges sedan S-tavlan har passerats. 
+Om det inte finns någon växlingsdvärgsignal lämnar balisgruppen den-
+na ATC-information när växlarna i tågfärdvägen ligger rätt och nästa 
+huvudsignal visar ”kör”. I övriga fall lämnar balisgruppen ATC-infor-
+mationen ”stopp”.
+2.7 HANDSIGNAL ”KÖRTILLSTÅND”
+Vid vissa bevakade driftplatser i system M ger tågklareraren handsig-
+nal ”körtillstånd” till tågfärder.
+Betydelse
+Ett stillastående tåg får sättas igång. Säkrad rörelse gäller om inte tågklareraren 
+har angett något annat. Om det finns en S-tavla får den passeras. Den närmaste 
+huvudsignalen visar ”kör”. För stillastående tåg gäller detta inte om tågklareraren 
+har lämnat medgivande att passera den närmaste huvudsignalen i ”stopp”. På en 
+driftplats utan utfartssignal eller utfartsblocksignal betyder signalen dessutom att 
+tåget får lämna driftplatsen.
+Signalstav förs flera gånger fram och åter Lykta med grönt sken förs flera gånger 
+fram och åter
+Dagsignal Nattsignal
+”körtillstånd”
+Lykta med grönt sken förs flera  
+gånger fram och åter
+Betydelse
+Ett stillastående tåg får sättas igång. Säkrad rörelse gäller om inte tågklareraren 
+har angett något annat. Om det finns en S-tavla får den passeras. Den närmaste 
+huvudsignalen visar ”kör”. För stillastående tåg gäller detta inte om tågklarera-
+ren har lämnat medgivande att passera den närmaste huvudsignalen i ”stopp”. 
+På en driftplats utan utfartssignal eller utfartsblocksignal betyder signalen 
+dessutom att tåget får lämna driftplatsen.
+Dagsignal Nattsignal
+”körtillstånd”
+12  3M Signaler – tillägg för system M, B Tillåta och styra rörelser
+2.8 UPPFATTAD HANDSIGNAL ”KÖRTILLSTÅND”
+Föraren på det tåg som har getts handsignal ”körtillstånd” kan, om det inte 
+framgår av situationen, visa att han har uppfattat handsignalen på något av 
+följande sätt:
+• signalera ”uppfattat” med tyfonen (en kort tonstöt)
+• blinka med strålkastare två gånger till eller från helljus.
+Om tåget står stilla innebär ett blinkande gult sken från en indikeringslampa 
+på sidan av ett drivfordon eller manövervagnar en bekräftelse på att föraren 
+har uppfattat ett körtillstånd som getts med handsignal ”körtillstånd” av 
+tågklareraren.
+133M Signaler – tillägg för system M, B Tillåta och styra rörelser
+3 Signaler som ersätter eller 
+kompletterar försignalering 
+av huvudsignaler
+3.1 ORIENTERINGSTAVLA FÖR HUVUDSIGNAL
+I system M kan en orienteringstavla för huvudsignal även orientera om en 
+linjeplatssignal.
+14  3M Signaler – tillägg för system M
+153M Signaler – tillägg för system M, D Skydd av punkter på banan
+D Skydd av punkter på banan
+16  3M Signaler – tillägg för system M, D Skydd av punkter på banan
+1 Signaler för 
+vägskyddsanläggning
+1.4 ORIENTERINGSTAVLA FÖR VÄGSKYDDSANLÄGGNING
+I system M kan det i vissa fall förekomma en orienteringstavla ”stopp vid 
+plankorsning” i stället för en orienteringstavla för vägskyddsanläggning. En 
+sådan tavla finns då på huvudspår där den största tillåtna hastigheten är 40 
+km/tim eller lägre och är placerad cirka 300 meter före en plankorsning vars 
+vägskyddsanläggning sätts igång så sent att V-signalen riskerar att inte gå om 
+till ”passera” i tid.
+Om den normala stopplatsen för tåg är belägen mindre än 300 meter före 
+plankorsningen finns det ytterligare en likadan orienteringstavla mellan 
+stopplatsen och plankorsningen.
+Betydelse
+  1716    17 3M Signaler - Tillägg för system M, D Skydd av punkter på banan
+1  Signaler för vägskydds- 
+anläggning
+1.4 ORIENTERINGSTAVLA FÖR VÄGSKYDDSANLÄGGNING
+I system M kan det i vissa fall förekomma en orienteringstavla ”stopp 
+vid plankorsning” i stället för en orienteringstavla för vägskyddsan-
+läggning. En sådan tavla finns då på huvudspår där den största tillåtna 
+hastigheten är 40 km/tim eller lägre och är placerad cirka 300 meter 
+före en plankorsning vars vägskyddsanläggning sätts igång så sent att 
+V-signalen riskerar att inte gå om till ”passera” i tid.
+Om den normala stopplatsen för tåg är belägen mindre än 300 meter 
+före plankorsningen finns det ytterligare en likadan orienteringstavla 
+mellan stopplatsen och plankorsningen.
+Orienteringstavla 
+”stopp vid plan-
+korsning”
+Tåget eller spärrfärdssättet måste eventuellt stanna före 
+plankorsningen innan V-signalen växlar till ”passera”.
+Betydelse
+Stopp vid plankorsning
+Stopp vid
+plankorsning
+Orienteringstavla  
+”stopp vid plankorsning”.
+Tåget eller spärrfärdssättet måste eventuellt 
+stanna före  plankorsningen innan V-signalen 
+växlar till ”passera”.
+173M Signaler – tillägg för system M, D Skydd av punkter på banan
+6 Växelsignaler
+6.4 VÄXELLANTERNIN
+Växellanterniner finns på driftplatser som har fjäderväxlar. Stolpen är för-
+sedd med en skylt som är synlig i motväxelriktningen och som med en vågrät 
+pil åt höger eller vänster anger om det är högerläge eller vänsterläge som är 
+växelns normalläge.
+Betydelse
+  17  173M Signaler - Tillägg för system M, D Skydd av punkter på banan  
+6  Växelsignaler
+6.4 VÄXELLANTERNIN
+Växellanterniner finns på driftplatser som har fjäderväxlar. Stolpen 
+är försedd med en skylt som är synlig i motväxelriktningen och som 
+med en vågrät pil åt höger eller vänster anger om det är högerläge eller 
+vänsterläge som är växelns normalläge.
+”normalläge” 
+”kontrollera 
+växelläget”
+Växeln är i kontroll i normalläge
+Fordonssättet ska stannas före växeln. Växeln får passeras 
+sedan man har kontrollerat att den sluter.
+Betydelse
+Växellanterninen saknar signalbetydelse för en tågfärd eller spärrfärd 
+som framförs som säkrad rörelse.
+Avsteg från normala placeringsregler
+Pilskylt för avvikande sidoplacering används inte för växellanterniner.
+”Normalläge”
+Växeln är i kontroll i normalläge.
+  17  173M Signaler - Tillägg för system M, D Skydd av punkter på banan  
+6  Växelsignaler
+6.4 VÄXELLANTERNIN
+Växellanterniner finns på driftplatser som har fjäderväxlar. Stolpen 
+är försedd med en skylt som är synlig i motväxelriktningen och som 
+med en vågrät pil åt höger eller vänster anger om det är högerläge eller 
+vänsterläge som är växelns normalläge.
+”normalläge” 
+”kontrollera 
+växelläget”
+Växeln är i kontroll i normalläge
+Fordonssättet ska stannas före växeln. Växeln får passeras 
+sedan man har kontrollerat att den sluter.
+Betydelse
+Växellanterninen saknar signalbetydelse för en tågfärd eller spärrfärd 
+som framförs som säkrad rörelse.
+Avsteg från normala placeringsregler
+Pilskylt för avvikande sidoplacering används inte för växellanterniner.
+”Kontrollera växelläget”
+Fordonssättet ska stannas före växeln. Växeln 
+får passeras sedan man har kontrollerat att den 
+sluter.
+Växellanterninen saknar signalbetydelse för en tågfärd eller spärrfärd som 
+framförs som säkrad rörelse.
+Avsteg från normala placeringsregler
+Pilskylt för avvikande sidoplacering används inte för växellanterniner.
+18  3M Signaler – tillägg för system M, D Skydd av punkter på banan
+193M Signaler – tillägg för system M, G Övrig information
+G Övrig information
+20  3M Signaler – tillägg för system M, G Övrig information
+4 Signaler vid fara
+4.4 LJUDSIGNAL FARA
+I system M ska ljudsignalen ”fara” även användas om föraren inte lyckats 
+stanna vid tågfärdvägens slutpunkt och därmed inte står hinderfritt för andra 
+tågfärdvägar. Signalen ges för att särskilt uppmärksamma tågklareraren.
+213M Signaler – tillägg för system M, H Äldre signaleringsformer
+H Äldre signaleringsformer
+22  3M Signaler – tillägg för system M
+1 Äldre signaleringsformer för  
+att tillåta och styra  rörelser
+1.11  INNERPLACERAD UTFARTSSIGNAL
+I system M kan det förekomma att en utfartssignal är placerad innanför den 
+yttersta växeln. En sådan signal kallas innerplacerad utfartssignal.Att en 
+utfartssignal är innerplacerad framgår av linjeboken.
+1.12  ”TVÅ GRÖNA” OCH BEGRÄNSNING TILL 40 KM/TIM
+I system M kan det förekomma att en infartssignal eller utfartssignal som 
+visar signalbild ”två gröna” inte följs av någon annan huvudsignal på drift-
+platsen. Begränsningen till 40 km/tim gäller då längst till driftplatsgränsen 
+mot linjen.
+1.13  AVSAKNAD AV FÖRSIGNALERING
+I system M kan det förekomma att signalbilden ”en grön” från en  huvudljus-
+signal följs av ”stopp” i den följande huvudljussignalen utan att denna är 
+försignalerad av en fristående försignal.
+Om en linjeplatssignal, en infartssignal eller en mellansignal i infartsänden 
+av en driftplats inte försignaleras, varken av en fristående försignal eller av 
+en tidigare huvudsignal, anges det i linjeboken att huvudsignalen inte är 
+försignalerad. Föraren ska senast vid den orienteringstavla för huvudsignal 
+som föregår huvudsignalen börja minska hastigheten till högst 40 km/tim. 
+Först när föraren kan se att huvudsignalen visar ”kör 80, ...”, får hen åter höja 
+hastigheten.
+233M Signaler – tillägg för system M
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

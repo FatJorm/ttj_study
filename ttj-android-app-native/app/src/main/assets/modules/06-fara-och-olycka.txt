@@ -1,0 +1,36 @@
+Modul 6 – Fara och olycka (fil: 06-fara-och-olycka.pdf; giltig från 1 juni 2025)
+
+	1. Hur definieras fara, olycka och evakuering i modulen?
+		a. Fara är en uppmärksammad risk för en händelse som kan skada människor, miljö eller egendom.
+		b. Olycka är en inträffad händelse som skadar människor, miljö eller egendom.
+		c. Evakuering innebär att resande oplanerat måste lämna tåget på annan plats än vid plattform.
+	2. Vad är den första övergripande åtgärden vid fara?
+		a. Trafiken ska stoppas så snart som möjligt. Den som upptäcker överhängande livsfara eller risk för allvarlig person- eller omfattande egendomsskada får vidta ofrånkomliga åtgärder för att förhindra olycka.
+		b. Nödstoppskommando får inte återtas förrän orsaken till nödstoppet är borta.
+	3. Vad ska föraren eller tillsyningsmannen göra om kontaktledningen blir spänningslös och spänningen inte snart återkommer?
+		a. Sänka hastigheten till halv siktfart och stanna på lämplig plats. Om möjligt väljs en plats där plankorsning inte spärras och resande kan evakueras.
+		b. Kontakta tågklareraren för besked om orsaken och vidare åtgärder.
+	4. Vad gör den som upptäcker en hjulskada eller ett främmande föremål som kan innebära fara?
+		a. Kontakta tågklareraren. Infrastrukturförvaltaren ska avsyna banan i de angivna fallen, bland annat när ett större föremål kan finnas på spåret eller ett fordon med hjulringsbrott har gått där.
+	5. Vad gäller om banan måste avsynas efter en fara?
+		a. Tågklareraren orderger berörda färder om högsta tillåtna hastighet 40 km/tim tills banan avsynats och aktiverar om möjligt en teknisk hastighetsnedsättning.
+	6. Vad ska föraren eller tillsyningsmannen göra vid fel eller hinder på banan som kan orsaka olycka?
+		a. Omedelbart stanna färden och larma tågklareraren.
+		b. Om intilliggande spår kan vara utsatt för fara ska nödmeddelande sändas, blinkande frontljus tändas om möjligt och spårledningen kortslutas där det är möjligt; hindertavlor sätts upp cirka 400 meter framför och bakom området enligt modulens regel.
+	7. Hur agerar tågklareraren när ett banfel rapporteras?
+		a. Avspärrar berörda spår och underrättar infrastrukturförvaltaren. Om felet enligt rapport kan passeras med 40 km/tim eller högre orderges den angivna hastigheten 40 km/tim; annars stoppas trafiken och spåret avspärras.
+	8. Vad krävs innan egenskydd för utvändig fordonskontroll får påbörjas i system H eller E2?
+		a. Föraren eller tillsyningsmannen kontaktar tågklareraren innan fordonet lämnas; de bestämmer gemensamt vilka spår och sidor som omfattas.
+		b. Tågklareraren avspärrar och dokumenterar området. Föraren eller tillsyningsmannen kortsluter spårledningen och meddelar att det är gjort; tågklareraren kontrollerar och ger besked att egenskyddet kan börja.
+	9. Hur avslutas ett egenskydd?
+		a. Efter åtgärderna tar föraren eller tillsyningsmannen bort kontaktdonen och anmäler avslut till tågklareraren.
+		b. Tågklareraren dokumenterar avslutet och häver avspärrningen. Egenskyddet avslutas innan hjälpfordon begärs eller evakuering inleds om fordonssättet inte kan föras från platsen.
+	10. Vilka åtgärder gäller om en olycka kan hota intilliggande spår?
+		a. Föraren eller tillsyningsmannen sänder nödmeddelande, tänder om möjligt blinkande frontljus, kortsluter spårledningen på intilliggande spår, larmar tågklareraren och sätter upp hindertavlor enligt modulens regel.
+		b. Tågklareraren avspärrar berörda huvudspår och underrättar räddningstjänsten vid behov.
+	11. Vem ansvarar för organiserad evakuering och vad ska ske innan den börjar?
+		a. Föraren har det övergripande ansvaret. Föraren samråder med tågklareraren om var, när och hur; tågklareraren avspärrar berörda spår och meddelar när evakueringen kan börja.
+		b. Om kontakt inte kan fås får tåget evakueras endast vid akut fara, samtidigt som upprepade kontaktförsök görs. Vid evakuering till ett annat tåg måste det tåget först ha stannat på platsen.
+	12. Vad är viktigt vid nedriven kontaktledning eller spontanevakuering?
+		a. Nedriven kontaktledning ska betraktas som spänningsförande; håll säkerhetsavstånd tills arbetsjordning är utförd. Föraren får inte lämna fordonet innan eldriftingenjören gett klartecken efter frånkoppling.
+		b. Försök förhindra spontanevakuering genom att uppmana resande att stanna kvar och förklara faran. Om den ändå sker kontaktas tågklareraren och berörda spår skyddas; avslut sker som vid organiserad evakuering.

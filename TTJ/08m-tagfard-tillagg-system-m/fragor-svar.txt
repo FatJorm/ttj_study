@@ -1,0 +1,43 @@
+Modul 8M – Tågfärd – Tillägg för system M
+Giltig i källtexten från och med 1 juni 2025.
+1. Hur skiljer sig system M från system H?
+	a. Bevakningssträckan säkras med manuella rutiner.
+	b. Obevakade driftplatser förekommer och ingår i bevakningssträckan; de hanteras som linje.
+	c. Detta är tillägg: i övrigt gäller system H:s regler för tågfärd.
+2. Vilka extra uppgifter ska körplanen innehålla i system M?
+	a. Obevakad vänddriftplats.
+	b. Vilka driftplatser som är obevakade.
+	c. Passerade bevakade och obevakade driftplatser samt tider.
+	d. Där tågklareraren ska ge handsignal körtillstånd.
+	e. Kontrollmöten med mötande tåg.
+3. Hur ges körtillstånd i system M?
+	a. På angivna bevakade driftplatser kan tågklareraren ge handsignal ”körtillstånd”.
+	b. En tågfärd som får handsignal får påbörjas som säkrad rörelse från platsen.
+4. Vad ska kontrolleras innan handsignal körtillstånd ges?
+	a. Tågfärdvägen är reserverad.
+	b. Närmaste huvudsignal visar kör, om signalen kan visa kör.
+	c. Vid växel mellan tåget och huvudsignal ska växeln ligga rätt och vara i kontroll.
+	d. Skyddande växlar/spårspärrar ska vara i skyddande läge, i kontroll och inte kunna läggas om oavsiktligt.
+5. När får stoppassagemedgivande vara nödvändigt?
+	a. Om huvudsignalen inte kan visa kör ska tågklareraren ha lämnat stoppassagemedgivande enligt modulens regler.
+6. När får handsignal körtillstånd ges muntligt?
+	a. Till stillastående tåg om driftplatsen har utfartssignal som gäller.
+	b. Till tåg i rörelse endast om särskilt angivet i infrastrukturförvaltarens säkerhetsbestämmelser och linjeboken.
+7. Vad gäller efter start med handsignal körtillstånd?
+	a. Tåget får framföras som säkrad rörelse.
+	b. Utan ATC-besked får hastigheten inte överstiga 40 km/tim genom växlar före närmaste huvudsignal eller, om utfartssignal saknas, före driftplatsgränsen.
+8. Hur kontrolleras ett kontrollmöte?
+	a. Föraren frågar om mötande tåg har kommit till angiven driftplats.
+	b. Tågklareraren kontrollerar och svarar att tåget eller tågen har kommit in.
+	c. Föraren får även se mötande tåget om detta bedöms ge tillräcklig säkerhet.
+9. Vad gäller vid stopp före mellansignal eller utfartssignal som visar stopp?
+	a. Om stoppet sker före platsen för handsignal körtillstånd upphör körtillståndet; nytt ges genom kör i signalen.
+	b. Om stoppet sker efter handsignal körtillstånd gäller motsvarande: körtillståndet upphör men nytt ges genom kör i signalen.
+10. Hur lämnas ankomstanmälan i system M?
+	a. Vid angiven linjeplats eller obevakad driftplats som inte är obevakad vänddriftplats efter att platsen har passerats.
+	b. Inga fordon får vara kvar på huvudspår på bevakningssträckan.
+11. När får växlar på linjeplats eller obevakad driftplats manövreras?
+	a. När tåget har uppehåll vid platsen och har stannat där.
+	b. En K16-nyckel ska hämtas vid behov och lämnas tillbaka vid nästa bevakade driftplats.
+12. Hur återtas körtillstånd eller signalbesked i akuta särfall?
+	a. Särfallen ska hanteras enligt de M-systemspecifika reglerna för återtag av körbesked, stoppsignal och övriga avvikelser i modulens kapitel 4.

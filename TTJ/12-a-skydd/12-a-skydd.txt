@@ -1,0 +1,875 @@
+Trafikbestämmelser för järnväg
+Modul 12
+A-skydd
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2023
+2  
+12 A-skydd
+TDOK 2016:0053 – Modul 12 A-skydd, version 6
+312 A-skydd
+Innehåll
+Inledning 5
+A Gemensamma regler för system E2, E3, H, M och S 7
+1 Planera A-skydd 8
+1.1 A-SKYDDETS ARBETSPLAN 8
+1.2 A-SKYDDETS TILLSYNINGSMAN 9
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER 9
+1.4 SKYDDSÅTGÄRDER 9
+1.5 VÄGSKYDDSANLÄGGNINGAR 10
+1.6 A-SKYDD FÖR ARBETE PÅ FORDON 10
+2 Anordna A-skydd 11
+2.1 SAMTIDIGA TRAFIKVERKSAMHETER 11
+2.2 AVSTÄMNING 11
+2.3 SAMRÅD 12
+2.4 STARTTILLSTÅND 13
+3 Genomföra A-skydd 15
+3.1 TILLSYNINGSMANNENS NÄRVARO 15
+3.2 BYTE AV TILLSYNINGSMAN 15
+4 Avsluta A-skydd 16
+4.1 AVSLUTA PÅ STÄNGD DRIFTPLATS 16
+5 Särfall 17
+5.1 DIREKTPLANERA A-SKYDD 17
+5.2 ANDRA SKYDDSÅTGÄRDER 18
+5.3 A-SKYDD INOM ETT D-SKYDD 18
+5.4 A-SKYDD ÖVERFÖRS TILL ETT D-SKYDD 18
+5.5 A-SKYDD ÖVERFÖRS FRÅN ETT D-SKYDD 19
+5.6 A-SKYDD PÅ SIDOSPÅR 19
+5.7 ÖVERGÅNG FRÅN A-SKYDD TILL S-SKYDD 20
+5.8 A-SKYDD VID OLYCKA ELLER OFARBART SPÅR 20
+B Tillägg för system E2 21
+1 Planera A-skydd 22
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER 22
+1.4 SKYDDSÅTGÄRDER 22
+3 Genomföra A-skydd 23
+5 Särfall 24
+5.2 ANDRA SKYDDSÅTGÄRDER 24
+4  12 A-skydd
+C Tillägg för system E3 25
+1 Planera A-skydd 26
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER 26
+1.4 SKYDDSÅTGÄRDER 26
+3 Genomföra A-skydd 27
+D Tillägg för system H 29
+1 Planera A-skydd 30
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER 30
+1.4 SKYDDSÅTGÄRDER 30
+3 Genomföra A-skydd 31
+5 Särfall 32
+5.2 ANDRA SKYDDSÅTGÄRDER 32
+E Tillägg för system M 33
+1 Planera A-skydd 34
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER 34
+1.4 SKYDDSÅTGÄRDER 35
+1.7 K16-NYCKEL 35
+3 Genomföra A-skydd 36
+4 Avsluta A-skydd 37
+4.2 AVSLUTA NÄR BEVAKNINGSSTRÄCKANS BÅDA 
+  GRÄNSDRIFTPLATSER ÄR STÄNGDA 37
+5 Särfall 38
+5.1 DIREKTPLANERA A-SKYDD 38
+5.2 ANDRA SKYDDSÅTGÄRDER 38
+5.9 A-SKYDD PÅ AVVIKANDE HUVUDSPÅR PÅ EN OBEVAKAD DRIFTPLATS 38
+5.10 A-SKYDD EFTER TÅG 38
+F Tillägg för system S 41
+1 Planera A-skydd 42
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER 42
+1.4 SKYDDSÅTGÄRDER 42
+1.7 K16-NYCKEL 42
+4 Avsluta A-skydd 43
+4.2 AVSLUTA NÄR GRÄNSDRIFTPLATSEN ÄR STÄNGD 43
+512 A-skydd
+Inledning
+A-skydd innebär att ett område upplåts för ett arbete som kräver att inga 
+tågfärder får ske över arbetsplatsen. Spärrfärd och växling får förekomma efter 
+samråd.
+A-skyddsområdet skyddas med åtgärder som ska förhindra signalbesked som 
+tillåter rörelser in mot området. Tågklareraren avspärrar och tillsyningsmannen 
+skyddsmarkerar det område som ska skyddas.
+Först i modulen kommer de regler som gäller för A-skydd i samtliga trafikerings-
+system. I slutet av modulen finns tillägg för respektive trafikeringssystem i egna 
+avsnitt. A-skydd på sidospår beskrivs som ett särfall.
+6  12 A-skydd
+712 A-skydd, A Gemensamma regler
+A Gemensamma regler  
+för system E2, E3, H, M och S
+8  12 A-skydd, A Gemensamma regler
+1 Planera A-skydd
+Spårentreprenören ska planera A-skyddet i förväg och göra en arbetsplan 
+som ska godkännas av infrastrukturförvaltaren. Vid A-skydd som anordnas 
+med kort varsel får A-skyddet direktplaneras enligt reglerna under rubriken 
+5.1 Direktplanera A-skydd.
+Ett A-skyddsområde får som mest omfatta en bevakningssträcka och en 
+intilliggande driftplats eller två driftplatser som gränsar till varandra. Ett A-
+skyddsområde ska vara sammanhängande och rymmas inom en och samma 
+tågklarerares övervakningsområde inom samma trafikeringssystem. Om 
+detta inte är möjligt ska flera A-skydd anordnas.
+Arbetet ska bedrivas inom A-skyddsområdet, som ska rymmas inom det om-
+råde som tågklareraren har avspärrat, se figur 1.
+Rörelser med spårfordon inom ett A-skyddsområde på driftplats samt på si-
+dospår ska ske enligt reglerna för växling. På linjen ska motsvarande rörelser 
+ske enligt reglerna för spärrfärd.  Ytterligare regler för arbete med spårfor-
+don kan framgå av infrastrukturförvaltarens säkerhetsbestämmelser.
+Rörelser med spårgående arbetsredskap inom ett A-skyddsområde ska ske 
+enligt infrastrukturförvaltarens säkerhetsbestämmelser.
+1.1 A-SKYDDETS ARBETSPLAN
+Arbetsplanen ska innehålla uppgifter om
+• vilken driftplats, vilken bevakningssträcka och vilket eller vilka spår på 
+bevakningssträckan som berörs av A-skyddet
+• A-skyddsområdets gränspunkter
+• A-skyddets starttid och sluttid.
+Avspärrat område
+Gränspunkt GränspunktKortslutningKortslutning
+A-skyddsområde
+Arbetsplats
+Figur 1. Arbetsplatsen ska omges av skyddsmarkering. Den ska befinna sig innanför A-skyddsområdets 
+gränspunkter, och gränspunkterna ska befinna sig inom det avspärrade området. Geografiskt kan de tre 
+områdena sammanfalla.
+912 A-skydd, A Gemensamma regler
+Om den verksamhet som ska bedrivas inom A-skyddsområdet kräver att 
+växlar ska vara lokalfrigivna eller låsta i ett visst läge ska arbetsplanen även 
+innehålla uppgift om
+• vilka växlar som ska vara lokalfrigivna
+• vilka växlar som ska vara låsta och i vilket läge de ska låsas samt om 
+låsning ska ske genom åtgärder av tågklareraren eller genom klovning 
+eller med hänglås. 
+Ovanstående uppgifter ska godkännas av infrastrukturförvaltaren. Infra-
+strukturförvaltaren ska också ge A-skyddet en unik beteckning och meddela 
+denna till spårentreprenören.
+Arbetsplanen ska även innehålla de uppgifter som finns om
+• tillsyningsmannens skyddsåtgärder
+• åtgärder vid vägskyddsanläggningar
+• besiktningar som ska göras innan A-skyddet får avslutas
+• planerade arbetsuppehåll, liksom de överenskommelser som spåren-
+treprenören och trafikledningen har träffat om tillsyningsmannens 
+närvaro
+• eventuell kontakttågklarerare.
+Om det finns ytterligare krav på trafiksäkerhetsåtgärder ansvarar spårentre-
+prenören för att även dessa krav skrivs in i arbetsplanen.
+1.2 A-SKYDDETS TILLSYNINGSMAN
+Spårentreprenören ska utse en tillsyningsman som ansvarar för trafiksäker-
+heten inom A-skyddsområdet.
+Tillsyningsmannen ansvarar också för kontakten med tågklareraren och med 
+andra tillsyningsmän.
+Tillsyningsmannen ska ha god kännedom om A-skyddsområdets spåran-
+läggningar och tillräcklig geografisk kännedom för att kunna avgöra att A-
+skyddsområdet stämmer överens med uppgifterna i arbetsplanen.
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER
+A-skyddsområdets gränspunkter ska vara entydigt definierade, och det ska i 
+förekommande fall klart framgå av arbetsplanen vilket spår på bevaknings-
+sträckan som omfattas av A-skyddet.
+1.4 SKYDDSÅTGÄRDER
+Vid A-skydd är A-skyddsområdet avspärrat av tågklareraren.
+Skyddsmarkering
+Tillsyningsmannen skyddsmarkerar enligt tilläggsreglerna för respektive 
+trafikeringssystem. 
+10  12 A-skydd, A Gemensamma regler
+I särskilda fall får i arbetsplanen föreskrivas andra skyddsåtgärder som ersät-
+ter eller kompletterar skyddsmarkering, enligt reglerna under rubriken 5.2 
+Andra skyddsåtgärder.
+Skyddsåtgärder mot rörelser ut från A-skyddsområdet
+För rörelser som ska ske inom A-skyddsområdet med spårgående arbetsred-
+skap gäller följande: Om det finns risk för otillåten rörelse utanför A-skydds-
+området, ut i ett trafikerat huvudspår, ska  skyddsåtgärder vidtas för att för-
+hindra sådan risk. Skyddsåtgärderna kan utgöras av växlar låsta i skyddande 
+läge eller genom hindertavlor som hindrar rörelser ut från området.
+Arbetsplanen ska ange vilka skyddsåtgärder som ska vidtas i detta syfte.
+1.5 VÄGSKYDDSANLÄGGNINGAR
+Om arbetet kan komma att påverka funktionen hos en vägskyddsanläggning 
+kan den behöva kopplas ur och ersättas med tillfälliga skydd för vägtrafikan-
+terna. Arbetsplanen anger hur detta ska göras i varje enskilt fall.
+1.6 A-SKYDD FÖR ARBETE PÅ FORDON
+När ett A-skydd anordnas för att skydda arbeten på spårfordon gäller det som 
+sägs om spårentreprenören istället järnvägsföretaget.
+1112 A-skydd, A Gemensamma regler
+2 Anordna A-skydd
+Innan A-skyddet anordnas ska tillsyningsmannen och tågklareraren kontrol-
+lera att de har samstämmiga uppgifter i sina arbetsplaner.
+2.1 SAMTIDIGA TRAFIKVERKSAMHETER
+Om en tågfärd pågår inom det avsedda A-skyddsområdet, får A-skyddet inte 
+anordnas. A-skyddet får anordnas på ett område som helt eller delvis är upp-
+låtet för en annan trafikverksamhet än tågfärd.
+Om en växling eller en spärrfärd berör A-skyddsområdet får A-skyddet en-
+dast anordnas efter samråd mellan A-skyddets tillsyningsman och den andra 
+trafikverksamhetens tillsyningsman. 
+2.2 AVSTÄMNING
+Tillsyningsmannen ska kontakta tågklareraren för en avstämning av arbets-
+planen strax innan A-skyddet beräknas starta.
+Gränspunkterna får inte ändras. Om andra gränspunkter ska användas måste 
+en ny planering göras. Övriga uppgifter som har godkänts av infrastruktur-
+förvaltaren får ändras efter överenskommelse.
+ 
+Tillsyningsmannen
+• kontaktar efter sin ankomst till arbetsplatsen tågklareraren 
+och meddelar sin funktion, sitt namn och sitt telefonnummer.
+Tågklareraren
+• repeterar och antecknar tillsyningsmannens namn 
+och telefonnummer.
+Tillsyningsmannen
+• uppger
+ − A-skyddets beteckning
+ − berörd driftplats och bevakningssträcka samt berört 
+spår
+ − A-skyddsområdets gränspunkter
+ − A-skyddets starttid och sluttid
+ − i förekommande fall, vilka växlar som ska vara lokalfri-
+givna eller låsta inom A-skyddsområdet, enligt uppgif-
+ter i arbetsplanen.
+12  12 A-skydd, A Gemensamma regler
+2.3 SAMRÅD
+Samråden ska klarlägga om andra trafikverksamheter kan påverka A-skyddet 
+och hur detta i så fall ska hanteras. Alla som deltar i ett samråd ska dokumen-
+tera samrådets innehåll.
+Samråden ska omfatta
+• avstämning av trafikverksamheternas art, sluttider och positioner
+• eventuella risker för överbryggning av spänning till en kontaktledning 
+som ska vara spänningslös, se figur 2
+• förhållanden som minskar banans farbarhet
+• hantering av vägskyddsanläggningar
+• andra faktorer som enligt tillsyningsmannens bedömning är av bety-
+delse för trafiksäkerheten.
+Figur 2. Vid arbete på eller i närheten av kontaktledningen ska denna vara frånkopplad, spännings-
+provad och arbetsjordad för att inte orsaka livsfara. Men en spänningslös kontaktledning kan plötsligt 
+göras spänningssatt av ett elfordon genom överbryggning.
+Tågklareraren
+• kontrollerar att tillsyningsmannens uppgifter 
+stämmer överens med tågklarerarens uppgifter
+• påtalar eventuella avvikelser och kommer över-
+ens med tillsyningsmannen om vad som ska gälla
+• undersöker om A-skyddsområdet kan upplåtas 
+för A-skyddet.
+1312 A-skydd, A Gemensamma regler
+ 
+Tågklareraren
+• uppmanar tillsyningsmannen till samråd
+• uppger de berörda tillsyningsmännens 
+namn och telefonnummer.
+Det är alltid den 
+senast tillkommande 
+ tillsyningsmannen som 
+kontaktar de övriga 
+ tillsyningsmännen för 
+samråd.
+Tillsyningsmannen
+• genomför samråden
+• dokumenterar samrådens innehåll.
+Om tillsyningsmannen för A-skyddet samtidigt är tillsyningsman för en pågå-
+ende växling eller spärrfärd som berör A-skyddet krävs dock inte att samråd 
+genomförs och dokumenteras. 
+2.4 STARTTILLSTÅND
+Omedelbart innan A-skyddet startar ska tillsyningsmannen begära starttill-
+stånd från tågklareraren.
+Innan tågklareraren får ge A-skyddet starttillstånd ska A-skyddsområdet av-
+spärras och skyddsmarkeras. I undantagsfall får skyddsmarkeringen ersättas 
+med andra skyddsåtgärder enligt reglerna under rubriken 5.2 Andra skydds-
+åtgärder.
+Avspärrningen ska göras först och skyddsmarkeringen därefter, så att 
+avspärrningen ger ett skydd åt den som måste beträda banan för att utföra 
+skyddsmarkeringen.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren, meddelar vilka samråd som har 
+ hållits och begär starttillstånd för A-skyddet. 
+Tågklareraren
+• stämmer av och dokumenterar att samtliga begärda 
+samråd har hållits 
+• kontrollerar att det område som ska avspärras är fritt 
+från tåg
+• avspärrar ett område som innefattar A-skyddsområ-
+det och meddelar tillsyningsmannen att så har skett
+• lokalfriger och låser växlar enligt uppgifter i  arbets-
+planen och meddelar tillsyningsmannen att så har 
+skett.
+Tillsyningsmannen
+• ansvarar för att skyddsmarkera
+• meddelar tågklareraren att så har skett.
+14  12 A-skydd, A Gemensamma regler
+xx är A-skyddets beteckning.
+Tågklareraren
+• kontrollerar om möjligt att skyddsmarkeringen har 
+utförts på rätt område
+• ger starttillstånd: A-skydd xx får starta
+• dokumenterar starttillståndet.
+Tillsyningsmannen
+•  repeterar och dokumenterar starttillståndet
+• utför de åtgärder som har överenskommits i samråden
+• placerar ut hindertavlor och utför de övriga skyddsåtgär-
+der som arbetsplanen anger.
+1512 A-skydd, A Gemensamma regler
+3 Genomföra A-skydd
+A-skyddet startar när tillsyningsmannen får starttillstånd av tågklareraren.
+Avspärrningen, skyddsmarkeringen och de övriga skyddsåtgärder som anges 
+i arbetsplanen ska upprätthållas utan avbrott till dess att A-skyddet avslutas.
+3.1 TILLSYNINGSMANNENS NÄRVARO
+När ett arbete pågår ska tillsyningsmannen befinna sig vid och kunna 
+överblicka arbetsplatsen, om inte arbetsplanen anger att spårentreprenören 
+och trafikledningen har beslutat något annat. Ett sådant undantag får bara 
+medges om inga andra trafikverksamheter än A-skyddet pågår eller planeras 
+inom A-skyddsområdet.
+Tillsyningsmannen ska vara anträffbar så länge A-skyddet är anordnat, oav-
+sett om arbete pågår eller inte. Undantag får bara medges efter överenskom-
+melse med tågklareraren, och då vid planerade arbetsuppehåll vars starttider 
+och sluttider ska vara angivna i arbetsplanen.
+3.2 BYTE AV TILLSYNINGSMAN
+Vid byte av tillsyningsman för ett A-skydd ska den frånträdande tillsynings-
+mannen informera den tillträdande om innehållet i arbetsplanen och de 
+samråd som har genomförts och som fortfarande är aktuella. Den tillträ-
+dande tillsyningsmannen ska dokumentera samrådens innehåll eller överta 
+gällande dokumentation. Båda tillsyningsmännen ska anteckna tidpunkten 
+för avlösningen. 
+Den tillträdande tillsyningsmannen ska informera tågklareraren om bytet. 
+Om den frånträdande tillsyningsmannen för A-skyddet samtidigt är tillsy-
+ningsman för en växling eller spärrfärd som hen ska fortsätta vara tillsy-
+ningsman för, gäller dessutom följande: Den tillträdande tillsyningsmannen 
+för A-skyddet och den som ska fortsätta vara tillsyningsman för växlingen 
+eller spärrfärden ska samråda med varandra, enligt reglerna under rubriken 
+2.3 Samråd. Den tillträdande tillsyningsmannen ska meddela tågklareraren 
+att samrådet har genomförts.
+ 
+Tillsyningsmannen
+• kontaktar vid sitt tillträde tågklareraren, uppger A-skyddets  
+beteckning och meddelar att avlösning har skett
+• uppger sin funktion, sitt namn och sitt telefonnummer
+• meddelar i förekommande fall att samråd har genomförts.
+Tågklareraren
+• repeterar och antecknar
+ − den tillträdande tillsyningsmannens namn och 
+telefonnummer
+ −  uppgift om eventuellt samråd som har genom-
+förts.
+16  12 A-skydd, A Gemensamma regler
+4 Avsluta A-skydd
+A-skyddet avslutas genom att tillsyningsmannen gör en avslutsanmälan till 
+tågklareraren.
+När A-skyddet avslutas ska banan återlämnas i farbart skick.
+Om banan under tiden för A-skyddet har påverkats så att den avviker från 
+linjeboken ska tillsyningsmannen meddela tågklareraren detta. Det gäller 
+inte om infrastrukturförvaltaren redan vid arbetets planering har föreskrivit 
+förändringar när banan åter tas i bruk.
+Om brister kvarstår får A-skyddet inte avslutas, utan tillsyningsmannen ska 
+kontakta infrastrukturförvaltaren för att få besked om vilka åtgärder som ska 
+utföras.
+ 
+Tillsyningsmannen
+• ansvarar för att
+ − de besiktningar som anges i arbetsplanen är genom-
+förda
+ − inga föremål som kan hindra eller orsaka fara för trafi-
+ken finns kvar inom A-skyddsområdet
+ − vägskyddsanläggningar har återställts
+ − alla skyddsåtgärder har upphävts.
+• kontaktar tågklareraren och anmäler:  
+A-skyddet xx har avslutats klockan...
+Tågklareraren
+• repeterar tillsyningsmannens avslutsanmälan
+• häver avspärrningen om inga andra trafikverksam-
+heter pågår inom det avspärrade området
+• dokumenterar vid vilken tidpunkt A-skyddet har 
+avslutats.
+ 
+Tillsyningsmannen
+• dokumenterar vid vilken tidpunkt A-skyddet har avslutats.
+4.1 AVSLUTA PÅ STÄNGD DRIFTPLATS
+Om A-skyddet omfattar en driftplats som har stängts under pågående arbete 
+görs avslutsanmälan när driftplatsen åter är bevakad. Om så har planerats får 
+tillsyningsmannen dock göra avslutsanmälan till en kontakttågklarerare som 
+är angiven i arbetsplanen.
+xx är A-skyddets  
+beteckning.
+1712 A-skydd, A Gemensamma regler
+5 Särfall
+5.1 DIREKTPLANERA A-SKYDD
+Om ett A-skydd behöver anordnas med kort varsel och därför inte kan förpla-
+neras får det direktplaneras. Direktplaneringen ska föregås av att tillsynings-
+mannen gör en arbetsplan enligt ordinarie regler. Arbetsplanens uppgifter 
+om A-skyddets gränspunkter samt starttid och sluttid bestäms i samtal mel-
+lan tillsyningsmannen och tågklareraren. Samma gäller, i förekommande fall, 
+arbetsplanens uppgifter om lokalfrigivning eller låsning av växlar.
+Tågklareraren ska ge det direktplanerade A-skyddet en unik beteckning och 
+meddela tillsyningsmannen den.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren efter sin ankomst till arbetsplatsen 
+och meddelar sin funktion, sitt namn och sitt telefonnummer.
+Tågklareraren
+• repeterar tillsyningsmannens namn och telefon-
+nummer
+• antecknar tillsyningsmannens namn och telefon-
+nummer.
+ 
+Tillsyningsmannen
+• begär direktplanering av A-skyddet
+• uppger
+ − berörd driftplats och bevakningssträcka samt berört spår
+ − A-skyddsområdets gränspunkter
+ − önskemål om A-skyddets starttid och sluttid
+ − i förekommande fall, vilka växlar som ska vara lokalfrigivna 
+eller låsta inom A-skyddsområdet.
+Tågklareraren
+• repeterar de uppgifter som tillsyningsmannen har 
+uppgett
+• undersöker om och när A-skyddsområdet kan upplå-
+tas för A-skyddet
+• meddelar A-skyddets beteckning samt starttid och 
+sluttid
+• dokumenterar uppgifterna.
+18  12 A-skydd, A Gemensamma regler
+ 
+Tillsyningsmannen
+• repeterar de uppgifter som tågklareraren har uppgett
+• dokumenterar dessa uppgifter i arbetsplanen.
+Tågklareraren
+• bekräftar de repeterade uppgifterna.
+Det direktplanerade A-skyddet följer i övrigt de ordinarie reglerna för A-
+skydd, med samråd och starttillstånd som nästa moment.
+5.2 ANDRA SKYDDSÅTGÄRDER
+De angivna skyddsåtgärderna får i undantagsfall ersättas av andra skyddsåt-
+gärder om infrastrukturförvaltaren har beslutat det. De ersättande åtgär-
+derna ska alltid ha föregåtts av infrastrukturförvaltarens prövning och vara 
+minst lika säkra som de ersatta åtgärderna.
+Åtgärderna kan till exempel utgöras av tillfälliga ingrepp i signalanläggningar 
+eller att växlar låses och säkras med låst växelklove eller annat lås i avvisande 
+läge och att tillsyningsmannen innehar nyckeln till låset.
+Alla ersättande skyddsåtgärder ska anges i arbetsplanen.
+5.3 A-SKYDD INOM ETT D-SKYDD
+Ett D-skydd innebär att ett område på huvudspår upplåts för flera skyddsfor-
+mer och färder och att det inte får förekomma några tågfärder i området. Ett 
+D-skydd planeras av spårentreprenören i en dispositionsarbetsplan som ska 
+godkännas av infrastrukturförvaltaren. När ett D-skydd har anordnats tar en 
+huvudtillsynsman över trafikledningen och beslutar med ledning av arbets-
+planering och planeringssamtal vilka trafikverksamheter som får genomföras 
+inom D-skyddet.
+D-skyddsområdet får vara indelat i flera delområden. Delområdenas gräns-
+punkter ska framgå av dispositionsarbetsplanen. Tillsyningsmannen ska 
+medföra dispositionsarbetsplanen vid arbetet. 
+Ett A-skydd får anordnas inom ett D-skydd. A-skyddet trafikleds då av D-
+skyddets huvudtillsyningsman, som övertar tågklarerarens roll i de ordinarie 
+reglerna för A-skydd. Ett A-skydd inom ett D-skydd får omfatta ett eller flera 
+delområden. I övrigt gäller de ordinarie reglerna för A-skydd.
+5.4 A-SKYDD ÖVERFÖRS TILL ETT D-SKYDD
+Ett påbörjat A-skydd kan behöva överföras till ett D-skydd. Huvudtillsy-
+1912 A-skydd, A Gemensamma regler
+ningsmannen för D-skyddet tar efter överenskommelse med tågklareraren 
+kontakt med A-skyddets tillsyningsman och meddelar att huvudtillsynings-
+mannen ska överta trafikledningen av A-skyddet. Huvudtillsyningsman-
+nen genomför tillsammans med tillsyningsmannen direktplanering enligt 
+reglerna för A-skydd och ger A-skyddet ett nytt starttillstånd. A-skyddet 
+betraktas därefter som överfört till D-skyddet.
+5.5 A-SKYDD ÖVERFÖRS FRÅN ETT D-SKYDD
+Ett påbörjat A-skydd inom ett D-skydd kan behöva överföras till en tågklare-
+rare. Tågklareraren tar efter överenskommelse med huvudtillsyningsmannen 
+för D-skyddet kontakt med A-skyddets tillsyningsman och meddelar att tåg-
+klareraren ska överta trafikledningen av A-skyddet. Tågklareraren genomför 
+tillsammans med tillsyningsmannen direktplanering enligt reglerna för A-
+skydd och ger A-skyddet ett nytt starttillstånd. A-skyddet betraktas därefter 
+som överfört till tågklareraren.
+5.6 A-SKYDD PÅ SIDOSPÅR
+A-skydd på sidospår ska vara planerat i förväg eller direktplaneras i en ar-
+betsplan med samma innehåll som vid A-skydd på huvudspår. A-skyddsom-
+rådets gränspunkter ska utgöras av signaler eller någon annan tydlig punkt 
+vid banan.
+På sidospår får A-skydd genomföras utan starttillstånd om inte infrastruktur-
+förvaltarens säkerhetsbestämmelser kräver starttillstånd.
+Innan A-skyddet anordnas ska
+• gränspunkterna samt A-skyddets starttid och sluttid godkännas av 
+infrastrukturförvaltaren (trafikledningen om sådan finns)
+• kortslutning utföras om spåret är utrustat med spårledning för hinder-
+frihetskontroll
+• hindertavlor placeras ut på båda sidor om arbetsplatsen eller växlar 
+läggas i avvisande läge och säkras på ett sätt som tillsyningsmannen 
+kontrollerar.
+I särskilda fall får infrastrukturförvaltaren besluta att skyddsåtgärder anord-
+nas på annat sätt, enligt reglerna under rubriken 5.2 Andra skyddsåtgärder.
+På sidospår där omfattningen av trafikverksamheterna motiverar det ska 
+infrastrukturförvaltaren se till att det finns en tågklarerare eller annan funk-
+tion som kan upplysa om vilka växlingar och A-skydd som pågår. Det ska 
+framgå av infrastukturförvaltarnas säkerhetsbestämmelser för vilka sidospår 
+infrastrukturförvaltaren har beslutat att en sådan funktion finns. Vid A-skydd 
+på sådana sidospår ska tillsyningsmannen kontakta tågklareraren eller den 
+funktion som infrastrukturförvaltaren har utsett för att få upplysning om 
+vilka växlingar som finns inom A-skyddsområdet samt kontaktvägar till dem. 
+Tillsyningsmannen ansvarar för att kontakta berörda tillsyningsmän för sam-
+råd. När A-skyddet avslutas ska spårområdet återlämnas i farbart skick.
+20  12 A-skydd, A Gemensamma regler
+Tillsyningsmannen ska
+• kontrollera att föreskrivna besiktningar och åtgärder efter arbetet är 
+utförda
+• kontrollera att inga föremål som kan hindra eller orsaka fara för trafi-
+ken finns kvar inom A-skyddsområdet
+• kontrollera att vägskyddsanläggningar har återställts
+• se till att alla skyddsåtgärder har upphävts.
+Tillsyningsmannen ska därefter göra en avslutsanmälan till tågklareraren 
+eller den funktion som infrastrukturförvaltaren har utsett.
+5.7 ÖVERGÅNG FRÅN A-SKYDD TILL S-SKYDD
+Om arbetet i signalanläggningen utförs med ett A-skydd får det fortsätta som 
+ett S-skydd när A-skyddet har avslutats. S-skyddet ska då få sitt starttillstånd 
+omedelbart innan tillsyningsmannen för A-skyddet gör sin avslutsanmälan.
+5.8 A-SKYDD VID OLYCKA ELLER OFARBART SPÅR
+Vid olycka eller fel på banan som kräver omedelbara åtgärder får A-skydd 
+anordnas trots att tåg befinner sig inom det avsedda A-skyddsområdet.
+A-skyddet ska genomföras enligt de ordinarie reglerna för A-skydd med de 
+skillnader som anges nedan.
+Innan A-skyddet kan anordnas ska tågklareraren återkalla körtillstånd för tåg 
+som befinner sig inom det avsedda A-skyddsområdet.
+Innan starttillstånd får lämnas till A-skyddet ska tågklareraren kontrollera 
+att körtillstånd för tåg som befinner sig inom det avsedda A-skyddsområdet 
+har återkallats.
+2112 A-skydd. B Tillägg för system E2
+B Tillägg för system E2
+22  12 A-skydd. B Tillägg för system E2
+1 Planera A-skydd
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER
+På en driftplats i system E2 ska gränspunkterna utgöras av signalpunkter, 
+dvärgsignaler eller stoppbockar.
+På linjen får gränspunkterna utgöras endast av intilliggande driftplatsers 
+infartstavlor. Gränspunkterna får anges med hjälp av de omgivande driftplat-
+sernas namn.
+1.4 SKYDDSÅTGÄRDER
+Tillsyningsmannen ska skyddsmarkera A-skyddsområdet genom att kortsluta 
+spårledningen på båda sidor om arbetsplatsen och dessutom se till att spåret 
+stängs av med hindertavlor. På linjen ska hindertavlor placeras ut så att en 
+förare eller tillsyningsman kan se dem på minst 200 meters avstånd från 
+arbetsplatsen.
+2312 A-skydd. B Tillägg för system E2
+3 Genomföra A-skydd
+Tillsyningsmannen får flytta kortslutningarna inom A-skyddsområdet. Flytt-
+ningarna ska utföras så att kortslutningen hela tiden bibehålls.
+24  12 A-skydd. B Tillägg för system E2
+5 Särfall
+5.2 ANDRA SKYDDSÅTGÄRDER
+Kortslutning av spårledningen på båda sidor om arbetsplatsen får, om infra-
+strukturförvaltaren har beslutat det, ersättas av kortslutning av någon annan 
+spårledning än de som omger arbetsplatsen.
+Om arbetet endast bedrivs på eller med ett storfordon kortsluter storfordo-
+net spårledningen och ytterligare kortslutning behövs inte.
+2512 A-skydd, C Tillägg för system E3
+C Tillägg för system E3
+26  12 A-skydd, C Tillägg för system E3
+1 Planera A-skydd
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system E3 ska gränspunkterna utgöras av signalpunkter som hör till drift-
+platser.
+1.4 SKYDDSÅTGÄRDER
+I system E3 ska tillsyningsmannen externmarkera hela A-skyddsområdet.
+Externmarkeringen ska utföras av tillsyningsmannen genom personlig 
+registrering. En externmarkering får inte tas bort av någon annan än den 
+tillsyningsman som har etablerat den. Externmarkeringen får inte ersättas 
+av några andra skyddsåtgärder. Andra skyddsåtgärder får dock komplettera 
+externmarkeringen.
+På driftplatser ska tillsyningsmannen dessutom se till att spåret stängs av 
+med hindertavlor.
+På linjen ska hindertavlor placeras ut om en spärrfärd pågår samtidigt med 
+A-skyddet. Hindertavlorna ska placeras så att spärrfärdens förare eller tillsy-
+ningsman kan se dem på minst 200 meters avstånd från arbetsplatsen.
+2712 A-skydd, C Tillägg för system E3
+3 Genomföra A-skydd
+Om externmarkeringen ska ersättas av en annan externmarkering, ska den 
+nya externmarkeringen etableras innan den gamla tas bort. 
+28  12 A-skydd
+2912 A-skydd, D Tillägg för system H
+D Tillägg för system H
+30  12 A-skydd, D Tillägg för system H
+1 Planera A-skydd
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system H ska gränspunkterna på en driftplats utgöras av något av följande:
+• huvudsignaler
+• dvärgsignaler
+• slutpunktstavlor
+• stopplyktor
+• stoppbockar.
+Om trafiksäkerheten medger det får även hinderfrihetspunkten vid en växel 
+användas som gränspunkt på en driftplats, se figur 3.
+  3112 A-skydd, D Tillägg för system H  
+1  Planera A-skydd
+1.3  A-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system H ska gränspunkterna på en driftplats utgöras av något av 
+följande:
+• huvudsignaler
+• dvärgsignaler
+• slutpunktstavlor
+• stopplyktor
+• stoppbockar.
+Om trafiksäkerheten medger det får även hinderfrihetspunkten vid 
+en växel användas som gränspunkt på en driftplats, se figur 3.
+Figur 3. Hinderfrihetspunkten vid en växel anger hur nära växeln ett spårfordon kan 
+befinna sig utan att fordonsrörelser på det anslutande spåret hindras.
+På linjen får gränspunkterna utgöras endast av intilliggande drift-
+platsers infartssignaler och av bevakningssträckans linjeplatser. Om 
+A-skyddet enbart omfattar linjen får gränspunkterna anges med 
+hjälp av de omgivande driftplatsernas eller linjeplatsernas namn. 
+Om en linjeplats är gränspunkt ingår den inte i A-skyddsområdet.
+1.4  SKYDDSÅTGÄRDER
+Tillsyningsmannen ska skyddsmarkera A-skyddsområdet genom att 
+kortsluta spårledningen på båda sidor om arbetsplatsen.
+På driftplatser ska tillsyningsmannen dessutom se till att spåret 
+stängs av med hindertavlor.
+På linjen ska hindertavlor placeras ut om en spärrfärd pågår sam-
+tidigt med A-skyddet. Hindertavlorna ska placeras så att spärrfär-
+dens förare eller tillsyningsman kan se dem på minst 200 meters 
+avstånd från arbetsplatsen.
+HINDERFRIHETSPUNKTEN
+Gräns för fria rummet
+Figur 3. Hinderfrihetspunkten vid en växel anger hur nära växeln ett spårfordon kan befinna sig utan att 
+fordonsrörelser på det anslutande spåret hindras.
+På linjen får gränspunkterna utgöras endast av intilliggande driftplatsers 
+infartssignaler och av bevakningssträckans linjeplatser. Om A-skyddet enbart 
+omfattar linjen får gränspunkterna anges med hjälp av de omgivande drift-
+platsernas eller linjeplatsernas namn. Om en linjeplats är gränspunkt ingår 
+den inte i A-skyddsområdet.
+1.4 SKYDDSÅTGÄRDER
+Tillsyningsmannen ska skyddsmarkera A-skyddsområdet genom att kortsluta 
+spårledningen på båda sidor om arbetsplatsen.
+På driftplatser ska tillsyningsmannen dessutom se till att spåret stängs av 
+med hindertavlor.
+På linjen ska hindertavlor placeras ut om en spärrfärd pågår samtidigt med 
+A-skyddet. Hindertavlorna ska placeras så att spärrfärdens förare eller tillsy-
+ningsman kan se dem på minst 200 meters avstånd från arbetsplatsen.
+3112 A-skydd, D Tillägg för system H
+3 Genomföra A-skydd
+Tillsyningsmannen får flytta kortslutningarna inom A-skyddsområdet. Flytt-
+ningarna ska utföras så att kortslutningen hela tiden bibehålls.
+32  12 A-skydd, D Tillägg för system H
+5 Särfall
+5.2 ANDRA SKYDDSÅTGÄRDER
+Kortslutning av spårledningen på båda sidor om arbetsplatsen får, om infra-
+strukturförvaltaren har beslutat det, ersättas av kortslutning av någon annan 
+spårledning än de som omger arbetsplatsen.
+Om arbetet endast bedrivs på eller med ett storfordon kortsluter storfordo-
+net spårledningen och ytterligare kortslutning behövs inte.
+3312 A-skydd, E Tillägg för system M
+E Tillägg för system M
+34  12 A-skydd A-skydd, E Tillägg för system M
+  3112 A-skydd, D Tillägg för system H  
+1  Planera A-skydd
+1.3  A-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system H ska gränspunkterna på en driftplats utgöras av något av 
+följande:
+• huvudsignaler
+• dvärgsignaler
+• slutpunktstavlor
+• stopplyktor
+• stoppbockar.
+Om trafiksäkerheten medger det får även hinderfrihetspunkten vid 
+en växel användas som gränspunkt på en driftplats, se figur 3.
+Figur 3. Hinderfrihetspunkten vid en växel anger hur nära växeln ett spårfordon kan 
+befinna sig utan att fordonsrörelser på det anslutande spåret hindras.
+På linjen får gränspunkterna utgöras endast av intilliggande drift-
+platsers infartssignaler och av bevakningssträckans linjeplatser. Om 
+A-skyddet enbart omfattar linjen får gränspunkterna anges med 
+hjälp av de omgivande driftplatsernas eller linjeplatsernas namn. 
+Om en linjeplats är gränspunkt ingår den inte i A-skyddsområdet.
+1.4  SKYDDSÅTGÄRDER
+Tillsyningsmannen ska skyddsmarkera A-skyddsområdet genom att 
+kortsluta spårledningen på båda sidor om arbetsplatsen.
+På driftplatser ska tillsyningsmannen dessutom se till att spåret 
+stängs av med hindertavlor.
+På linjen ska hindertavlor placeras ut om en spärrfärd pågår sam-
+tidigt med A-skyddet. Hindertavlorna ska placeras så att spärrfär-
+dens förare eller tillsyningsman kan se dem på minst 200 meters 
+avstånd från arbetsplatsen.
+HINDERFRIHETSPUNKTEN
+Gräns för fria rummet
+1 Planera A-skydd
+En driftplats kan vara obevakad i system M. En obevakad driftplats ingår 
+i bevakningssträckan. Om ett A-skydd på en obevakad driftplats ska äga 
+rum på normalhuvudspåret ska A-skyddsområdet begränsas av närmaste 
+linjeplats eller driftplats. Om A-skyddet ska ske på ett avvikande huvudspår 
+kan särskilda regler enligt avsnitt 5.9 A-skydd på avvikande huvudspår på en 
+obevakad driftplats få tillämpas enligt villkoren i det avsnittet. Om inte reg-
+lerna i avsnitt 5.9 kan tillämpas för A-skyddet på ett avvikande huvudspår ska 
+A-skyddsområdet begränsas av närmaste linjeplats eller driftplats.
+Ett A-skyddsområde i system M får som mest omfatta en bevakningssträcka 
+och en intilliggande driftplats.
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system M ska gränspunkterna på en driftplats utgöras av något av följande:
+• huvudsignaler
+• dvärgsignaler
+• slutpunktstavlor
+• stopplyktor
+• stoppbockar.
+Om trafiksäkerheten medger det får även hinderfrihetspunkten vid en växel 
+användas som gränspunkt på en driftplats, se figur  4.
+Figur 4. Hinderfrihetspunkten vid en växel anger hur nära växeln ett spårfordon kan befinna sig utan att 
+fordonsrörelser på det anslutande spåret hindras.
+På linjen får gränspunkterna utgöras endast av intilliggande driftplatsers 
+infartssignaler och av bevakningssträckans linjeplatser. Om A-skyddet enbart 
+omfattar linjen får gränspunkterna anges med hjälp av de omgivande drift-
+platsernas eller linjeplatsernas namn. Om en linjeplats är gränspunkt ingår 
+den inte i A-skyddsområdet.
+3512 A-skydd A-skydd, E Tillägg för system M
+1.4 SKYDDSÅTGÄRDER
+Tillsyningsmannen ska se till att spåret stängs av med hindertavlor. På linjen 
+ska hindertavlor placeras ut så att en förare eller tillsyningsman kan se dem 
+på minst 200 meters avstånd från arbetsplatsen.
+Om det finns en spårledning för hinderfrihetskontroll ska tillsyningsmannen 
+ska dessutom kortsluta denna på båda sidor om arbetsplatsen. Om spårleding 
+för hinderfrihetskontroll saknas behöver tillsyningsmannen inte vidta någon 
+skyddsmarkering.
+1.7 K16-NYCKEL
+Om en K16-nyckel behöver hämtas ut ska detta göras av tillsyningsmannen. 
+K16-nyckeln får inte användas innan tillsyningsmannen har fått starttillstånd 
+för A-skyddet. K16-nyckeln ska återlämnas snarast och senast inom ett dygn 
+efter att den inte längre behövs.
+Om en K16-nyckel inte har återlämnats när A-skyddet avslutas ska tillsy-
+ningsmannen anmäla att K16-nyckeln inte längre används. Infrastruktur-
+förvaltaren får i sina säkerhetsbestämmelser föreskriva att K16-nyckeln i 
+särskilt angivna fall får återlämnas senare än efter ett dygn.
+36  12 A-skydd A-skydd, E Tillägg för system M
+3 Genomföra A-skydd
+Tillsyningsmannen får flytta kortslutningarna inom A-skyddsområdet. Flytt-
+ningarna ska utföras så att kortslutningen hela tiden bibehålls.
+3712 A-skydd A-skydd, E Tillägg för system M
+4 Avsluta A-skydd
+När tillsyningsmannen anmäler A-skyddet avslutat ska hen även anmäla att 
+de K16-nycklar som inte har återlämnats inte används: K16 är i förvar. Tillsy-
+ningsmannen ska efter avslutat A-skydd återlämna eventuella K16-nycklar.
+4.2 AVSLUTA NÄR BEVAKNINGSSTRÄCKANS BÅDA 
+GRÄNSDRIFTPLATSER ÄR STÄNGDA
+Om A-skyddet finns på linjen och bevakningssträckans båda gränsdriftplat-
+ser har stängts under pågående arbete görs en avslutsanmälan när en av 
+driftplatserna åter är bevakad. Om så har planerats får tillsyningsmannen 
+dock göra avslutsanmälan till en kontakttågklarerare som är angiven i arbets-
+planen.
+38  12 A-skydd A-skydd, E Tillägg för system M
+5 Särfall
+5.1 DIREKTPLANERA A-SKYDD
+Tågklareraren ska samråda med tågklareraren för bevakningssträckans 
+gränsdriftplats innan hen godkänner arbetsplanen.
+5.2 ANDRA SKYDDSÅTGÄRDER
+Kortslutning av spårledningen på båda sidor om arbetsplatsen får, om infra-
+strukturförvaltaren har beslutat det, ersättas av kortslutning av någon annan 
+spårledning än de som omger arbetsplatsen. 
+Om arbetet endast bedrivs på eller med ett storfordon kortsluter storfordo-
+net spårledningen och ytterligare kortslutning behövs inte.
+5.9 A-SKYDD PÅ AVVIKANDE HUVUDSPÅR PÅ EN OBEVAKAD 
+DRIFTPLATS
+Ett A-skydd får i vissa fall genomföras på ett huvudspår på en obevakad 
+driftplats utan att bevakningssträckan avspärras. Förutsättningarna för detta 
+är att A-skyddet endast omfattar avvikande huvudspår och att A-skyddet 
+sker innanför en skyddsväxel eller en spårspärr vilka skyddar den obevakade 
+driftplatsens normalhuvudspår.
+Om infrastrukturförvaltaren så beslutar får den obevakade driftplatsens 
+normalhuvudspår skyddas genom en tillfällig anordning under den tid som 
+A-skyddet pågår.
+Om ett A-skydd uppfyller dessa krav behöver inte angränsande linjeplatser 
+eller driftplatser användas som gränspunkter. I stället får gränspunkterna på 
+den obevakade driftplatsen anges. Avstämning, avspärrning och lämnande av 
+starttillstånd ska i så fall inte ske. Om A-skyddet avslutas under den tid som 
+driftplatsen är obevakad ska anmälan om avslutat A-skydd heller inte göras.
+Om bevakning ska tas upp på driftplatsen under den tid som A-skyddet pågår 
+ska tågklareraren avspärra A-skyddsområdet och underrätta tillsyningsman-
+nen om att driftplatsen är bevakad.
+5.10 A-SKYDD EFTER TÅG
+A-skydd efter tåg får bara anordnas på en bevakningssträcka i system M. A-
+skydd efter tåg får inte anordnas om det är förbjudet enligt linjeboken eller 
+om det aktuella tåget har pålok.
+A-skydd efter tåg genomförs enligt de ordinarie reglerna för A-skydd med de 
+skillnader som anges nedan.
+3912 A-skydd A-skydd, E Tillägg för system M
+Om A-skyddet ska anordnas efter tåg ska detta anges i arbetsplanen. Vid 
+akuta situationer får A-skydd efter tåg direktplaneras.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren efter sin ankomst till ar-
+betsplatsen och meddelar sin funktion, sitt namn 
+och sitt telefonnummer.
+Tågklareraren
+• antecknar tillsyningsmannens namn och tele-
+fonnummer.
+Tillsyningsmannen
+• uppger
+ − A-skyddets beteckning
+ − berörd driftplats och bevakningssträcka
+ − A-skyddsområdets gränspunkter
+ − A-skyddets starttid och sluttid 
+ − att A-skyddet ska anordnas efter tåg 00.
+Tågklareraren
+• kontrollerar att tillsyningsmannens uppgifter 
+stämmer överens med tågklarerarens uppgifter
+• påtalar eventuella avvikelser och kommer över-
+ens med tillsyningsmannen om vad som ska gälla
+• undersöker om A-skyddsområdet kan upplåtas 
+för A-skyddet efter det att tåget har passerat
+• förvissar sig om att tågnumret stämmer
+• uppmanar tillsyningsmannen att återkomma när 
+tåget har passerat.
+Reglerna nedan gäller då i tillämpliga delar.
+Tillsyningsmannen ska kontakta tågklareraren för en avstämning av arbets-
+planen strax innan A-skyddet beräknas starta.
+Innan tågklareraren får ge A-skydd efter tåg starttillstånd ska tillsyningsman-
+nen ha konstaterat att det aktuella tåget har passerat och att det var försett 
+med slutsignal.
+Om flera trafikverksamheter ska starta efter tåget ska tillsyningsmännen 
+samråda enligt reglerna under rubriken 2.3 Samråd.
+40  12 A-skydd A-skydd, E Tillägg för system M
+ 
+Tillsyningsmannen
+• ser tåget passera och kontaktar tågklareraren:  
+Jag har sett tåg 00 passera med slutsignal
+• meddelar vilka samråd som har hållits och begär start-
+tillstånd för A-skyddet efter tåg.
+Tågklareraren
+• stämmer av och dokumenterar att samtliga be-
+gärda samråd har hållits
+• kontrollerar att tåget inte har pålok
+• avspärrar ett område som innefattar A-skydds-
+området och meddelar tillsyningsmannen att så 
+har skett
+• ger starttillstånd:  
+A-skydd xx efter tåg 00 får starta
+• dokumenterar starttillståndet.
+Tillsyningsmannen
+• repeterar och dokumenterar starttillståndet
+• utför de åtgärder som har överenskommits i samråden
+• utför de övriga skyddsåtgärder som arbetsplanen före-
+skriver.
+xx är A-skyddets 
+beteckning
+4112 A-skydd, F Tillägg för system S
+F Tillägg för system S
+42  12 A-skydd, F Tillägg för system S
+1 Planera A-skydd
+I system S finns inga driftplatser. Varje bana i system S utgör en bevaknings-
+sträcka.
+Ett A-skyddsområde får omfatta hela bevakningssträckan eller en del av 
+denna. Uppgift om driftplats som berörs av A-skyddet bortfaller därför i 
+arbetsplanen och vid avstämning av denna.
+1.3 A-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system S ska en gränspunkt utgöras av något av följande:
+• en linjeplats
+• en huvudsignaltavla vid en linjeplats utan huvudspår
+• en huvudsignaltavla till en gränsdriftplats
+• en infartssignal till en gränsdriftplats
+De angivna gränspunkterna får anges med hjälp av gränsdriftplatsens eller 
+linjeplatsens namn.
+Om en linjeplats är gränspunkt ingår den inte i A-skyddsområdet.
+1.4 SKYDDSÅTGÄRDER
+Tillsyningsmannen ska se till att spåret stängs av med hindertavlor. På linjen 
+ska hindertavlor placeras ut så att en förare eller tillsyningsman kan se dem 
+på minst 200 meters avstånd från arbetsplatsen.
+Om det finns en spårledning för hinderfrihetskontroll ska tillsyningsmannen 
+dessutom kortsluta denna på båda sidor om arbetsplatsen. Om spårledning 
+för hinderfrihetskontroll saknas behöver tillsyningsmannen inte vidta någon 
+skyddsmarkering.
+1.7 K16-NYCKEL
+Om en K16-nyckel behöver hämtas ut ska detta göras av tillsyningsmannen. 
+K16-nyckeln får inte användas innan tillsyningsmannen har fått starttillstånd 
+för A-skyddet. K16-nyckeln ska återlämnas snarast och senast inom ett dygn 
+efter att den inte längre behövs.
+Om en K16-nyckel inte har återlämnats när A-skyddet avslutas ska tillsy-
+ningsmannen anmäla att K16-nyckeln inte längre används. Infrastruktur-
+förvaltaren får i sina säkerhetsbestämmelser föreskriva att K16-nyckeln i 
+särskilt angivna fall får återlämnas senare än efter ett dygn.
+4312 A-skydd, F Tillägg för system S
+4 Avsluta A-skydd
+När tillsyningsmannen anmäler A-skyddet avslutat ska hen även anmäla att 
+de K16-nycklar som inte har återlämnats inte används: K16 är i förvar. Tillsy-
+ningsmannen ska efter avslutat A-skydd återlämna eventuella K16-nycklar.
+4.2 AVSLUTA NÄR GRÄNSDRIFTPLATSEN ÄR STÄNGD
+Om A-skyddets gränsdriftplats har stängts under pågående arbete görs en 
+avslutsanmälan när driftplatsen åter är bevakad. Om så har planerats får 
+tillsyningsmannen dock göra avslutsanmälan till en kontakttågklarerare som 
+är angiven i arbetsplanen.
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

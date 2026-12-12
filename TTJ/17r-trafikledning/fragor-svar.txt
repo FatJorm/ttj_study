@@ -1,0 +1,23 @@
+Modul 17R – Trafikledning – system R – giltig från 1 juni 2020
+
+1. Hur ska modul 17R användas tillsammans med trafikledningsreglerna?
+	a. Reglerna för system R bygger på modul 17HMS. Modul 17R innehåller tillägg och ändringar; H/M/S-regler gäller i tillämpliga delar där inget annat anges.
+2. Vad skiljer radioblockcentralens information från ett fullständigt signalställverk?
+	a. Radioblockcentralen får positions- och beläggningsuppgifter från RATC och externmarkeringsterminaler, men har ingen direkt förbindelse med banan eller lokala signalanläggningar.
+	b. Tågklareraren kan därför inte tekniskt kontrollera tågväg, växellägen och hinderfrihet lika fullständigt som i system H.
+3. När ska tågklareraren i system R vara i tjänst?
+	a. När tåg finns på banan, när en verksamhet som kräver tillstånd pågår eller när ett vägavsnitt är avspärrat.
+4. Vad får tågklareraren lämna under systemstopp?
+	a. Inte tillstånd som kräver en manöver i radioblockcentralen.
+	b. Modulen medger särskilda stoppassagemedgivanden för angivna signaler och färdtyper; de är inte ett generellt tillstånd att fortsätta.
+5. Vad krävs normalt vid stoppassagemedgivande för infarts- eller mellansignalpunkt?
+	a. Om möjligt reserveras normal tågväg för tåg med verksam RATC eller särskild tågväg för andra angivna färder; sista vägavsnittet separatmarkeras.
+	b. Om tågväg inte kan reserveras ska i den angivna situationen separatmarkeras samtliga vägavsnitt utom sträckan mellan infartssignal och motriktad utfartsblocksignal.
+6. Hur skiljer sig reglerna för utfartsblocksignal?
+	a. Tåg med verksam RATC får inte få stoppassagemedgivande där; fortsatt färd hanteras enligt reglerna för tåg utan RATC.
+	b. För tåg utan RATC krävs särskild tågväg och externmarkering; för spärrfärd krävs avspärrad bevakningssträcka och externmarkering.
+7. Vad ska tågklareraren göra när en fjäderväxel inte sluter i normalläge?
+	a. Om växeln kan fås att sluta i normalläge ska föraren, efter tågklarerarens kontroll av motsatt riktning, låsa upp och försöka avlägsna hindret. Tågklareraren får ge fortsatt körtillstånd först när växeln sluter i normalläge och K13-nyckeln är tillbaka på sin plats.
+	b. Om växeln bara sluter i omlagt läge ska tågklareraren separatmarkera vägavsnittet dit växeln leder och ge särskilt tillstånd. Efter passage säkras växeln i normalläge och K13-nyckeln återförs; fortsatt körtillstånd kräver bekräftelse.
+8. Vad ska dokumenteras vid systemstopp och återstart?
+	a. Lägen för tåg, avspärrningar, externmarkeringar, lokalreserveringar och separatmarkeringar. När centralen fungerar igen ska tågpositioner identifieras och nödvändiga skydd och markeringar återställas.

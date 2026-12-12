@@ -1,0 +1,321 @@
+Trafikbestämmelser för järnväg
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2023
+Modul 19 M
+Trafikledning 
+Obevakade vänddriftplatser - System M
+  32    19 Trafikledning - Obevakade vänddriftplatser
+TDOK 2016:0060 - 19M Trafikleding - Obevakade vänddriftplatser - System M. version 3
+  3
+  3  319 Trafikledning - Obevakade vänddriftplatser 
+Innehåll
+Inledning 5
+1 Bevakningssträckan avgränsas av en bevakad driftplats och en obevakad 
+vänddriftplats 6
+1.1 TÅGANMÄLAN MELLAN DISTANSTÅGKLARERAREN OCH  
+ TÅGKLARERAREN FÖR DEN BEVAKADE DRIFTPLATSEN 7
+1.2 BEVAKNINGEN AV DEN OBEVAKADE VÄNDDRIFTPLATSEN TAS UPP 8
+1.3 AVSPÄRRNING NÄR BEVAKNINGSSTRÄCKAN AVGRÄNSAS AV  
+ EN OBEVAKAD DRIFTPLATS 10
+2 Bevakningssträckan avgränsas av två bevakade driftplatser 11
+2.1 TÅGANMÄLAN FÖR TÅG SOM GÅR FRAM OCH ÅTER 12
+2.2 AVSPÄRRNING NÄR BEVAKNINGSSTRÄCKAN AVGRÄNSAS AV  
+ TVÅ BEVAKADE DRIFTPLATSER 13
+3 Särfall 14
+3.1  ÅTERKALLA TÅGANMÄLAN 14
+  19 Trafikledning - Obevakade vänddriftplatser
+  5
+  19 Trafikledning - Obevakade vänddriftplatser
+  519 Trafikledning - Obevakade vänddriftplatser 
+Inledning
+I system M får en tågfärd avslutas och nästa tågfärd påbörjas på en obevakad 
+driftplats genom att tågsättet vänder tillbaka på driftplatsen, som då kallas 
+obevakad vänddriftplats. Reglerna i denna modul behandlar hur tågklarerarna 
+ska göra tåganmälan och i övrigt leda och övervaka sådana tågfärder.
+Reglerna i denna modul kompletterar kapitlen Tåganmälan, Avspärrning och 
+Bevakning av driftplatser i modul 17 Trafikledning - System H, M och S.
+Trafiken leds på olika sätt beroende på om bevakningssträckan avgränsas av 
+en bevakad driftplats och en obevakad vänddriftplats vid banans slut eller av 
+två bevakade driftplatser och den obevakade vänddriftplatsen ligger mellan 
+dessa.
+Infrastrukturförvaltarens säkerhetsbestämmelser ska ange vilka driftplatser 
+och bevakningssträckor som får trafikeras enligt reglerna i denna modul.
+  7
+1 Bevakningssträckan 
+avgränsas av en bevakad 
+driftplats och en 
+obevakad vänddriftplats
+Detta avsnitt behandlar trafikering av en bevakningssträcka som av-
+gränsas av en bevakad driftplats (D-stad) och en obevakad driftplats 
+(F-stad) vid banans slut. Mellan D-stad och F-stad får det dessutom 
+finnas en eller flera obevakade driftplatser, exempelvis E-stad i figur 
+1. Om infrastrukturförvaltarens säkerhetsbestämmelser medger 
+det får i detta fall F-stad, eller någon annan obevakad driftplats på 
+bevakningssträckan D-stad till F-stad, trafikeras som en obevakad 
+vänddriftplats.
+De regler som gäller för den obevakade vänddriftplatsen F-stad ska 
+även tillämpas om istället någon annan driftplats på bevaknings-
+sträckan D-stad till F-stad, till exempel E-stad, ska trafikeras som 
+obevakad vänddriftplats.
+Om F-stad eller någon annan driftplats på bevakningssträckan ska 
+trafikeras som en obevakad vänddriftplats ska det finnas en dist-
+anstågklarerare som övertar vissa tågklareraruppgifter för F-stad. 
+Infrastrukturförvaltarens säkerhetsbestämmelser ska ange vilken 
+tågklarerare som är distanstågklarerare för F-stad. Distanstågklare-
+raren för F-stad får inte tjänstgöra vid en driftplats där tågklareraren 
+  76    19 Trafikledning - Obevakade vänddriftplatser
+D-stad
+bevakad
+E-stad
+obevakad
+F-stad
+obevakad vänddriftplats
+Distans-
+tågklarerare
+Figur 1. Distanstågklareraren utför vissa tågklareraruppgifter för den obevakade vänddrift-
+platsen F-stad men ska befinna sig på en annan driftplats.
+  7  719 Trafikledning - Obevakade vänddriftplatser 
+kan utväxla en tåganmälan med tågklareraren för någon av driftplat-
+serna D-stad, F-stad eller någon driftplats däremellan. Tågklarera-
+ren för D-stad och distanstågklareraren för F-stad ska gemensamt 
+övervaka bevakningssträckan. Tågklareraren för D-stad ska ta hjälp 
+av förarens ankomstanmälan för att övervaka bevakningssträckan, 
+som även innefattar huvudspåret på den obevakade driftplatsen vid 
+banans slut. Tågklareraren för D-stad ska ge föraren av tåg 12 ett 
+muntligt körtillstånd när tåget finns i F-stad.
+Distanstågklareraren för F-stad ska föra tågklarerardokumentation 
+för F-stad och för bevakningssträckan F-stad till D-stad.
+Gränsdriftplatsen D-stad ska alltid vara bevakad när F-stad är 
+obevakad och det pågår en tågfärd på bevakningssträckan D-stad till 
+F-stad. D-stad får dock vara stängd medan ett tåg står i F-stad om 
+föraren av tåget har gjort en ankomstanmälan till tågklareraren för 
+D-stad innan D-stad stängdes.
+1.1 TÅGANMÄLAN MELLAN DISTANSTÅGKLARERAREN OCH 
+TÅGKLARERAREN FÖR DEN BEVAKADE DRIFTPLATSEN
+Tåg 11 färdas från D-stad till den obevakade vänddriftplatsen F-stad. 
+Efter ett uppehåll i F-stad påbörjas tågfärd 12, med samma tågsätt, 
+tillbaka till D-stad.
+För denna trafikering ska en tåganmälan göras för hela tågfärden 
+från D-stad till F-stad och tillbaka. Tåganmälan ska utväxlas mellan 
+tågklareraren för D-stad och distanstågklareraren för F-stad. I tågan-
+mälan betecknas då tågfärden som tåg 11 och 12.
+Klartanmälan från distanstågklareraren
+Innan tågklareraren för D-stad får ge körtillstånd för en tågfärd 
+från D-stad till F-stad ska distanstågklareraren för F-stad göra en 
+klartanmälan för tåget. Först ska distanstågklareraren för F-stad i sin 
+tågklarerardokumentation kontrollera att bevakningssträckan är fri 
+från tåg och att den inte är avspärrad. Därefter ska distanstågklarera-
+ren för F-stad göra en klartanmälan som ska innehålla uppgifter om 
+tågets beteckning och till vilken driftplats klart lämnas.
+Utanmälan till distanstågklareraren
+Tågklareraren för D-stad ska göra en utanmälan för tåg 11 och 12 till 
+distanstågklareraren för F-stad. Utanmälan ska normalt göras så 
+snart ett tåg har avgått från en driftplats. Utanmälan ska innehålla 
+uppgifter om tågets beteckning och tidpunkten samt eventuella upp-
+gifter om en utlämnad K16-nyckel.
+  9  98    19 Trafikledning - Obevakade vänddriftplatser
+Ankomstanmälan
+När tågklareraren för D-stad har tagit emot förarens ankomstanmä-
+lan om att tåg 11 har kommit in på den obevakade vänddriftplatsen 
+F-stad ska tågklareraren för D-stad dokumentera detta och tidpunk-
+ten för anmälan.
+Körtillstånd från den obevakade vänddriftplatsen
+När tågklareraren för D-stad har tagit emot förarens begäran om 
+körtillstånd för tåg 12 från F-stad till D-stad ska tågklareraren utföra 
+följande åtgärder: 
+1. kontrollera i sin tågklarerardokumentation att sträckan fortfa-
+rande är reserverad för tåg 12
+2.  ge föraren körtillstånd
+3.  dokumentera lämnat körtillstånd.
+Inanmälan när tåget återkommer till utgångsdriftplatsen
+När tåg 11 och 12 åter har kommit in till driftplatsen D-stad ska tåg-
+klareraren för D-stad till distanstågklareraren för F-stad snarast göra 
+en inanmälan och de kontroller som hör till enligt reglerna i kapitlet 
+Tåganmälan i modul 17 Trafikledning - System H, M och S. Inanmälan 
+ska innehålla uppgifter om tågets beteckning och tidpunkten samt 
+eventuella uppgifter om en återlämnad K16-nyckel.
+1.2 BEVAKNINGEN AV DEN OBEVAKADE VÄNDDRIFTPLATSEN 
+TAS UPP
+En tågklarerare får endast ta upp bevakningen av den obevakade 
+vänddriftplatsen F-stad (eller E-stad) om något av följande två vill-
+kor är uppfyllt:
+•  Det finns inget tåg på bevakningssträckan D-stad till F-stad.
+•  Tågsättet (för tåg 11 och 12) står på den driftplats där bevak-
+ningen ska tas upp och föraren har gjort ankomstanmälan till 
+tågklareraren för D-stad.
+Om inget tåg finns på bevakningssträckan ska tågklareraren ta upp 
+bevakningen av driftplatsen enligt reglerna i kapitlet K Tåganmälan i 
+modul 17 Trafikledning - System H, M och S.
+Om tågklareraren ska ta upp bevakningen av den obevakade vänd-
+driftplatsen F-stad (eller E-stad) efter att tåg 11 har ankommit ska 
+föraren vara informerad om detta genom körplanen eller en säker-
+hetsorder. I det fallet ska distanstågklareraren för F-stad göra en 
+klartanmälan för tåg 11, i stället för tåg 11 och 12.
+  9  919 Trafikledning - Obevakade vänddriftplatser 
+Om föraren inte har informerats om att bevakningen av den obevaka-
+de vänddriftplatsen F-stad (eller E-stad) ska tas upp gäller reglerna 
+under rubriken Oplanerad upptagning av bevakningen på den obeva-
+kade vänddriftplatsen.
+Förberedelser för att ta upp bevakningen av F-stad (eller E-stad)
+Den tillträdande tågklareraren för F-stad (eller E-stad) ska kontrol-
+lera att ankomstanmälan för tåg som har ankommit till F-stad (eller 
+E-stad) gjorts.
+Bevakningen av F-stad (eller E-stad) tas upp
+Tågklareraren för F-stad (eller E-stad) ska ta upp bevakningen av 
+driftplatsen enligt reglerna i kapitel C Bevakning av driftplatser i mo-
+dul 17 Trafikledning - System H, M och S, vilket bland annat innebär 
+att anmäla till tågklareraren för D-stad att bevakningen tas upp.
+Inanmälan till tågklareraren för D-stad
+Tågklareraren för F-stad ska göra en inanmälan för tåg 11 till tågkla-
+reraren för D-stad. Inanmälan ska göras enligt reglerna i kapitel K 
+Tåganmälan i modul 17 Trafikledning - System H, M och S. Tågklare-
+raren för F-stad (eller E-stad) får göra inanmälan i samband med att 
+han anmäler att bevakningen av driftplatsen F-stad (eller E-stad) tas 
+upp.
+Inanmälan till distanstågklareraren för F-stad
+Tågklareraren för F-stad (eller E-stad) ska också anmäla till distans-
+tågklareraren för F-stad att driftplatsen åter är bevakad och göra en 
+inanmälan för tåg 11.
+Oplanerad upptagning av bevakningen på den obevakade vänddrift-
+platsen
+Det kan inträffa att bevakningen av den obevakade vänddriftplatsen 
+F-stad (eller E-stad) måste tas upp, trots att föraren av tåg 11 och 12 
+inte har informerats om detta genom körplan eller säkerhetsorder. 
+Tågklareraren för F-stad (eller E-stad) ska då utföra följande åtgär-
+der:
+1.  Tågklareraren för F-stad (eller E-stad) ska kontakta tågklare-
+raren för D-stad och inhämta ankomstanmälan för det tåg som 
+senast har ankommit till F-stad (eller E-stad). Tågklareraren 
+för F-stad (eller E-stad) ska också fråga tågklareraren för D-
+stad om tåget medför en K16-nyckel.
+2.  Tågklareraren för F-stad (eller E-stad) ska ställa huvudsigna-
+lerna på F-stad (eller E-stad) till stopp.
+  11  1110    19 Trafikledning - Obevakade vänddriftplatser
+3.  Tågklareraren för F-stad (eller E-stad) ska orderge föraren av 
+tåg 12 om att F-stad (eller E-stad) kommer att bli bevakad. Om 
+tågklareraren inte får kontakt med föraren, och F-stad (eller 
+E-stad) saknar utfartssignal, ska tågklareraren placera ut en 
+hindertavla mellan tåg 12 och driftplatsgränsen. Så snart tåg-
+klareraren för F-stad (eller E-stad) får kontakt med föraren av 
+tåg 12 ska tågklareraren orderge föraren om att F-stad (eller E-
+stad) är bevakad. Tågklareraren ska också ta emot en eventuell 
+K16-nyckel från föraren.
+4.  Tågklareraren för F-stad (eller E-stad) ska kontakta tågklarera-
+ren för D-stad och anmäla att F-stad (eller E-stad) är bevakad 
+och göra en inanmälan för tåg 11. Inanmälan ska göras enligt 
+reglerna i kapitel K Tåganmälan i modul 17 Trafikledning - Sys-
+tem H, M och S.
+5.  Tågklareraren för F-stad (eller E-stad) ska kontakta tågklarera-
+ren för D-stad och återkalla klartanmälan för tåg 12 enligt reg-
+lerna i kapitel K Tåganmälan i modul 17 Trafikledning - System 
+H, M och S.
+6.  Tågklareraren för F-stad (eller E-stad) ska kontakta distanståg-
+klareraren för F-stad och meddela att bevakningen av F-stad 
+(eller E-stad) har tagits upp. Tågklareraren för F-stad (eller 
+E-stad) ska därefter göra en inanmälan för tåg 11 till distanståg-
+klareraren för F-stad och meddela honom att klartanmälan för 
+tåg 12 har återkallats.
+1.3 AVSPÄRRNING NÄR BEVAKNINGSSTRÄCKAN AVGRÄNSAS 
+AV EN OBEVAKAD DRIFTPLATS
+Spärrfärder eller skyddsformer får inte förekomma på en bevak-
+ningssträcka med en obevakad vänddriftplats när bevakningssträck-
+an är reserverad för tåg. Spärrfärd med hjälpfordon och A-skydd till 
+följd av en olycka får dock ges starttillstånd trots att det finns tåg på 
+bevakningssträckan.
+Om bevakningssträckan D-stad till F-stad ska avspärras ska tågkla-
+reraren för D-stad och distanstågklareraren för F-stad utväxla en 
+avspärrningsanmälan. Avspärrningen görs enligt reglerna i kapitel 
+D Avspärrning i modul 17 Trafikledning - System H, M och S med den 
+skillnaden att distanstågklareraren för F-stad inte ska utföra några 
+skyddsåtgärder.
+  11  1119 Trafikledning - Obevakade vänddriftplatser 
+2 Bevakningssträckan 
+avgränsas av två 
+bevakade driftplatser
+Detta avsnitt behandlar trafikering av en bevakningssträcka som 
+avgränsas av två bevakade driftplatser, A-stad och C-stad. Mellan 
+A-stad och C-stad får det finnas en eller flera obevakade driftplatser, 
+exempelvis B-stad i figur 2. Om infrastrukturförvaltarens säkerhets-
+bestämmelser medger det får B-stad trafikeras som obevakad vänd-
+driftplats. Ett tåg färdas då från A-stad till B-stad och tillbaka.
+Figur 2. Om infrastrukturförvaltaren medger det får en tågfärd avslutas och påbörjas på en 
+obevakad vänddriftplats belägen mellan två bevakade driftplatser.
+Bevakningssträckan ska övervakas gemensamt av tågklarerarna för 
+bevakningssträckans båda bevakade gränsdriftplatser, A-stad och C-
+stad. Vid trafikering med fram- och återgående tåg tar tågklareraren 
+för A-stad hjälp av förarens ankomstanmälan för att övervaka bevak-
+ningssträckan. Tågklareraren för A-stad ska ge föraren körtillstånd 
+för det återgående tåget.
+Gränsdriftplatserna A-stad och C-stad ska vara bevakade, och den 
+obevakade vänddriftplatsen B-stad ska förbli obevakad så länge det 
+finns en tågfärd på bevakningssträckan.
+A-stad
+bevakad
+B-stad
+obevakad vänddriftplats
+C-stad
+bevakad
+  13  1312    19 Trafikledning - Obevakade vänddriftplatser
+2.1 TÅGANMÄLAN FÖR TÅG SOM GÅR FRAM OCH ÅTER
+På sträckan A-stad till C-stad ligger den obevakade driftplatsen 
+B-stad. Tåg 11 färdas från A-stad till B-stad. Efter ett uppehåll på-
+börjas tågfärd 12, med samma tågsätt, tillbaka till A-stad.
+För denna trafikering ska tågklarerarna för de bevakade drift-
+platserna A-stad och C-stad utväxla en tåganmälan. I tåganmälan 
+betecknas tågfärden som tåg 11 och 12.
+Klartanmälan mellan tågklarerarna för de bevakade driftplatserna
+Innan tågklareraren för A-stad får ge körtillstånd för en tågfärd från 
+A-stad till B-stad ska tågklareraren för C-stad göra en klartanmälan 
+för tåget. Först ska tågklareraren för C-stad i sin tågklarerardoku-
+mentation kontrollera att bevakningssträckan är fri från tåg och att 
+den inte är avspärrad. Därefter ska tågklareraren för C-stad göra en 
+klartanmälan som ska innehålla uppgifter om tågets beteckning och 
+till vilken driftplats klart lämnas.
+Utanmälan mellan tågklarerarna för de bevakade driftplatserna
+Tågklareraren för A-stad ska göra en utanmälan för tåg 11 och 12 till 
+tågklareraren för C-stad. Utanmälan ska normalt göras så snart ett 
+tåg har avgått från en driftplats. Utanmälan ska innehålla uppgifter 
+om tågets beteckning och tidpunkten samt eventuella uppgifter om 
+en utlämnad K16-nyckel.
+Ankomstanmälan
+När tågklareraren för A-stad har tagit emot förarens ankomstan-
+mälan om att tåg 11 har kommit in på den obevakade vänddrift-
+platsen B-stad ska tågklareraren för A-stad dokumentera detta och 
+tidpunkten för anmälan.
+Körtillstånd från den obevakade vänddriftplatsen
+När tågklareraren för A-stad har tagit emot förarens begäran om 
+körtillstånd för tåg 12 från B-stad till A-stad ska tågklareraren 
+utföra följande åtgärder:
+1. kontrollera i sin tågklarerardokumentation att sträckan fort-
+farande är reserverad för tåg 12
+2.  ge föraren körtillstånd
+3.  dokumentera lämnat körtillstånd.
+Inanmälan när tåget återkommer till utgångsdriftplatsen
+När tåg 11 och 12 åter har kommit in till A-stad ska tågklareraren 
+för A-stad till tågklareraren för C-stad snarast göra en inanmälan 
+och de kontroller som hör till enligt reglerna i kapitlet Tåganmälan 
+i bilaga 17 Trafikledning. Inanmälan ska innehålla uppgifter om 
+tågets beteckning och tidpunkten samt eventuella uppgifter om en 
+återlämnad K16-nyckel.
+  13  1319 Trafikledning - Obevakade vänddriftplatser 
+2.2 AVSPÄRRNING NÄR BEVAKNINGSSTRÄCKAN AVGRÄNSAS 
+AV TVÅ BEVAKADE DRIFTPLATSER
+Spärrfärder eller skyddsformer får inte förekomma på en bevak-
+ningssträcka med en obevakad vänddriftplats när bevaknings-
+sträckan är reserverad för tåg. Spärrfärd med hjälpfordon och 
+A-skydd till följd av en olycka får dock ges starttillstånd trots att det 
+finns tåg på bevakningssträckan. Avspärrningen görs enligt reglerna 
+i kapitel D Avspärrning i modul 17 Trafikledning - System H, M och 
+S.
+  1514  
+  19 Trafikledning - Obevakade vänddriftplatser
+3 Särfall
+3.1  Återkalla tåganmälan
+Om en klartanmälan eller utanmälan måste återkallas ska tågkla-
+reraren göra det enligt reglerna i kapitel K Tåganmälan i modul 17 
+Trafikledning - System H, M och S
+  15
+  19 Trafikledning - Obevakade vänddriftplatser
+Trafikverket, 781 89 Borlänge. Besöksadress: Röda vägen 1
+Telefon : 0771-921 921. Texttelefon: 010-123 50 00 
+www.trafikverket.se

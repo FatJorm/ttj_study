@@ -1,0 +1,21 @@
+Modul 17E – Trafikledning – system E2 och E3 – giltig från 1 juni 2025
+
+1. Vilka trafikledningsfunktioner riktar sig modulen till?
+	a. Tågledare och tågklarerare. Den beskriver bland annat kontroller vid avspärrning och innan en färd får framföras utan tekniskt körbesked.
+2. Vad kontrollerar ett fullständigt signalställverk vid normal tågväg med full övervakning?
+	a. Hinderfrihet, sidoskydd och skyddssträcka, växlar och spårspärrar i rätt läge och kontroll samt att andra otillåtna tågvägar inte är låsta.
+	b. Det låser tågvägen och aktiverar nödvändiga vägskyddsanläggningar.
+3. Vad skiljer normal tågväg med driftläge ”på sikt” från ”full övervakning” i den automatiska kontrollen?
+	a. Kontrollerna är desamma förutom kontroll av hinderfrihet i tågvägen och eventuellt skyddssträckan.
+4. Vad gör ställverket vid förenklad tågväg?
+	a. Kontrollerar att andra otillåtna tågvägar inte är låsta och låser den reserverade tågvägen. Detta är inte samma uppsättning automatiska kontroller som för normal tågväg.
+5. Hur behandlas magasinering och automatiserad tågvägsläggning för en tågfärd?
+	a. De jämställs med att lämna körtillstånd. Magasinering kan ändå tillåtas när hindret enbart är att tågvägen eller nästa blocksträcka inte är fri från storfordon eller att en annan reserverad väg delar spåravsnitt.
+6. Vad ska tågklareraren säkerställa före avspärrning om området måste vara fritt?
+	a. Att spårområdet är fritt från tåg och andra trafikverksamheter genom kontroll av tågklarerardokumentation och eventuella ställverksindikeringar.
+7. Vad består en avspärrning av?
+	a. Dokumentation av vilket område eller spår som spärras och varför, samt spärråtgärder som förhindrar tekniskt körbesked eller signalbilden ”lodrätt” in mot området.
+8. Hur ska uppgifter hanteras vid avlösning av tågklarerare?
+	a. Säkerhetskritiska uppgifter överlämnas muntligt och genom dokumentationen. Om muntlig överlämning inte går ska uppgifterna vara skriftliga; tillträdande tågklarerare sätter sig in i läget och kontrollerar spärråtgärder.
+9. Vad gäller för dokumentation vid överlämning?
+	a. Uppgifter dokumenteras med tidpunkt och signatur. Avlösning ska dokumenteras av båda parter.

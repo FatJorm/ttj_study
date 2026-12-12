@@ -1,0 +1,23 @@
+Modul 12 – A-skydd – system E2, E3, H, M och S – giltig från 1 juni 2023
+
+1. Vad innebär A-skydd?
+	a. Ett område upplåts för arbete där tågfärder inte får ske över arbetsplatsen. Spärrfärd och växling kan förekomma efter samråd.
+2. Hur stort får ett A-skyddsområde vara?
+	a. Högst en bevakningssträcka och en intilliggande driftplats, eller två driftplatser som gränsar till varandra. Området ska vara sammanhängande och rymmas inom samma tågklarerares övervakningsområde och trafikeringssystem; annars anordnas flera A-skydd.
+3. Vad ska A-skyddets arbetsplan ange?
+	a. Berörda driftplatser, bevakningssträckor och spår; gränspunkter samt start- och sluttid.
+	b. Där det behövs även växellägen och låsning, skyddsåtgärder, vägskydd, besiktningar, arbetsuppehåll och kontaktvägar.
+4. Vem ansvarar för säkerheten inom A-skyddsområdet?
+	a. Spårentreprenören utser en tillsyningsman. Tillsyningsmannen ansvarar för trafiksäkerheten inom området och kontakterna med tågklareraren och andra tillsyningsmän.
+5. Hur skyddas området mot tågfärder?
+	a. Tågklareraren avspärrar området och tillsyningsmannen skyddsmarkerar det. Arbetsplatsen ska ligga innanför gränspunkterna, som i sin tur ska ligga inom det avspärrade området.
+6. Hur ska spårfordon röra sig inom A-skyddet?
+	a. På driftplats och sidospår enligt reglerna för växling; på linjen enligt reglerna för spärrfärd. Spårgående arbetsredskap hanteras enligt infrastrukturförvaltarens säkerhetsbestämmelser.
+7. Vad ska samråden ta upp?
+	a. Andra trafikverksamheters art, position och sluttid, risk för spänningsöverbryggning, banans farbarhet, vägskyddsanläggningar och andra trafiksäkerhetsrisker.
+	b. Deltagarna dokumenterar samrådet; tillsyningsmannen genomför samråden.
+8. Vad krävs innan arbetet får starta?
+	a. Tillsyningsmannen och tågklareraren stämmer av uppgifterna och området. A-skyddet får starta först efter starttillstånd från tågklareraren.
+9. Vad måste vara klart innan A-skyddet avslutas?
+	a. Angivna besiktningar ska vara gjorda, hinder och farliga föremål borttagna, vägskydd återställt och skyddsåtgärder upphävda.
+	b. Tillsyningsmannen gör avslutsanmälan. Banan ska återlämnas farbar; kvarstående brister innebär att skyddet inte får avslutas.

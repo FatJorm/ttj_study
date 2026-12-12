@@ -1,0 +1,434 @@
+Trafikbestämmelser för järnväg
+Modul 13
+L-sk ydd
+Modul till TDOK 2015:0309
+Giltig från och med 1 juni 2025
+2  13 L-sk ydd
+TDOK 2016:0054 - Modul 13 L-skydd, version 6
+313 L-sk ydd
+Innehåll
+Inledning 5
+A Gemensamma regler  
+för system E2, H, M och S 7
+1 Planera L-skydd 8
+1.1 L-SKYDDETS ARBETSPLAN 8
+1.2  L-SKYDDETS TILLSYNINGSMAN 8
+1.3  L-SKYDDSOMRÅDETS GRÄNSPUNKTER 8
+1.4  SKYDDSÅTGÄRDER 8
+2 Anordna L-skydd 9
+2.1  SAMTIDIGA TRAFIKVERKSAMHETER 9
+2.2  AVSTÄMNING 9
+2.3 SAMRÅD 10
+2.4 STARTTILLSTÅND 11
+3 Genomföra L-skydd 12
+3.1  TILLSYNINGSMANNENS NÄRVARO 12
+3.2  BYTE AV TILLSYNINGSMAN 12
+4 Avsluta L-skydd 13
+5 Särfall 14
+5.1 DIREKTPLANERA L-SKYDD 14
+5.2  L-SKYDD INOM ETT D-SKYDD 15
+B Tillägg för system E2 17
+1.3  L-SKYDDSOMRÅDETS GRÄNSPUNKTER 18
+D Tillägg för system H 19
+1.3  L-SKYDDSOMRÅDETS GRÄNSPUNKTER 20
+E Tillägg för system M 21
+1 Planera L-skydd 22
+1.3 L-SKYDDSOMRÅDETS GRÄNSPUNKTER 22
+4 Avsluta L-skydd 23
+4.2  AVSLUTA NÄR BEVAKNINGSSTRÄCKANS BÅDA  
+GRÄNSDRIFTPLATSER ÄR STÄNGDA 23
+4  13 L-sk ydd
+5 Särfall 24
+5.1  DIREKTPLANERA L-SKYDD 24
+5.3  L-SKYDD EFTER TÅG 24
+F Tillägg för system S 27
+1 Planera L-skydd 28
+1.3 L-SKYDDSOMRÅDETS GRÄNSPUNKTER 28
+4 Avsluta L-skydd 29
+4.2 AVSLUTA NÄR GRÄNSDRIFTPLATSEN ÄR STÄNGD 29
+513 L-sk ydd
+Inledning
+L-skydd innebär att ett område på en bevakningssträcka upplåts för ett arbete 
+med lätta arbetsredskap som den medföljande personalen snabbt kan flytta 
+bort så att det står hinderfritt från spåret. Inga tågfärder får ske över arbetsplat-
+sen. Spärrfärder får förekomma efter samråd.
+L-skyddsområdet skyddas med åtgärder som ska förhindra signalbesked som 
+tillåter rörelser in mot området. Tågklareraren avspärrar det område som ska 
+skyddas.
+Först i modulen kommer de regler som gäller för L-skydd samtliga trafikerings-
+system.
+6  13 L-sk ydd
+713 L-sk ydd , A Gemensamma regler
+A Gemensamma regler  
+för system E2, H, M och S
+8  13 L-skydd, A Gemensamma regler
+1 Planera L-skydd
+Spårentreprenören ska planera L-skyddet i förväg och göra en arbetsplan 
+som ska godkännas av infrastrukturförvaltaren. Vid L-skydd som anordnas 
+med kort varsel får L-skyddet direktplaneras enligt reglerna under rubriken 
+5.1 Direktplanera L-skydd.
+Ett L-skyddsområde får endast omfatta en bevakningssträcka eller en del av 
+denna.
+Arbetet ska bedrivas inom det avspärrade L-skyddsområdet.
+1.1 L-SKYDDETS ARBETSPLAN
+Arbetsplanen ska innehålla uppgifter om
+• vilken bevakningssträcka och vilket spår på bevakningssträckan som 
+berörs av L-skyddet
+• L-skyddsområdets gränspunkter
+• L-skyddets starttid och sluttid.
+Dessa uppgifter ska godkännas av infrastrukturförvaltaren. Infrastrukturför-
+valtaren ska också ge L-skyddet en unik beteckning och meddela denna till 
+spårentreprenören.
+Arbetsplanen ska även innehålla de uppgifter som finns om eventuell kon-
+takttågklarerare.
+1.2  L-SKYDDETS TILLSYNINGSMAN
+Spårentreprenören ska utse en tillsyningsman som ansvarar för trafiksäker-
+heten inom L-skyddsområdet.
+Tillsyningsmannen ansvarar också för kontakten med tågklareraren och med 
+andra tillsyningsmän.
+Tillsyningsmannen ska ha tillräcklig geografisk kännedom för att kunna av-
+göra att L-skyddsområdet stämmer överens med uppgifterna i arbetsplanen.
+1.3  L-SKYDDSOMRÅDETS GRÄNSPUNKTER
+L-skyddsområdets gränspunkter ska vara entydigt definierade.
+Det ska också klart framgå av arbetsplanen vilket spår på bevakningssträckan 
+som omfattas av L-skyddet.
+1.4  SKYDDSÅTGÄRDER
+L-skydd innebär att L-skyddsområdet är avspärrat.
+913 L-skydd, A Gemensamma regler
+2 Anordna L-skydd
+Innan L-skyddet anordnas ska tillsyningsmannen och tågklareraren kontrol-
+lera att de har samstämmiga uppgifter i sina arbetsplaner.
+2.1  SAMTIDIGA TRAFIKVERKSAMHETER
+Om en tågfärd pågår inom det avsedda L-skyddsområdet, får L-skyddet inte 
+anordnas. L-skyddet får anordnas på ett område som helt eller delvis är upp-
+låtet för en annan trafikverksamhet än tågfärd.
+Om en spärrfärd berör L-skyddsområdet får L-skyddet endast anordnas efter 
+samråd mellan L-skyddets tillsyningsman och spärrfärdens tillsyningsman.
+2.2  AVSTÄMNING
+Tillsyningsmannen ska kontakta tågklareraren för en avstämning av arbets-
+planen strax innan L-skyddet beräknas starta.
+Gränspunkterna får inte ändras. En ny planering måste då göras. Övriga upp-
+gifter som har godkänts av infrastrukturförvaltaren får ändras efter överens-
+kommelse. na får inte ändras. Om andra gränspunkter ska användas måste en 
+ny planering göras. Övriga uppgifter som har godkänts av infrastrukturför-
+valtaren får ändras efter överenskommelse.
+ 
+Tillsyningsmannen
+• kontaktar efter sin ankomst till arbetsplatsen tågklareraren 
+och meddelar sin funktion, sitt namn och sitt telefonnummer.
+Tågklareraren
+• repeterar och antecknar tillsyningsmannens namn 
+och telefonnummer.
+Tillsyningsmannen
+• uppger
+ − L-skyddets beteckning
+ − berörd bevakningssträcka och berört spår
+ − L-skyddsområdets gränspunkter
+ − L-skyddets starttid och sluttid.
+Tågklareraren
+• kontrollerar att tillsyningsmannens uppgifter stäm-
+mer överens med tågklarerarens uppgifter
+• påtalar eventuella avvikelser och kommer överens-
+med tillsyningsmannen om vad som ska gälla
+• • undersöker om L-skyddsområdet kan upplåtas för 
+L-skyddet
+10  13 L-skydd, A Gemensamma regler
+2.3 SAMRÅD
+Samråden ska klarlägga om andra trafikverksamheter kan påverka L-skyddet 
+och hur detta i så fall ska hanteras. Alla som deltar i ett samråd ska dokumen-
+tera samrådets innehåll.
+Samråden ska omfatta
+• avstämning av trafikverksamheternas art, sluttider och positioner
+• eventuella risker för överbryggning av spänning till en kontakt ledning 
+som ska vara spänningslös, se figur 1
+• förhållanden som minskar banans farbarhet
+• hantering av vägskyddsanläggningar
+• andra faktorer som enligt tillsyningsmannens bedömning är av
+• betydelse för trafiksäkerheten.
+Figur 1. Vid arbete på eller i närheten av kontaktledningen ska denna vara frånkopplad, spänningspro-
+vad och arbetsjordad för att inte orsaka livsfara. Men en spänningslös kontaktledning kan plötsligt 
+göras spänningssatt av ett elfordon genom överbryggning.
+ 
+Tågklareraren
+• uppmanar tillsyningsmannen till samråd
+• uppger de berörda tillsyningsmännens 
+namn och telefonnummer.
+Det är alltid den 
+senast tillkommande 
+ tillsyningsmannen som 
+kontaktar de övriga 
+ tillsyningsmännen för 
+samråd.
+Tillsyningsmannen
+• genomför samråden
+• dokumenterar samrådens innehåll.
+1113 L-skydd, A Gemensamma regler
+2.4 STARTTILLSTÅND
+Omedelbart innan L-skyddet startar ska tillsyningsmannen begära starttill-
+stånd från tågklareraren.
+Innan tågklareraren får ge L-skyddet starttillstånd ska L-skyddsområdet 
+avspärras.
+Om det finns spårledning ska denna kortslutas tillfälligt för att tågklarera-
+ren ska få en indikering som visar att tillsyningsmannen befinner sig på det 
+avspärrade L-skyddsområdet och på rätt spår när L-skyddet anordnas.
+Avspärrningen ska göras först och kortslutningen därefter, så att avspärr-
+ningen ger ett skydd åt den som måste beträda banan för att utföra kortslut-
+ningen.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren, meddelar vilka samråd som har 
+hållits
+Tågklareraren
+• stämmer av och dokumenterar att samtliga begärda 
+samråd har hållits
+• kontrollerar att det område som ska avspärras är fritt 
+från tåg
+• avspärrar L-skyddsområdet och meddelar tillsy-
+ningsmannen att så har skett
+Tillsyningsmannen
+• kortsluter eventuell spårledning tillfälligt och meddelar 
+tågklareraren att så har skett..
+Tågklareraren
+• kontrollerar om möjligt att kortslutningen har ut-
+förts på rätt område
+• ger starttillstånd 
+L-skydd xx får starta
+• dokumenterar starttillståndet
+Tillsyningsmannen
+• repeterar och dokumenterar starttillståndet
+• utför de åtgärder som har överenskommits i samråden.
+12  13 L-skydd, A Gemensamma regler
+3 Genomföra L-skydd
+L-skyddet startar när tillsyningsmannen får starttillstånd av tågklareraren.
+Avspärrningen ska upprätthållas utan avbrott tills L-skyddet avslutas.
+3.1  TILLSYNINGSMANNENS NÄRVARO
+När ett arbete pågår ska tillsyningsmannen befinna sig vid och kunna över-
+blicka arbetsplatsen.
+Tillsyningsmannen ska vara anträffbar så länge L-skyddet är anordnat, oav-
+sett om arbete pågår eller inte.
+3.2  BYTE AV TILLSYNINGSMAN
+Vid byte av tillsyningsman ska den frånträdande tillsyningsmannen infor-
+mera den tillträdande om innehållet i arbetsplanen och de samråd som har 
+genomförts och som fortfarande är aktuella. Den tillträdande tillsyningsman-
+nen ska dokumentera samrådens innehåll eller överta gällande dokumenta-
+tion. Båda tillsyningsmännen ska anteckna tidpunkten för avlösningen.
+Den tillträdande tillsyningsmannen ska informera tågklareraren om bytet.
+ 
+Tillsyningsmannen
+• kontaktar vid sitt tillträde tågklareraren, uppger L-skyddets 
+beteckning och meddelar att avlösning har skett
+Tågklareraren
+• repeterar och antecknar den tillträdande tillsynings-
+mannens namn och telefonnummer.
+1313 L-skydd, A Gemensamma regler
+4 Avsluta L-skydd
+L-skyddet avslutas genom att tillsyningsmannen gör en avslutsanmälan till 
+tågklareraren.
+När L-skyddet avslutas ska banan återlämnas i farbart skick.
+Om brister kvarstår får L-skyddet inte avslutas, utan tillsyningsmannen ska 
+kontakta infrastrukturförvaltaren för att få besked om vilka åtgärder som ska 
+utföras.
+ 
+Tillsyningsmannen
+• ansvarar för att inga föremål som kan hindra eller orsaka fara 
+för trafiken finns kvar inom L-skyddsområdet
+• kontaktar tågklareraren och anmäler: 
+L-skydd xx har avslutats klockan...
+Tågklareraren
+• repeterar tillsyningsmannens avslutsanmälan
+• häver avspärrningen om inga andra trafikverksam-
+heter pågår inom det avspärrade området
+• dokumenterar vid vilken tidpunkt L-skyddet har 
+avslutats.
+Tillsyningsmannen
+• dokumenterar vid vilken tidpunkt L-skyddet har avslutats.
+xx är L-skyddets  
+beteckning.
+14  13 L-skydd, A Gemensamma regler
+5 Särfall
+5.1 DIREKTPLANERA L-SKYDD
+Om ett L-skydd behöver anordnas med kort varsel och därför inte kan förpla-
+neras får det direktplaneras. Direktplaneringen ska föregås av att tillsynings-
+mannen gör en arbetsplan enligt ordinarie regler. Arbetsplanens uppgifter 
+om L-skyddets gränspunkter samt starttid och sluttid bestäms i samtal mel-
+lan tillsyningsmannen och tågklareraren.
+Tågklareraren ska ge det direktplanerade L-skyddet en unik beteckning och 
+meddela tillsyningsmannen den.
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren efter sin ankomst till arbetsplatsen 
+och meddelar sin funktion, sitt namn och sitt telefonnummer.
+Tågklareraren
+• repeterar tillsyningsmannens namn och telefon-
+nummer
+• antecknar tillsyningsmannens namn och telefon-
+nummer.
+ 
+Tillsyningsmannen
+• begär direktplanering av L-skydd
+• uppger
+ − berörd bevakningssträcka och berört spår
+ − L-skyddsområdets gränspunkter
+ − önskemål om L-skyddets starttid och sluttid.
+Tågklareraren
+• repeterar de uppgifter som tillsyningsmannen har 
+uppgett
+• undersöker om och när L-skyddsområdet kan upplå-
+tas för L-skyddet
+• meddelar L-skyddets beteckning samt starttid och 
+sluttid
+• dokumenterar uppgifterna.
+ 
+Tillsyningsmannen
+• repeterar de uppgifter som tågklareraren har uppgett
+• dokumenterar dessa uppgifter i arbetsplanen.
+Tågklareraren
+• bekräftar de repeterade uppgifterna.
+1513 L-skydd, A Gemensamma regler
+Det direktplanerade L-skyddet följer i övrigt de ordinarie reglerna för L-
+skydd, med samråd och starttillstånd som nästa moment.
+5.2  L-SKYDD INOM ETT D-SKYDD
+Ett D-skydd innebär att ett område på huvudspår upplåts för flera skyddsfor-
+mer och färder och att det inte får förekomma några tågfärder i området. Ett 
+D-skydd planeras av spårentreprenören i en dispositionsarbetsplan som ska 
+godkännas av infrastrukturförvaltaren.
+När ett D-skydd har anordnats tar en huvudtillsyningsman över trafikled-
+ningen och beslutar med ledning av arbetsplanering och planeringssamtal 
+vilka trafikverksamheter som får genomföras inom D-skyddet.
+D-skyddsområdet får vara indelat i flera delområden. Delområdenas gräns-
+punkter ska framgå av dispositionsarbetsplanen. Tillsyningsmannen ska 
+medföra dispositionsarbetsplanen vid arbetet.
+Ett L-skydd får anordnas inom ett D-skydd. L-skyddet trafikleds då av D-
+skyddets huvudtillsyningsman, som övertar tågklarerarens roll i de ordinarie 
+reglerna för L-skydd. Ett L-skydd inom ett D-skydd får omfatta ett eller flera 
+delområden. I övrigt gäller de ordinarie reglerna för L-skydd.
+ 
+16  13 L-skydd, A Gemensamma regler
+1713 L-skydd, B Tillägg för system E2
+B Tillägg för system E2
+18  13 L-skydd, B Tillägg för system E2
+1  Planera L-skydd
+1.3  L-SKYDDSOMRÅDETS GRÄNSPUNKTER
+L-skyddsområdets gränspunkter ska utgöras av de intilliggande drift-
+platsernas infartstavlor. Gränspunkterna får anges med hjälp av de 
+omgivande driftplatsernas namn.
+1913 L-skydd, D Tillägg för system H
+D Tillägg för system H
+20  13 L-skydd, D Tillägg för system H
+1  Planera L-skydd
+1.3  L-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system H ska L-skyddsområdets gränspunkter utgöras av de intil-
+liggande driftplatsernas infartssignaler eller av bevakningssträckans 
+linjeplatser. Gränspunkterna får anges med hjälp av de omgivande 
+driftplatsernas eller linjeplatsernas namn. Om en linjeplats är gräns-
+punkt ingår den inte i L-skyddsområdet
+2113 L-skydd, E Tillägg för system M
+E Tillägg för system M
+22  13 L-skydd, E Tillägg för system M
+1 Planera L-skydd
+1.3 L-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system M ska L-skyddsområdets gränspunkter utgöras av de intilliggande 
+driftplatsernas infartssignaler eller av bevakningssträckans linjeplatser. 
+Gränspunkterna får anges med hjälp av de omgivande driftplatsernas eller 
+linjeplatsernas namn. Om en linjeplats är gränspunkt ingår den inte i L-
+skyddsområdet.
+2313 L-skydd, E Tillägg för system M
+4 Avsluta L-skydd
+4.2  AVSLUTA NÄR BEVAKNINGSSTRÄCKANS BÅDA  
+GRÄNSDRIFTPLATSER ÄR STÄNGDA
+Om bevakningssträckans båda gränsdriftplatser har stängts under pågående 
+arbete görs en avslutsanmälan när en av driftplatserna åter är bevakad. Om 
+så har planerats får tillsyningsmannen dock göra avslutsanmälan till en kon-
+takttågklarerare som är angiven i arbetsplanen.
+24  13 L-skydd, E Tillägg för system M
+5 Särfall
+5.1  DIREKTPLANERA L-SKYDD
+Tågklareraren ska samråda med tågklareraren för bevakningssträckans 
+gränsdriftplats innan hen godkänner arbetsplanen.
+5.3  L-SKYDD EFTER TÅG
+L-skydd efter tåg får bara anordnas i system M.
+L-skydd efter tåg får inte anordnas om det är förbjudet enligt linjeboken eller 
+om det aktuella tåget har pålok.
+L-skydd efter tåg genomförs enligt de ordinarie reglerna för L-skydd med de 
+skillnader som anges nedan.
+Om L-skyddet ska anordnas efter tåg ska detta anges i arbetsplanen. Vid 
+akuta situationer får L-skydd efter tåg direktplaneras.
+Reglerna nedan gäller då i tillämpliga delar.1
+ 
+Tillsyningsmannen
+• kontaktar tågklareraren efter sin ankomst till arbetsplatsen och 
+meddelar sin funktion, sitt namn och sitt telefonnummer..
+Tågklareraren
+• antecknar tillsyningsmannens namn och telefon-
+nummer.
+Tillsyningsmannen
+• uppger
+ − L-skyddets beteckning
+ − berörd bevakningssträcka
+ − L-skyddsområdets gränspunkter
+ − L-skyddets starttid och sluttid
+ − att L-skyddet ska anordnas efter tåg 00.
+Tillsyningsmannen ska kontakta tågklareraren för en avstämning av arbets-
+planen strax innan L-skyddet beräknas starta.
+Innan tågklareraren får ge L-skydd efter tåg starttillstånd ska tillsyningsman-
+nen ha konstaterat att det aktuella tåget har passerat och att det var försett 
+med slutsignal.
+Om flera trafikverksamheter ska starta efter tåget måste tillsyningsmännen 
+samråda enligt reglerna under rubriken 2.3 Samråd.
+2513 L-skydd, E Tillägg för system M
+xx är L-skyddets  
+beteckning..
+ 
+Tillsyningsmannen
+• ser tåget passera och kontaktar tågklareraren:  
+Jag har sett tåg 00 passera med slutsignal
+• meddelar vilka samråd som har hållits och begär start-
+tillstånd för L-skydd efter tåg.
+Tågklareraren
+• stämmer av och dokumenterar att samtliga be-
+gärda samråd har hållits
+• kontrollerar att tåget inte har pålok
+• avspärrar ett område som innefattar L-skydds-
+området och meddelar tillsyningsmannen att så 
+har skett
+• ger starttillstånd:  
+L-skydd xx efter tåg 00 får starta
+• dokumenterar starttillståndet.
+Tillsyningsmannen
+• repeterar och dokumenterar starttillståndet
+• utför de åtgärder som har överenskommits i samråden
+Tågklareraren
+• kontrollerar att tillsyningsmannens uppgifter 
+stämmer överens med tågklarerarens uppgifter
+• påtalar eventuella avvikelser och kommer över-
+ens med tillsyningsmannen om vad som ska gälla
+• undersöker om L-skyddsområdet kan upplåtas 
+för L-skyddet efter det att tåget har passerat
+• förvissar sig om att tågnumret stämmer
+• uppmanar tillsyningsmannen att återkomma när 
+tåget har passerat
+26  13 L-skydd, E Tillägg för system M
+2713 L-skydd, F Tillägg för system S
+F Tillägg för system S
+28  13 L-skydd, F Tillägg för system S
+1 Planera L-skydd
+1.3 L-SKYDDSOMRÅDETS GRÄNSPUNKTER
+I system S ska gränspunkt utgöras av något av följande:
+• en linjeplats
+• en huvudsignaltavla vid en linjeplats utan huvudspår
+• en huvudsignaltavla till en gränsdriftplats
+• en infartssignal till en gränsdriftplats
+De angivna gränspunkterna får anges med hjälp av gränsdriftplatsens eller 
+linjeplatsens namn.
+Om en linjeplats är gränspunkt ingår den inte i L-skyddsområdet.
+2913 L-skydd, F Tillägg för system S
+4 Avsluta L-skydd
+4.2 AVSLUTA NÄR GRÄNSDRIFTPLATSEN ÄR STÄNGD
+Om L-skyddets gränsdriftplats har stängts under pågående arbete görs en 
+avslutsanmälan när driftplatsen åter är bevakad. Om så har planerats får 
+tillsyningsmannen dock göra avslutsanmälan till en kontakttågklarerare som 
+är angiven i arbetsplanen.
+Trafikverket, Box 810, 781 28 Borlänge. 
+Besöksadress: Röda vägen 1
+Telefon: 0771-921 921, Texttelefon: 010-123 50 00 
+trafikverket.se

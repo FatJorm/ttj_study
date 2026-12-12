@@ -1,0 +1,59 @@
+Modul 10E – Växling – System E2 och E3
+Giltig i källtexten från och med 1 juni 2025.
+1. Vad används växling till?
+	a. Huvudsakligen att flytta spårfordon inom driftplatser, på huvud- och sidospår.
+	b. All växling ska ske som siktrörelse.
+2. Hur planeras växlingen?
+	a. Järnvägsföretaget gör växlingsplan som trafikledningen godkänner.
+	b. Växling som kräver starttillstånd men avviker från planen hanteras genom muntlig överenskommelse.
+	c. Sidospår utan tågklarerarövervakning och utanför planen hanteras enligt särfall.
+3. Vilka uppgifter ska växlingsplanen innehålla?
+	a. Beteckning.
+	b. Växlingsområde.
+	c. Syfte.
+	d. I vilken utsträckning vägväxling eller tågvägsväxling används.
+	e. Tidpunkt.
+4. Hur utses och vilken roll har tillsyningsmannen?
+	a. Järnvägsföretaget utser tillsyningsman för trafiksäkerheten.
+	b. Om inget annat anges är föraren tillsyningsman.
+	c. Tillsyningsmannen ansvarar för kontakt med tågklareraren och andra tillsyningsmän.
+5. Vilka funktioner ska finnas vid växling?
+	a. Tillsyningsmannen bestämmer vem som beslutar om igångsättning och vem som håller uppsikt.
+	b. Det kan vara tillsyningsmannen, föraren eller en signalgivare som tillsyningsmannen utser.
+	c. Föraren manövrerar drivfordonet.
+	d. Järnvägsföretaget kan kräva fler funktioner.
+6. Vad är ett växlingsområde?
+	a. Det sammanhängande område som upplåts för växling.
+	b. Normalt en driftplats eller del av driftplats.
+	c. Vid vägväxling är området den låsta växlingsvägen.
+	d. Vid tågvägsväxling är området den låsta normala tågvägen.
+7. Var ligger växlingsgränsen normalt?
+	a. Vid innersta av tavla ”gräns för växling”, utfartstavla, utfartsblocksignal eller driftplatsgräns mot linjen.
+8. Vilka grundkrav ska föraren kontrollera?
+	a. Utrustning och fungerande broms.
+	b. Fram-/bakändessignal och ljudsignaler.
+	c. Radiokontakt med radioblockcentralen.
+	d. Tågskyddssystemet tillslaget och rätt inställt.
+9. Vilka ansvar gäller tillsyningsmannen för växlingssättet?
+	a. Fordon får framföras på avsedda spår och ska vara rörliga.
+	b. Fungerande broms på andra fordon ska finnas om modul 11 kräver det.
+	c. Tillsyningsmannen ska ha växlingsplanen och, där det krävs, blankett ETCS 02.
+10. När ska muntlig överenskommelse användas?
+	a. Om det saknas växlingsplan.
+	b. Om planen ska kompletteras eller korrigeras.
+	c. Om växlingen innehåller småfordon.
+	d. Om tillsyningsmannen saknar nödvändig kännedom.
+11. Vad ska växlingssättets hastighet vara?
+	a. All växling sker som siktrörelse.
+	b. Vid tågvägsväxling ska lägsta av växlingssättets STH och 30 km/tim matas in innan start.
+12. Hur ska man hantera väg- och tågvägsväxling?
+	a. Växlingsområdet och växlingsvägen ska vara låsta enligt den avsedda formen.
+	b. Tågvägsväxling får inte användas om infrastrukturförvaltarens bestämmelser förbjuder den.
+13. När krävs särskilt medgivande att växla utanför gränsen?
+	a. Växling utanför växlingsgränsen får endast ske efter särskilt medgivande av tågklareraren.
+14. Vilka åtgärder gäller vid förändrat växlingsområde, stopp eller fel?
+	a. Ändring under pågående växling ska hanteras enligt modulens särfallsregler.
+	b. Vid driftläge nödstopp används ETCS 02 enligt modulens regler.
+	c. Fel på fordon och tågskyddssystem ska hanteras enligt avsedda E-systemregler.
+15. Hur avslutas växlingen?
+	a. Tillsyningsmannen gör avslutsanmälan enligt 4.1 när växlingssättet lämnar området eller växlingen avslutas.

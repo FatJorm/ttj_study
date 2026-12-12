@@ -1,0 +1,344 @@
+TTJ – övriga delar, del 1
+Studietranskription av lokalt extraherad TTJ-text. Inte en operativ källa eller ett tillstånd att bedriva trafik. Kontrollera alltid gällande TTJ, linjebok, blanketter och säkerhetsbestämmelser före tillämpning.
+Källornas giltighet enligt texten: samtliga moduler nedan gäller från och med 1 juni 2025, utom modul 3S som anger 1 juni 2022.
+
+Modul 1 – Termer (fil: 01-termer.pdf; giltig från 1 juni 2025)
+
+	1. Vad omfattar begreppet bana?
+		a. Hela spåranläggningen, inklusive banunderbyggnad, banöverbyggnad, kontaktledningsanläggningar och signalanläggningar. Banan delas in i linjen och driftplatser.
+	2. Vad skiljer en driftplats, en linjeplats och en hållplats åt?
+		a. En driftplats är ett område avskilt från linjen och kan övervakas mer detaljerat av tågklarerare.
+		b. En linjeplats ligger på linjen och har minst en växel eller rörlig bro i huvudspåret.
+		c. En hållplats ligger på linjen för av- och påstigning, men saknar växel och rörlig bro i huvudspåret.
+	3. Vad är ett huvudspår respektive ett sidospår?
+		a. Huvudspår är avsett för säkrad rörelse. Sidospår är ett annat spår än huvudspår.
+	4. Vad menas med motväxel och medväxel?
+		a. En motväxel betraktas i riktningen där ett spår förgrenar sig i två.
+		b. En medväxel betraktas i riktningen där två spår går samman till ett.
+	5. Vilka roller har tågklarerare och tågledare?
+		a. Tågklareraren övervakar och leder trafikverksamheter på huvudspår och särskilt angivna sidospår.
+		b. Tågledaren övervakar trafikverksamheterna på huvudspår på en övergripande nivå.
+	6. Vad skiljer säkrad rörelse från siktrörelse?
+		a. Säkrad rörelse används vid tågfärd eller spärrfärd på huvudspår och förutsätter att färdvägen är iordningställd samt fri från trafikverksamheter och hinder.
+		b. Vid siktrörelse anpassas hastigheten efter siktsträckan så att fordonssättet kan stanna inom den sträcka som sikten medger.
+	7. Vad är hel siktfart och halv siktfart i huvudsak avsedda att säkerställa?
+		a. Hel siktfart ska medge stopp inom siktsträckan, bland annat före stillastående fordon eller en stoppsignal.
+		b. Halv siktfart ska medge stopp inom halva siktsträckan, bland annat så att möte med ett fordon i halv siktfart kan undvikas.
+	8. Vad är skillnaden mellan tågfärd och spärrfärd?
+		a. Tågfärd används för att framföra storfordon från en driftplats eller driftplatsdel till en annan.
+		b. Spärrfärd är rörelse med spårfordon i valfri riktning på en avspärrad bevakningssträcka; utfart från och infart till angränsande driftplatser ingår också.
+	9. Vad är en säkerhetsorder och vem kan få den?
+		a. Det är ett säkerhetsmeddelande från tågklareraren till föraren på ett tåg eller till en tillsyningsman. Den anger avvikelser från körplan eller linjebok och andra trafiksäkerhetsrelaterade förhållanden.
+	10. Vad ansvarar en tillsyningsman för vid växling, spärrfärd och skyddsformer?
+		a. Tillsyningsmannen ansvarar för genomförandet av växlingen eller spärrfärden.
+		b. Vid A-, E-, L- och S-skydd ansvarar tillsyningsmannen för genomförandet; vid D-skydd samordnar och trafikleder huvudtillsyningsmannen de ingående verksamheterna och ansvarar gentemot tågklareraren.
+
+Modul 2 – Introduktion (fil: 02-introduktion.pdf; giltig från 1 juni 2025)
+
+	1. Vilka huvudområden är TTJ-modulerna indelade i?
+		a. Generella trafikbestämmelser, färd, skydd och trafikledning.
+		b. Färdmodulerna behandlar bland annat tågfärd, spärrfärd och växling; skyddsmodulerna behandlar trafiksäkerhetspåverkande arbeten.
+	2. Vad kännetecknar system H?
+		a. Linjen har linjeblockering, driftplatserna har fullständiga signalställverk och driftplatserna är bevakade eller stängda.
+	3. Hur övervakas trafiken i system M?
+		a. Tågklarerarna vid bevakningssträckans gränsdriftplatser övervakar sträckan gemensamt med manuella rutiner. Driftplatser kan vara obevakade, bevakade eller stängda.
+	4. Vad är särskilt för system S enligt introduktionen?
+		a. Sträckan saknar driftplatser och signalställverk; linjeplatser utan huvudspår kan förekomma.
+		b. En tågklarerare övervakar sträckan manuellt. Systemet trafikeras enbart med spärrfärder och högsta tillåtna hastighet anges som 40 km/tim.
+	5. Vad skiljer system E2 från E3 i fråga om hinderfrihetskontroll?
+		a. I E2 finns hinderfrihetsspårledningar.
+		b. I E3 saknas hinderfrihetsspårledningar på linjen, men de kan finnas på driftplatser.
+		c. Båda använder ETCS nivå 2 och lämnar körtillstånd till tåg genom hyttsignalbesked, inte yttre signaler.
+	6. Hur ska regler för ett tilläggssystem läsas tillsammans med grundsystemets regler?
+		a. Reglerna för tilläggssystemet läses som tillägg till grundsystemet. Grundsystemets motsvarande regler gäller också om tillägget inte säger något annat.
+		b. Luckor i tilläggstextens avsnittsnumrering betyder inte i sig att grundsystemets regel har upphört att gälla.
+	7. I vilken ordning är moduler för färd och skydd i huvudsak uppbyggda?
+		a. Planera, anordna, genomföra och avsluta. Benämningarna kan variera mellan moduler.
+	8. Vad visar en dialogslinga och hur ska den användas?
+		a. Den visar i turordning vad respektive part ska göra och säga i ett samspel.
+		b. Läs kommentarer till slingan också; de kan innehålla förklaringar och anvisningar som behövs för rätt tillämpning.
+	9. Vad gäller om det är oklart vilken av flera regler som ska tillämpas?
+		a. Säkerhetsåtgärder ska planeras och genomföras i god tid och får inte åsidosättas på grund av tidsbrist.
+		b. Om regeln är oklar ska den bestämmelse som bedöms ge högst säkerhet följas.
+		c. Den som ansvarar för en åtgärd ska kontrollera att den blivit utförd när det inte framgår vem som utför den.
+
+Modul 3 – Signaler, gemensamma regler (fil: 03-signaler-gemensamma-regler.pdf; giltig från 1 juni 2025)
+
+	1. Vad gäller när TTJ använder uttrycken ”kör” eller ”rörelse tillåten”?
+		a. ”Kör” omfattar signalbesked som inleds med kör, även besked med försignalering.
+		b. ”Rörelse tillåten” omfattar även varianter som anger att hinder finns; den särskilda signalens betydelse måste ändå beaktas.
+	2. När används dagsignal respektive nattsignal?
+		a. Dagsignal används i dagsljus eller motsvarande goda ljusförhållanden. Nattsignal används när dagsignalen inte kan ses tydligt.
+	3. Vilka krav gäller för tydlig handsignalering?
+		a. Signalen hålls tills mottagaren börjar lyda eller besvarar den. Signalgivaren placerar sig så att det är klart vem signalen gäller och använder rätt signalredskap.
+		b. Muntlig signal kan ersätta handsignal när parterna kan tala direkt eller via dubbelriktad sluten talförbindelse; signalbeskedet ska uttalas tydligt.
+	4. Hur avgörs vilket spår en signal eller tavla gäller för?
+		a. Normalt gäller signalen eller tavlan ett spår och placeras vanligen till vänster om det.
+		b. Vid avvikande placering används normalt en pilskylt; den pekar ut spåret som signalen gäller för. Undantag kan anges för enskilda signaler.
+	5. Vad innebär att en signalinrättning eller signaltavla är ogiltig?
+		a. Den betraktas som obefintlig. Ogiltighet markeras genom ogiltighetsskylt, övertäckning eller att signalen vridits bort från spåret.
+	6. Vad ska den som upptäcker en felaktig eller saknad signal göra?
+		a. Anmäla felet eller den saknade signalen till tågklareraren.
+	7. Vad innebär V-signal ”stopp före plankorsningen” och när får färden fortsätta?
+		a. Vid tågfärd i säkrad rörelse ska tåget om möjligt stanna före plankorsningen; vid växling, spärrfärd och tågfärd i siktrörelse ska fordonssättet stanna.
+		b. Efter stopp får färden fortsätta först sedan reglerna för den aktuella färden har tillämpats. En släckt, otydlig eller felaktig V-signal jämställs med stopp.
+	8. Vad betyder V-signal ”passera”?
+		a. Vägskyddsanläggningen spärrar vägtrafiken och plankorsningen får passeras.
+	9. Vad ska föraren räkna med vid V-försignal ”stopp före plankorsningen”?
+		a. Att den följande V-signalen visar ”stopp före plankorsningen”. En släckt, otydlig eller felaktig V-försignal jämställs också med stopp.
+	10. Vad är grundprincipen för tavlan ”vägskyddsanläggning” i system E2/E3?
+		a. Den kan ersätta V-signal vid en plankorsning som signaleras med hyttsignalbesked.
+		b. Om färden fått besked om stopp före plankorsningen eller körs utan tekniskt körbesked ska föraren stanna före korsningen och bara fortsätta efter att ha förvissat sig om att det kan ske utan fara.
+	11. Vad innebär ett stoppbesked från en skredvarningsstopplykta?
+		a. Signalen får inte passeras utan särskilt medgivande av tågklareraren. En släckt skredvarningsstopplykta saknar signalbetydelse.
+		b. Skredvarningsförsignalen betyder att den följande stopplyktan väntas visa ”stopp, skredvarning”.
+	12. Vad betyder brosignal ”passera” respektive ”stopp”?
+		a. ”Passera” betyder att den rörliga bron är i kontroll och kan passeras.
+		b. ”Stopp” får inte passeras utan särskilt medgivande av tågklareraren. En släckt, otydlig eller felaktig brosignal jämställs med stopp.
+	13. Vad ska föraren göra vid en oväntad hindertavla som visar stopp?
+		a. Om möjligt stanna före tavlan, annars snarast möjligt därefter. Innan färden fortsätter ska föraren undersöka om något hindrar fortsatt färd.
+		b. En flyttbar hindertavla får bara passeras om tillsyningsmannen för den trafikverksamhet som tavlan skyddar har medgett det vid samråd.
+	14. När gäller elspärrsignaler och vad är den grundläggande skillnaden mellan röd och gul elspärrsignal?
+		a. De gäller fordon med uppfälld strömavtagare vid växling och vid färd i siktrörelse; de gäller inte vid säkrad rörelse.
+		b. Röd elspärrsignal förbjuder passage med uppfälld strömavtagare. Gul signal får passeras först efter besked från tågklarerare eller tillsyningsman att kontaktledningen är spänningssatt.
+	15. Vad visar en stillahållen stoppsignal och kan den ges muntligt?
+		a. Den betyder att signalgivaren inte får passeras. Den kan inte ges muntligt.
+
+Modul 3E – Signaler (system E2 och E3; fil: 03e-signaler-system-e2-e3.pdf; giltig från 1 juni 2025)
+
+	1. Vad är en signalpunkt och vad krävs för att passera den?
+		a. Den utgör gräns för en signalsträcka. Färden behöver tekniskt körbesked eller stoppassagemedgivande för att passera.
+	2. Vad visar en signalpunktstavla för färd med respektive utan tekniskt körbesked?
+		a. Med tekniskt körbesked har tavlan ingen signalbetydelse.
+		b. Utan tekniskt körbesked betyder den stopp och får inte passeras utan stoppassagemedgivande.
+	3. Hur identifieras signalpunktstavlorna för olika signalpunkter?
+		a. Infarts- och mellantavlor har kvadratisk märkskylt; utfarts- och linjetavlor har rund märkskylt. Märkskylten visar signalpunktens beteckning.
+	4. Vilka är de två typerna av dvärgsignaler och vad är deras huvudsakliga uppgifter?
+		a. Växlingsdvärgsignaler reglerar växling och kan utgöra sido- eller frontskydd.
+		b. Medgivandedvärgsignaler sitter vid signalpunktstavla och kan vid växling upphäva dess stoppbesked samt reglera växlingsrörelser.
+	5. Vad anger ”rörelse tillåten, kontrollera växlar och hinderfrihet”?
+		a. Signalen får passeras, men den som håller uppsikt ska själv kontrollera både spåret och växlars och spårspärrars lägen.
+	6. När upphör en dvärgsignalsträckas kontroll att gälla?
+		a. Sträckan slutar vid den första av bland annat nästa dvärgsignal, signalpunktstavla, dvärgsignalsluttavla, stoppbock, växlingsgräns eller driftplatsgräns mot linjen.
+		b. Kontrollen upphör också om växlingssättet byter riktning eller stannar på sträckan.
+	7. Hur ska en släckt, otydlig eller felaktig dvärgsignal hanteras?
+		a. Vid färd utan tekniskt körbesked jämställs den med stopp.
+		b. Vid färd med tekniskt körbesked saknar den signalbetydelse. För medgivandedvärgsignal saknar sådan signalbild signalbetydelse.
+	8. Vad markerar tavlan ”gräns för växling”?
+		a. Växlingsgränsen. Växling får inte ske utanför den utan särskilt medgivande av tågklareraren; tavlan har ingen signalbetydelse vid tågfärd eller spärrfärd.
+	9. Vad visar hyttpanelens huvudbesked och förbesked?
+		a. Huvudbeskedet visar den största tillåtna hastigheten; förbeskedet visar målhastigheten vid en målpunkt längre fram.
+		b. Föraren får inte överskrida största tillåtna hastighet och ska anpassa hastigheten så att målhastigheten hålls vid målpunkten.
+	10. Vad gäller vid driftlägena ”nödstopp” och ”särskilt ansvar”?
+		a. Vid nödstopp ska föraren vara beredd på fara och vidta åtgärder för att förhindra olycka. Fortsättning efter kvitterat nödstopp kräver tillstånd enligt den angivna ETCS-samlingsblanketten.
+		b. Vid särskilt ansvar krävs muntligt körtillstånd från tågklareraren för tågfärd eller spärrfärd; därefter sker färden som siktrörelse med de villkor som gäller för färden och de restriktioner som meddelats.
+
+Modul 3HMS – Signaler (grundregler för system H, M och S; fil: 03hms-signaler-system-h-m-s.pdf; giltig från 1 juni 2025)
+
+	1. Vad används huvudsignaler till?
+		a. De reglerar rörelser vid tågfärd och spärrfärd. På driftplats kan de också ge sido- eller frontskydd för tågvägar och växlingsvägar.
+	2. Vilka huvudsignalkategorier förekommer och vad reglerar de?
+		a. Infartssignaler reglerar rörelser från linjen in på driftplats.
+		b. Mellansignaler reglerar rörelser inom driftplats eller mellan angränsande driftplatser.
+		c. Utfartsblocksignaler och mellanblocksignaler reglerar rörelser ut på blocksträckor på linjen.
+	3. Vad innebär ett huvudljussignalbesked ”stopp” vid tågfärd eller spärrfärd?
+		a. Signalen får inte passeras utan särskilt medgivande av tågklareraren enligt reglerna för den aktuella färden.
+	4. Vad måste föraren beakta när huvudljussignalen visar ett körbesked?
+		a. Den angivna hastighetsbegränsningen och försignalbeskedet om nästa signal eller tågfärdvägens slutpunkt.
+		b. Med ATC-besked framgår största tillåtna hastighet av ATC. Utan ATC-besked gäller signalens angivna hastighetsbesked till nästa huvudsignal.
+	5. Hur hanteras en släckt, otydlig eller felaktig huvudljussignal?
+		a. Den jämställs med signalbeskedet ”stopp”.
+	6. Vad är en fristående försignal och hur hanteras ett fel på den?
+		a. Den försignalerar alltid den följande huvudljussignalen och saknar signalbetydelse vid växling.
+		b. En släckt, otydlig eller felaktig försignal jämställs med ”vänta stopp”.
+	7. Vad innebär tavlan ”fortsatt körtillstånd” för ett tåg som stannat?
+		a. Om närmast föregående huvudsignal i samma riktning visade kör för tåget, får tåget sättas igång utan nytt körtillstånd, så länge tågklareraren inte återtagit körtillståndet.
+		b. Tavlan har ingen signalbetydelse vid spärrfärd eller växling.
+	8. Vad är en slutpunktsstopplykta respektive en S-tavla?
+		a. Slutpunktsstopplyktan kan utgöra tågfärdvägens slutpunkt i stället för en huvudsignal; stopp får inte passeras utan särskilt medgivande.
+		b. S-tavlan anger i regel tågfärdvägens slutpunkt för tågfärd och spärrfärd och får inte passeras.
+	9. Vilka funktioner har växlings-, medgivande- och huvuddvärgsignaler?
+		a. Växlingsdvärgsignaler reglerar växling. Medgivandedvärgsignaler kan upphäva stoppbesked vid växling. Huvuddvärgsignaler kombinerar funktioner från huvudsignal och dvärgsignal.
+	10. Vad ska föraren göra om en visad riktningssignal inte stämmer med planerad färdväg?
+		a. Om möjligt stoppa före huvudsignalen; annars stoppa så snart som möjligt efter den.
+
+Modul 3M – Signaler, tillägg för system M (fil: 03m-signaler-tillagg-system-m.pdf; giltig från 1 juni 2025)
+
+	1. Hur ska signalreglerna för system M läsas?
+		a. Modul 3M är ett tillägg till både modul 3, Signaler – Gemensamma regler, och modul 3HMS, Signaler – System H, M och S.
+	2. Var finns utfartssignaler i system M och vad reglerar de?
+		a. De finns på driftplatser vid eller strax innanför driftplatsgränsen mot linjen och reglerar rörelser ut på linjen.
+		b. Vissa driftplatser saknar utfartssignal mot system M-linje.
+	3. Hur kan växlar eller rörliga broar vid linjeplats kontrollbekräftas i system M?
+		a. Av en linjeplatssignal eller av närmast föregående utfartssignal med linjeplatsfunktion.
+		b. Det kan också förekomma att linjeplatsens växlar inte kontrollbekräftas i någon huvudsignal.
+	4. När får en huvudljussignal passeras vid växling i system M?
+		a. På obevakad driftplats eller vid linjeplatssignal får den passeras oavsett om den visar stopp eller kör.
+		b. På bevakad driftplats får en körställning för infarts- eller mellansignal bara användas för växling när det anges i säkerhetsbestämmelser eller efter särskild överenskommelse. Utfartssignal ställs inte till kör för växling.
+	5. Vad anger S-tavlan för tågfärd på en bevakad driftplats i system M?
+		a. Den anger slutpunkten för ankommande tågs tågfärdväg. Den får passeras endast efter tågklarerarens handsignal ”körtillstånd”.
+	6. Vad gäller för S-tavla på en obevakad driftplats i system M?
+		a. Om driftplatsen är tågfärdens slutplats markerar tavlan slutpunkten och får inte passeras.
+		b. Om den obevakade driftplatsen inte är tågfärdens slutplats har tavlan ingen signalbetydelse för tågfärd.
+	7. Vad betyder tågklarerarens handsignal ”körtillstånd” för tåget?
+		a. Ett stillastående tåg får sättas igång. Säkrad rörelse gäller om tågklareraren inte angett annat; en S-tavla får passeras och närmaste huvudsignal visar kör, med angivet undantag om stoppassage har medgetts.
+		b. På driftplats utan utfartssignal eller utfartsblocksignal innebär signalen också att tåget får lämna driftplatsen.
+	8. Hur visar föraren att handsignalen ”körtillstånd” är uppfattad?
+		a. Vid behov kan föraren ge en kort tyfonton eller blinka två gånger med strålkastaren till eller från helljus.
+	9. Vad betyder tavlan ”stopp vid plankorsning” i system M?
+		a. Tåget eller spärrfärdssättet kan behöva stanna före plankorsningen innan V-signalen växlar till ”passera”.
+	10. Vad betyder växellanterninens besked ”kontrollera växelläget”?
+		a. Fordonssättet ska stannas före växeln. Den får passeras efter att man kontrollerat att växeltungorna sluter.
+		b. Växellanterninen saknar signalbetydelse för tågfärd eller spärrfärd i säkrad rörelse.
+
+Modul 3S – Signaler, tillägg för system S (fil: 03s-signaler-tillagg-system-s.pdf; giltig från 1 juni 2022)
+
+	1. Hur ska signalreglerna för system S läsas?
+		a. Modul 3S är ett tillägg till modul 3, Signaler – Gemensamma regler, och modul 3HMS, Signaler – System H, M och S.
+	2. Var kan utfartssignaler finnas i system S?
+		a. På driftplatser som gränsar mot system S, vid eller strax innanför driftplatsgränsen mot linjen.
+		b. Om system S-linjen ansluter till ett sidospår på driftplatsen saknas utfartssignal.
+	3. Kontrollbekräftas växlar vid linjeplatser i system S av någon huvudsignal?
+		a. Nej. Modul 3S anger att sådana växlar inte är kontrollbekräftade i någon huvudsignal.
+	4. Vad gäller för utfartssignaler mot linje i system S?
+		a. De följs av en huvudsignaltavla som inte är försignalerad.
+	5. När ersätter en huvudsignaltavla en infarts- eller linjeplatssignal i system S?
+		a. När linjen ansluter till ett sidospår på driftplats kan infartssignalen ersättas av en huvudsignaltavla.
+		b. Huvudsignaltavla finns också på linjen för att skydda en linjeplats utan huvudspår.
+	6. Vad innebär huvudsignaltavla med medgivandetavla för spärrfärd?
+		a. Spärrfärdssättet ska stanna vid huvudsignaltavlan och får sedan passera enligt reglerna i modul 9S, Spärrfärd – System S.
+	7. Vad innebär förenklad bevakning vid plankorsning i system S?
+		a. En vägskyddsanläggning kan förekomma utan V-signal.
+	8. Vad ska spärrfärdssättet göra vid orienteringstavla ”stopp vid plankorsning”?
+		a. Vara berett att stanna före plankorsningen eftersom V-signalen kan behöva tid att växla till ”passera”.
+	9. Vad gäller om tavlan ”stopp för vut och A-fordon” förekommer i stället för huvudsignaltavla?
+		a. Den har samma betydelse som en huvudsignaltavla kompletterad med medgivandetavla.
+
+Modul 4 – Dialog och ordergivning (fil: 04-dialog-och-ordergivning.pdf; giltig från 1 juni 2025)
+
+	1. Vad är syftet med reglerna för säkerhetskommunikation?
+		a. Att styra utväxlingen av säkerhetsmeddelanden och minska risken för missförstånd. Samtalen ska vara kortfattade och entydiga och använda TTJ:s termer.
+	2. Hur ska parterna inleda ett säkerhetssamtal?
+		a. Utom vid nödmeddelande ska parterna identifiera sig och kontrollera att de har kontakt med rätt part. Efter ett avbrott identifierar de sig på nytt.
+		b. Den som tar emot samtalet identifierar sig först; initiativtagaren bekräftar mottagarens identitet och anger sin egen, varefter mottagaren bekräftar den andres identitet.
+	3. Vad ska man göra om ett meddelande inte uppfattas eller är oklart?
+		a. Be motparten repetera eller tala långsamt. Den som är osäker på innebörden ska be om ett förtydligande.
+		b. Använd ”Rätt uppfattat” för att bekräfta, eller ”Fel, jag repeterar” för att rätta en repetition.
+	4. Hur ska bokstäver och siffror läsas när tydlighet kräver det?
+		a. Bokstavera med de fastställda orden, exempelvis Alpha, Bravo och Charlie.
+		b. Läs uttryck med siffror siffra för siffra; tågnummer anges normalt i tiotalsgrupper, men kan vid behov läsas siffra för siffra.
+	5. Vad är ett nödmeddelande och vilka minimikrav gäller?
+		a. Det ger besked om brådskande åtgärder. Det får sändas under färd och behöver inte föregås av identifiering.
+		b. Mottagaren ska omedelbart upprepa meddelandet; avsändaren ska upprepa den exakta ordalydelsen en gång och komplettera med uppgifter så snart som möjligt.
+	6. Vilka typer av nödmeddelanden nämns i modulen?
+		a. Meddelande om att samtliga tåg ska stanna, att ett visst tåg eller en spärrfärd ska stanna samt att kontaktledningsspänningen ska brytas.
+	7. Vad måste en säkerhetsorder minst innehålla?
+		a. Ett identifikationsnummer, uppgift om var ordern gäller och spårangivelse när den inte gäller alla huvudspår, samt de uppgifter som är specifika för ordertypen.
+		b. Platser och kilometertal anges i den ordning färden kommer till dem.
+	8. Hur ska mottagaren kvittera en säkerhetsorder?
+		a. Efter kontroll att den är komplett, begriplig och gäller för den aktuella färden ska mottagaren kvittera till ordergivaren.
+		b. En order som tas ut från ett tekniskt system med personlig inloggning kräver ingen ytterligare kvittering.
+	9. Hur går ordergivning med diktamen till?
+		a. Båda parter dokumenterar ordern i särskild blankett. Tågklareraren fyller i sin blankett innan ordern dikteras.
+		b. Mottagaren dokumenterar och repeterar angivna delar; ordergivaren bekräftar eller rättar, och båda dokumenterar de uppgifter och kvittenser som krävs.
+	10. Vem ansvarar för att ha aktuella order för tågfärd respektive spärrfärd?
+		a. Föraren ska inför tågfärd ha så aktuell tågorder som möjligt; vid förarbyte lämnas giltiga säkerhetsorder över till den tillträdande föraren.
+		b. Tillsyningsmannen ska inför spärrfärd ha så aktuell sträckorder som möjligt och stämma av den hos tågklareraren innan spärrfärden påbörjas.
+	11. Vad innebär informationsmeddelanden och hur bekräftas de?
+		a. De informerar om förhållanden som berör trafikverksamhet eller fordonens/infrastrukturens tekniska status.
+		b. De föregås av identifiering, anger plats och hålls korta. Mottagaren repeterar innehållet och avsändaren bekräftar att det uppfattats rätt.
+	12. Vad ska föraren göra om hen saknar tågorder med körplan?
+		a. Kontakta tågklareraren och meddela detta. Innan tåget fortsätter ska föraren ha delgetts en tågorder med körplan.
+
+Modul 5 – Blanketter (fil: 05-blanketter.pdf; giltig från 1 juni 2025)
+
+	1. Vad innehåller modul 5 och vad är obligatoriskt i en blankett?
+		a. Modulen innehåller blanketter som kan användas för skriftliga meddelanden.
+		b. Blankettens innehåll är obligatoriskt, men sättet att presentera innehållet är inte obligatoriskt.
+	2. Vilken blankett avser passage av signal i stopp?
+		a. Blankett 21 – Passage av signal i ”stopp”.
+	3. Vilka slags användning anges för blankett 22?
+		a. Säkerhetsorder, begäran om hjälpfordon och körplan.
+		b. Blanketten har framsida och baksida enligt innehållsförteckningen.
+	4. Vilka blanketter anges som uppgift till förare?
+		a. Blankett 26 gäller uppgift till förare för ej resandetåg och finns med framsida och baksida.
+		b. Blankett 27 gäller uppgift till förare för resandetåg.
+	5. Vilken blankett anges som stöd vid evakuering av tåg?
+		a. Blankett 28 – Checklista vid evakuering av tåg.
+	6. Vilka blanketter i modulen avser spärrfärd eller skyddsplanering?
+		a. Blankett 29 är körplan för spärrfärd; blankett 30 är arbetsplan och blankett 31 är dispositionsplan.
+	7. Vad beskriver hel tid och delad tid enligt modulens exempel?
+		a. Hel tid innebär i exemplet en sammanhängande period över de angivna dagarna.
+		b. Delad tid innebär återkommande tidsperioder varje angiven dag, exempelvis kväll till morgon.
+	8. Vad kan sägas om ETCS-samlingsblanketten utifrån den extraherade källtexten?
+		a. Innehållsförteckningen anger tillstånd att passera EOA, fortsätta efter driftläge ”Nödstopp”, order om att stå stilla, upphävande av order, nedsatt hastighet och tillstånd att starta i driftläge ”särskilt ansvar” efter aktivering.
+		b. Detaljerna i blanketternas fält och ifyllnadsanvisningar går inte att läsa tillförlitligt i den extraherade texten; använd den aktuella blanketten.
+
+Modul 6 – Fara och olycka (fil: 06-fara-och-olycka.pdf; giltig från 1 juni 2025)
+
+	1. Hur definieras fara, olycka och evakuering i modulen?
+		a. Fara är en uppmärksammad risk för en händelse som kan skada människor, miljö eller egendom.
+		b. Olycka är en inträffad händelse som skadar människor, miljö eller egendom.
+		c. Evakuering innebär att resande oplanerat måste lämna tåget på annan plats än vid plattform.
+	2. Vad är den första övergripande åtgärden vid fara?
+		a. Trafiken ska stoppas så snart som möjligt. Den som upptäcker överhängande livsfara eller risk för allvarlig person- eller omfattande egendomsskada får vidta ofrånkomliga åtgärder för att förhindra olycka.
+		b. Nödstoppskommando får inte återtas förrän orsaken till nödstoppet är borta.
+	3. Vad ska föraren eller tillsyningsmannen göra om kontaktledningen blir spänningslös och spänningen inte snart återkommer?
+		a. Sänka hastigheten till halv siktfart och stanna på lämplig plats. Om möjligt väljs en plats där plankorsning inte spärras och resande kan evakueras.
+		b. Kontakta tågklareraren för besked om orsaken och vidare åtgärder.
+	4. Vad gör den som upptäcker en hjulskada eller ett främmande föremål som kan innebära fara?
+		a. Kontakta tågklareraren. Infrastrukturförvaltaren ska avsyna banan i de angivna fallen, bland annat när ett större föremål kan finnas på spåret eller ett fordon med hjulringsbrott har gått där.
+	5. Vad gäller om banan måste avsynas efter en fara?
+		a. Tågklareraren orderger berörda färder om högsta tillåtna hastighet 40 km/tim tills banan avsynats och aktiverar om möjligt en teknisk hastighetsnedsättning.
+	6. Vad ska föraren eller tillsyningsmannen göra vid fel eller hinder på banan som kan orsaka olycka?
+		a. Omedelbart stanna färden och larma tågklareraren.
+		b. Om intilliggande spår kan vara utsatt för fara ska nödmeddelande sändas, blinkande frontljus tändas om möjligt och spårledningen kortslutas där det är möjligt; hindertavlor sätts upp cirka 400 meter framför och bakom området enligt modulens regel.
+	7. Hur agerar tågklareraren när ett banfel rapporteras?
+		a. Avspärrar berörda spår och underrättar infrastrukturförvaltaren. Om felet enligt rapport kan passeras med 40 km/tim eller högre orderges den angivna hastigheten 40 km/tim; annars stoppas trafiken och spåret avspärras.
+	8. Vad krävs innan egenskydd för utvändig fordonskontroll får påbörjas i system H eller E2?
+		a. Föraren eller tillsyningsmannen kontaktar tågklareraren innan fordonet lämnas; de bestämmer gemensamt vilka spår och sidor som omfattas.
+		b. Tågklareraren avspärrar och dokumenterar området. Föraren eller tillsyningsmannen kortsluter spårledningen och meddelar att det är gjort; tågklareraren kontrollerar och ger besked att egenskyddet kan börja.
+	9. Hur avslutas ett egenskydd?
+		a. Efter åtgärderna tar föraren eller tillsyningsmannen bort kontaktdonen och anmäler avslut till tågklareraren.
+		b. Tågklareraren dokumenterar avslutet och häver avspärrningen. Egenskyddet avslutas innan hjälpfordon begärs eller evakuering inleds om fordonssättet inte kan föras från platsen.
+	10. Vilka åtgärder gäller om en olycka kan hota intilliggande spår?
+		a. Föraren eller tillsyningsmannen sänder nödmeddelande, tänder om möjligt blinkande frontljus, kortsluter spårledningen på intilliggande spår, larmar tågklareraren och sätter upp hindertavlor enligt modulens regel.
+		b. Tågklareraren avspärrar berörda huvudspår och underrättar räddningstjänsten vid behov.
+	11. Vem ansvarar för organiserad evakuering och vad ska ske innan den börjar?
+		a. Föraren har det övergripande ansvaret. Föraren samråder med tågklareraren om var, när och hur; tågklareraren avspärrar berörda spår och meddelar när evakueringen kan börja.
+		b. Om kontakt inte kan fås får tåget evakueras endast vid akut fara, samtidigt som upprepade kontaktförsök görs. Vid evakuering till ett annat tåg måste det tåget först ha stannat på platsen.
+	12. Vad är viktigt vid nedriven kontaktledning eller spontanevakuering?
+		a. Nedriven kontaktledning ska betraktas som spänningsförande; håll säkerhetsavstånd tills arbetsjordning är utförd. Föraren får inte lämna fordonet innan eldriftingenjören gett klartecken efter frånkoppling.
+		b. Försök förhindra spontanevakuering genom att uppmana resande att stanna kvar och förklara faran. Om den ändå sker kontaktas tågklareraren och berörda spår skyddas; avslut sker som vid organiserad evakuering.
+
+Modul 7 – Vägvakt (fil: 07-vagvakt.pdf; giltig från 1 juni 2025)
+
+	1. I vilka situationer kan en plankorsning behöva bevakas av vägvakt?
+		a. När vägskyddsanläggningen är felaktig, vid arbete som påverkar anläggningen eller när tillfälliga förhållanden gör att en obevakad korsning behöver bevakas.
+	2. Vad ska tågklareraren göra när hen får veta att en vägskyddsanläggning är felaktig?
+		a. Omedelbart anmäla felet till infrastrukturförvaltaren.
+		b. Infrastrukturförvaltaren ska se till att korsningen bevakas av vägvakt; vid akut fel ska vägvakten vara på plats så snart som möjligt. Tågfärder och spärrfärder orderges om felet.
+	3. Var ska åtgärder vid en plankorsning som påverkas av arbete framgå?
+		a. Av arbetsplanen för A-skydd, S-skydd eller dispositionsarbetsplanen, alternativt spärrfärdens körplan.
+	4. När behövs vägvakt vid arbete som påverkar vägskyddsanläggningen?
+		a. När rörelser ska korsa vägen utan att anläggningen kan varna eller när den varnar utan att någon rörelse ska korsa vägen.
+		b. Om anläggningen inte kan kopplas från med FK-låda ska korsningen bevakas av vägvakt.
+	5. Under vilka villkor anger modulen att vägvakt inte behövs vid vissa arbeten?
+		a. Anläggningen har bommar, vägen korsar bara ett huvudspår och anläggningen ligger inom arbets- eller spärrfärdsområdet på linjen eller obevakad driftplats.
+		b. Tillsyningsmannen ska säkra bommarna i upplyft läge, täcka över ljussignaler mot vägen, stoppa ljudsignaleringen och vid samråd underrätta berörda spärrfärdstillsyningsmän. Anläggningen återställs innan arbetet eller spärrfärden anmäls avslutad.
+	6. Vad ska vägvakten göra när hen kommer till plankorsningen?
+		a. Omedelbart kontakta tågklareraren och anmäla korsningens namn (eller omgivande driftplatser och kilometertal) samt att korsningen bevakas av vägvakt.
+		b. Vid bevakning i samband med arbete utväxlas motsvarande uppgifter med arbetets eller spärrfärdens tillsyningsman.
+	7. Vad gör tågklareraren efter vägvaktens anmälan?
+		a. Dokumenterar anmälan, ser till att berörda tågfärder och spärrfärder orderges och informerar vägvakten om de färder som närmast ska passera.
+	8. Hur länge tjänstgör vägvakten vid olika typer av fel?
+		a. Om anläggningen varnar även när ingen rörelse närmar sig fortsätter vägvakten tills anläggningen fungerar normalt.
+		b. Om den inte varnar när en färd närmar sig behöver vägvakten tjänstgöra när en färd ska passera.
+	9. Vad gör vägvakten innan och när en färd närmar sig?
+		a. Vid tjänstgöringens början kontrolleras att ordergivning sker; därefter frikopplas och lyfts bommarna för hand och ljudsignaleringen stängs av.
+		b. När en färd närmar sig fälls bommar och ljudsignalering aktiveras om möjligt; vägvakten varnar vägtrafikanter om normal varning inte kan användas.
+	10. Vad betyder handsignalen ”klart” från vägvakten?
+		a. Vägvakten har vidtagit de planerade åtgärderna för att varna vägtrafikanterna och föraren behöver inte stanna före plankorsningen.
+		b. Om en färd inte fått order om felaktig anläggning ska varningssignaleringen vara igång, bommarna nere och vägtrafikanter får inte släppas över förrän tåget passerat.
+
+Källtextens begränsningar: Modul 5:s extraherade text visar blankettförteckningen och allmänna anvisningar, men inte tillförlitligt blankettillustrationernas fält eller ifyllnadsdetaljer. Signalbildernas illustrationer kan också vara ofullständiga i textuttaget; svaren ovan använder därför endast de uttryckliga textbeskrivningarna och hänvisar till aktuell källa där detaljer saknas.

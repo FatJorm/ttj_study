@@ -1,0 +1,58 @@
+Modul 11 – Broms
+Giltig i källtexten från och med 1 juni 2025.
+1. Vilka trafikverksamheter omfattar bromsmodulen?
+	a. Broms vid tågfärd, spärrfärd och växling samt säkrande av stillastående fordon.
+2. Vilka grundkrav gäller vid tågfärd?
+	a. Främsta och sista fordonet ska vara bromsade av huvudbromssystemet.
+	b. Med undantag får loket vara bromsat av annan broms om fordonet närmast bakom är bromsat av huvudbromssystem från drivfordonet.
+	c. Endast lok med högst sex axlar eller motorvagn med högst sex axlar får ersätta huvudbromssystemet med annat.
+3. Vilka bromsregler gäller vid spärrfärd med storfordon?
+	a. Samma huvudbromskrav som vid tågfärd.
+	b. Sista obromsade fordonsgrupp får tas med om tillräcklig bromsprocent uppnås, hastigheten högst 40 km/tim och huvudledningen kopplas till sista fordonet om möjligt.
+	c. Samma villkor gäller främst om spärrfärdssättet skjuts.
+	d. Om bara arbetsfordon ingår får annat bromssystem användas.
+4. Vad gäller för spärrfärd med enbart småfordon?
+	a. Annat bromssystem än huvudbromssystem får användas.
+5. Vilka bromskrav gäller vid växling?
+	a. Om resande medföljer eller infrastrukturförvaltaren så anger ska minst en fjärdedel av fordonen vara bromsade med huvudbromssystem.
+	b. Infrastrukturens bestämmelser kan kräva huvudbroms för längre växling eller mellan driftplatsdelar.
+	c. Annars får växlingssättet bromsas av drivfordonets broms, om inte järnvägsföretaget kräver annat.
+6. Vad är ett huvudbromssystem?
+	a. Ett genomgående bromssystem som automatiskt tillsätter broms om huvudledningen går av.
+7. Vilka bromskategorier finns för normal tryckluftbroms?
+	a. R-broms: snabb tillsättning/lossning och hög bromskraft.
+	b. P-broms: snabb tillsättning/lossning och lägre bromskraft.
+	c. G-broms: långsam tillsättning/lossning och lägre bromskraft.
+8. Vilka bromsgrupper finns?
+	a. P/R, G eller Ö.
+	b. P/R krävs om alla inkopplade bromsar är P/R eller om mindre antal G-fordon främst kompletteras av P-fordon.
+	c. G används om samtliga inkopplade fordon har G-broms.
+	d. Ö används om villkoren för P/R eller G inte uppfylls.
+	e. Resandetåg ska ha bromsgrupp P/R.
+9. Hur räknas tågvikt och bromsvikt?
+	a. Tågvikt: totalvikt för vagnar plus dynamisk vikt för drivfordon.
+	b. Tågvikt avrundas till helt ton: minst 0,5 ton uppåt.
+	c. Bromsvikt: summan av bromsvikter för fordon med inkopplad broms.
+	d. G-bromsvikt i P/R eller Ö multipliceras med 0,8 innan addition.
+10. Hur beräknas bromsprocenten?
+	a. Beräknad bromsvikt dividerad med tågvikt, multiplicerad med 100.
+	b. Resultatet avrundas nedåt till närmaste lägre heltal.
+11. Vilken hastighet gäller per bromsgrupp?
+	a. Bromsgrupp G: högst 80 km/tim.
+	b. Bromsgrupp Ö: högst 40 km/tim.
+	c. P/R-hastighet och längd fastställs från bromsprocenttabellerna.
+12. Vilken längd gäller för bromsgrupp Ö?
+	a. Högst 300 m.
+13. Vilka typer av bromsprov finns?
+	a. Grundprov.
+	b. Genomslagsprov.
+	c. Förkortat genomslagsprov.
+	d. Separatprov.
+	e. Kontrollbromsprov.
+14. Vad ska ett bromsprov säkerställa?
+	a. Huvudledningen är öppen och styr huvudbromssystemet genom fordonssättet.
+	b. Huvudbromssystemet fungerar på varje fordon med inkopplad broms.
+	c. Huvudledningen är tillräckligt tät vid normal tryckluftbroms.
+15. Hur ska stillastående fordon säkras?
+	a. Säkring ska göras enligt modulens parkeringsspår, uppställningsbroms, förarövervakning och tågskyddsövervakning.
+	b. På linje i system S ska fordon stå hinderfritt och spårspärrar/skyddsväxlar hindra rullning in i huvudspåret.

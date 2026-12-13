@@ -1,22 +1,27 @@
-Modul 18M – Trafikledning – enkla signalställverk – giltig från 1 juni 2023
+Modul 18M ? Trafikledning ? enkla signalst?llverk ? system M ? giltig fr?n 1 juni 2023
 
-1. När gäller reglerna i den här modulen?
-	a. För driftplatser med enkla signalställverk; modulen kompletterar trafikledningsreglerna för system H, M och S.
-2. Vad kan känneteckna ett enkelt signalställverk?
-	a. Det kan sakna hinderfrihetsspårledning, kontroll av skyddssträcka eller utfartssignal. Det kan också saknas huvudsignal för startande tåg på vissa tågfärdvägar.
-3. Vad ska tågklareraren kontrollera innan körtillstånd lämnas?
-	a. Att dokumentationen inte visar trafikverksamhet i tågfärdvägen eller skyddssträckan och att ingen växling pågår eller ska börja där eller på oskyddat anslutande spår.
-4. Hur kontrolleras hinderfrihet när spårledningar finns?
-	a. Tågklareraren kontrollerar ställverkets indikering för fri spårledning enligt den lösning som beskrivs i infrastrukturförvaltarens säkerhetsbestämmelser.
-5. Hur kontrolleras hinderfrihet när spårledningar saknas?
-	a. Tågklareraren tar emot anmälan om avslutad växling och kontrollerar berörda spåravsnitt på plats.
-	b. Även anslutande spår fram till det sidoskyddande objektet kontrolleras; saknas sidoskydd följs infrastrukturförvaltarens särskilda regler.
-6. Hur skyddas en tågfärdväg mot pågående växling på anslutande spår?
-	a. Med exempelvis låst skyddsväxel, låst spårspärr, dvärgsignal i stopp eller huvudsignal i stopp.
-	b. Om inget sådant skydd finns ska tågklareraren förvissa sig om att växlingen avslutats.
-7. Vad gäller för spåravsnitt framför ett stillastående tåg efter växling?
-	a. Om där har växlats ska tågklareraren förvissa sig om att avsnittet är hinderfritt, själv eller genom uppgift från växlingens tillsyningsman.
-8. Vem upprätthåller skyddssträckan när ställverket inte kan kontrollera den?
-	a. Tågklareraren enligt infrastrukturförvaltarens säkerhetsbestämmelser och håller den fri tills tåget har stannat.
-9. Vilka särskilda uppgifter ska finnas i infrastrukturförvaltarens säkerhetsbestämmelser?
-	a. Växel- och spårspärrlägen som skapar och skyddar varje färdväg, manuellt manövrerade vägskydd, metod för låsning av färdväg och skyddssträckor.
+1 Reservera t?gf?rdv?g
+1. N?r g?ller modulen och vad k?nnetecknar ett enkelt signalst?llverk?
+	a. Kompletterar modul 17 f?r driftplatser med avsaknad av hinderfrihetssp?rledning, skyddsstr?ckekontroll, utfartssignal eller huvudsignal f?r vissa starter; k?rtillst?nd kan ges med handsignal.
+2. Vad ska s?kerhetsbest?mmelser f?r driftplatsen ange?
+	a. V?xel-/sp?rsp?rrl?gen per t?gf?rdv?g, manuella v?gskydd, alternativ metod f?r l?sning och skyddsstr?ckor.
+3. Vilka ?tg?rder reserverar t?gf?rdv?gen?
+	a. Kontrollera dokumentationen, ingen konfliktande v?xling, hinderfri v?g/skyddsstr?cka, st?ll och kontrollera v?xlar/sp?rsp?rrar, aktivera v?gskydd och l?s t?gv?g med K15.
+2 Kontrollera hinderfrihet
+4. Hur skyddas t?gf?rdv?gen mot v?xling p? anslutande sp?r?
+	a. L?st skyddsv?xel/sp?rsp?rr eller dv?rgsignal/huvudsignal i stopp; annars kontakta tillsyningsman och f?rvissa sig om avslutad v?xling.
+5. N?r kontrolleras sp?ravsnitt framf?r stillast?ende t?g?
+	a. Om v?xling skett fram till n?rmaste dv?rgsignal, huvudsignal eller huvudsp?rsskiljande v?xel ska t?gklareraren sj?lv kontrollera eller f? bekr?ftelse fr?n v?xlingens tillsyningsman.
+6. Hur kontrolleras hinderfrihet med respektive utan sp?rledningar?
+	a. Med sp?rledning: granska indikering fri sp?rledning enligt lokala regler. Utan: ta emot avslutsanm?lan och kontrollera platsen samt anslutande sp?r fram till sidoskydd.
+	b. Vid m?te/f?rbig?ng ska st?ende fordon vara stilla och inte kunna komma i v?gen.
+7. Vem uppr?tth?ller skyddsstr?ckan och hur l?nge?
+	a. T?gklareraren f?ljer infrastrukturf?rvaltarens best?mmelser och h?ller den fri tills t?get stannat; ett avsnitt kan skydda flera t?gv?gar.
+3?5 V?xlar, n?sta str?cka och s?rfall
+8. Hur verifieras v?xell?gen och l?sning?
+	a. K12/h?ngl?s: kontroll p? plats. St?llverkskontrollerade: indikering eller nyckelplacering enligt instruktion; annars annan s?ker kontroll. Ol?sta v?xlar regleras lokalt.
+9. Vad g?ller n?r n?sta bevakningsstr?cka inte ?r reserverad?
+	a. T?g med uppeh?ll: s?kerst?ll utfartssignal i stopp; i angivna fall stanna vid infart och underr?tta f?raren innan infartssignal st?lls till k?r.
+	b. Genomfartst?g stoppas vid infart; om det tas in innan str?ckan reserverats orderges om uppeh?ll och underr?ttas.
+10. Hur hanteras signaler som inte g?r automatiskt till stopp eller som visar k?r trots hinder?
+	a. S?kerhetsbest?mmelser anger signalerna och hanteringen. Vid hinder f?r t?gklareraren inte st?lla signal till k?r, utan till?mpar modul 17:s regler om signal i stopp.

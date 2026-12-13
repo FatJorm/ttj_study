@@ -1,23 +1,49 @@
-Modul 20 – Sidospår – giltig från 1 juni 2025
+Modul 20 ? Sidosp?r ? giltig fr?n 1 juni 2025
 
-1. Hur definieras sidospår i modulen?
-	a. Ett annat spår än huvudspår. Ett signalkontrollerat sidospår kan ingå i en växlingsväg.
-2. Hur ska säkerhetssamtal genomföras?
-	a. Kortfattat och entydigt med TTJ:s termer. Parterna identifierar sig och kontrollerar att de nått rätt person; efter avbrott identifierar de sig på nytt.
-3. Vad ska en växlingsplan för sidospår ange?
-	a. Växlingens beteckning, växlingsområde, syfte och när den ska utföras. Planen godkänns av trafikledningen eller infrastrukturförvaltaren.
-4. När kan växling på sidospår ske utan muntlig överenskommelse eller starttillstånd?
-	a. När en skyddsväxel eller spårspärr skyddar intilliggande huvudspår. Infrastrukturförvaltarens säkerhetsbestämmelser kan ändå kräva överenskommelse eller tillstånd.
-5. Vem ansvarar för trafiksäkerheten vid växling?
-	a. Järnvägsföretaget utser en tillsyningsman; om inget annat anges är föraren tillsyningsman.
-6. Hur hanteras växling som sammanfaller med annan trafikverksamhet?
-	a. Tillsyningsmannen ordnar nödvändiga överenskommelser och samråd. När en särskilt utsedd funktion finns ska tillsyningsmannen inhämta uppgifter om pågående växlingar och A-skydd samt kontakta berörda tillsyningsmän.
-7. När får hel siktfart användas vid växling?
-	a. Endast när dvärgsignalen för sträckan visar ”rörelse tillåten, fri väg”. I övrigt gäller halv siktfart, med hänsyn också till växlingssättets och spårets hastighetsgränser.
-8. Vad ska kontrolleras när växling avslutas?
-	a. Uppställda fordon ska stå hinderfritt och vara säkrade mot rullning. Småfordon som lämnas på spår med hinderfrihetsspårledning kräver dessutom kortslutning enligt reglerna.
-	b. Avslutsanmälan görs när infrastrukturförvaltarens säkerhetsbestämmelser kräver den.
-9. Vad är syftet med bromsprov på ett växlingssätt?
-	a. Att säkerställa att huvudledningen är öppen genom fordonssättet och att huvudbromssystemet fungerar på varje fordon med inkopplad broms.
-10. Vilka skydd krävs för A-skydd på sidospår?
-	a. Planen anger gränspunkter, tider och skyddsåtgärder. Tillsyningsmannen skyddar området med hindertavlor eller växlar låsta i avvisande läge; där hinderfrihetsspårledning finns kortsluts den på båda sidor om arbetsplatsen.
+1 Termer och allm?nna best?mmelser
+1. Vad skiljer sidosp?r fr?n huvudsp?r och signalkontrollerat sidosp?r?
+	a. Sidosp?r ?r annat sp?r ?n huvudsp?r; signalkontrollerat sidosp?r kan ing? i en v?xlingsv?g.
+2. Vad betyder hinderfrihetspunkt, skyddsv?xel och sp?rsp?rr?
+	a. Hinderfrihetspunkt anger var fordon kan st? utan att inkr?kta p? anslutande sp?rs fria rum. Skyddsv?xel avvisar r?relse; sp?rsp?rr med kloss p? r?len hindrar passage.
+3. Vad inneb?r hel, halv siktfart och krypfart?
+	a. Hel siktfart medger stopp inom siktstr?ckan; halv siktfart inom halva siktstr?ckan, bland annat f?r m?te; krypfart medger stopp f?re motv?xel vars tungor inte sluter.
+	b. Hel/halv siktfart h?gst 30 km/tim; krypfart h?gst 10 km/tim.
+4. Vilka grundprinciper g?ller f?r s?kerhets?tg?rder?
+	a. Planera i tid; vid oklarhet f?lj regeln med h?gst s?kerhet. Ansvarig ska kontrollera att delegerad ?tg?rd faktiskt utf?rts.
+3 Signaler
+5. Hur ska s?kerhetssamtal och signalering genomf?ras?
+	a. Identifiera sig, anv?nd tydliga och entydiga TTJ-termer, kontrollera r?tt mottagare och identifiera p? nytt efter avbrott. Muntlig signal kan ers?tta handsignal n?r talf?rbindelse fungerar.
+6. Vad g?ller signalers placering och ogiltighet?
+	a. Normalt g?ller signal/tavla f?r ett sp?r och placeras v?nster; pilskylt visar avvikande sida. Ogiltig signal betraktas som obefintlig om skyltad, ?vert?ckt eller vriden bort.
+7. Vad anger v?xlingsdv?rgsignalens tre k?rbesked?
+	a. ?Fri v?g?: v?g hinderfri och v?xlar/sp?rsp?rrar kontrollerade/l?sta. ?Hinder finns?: r?relse till?ten men hinder/f?rsiktighet finns. ?Kontrollera v?xlar och hinderfrihet?: f?raren kontrollerar lokalt.
+	b. Besked g?ller normalt bara f?rsta fordonss?ttet; sl?ckt/otydlig signal likst?lls med stopp. Dv?rgsignalstr?cka slutar vid dv?rgsignal, sluttavla eller stoppbock och kontroll upph?r vid stopp eller riktningsbyte.
+8. Hur fungerar hastighetstavlor och v?gskyddssignaler p? sidosp?r?
+	a. Hastighetstavla anger l?gre st?rsta till?tna fart ?n 30 km/tim. V-signal ?stopp? kr?ver stopp f?re plankorsning; ?passera? betyder att v?gskyddet sp?rrar v?gtrafiken.
+9. Vad visar sp?rsp?rrsk?rm, hinderstopplykta, hindertavla och hinderp?le?
+	a. De markerar objekt/gr?ns som inte f?r passeras eller anger hinderfrihetspunkt; f?lj besked och s?rskilda passagevillkor.
+	b. Felaktig/saknad signal anm?ls till infrastrukturf?rvaltaren; sl?ckt skyddsstopplykta saknar signalbetydelse enligt dess utf?rande.
+4 S?kerhetskommunikation
+10. Vilka krav g?ller identifiering och anm?lan?
+	a. Parterna identifierar sig och s?kerst?ller r?tt adressat innan s?kerhetskritiska uppgifter l?mnas; bekr?ftelser anv?nds f?r att undvika missf?rst?nd.
+5 V?xling
+11. Vad ska v?xlingsplan ange och hur anordnas v?xling?
+	a. Planen beskriver beteckning, omr?de, syfte/tid. Tillsyningsman utses; starttillst?nd eller muntlig ?verenskommelse kr?vs enligt lokala skyddsvillkor.
+	b. V?xling kan undantas fr?n muntlig ?verenskommelse/starttillst?nd n?r skyddsv?xel/sp?rsp?rr s?kert skiljer fr?n huvudsp?r, om inte lokala best?mmelser kr?ver annat.
+12. Vem ansvarar under v?xling och hur hanteras samordning?
+	a. J?rnv?gsf?retaget utser tillsyningsman (normalt f?raren), som ansvarar f?r genomf?randet. Samr?d kr?vs vid risk f?r samtidig trafik eller A-skydd.
+13. N?r f?r hel siktfart anv?ndas?
+	a. Endast n?r dv?rgsignal visar ?r?relse till?ten, fri v?g?; annars halv siktfart, med h?nsyn till l?gre fordons-/sp?rhastighet. Krypfart g?ller n?r motv?xel inte sluter.
+14. Hur avslutas v?xling?
+	a. St?ll fordon hinderfritt och s?kra dem mot rullning; sm?fordon kan kr?va kortslutning av hinderfrihetssp?rledning. Avslutsanm?lan l?mnas n?r lokala best?mmelser kr?ver det.
+6 Broms och 7 s?krande av fordon
+15. Vad visar aktiv huvudbromskontroll och bromsprov?
+	a. Kontroll s?kerst?ller fungerande huvudbromssystem. Bromsprov verifierar att huvudledningen ?r ?ppen genom fordonss?ttet och bromsen fungerar p? fordon med inkopplad broms.
+16. Hur s?kras uppst?llda fordon?
+	a. Anv?nd uppst?llningsbroms enligt lutning och lokala s?kerhetsbest?mmelser; parkeringssp?r har s?rskilda l?gre krav. Kontrollera att fordon inte kan rulla ut i annan trafik.
+8 A-skydd
+17. Vad ing?r i planeringen av A-skydd p? sidosp?r?
+	a. Arbetsplan med beteckning, tider, omr?de/gr?nspunkter och skydds?tg?rder; tillsyningsman utses och risker f?r intilliggande trafik bed?ms.
+18. Hur anordnas och avslutas A-skydd?
+	a. Inh?mta starttillst?nd och skydda omr?det med hindertavlor eller v?xlar l?sta avvisande; d?r hinderfrihetssp?rledning finns kortslut den p? b?da sidor om arbetsplatsen.
+	b. Avslut f?rst n?r arbetet ?r klart, personal/redskap undan och skydd ?terst?llt; l?mna avslutsanm?lan enligt lokala regler.

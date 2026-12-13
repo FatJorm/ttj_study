@@ -1,24 +1,60 @@
-Modul 16 – D-skydd – system E2, E3, H, M och S – giltig från 1 juni 2025
+Modul 16 ? D-skydd ? system E2, E3, H, M och S ? giltig fr?n 1 juni 2025
 
-1. Vad innebär ett D-skydd?
-	a. Ett område på huvudspår upplåts för flera skyddsformer och färder; tågfärder får inte förekomma. Huvudtillsyningsmannen övertar samordningen av trafikverksamheterna när skyddet anordnats.
-2. Vilket område kan omfattas av D-skydd?
-	a. Ett sammanhängande område inom en tågklarerares övervakningsområde och ett trafikeringssystem. Det får omfatta bevakningssträckor och driftplatser eller delar av driftplatser.
+A Gemensamma regler
+1. Vad inneb?r ett D-skydd och vad f?r inte f?rekomma inom omr?det?
+	a. Ett sammanh?ngande omr?de p? huvudsp?r uppl?ts f?r flera skyddsformer och f?rder; t?gf?rd f?r inte f?rekomma.
+	b. T?gklareraren avsp?rrar omr?det och huvudtillsyningsmannen tar ?ver samordningen n?r D-skyddet startat.
+2. Hur avgr?nsas och begr?nsas D-skyddsomr?det?
+	a. Det ska vara sammanh?ngande, ligga inom en t?gklarerares ?vervakningsomr?de och inom samma trafikeringssystem; bara huvudsp?r ing?r.
+	b. Det f?r omfatta bevakningsstr?ckor och hela eller delar av driftplatser.
 3. Vad ska dispositionsarbetsplanen ange?
-	a. Berörda spår och platser, yttre gränspunkter, start- och sluttid, växlar som ska låsas samt platser för hindertavlor.
-	b. Den anger även delområden, vägskydd, skydd mot felaktig växling eller signalering och eventuella fordonsbegränsningar.
-4. Vad ansvarar huvudtillsyningsmannen för?
-	a. Trafiksäkerhet och samordning inom området samt kontakter med tågklareraren och trafikverksamheternas tillsyningsmän.
-5. Var får de yttre gränspunkterna ligga?
-	a. Endast på bevakade eller stängda driftplatser. Om en driftplats är stängd när skyddet anordnas får ingen del av den ingå, men dess infartssignal får utgöra yttre gränspunkt.
-6. Hur används delområden?
-	a. Om det underlättar samordningen kan området delas in. En trafikverksamhet kan omfatta ett eller flera delområden.
-7. Vilka trafikverksamheter får pågå när D-skyddet anordnas?
-	a. Inga, förutom ett A-skydd som överförs enligt modulens särskilda regler.
-8. Vad krävs före starttillstånd?
-	a. Tågklareraren kontrollerar att området är fritt från andra trafikverksamheter och avspärrar det. Huvudtillsyningsmannen repeterar och dokumenterar tillståndet, sätter ut planerade hindertavlor och ser till att växlar låses enligt planen.
-9. Vem beslutar vilka verksamheter som får bedrivas inom D-skyddet?
-	a. Huvudtillsyningsmannen, efter planering enligt reglerna för respektive trafikverksamhet. Avspärrning och planerade skyddsåtgärder ska upprätthållas utan avbrott.
-10. Vad ska kontrolleras före avslutsanmälan?
-	a. Alla trafikverksamheter ska vara avslutade, hindertavlor borttagna och låsta växlar återställda. Huvudtillsyningsmannen uppger eventuella avvikelser från linjeboken och om fordon står kvar.
-	b. Om berörd driftplats är stängd görs anmälan när den åter är bevakad, eller till i förväg angiven kontakttågklarerare.
+	a. Ber?rda driftplatser, str?ckor/sp?r, entydiga yttre gr?nspunkter, start- och sluttid, v?xlar att l?sa och deras l?ge samt var hindertavlor s?tts upp.
+	b. Den anger ?ven skydd mot felaktig v?xeloml?ggning eller signalbesked, signaler/tavlor som kr?ver medgivande, delomr?desgr?nser, v?gskydds?tg?rder, fordonsbegr?nsningar, samtalsinstruktioner och eventuell kontaktt?gklarerare.
+	c. Infrastrukturf?rvaltaren godk?nner uppgifterna, tilldelar unik beteckning och kontrollerar att ing?ende driftplatser inte planeras vara st?ngda vid anordnandet.
+4. Vilket ansvar och vilken kompetens har huvudtillsyningsmannen?
+	a. Sp?rentrepren?ren utser huvudtillsyningsmannen som ansvarar f?r trafiks?kerheten, samordning och kontakter med t?gklarerare och verksamheternas tillsyningsm?n.
+	b. Hen ska k?nna anl?ggningarna och ha geografisk k?nnedom nog att kontrollera ?verensst?mmelsen med planen.
+5. Var f?r yttre gr?nspunkter placeras, och n?r f?r delomr?den anv?ndas?
+	a. Grundregeln ?r bevakad eller st?ngd driftplats; p? en st?ngd driftplats f?r ingen del ing?, men infartssignalen f?r vara yttre gr?ns.
+	b. Delomr?den f?r inf?ras f?r samordning och en verksamhet kan omfatta ett eller flera s?dana omr?den.
+6. Vilka skydds?tg?rder uppr?tth?lls vid gr?nser p? driftplats?
+	a. Avsp?rrningen ska hindra fordonsr?relser in i omr?det. V?xlar enligt planen l?ses i avvisande l?ge s? att v?xling inte l?mnar omr?det.
+	b. Om gr?nssignalen inte reglerar r?relser ut ur omr?det s?tter huvudtillsyningsmannen ut hindertavlor som skydd mot utfart.
+7. Vilka andra trafikverksamheter f?r finnas n?r D-skyddet anordnas?
+	a. Inga, utom ett A-skydd som ?verf?rs enligt s?rreglerna.
+8. Vad ska ske f?re starttillst?nd?
+	a. Huvudtillsyningsman och t?gklarerare st?mmer av att planerna ?verensst?mmer; strax f?re start meddelar huvudtillsyningsmannen funktion, namn och telefonnummer och redovisar beteckning, omr?de, gr?nser, tider och v?xlar.
+	b. Gr?nspunkter f?r inte ?ndras; det kr?ver ny planering. ?vriga godk?nda uppgifter f?r ?ndras efter ?verenskommelse.
+9. Vem sp?rrar och vilka start?tg?rder g?rs?
+	a. T?gklareraren kontrollerar att omr?det ?r fritt fr?n andra trafikverksamheter, avsp?rrar ett omr?de som innefattar D-skyddet, l?mnar och dokumenterar starttillst?nd.
+	b. Huvudtillsyningsmannen repeterar och dokumenterar tillst?ndet, s?tter ut planerade hindertavlor och l?ter l?sa angivna v?xlar. D-skyddet startar n?r tillst?ndet erh?llits.
+10. Vem beslutar om verksamheter inom skyddet och hur undviks konflikter?
+	a. Huvudtillsyningsmannen beslutar efter planering enligt respektive verksamhets regler och tar t?gklarerarens roll.
+	b. Vid risk f?r konflikt beg?r hen samr?d mellan tillsyningsm?n. Hen ska vara antr?ffbar n?r verksamhet p?g?r; avsp?rrning och planens skydd g?ller utan avbrott.
+11. Vad g?ller vid byte av huvudtillsyningsman och vilken dokumentation f?rs?
+	a. Avg?ende och tilltr?dande g?r gemensamt igenom p?g?ende och planerade verksamheter; den tilltr?dande tar ?ver dokumentationen, antecknar tid och meddelar t?gklareraren namn/telefon.
+	b. Dokumentera f?r varje verksamhet tillsyningsman och kontakt, beteckning/gr?nser, start/slut, starttillst?nd med tid, samr?d, bekr?ftade plan?ndringar samt avslutsanm?lan med tid.
+	c. Dokumentera ocks? f?r?ndringar i anl?ggningen som avviker fr?n linjeboken eller kr?ver ordergivning.
+12. Hur avslutas D-skyddet och n?r kan avslutsanm?lan g?ras?
+	a. Alla verksamheter ska vara avslutade, hindertavlor borttagna och v?xlar ?terst?llda; banan ?terl?mnas farbar. Brister kvarst?r? D-skyddet f?r inte avslutas; kontakta infrastrukturf?rvaltaren.
+	b. Huvudtillsyningsmannen uppger avvikelser fr?n linjeboken och kvarst?ende fordon, g?r avslutsanm?lan och dokumenterar tiden. T?gklareraren repeterar, h?ver avsp?rrningen och dokumenterar.
+	c. Om driftplatsen ?r st?ngd g?rs anm?lan n?r den ?ter ?r bevakad, eller till i planen angiven kontaktt?gklarerare.
+13. Hur ?verf?rs ett p?g?ende A-skydd till ett D-skydd?
+	a. Infrastrukturf?rvaltare och sp?rentrepren?r beslutar gemensamt. T?gklareraren l?mnar uppgifter om A-skyddet till huvudtillsyningsmannen vid beg?ran om D-skyddets starttillst?nd.
+	b. Efter att D-skyddet startat tar huvudtillsyningsmannen ?ver A-skyddet genom planeringssamtal och ger dess tillsyningsman starttillst?nd; t?gklareraren dokumenterar A-skyddet avslutat.
+14. N?r kan D-skydd avslutas med A-skydd kvar?
+	a. Endast efter gemensamt beslut av infrastrukturf?rvaltaren och sp?rentrepren?ren. Huvudtillsyningsmannen ?verf?r A-skyddet till t?gklareraren vid avslutsanm?lan enligt direktplaneringsreglerna.
+B?F Till?gg f?r trafikeringssystem
+15. Vilka yttre gr?nser och delomr?desgr?nser g?ller i E2/E3?
+	a. Yttre gr?ns: stoppbock eller signalpunkt p? driftplats, eller dv?rgsignal i E2. Delomr?desgr?ns: signalpunkt eller delomr?destavla, eller dv?rgsignal i E2.
+	b. T?gklareraren lokalreserverar sp?ren inom omr?det f?re start och ?tertar lokalreserveringen vid avslut.
+16. Vilka gr?nspunkter g?ller i H respektive M?
+	a. System H: yttre gr?ns ?r dv?rgsignal, stopplykta, stoppbock eller huvudsignal p? driftplats; delomr?de avgr?nsas av huvudsignal, dv?rgsignal, stopplykta eller delomr?destavla.
+	b. System M har samma m?jliga yttre gr?nser. Delomr?desgr?ns kan ?ven vara hinderfrihetspunkt i angiven v?xel p? signalfri linjeplats.
+17. Vilka s?rskilda begr?nsningar g?ller D-skydd i M?
+	a. En obevakad driftplats ing?r i bevakningsstr?ckan. Omr?det f?r omfatta h?gst en bevakningsstr?cka och en intilliggande driftplats.
+	b. Huvudtillsyningsmannen eller ombud h?mtar K16-nyckel; den f?r inte anv?ndas f?re starttillst?nd och ska ?terl?mnas snarast, senast inom ett dygn efter att den inte beh?vs.
+	c. Om nyckel inte ?r ?terl?mnad vid avslut anm?ls ?K16 ?r i f?rvar?/att den inte anv?nds, och nyckeln l?mnas tillbaka efter avslut. Dokumentera uttagna nycklar och innehavare.
+18. Vilka gr?nser g?ller i system S?
+	a. S har inga driftplatser; en bana ?r en bevakningsstr?cka. Yttre gr?nser ?r banans ?ndpunkt, huvudsignaltavla vid linjeplats eller huvudsignal/huvudsignaltavla vid systemgr?ns.
+	b. Delomr?den avgr?nsas av huvudsignaltavla, hinderfrihetspunkt i angiven v?xel vid linjeplats eller delomr?destavla. K16 hanteras som i M.

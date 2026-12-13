@@ -1,21 +1,35 @@
-Modul 19M – Trafikledning – obevakade vänddriftplatser – system M – giltig från 1 juni 2023
+Modul 19M ? Trafikledning ? obevakade v?nddriftplatser ? system M ? giltig fr?n 1 juni 2023
 
-1. Vad är en obevakad vänddriftplats?
-	a. En driftplats i system M där tågfärd får avslutas och en ny tågfärd med samma tågsätt påbörjas tillbaka, om infrastrukturförvaltarens säkerhetsbestämmelser medger det.
-2. Vilka två trafikupplägg skiljer modulen mellan?
-	a. En bevakad driftplats och en obevakad vänddriftplats vid banans slut.
-	b. Två bevakade driftplatser som avgränsar sträckan, med en obevakad vänddriftplats mellan dem.
-3. Vem övervakar sträckan när vänddriftplatsen ligger vid banans slut?
-	a. Tågklareraren vid den bevakade gränsdriftplatsen och distanstågklareraren för vänddriftplatsen gemensamt. Distanstågklareraren dokumenterar för vänddriftplatsen och den berörda sträckan.
-4. Vad krävs innan tågklareraren får ge körtillstånd för färd till vänddriftplatsen?
-	a. En klartanmälan från den ansvariga tågklareraren efter kontroll att sträckan är fri från tåg och inte avspärrad.
-5. Vad ska utanmälan innehålla?
-	a. Tågets beteckning och avgångstid samt, om tillämpligt, uppgift om utlämnad K16-nyckel.
-6. Vad gör tågklareraren när föraren begär körtillstånd tillbaka från vänddriftplatsen?
-	a. Kontrollerar i dokumentationen att sträckan fortfarande är reserverad för det återgående tåget, lämnar körtillstånd och dokumenterar det.
-7. Vad gäller när vänddriftplatsen ligger mellan två bevakade driftplatser?
-	a. Båda gränsdriftplatserna är bevakade och övervakar sträckan gemensamt. Vänddriftplatsen förblir obevakad så länge tågfärden finns på sträckan.
-8. När görs inanmälan efter fram-och-åter-färden?
-	a. När tåget har återkommit till utgångsdriftplatsen; den ansvariga tågklareraren anmäler snarast beteckning och tid, samt eventuell återlämnad K16-nyckel.
-9. Får spärrfärd eller skyddsform pågå när sträckan är reserverad för tåget?
-	a. Normalt inte. Undantag finns för spärrfärd med hjälpfordon och A-skydd till följd av olycka, enligt modulens regler.
+1 Gemensamma principer
+1. Vad ?r obevakad v?nddriftplats och n?r f?r den anv?ndas?
+	a. I system M f?r t?gf?rd avslutas och en ny t?gf?rd med samma t?gs?tt b?rja tillbaka p? obevakad driftplats om infrastrukturf?rvaltarens best?mmelser medger det.
+2. Vilka tv? trafikuppl?gg finns?
+	a. En bevakad driftplats mot v?nddriftplats vid banans slut, d?r distanst?gklarerare sk?ter uppgifter; eller tv? bevakade driftplatser med obevakad v?ndplats mellan dem.
+3. Vem ?vervakar str?ckan och vem dokumenterar?
+	a. I uppl?gg med banans slut ?vervakar gr?nsdriftplatsens t?gklarerare och distanst?gklareraren gemensamt; distanst?gklareraren dokumenterar v?ndplatsen och str?ckan.
+	b. Med tv? bevakade gr?nsplatser ?vervakar deras t?gklarerare str?ckan gemensamt; v?ndplatsen f?rblir obevakad medan t?gf?rden finns d?r.
+1?2 T?ganm?lan och k?rtillst?nd
+4. Vad m?ste ske innan t?get avg?r till v?ndplatsen?
+	a. Ansvarig t?gklarerare kontrollerar dokumentationen att str?ckan ?r fri och inte avsp?rrad; d?refter g?rs klartanm?lan med t?gbeteckning och driftplats.
+5. Vad inneh?ller utanm?lan och n?r g?rs den?
+	a. Beteckning, avg?ngstid och eventuell utl?mnad K16-nyckel; normalt snarast efter avg?ng. Dokumentera ?ven ankomstanm?lan och tid n?r t?get n?r v?ndplatsen.
+6. Hur ges k?rtillst?nd f?r ?terg?ende t?g?
+	a. Vid f?rarens beg?ran kontrolleras att str?ckan fortfarande ?r reserverad f?r ?tert?get; k?rtillst?nd l?mnas och dokumenteras.
+7. N?r och vad inneh?ller inanm?lan?
+	a. N?r t?get ?terkommit till utg?ngsdriftplatsen g?rs den snarast; ange beteckning, tid och eventuell ?terl?mnad K16-nyckel samt utf?r ordinarie t?ganm?lningskontroller.
+8. Vilka villkor g?ller f?r klartanm?lan mellan tv? bevakade gr?nsplatser?
+	a. Mottagande t?gklarerare kontrollerar str?ckan fri fr?n t?g och avsp?rrning innan klart l?mnas f?r t?get 11/12; v?xla utan- och inanm?lan enligt t?ganm?lningsreglerna.
+1.2 Bevakning tas upp
+9. N?r f?r bevakningen av v?ndplats tas upp?
+	a. Om str?ckan ?r tom, eller t?gs?ttet st?r p? den platsen och ankomstanm?lan har gjorts. F?raren ska vara informerad via k?rplan/s?kerhetsorder f?r planerad upptagning.
+10. Vad g?rs vid planerad upptagning efter ankomst?
+	a. Tilltr?dande t?gklarerare kontrollerar ankomstanm?lan, tar upp bevakning, anm?ler detta till gr?nsdriftplatsen och g?r inanm?lningar till gr?ns- och distanst?gklarerare.
+11. Hur hanteras oplanerad upptagning n?r f?raren inte informerats?
+	a. Kontakta gr?nsdriftplatsens t?gklarerare, verifiera ankomst/K16, st?ll signaler i stopp och orderge t?get om bevaknings?ndringen.
+	b. Om f?raren inte n?s och utfartssignal saknas, s?tt hindertavla mellan t?get och driftplatsgr?nsen. ?terkalla klartanm?lan f?r ?tert?get och anm?l ?ndringen till b?da t?gklarerarna.
+2 Avsp?rrning och 3 S?rfall
+12. F?r sp?rrf?rd eller skyddsform p?g? n?r str?ckan ?r reserverad f?r t?get?
+	a. Normalt inte. Undantag: sp?rrf?rd med hj?lpfordon och A-skydd till f?ljd av olycka f?r f? starttillst?nd enligt reglerna.
+13. Hur avsp?rras str?ckan och vad g?ller ?terkallelse?
+	a. Vid banans slut utv?xlar gr?ns- och distanst?gklarerare avsp?rrningsanm?lan; distanst?gklareraren g?r inga skydds?tg?rder. Vid tv? gr?nsplatser g?ller modul 17.
+	b. ?terkalla klart-/utanm?lan enligt kapitel K i modul 17HMS.

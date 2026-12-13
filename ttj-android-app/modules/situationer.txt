@@ -19,8 +19,8 @@ järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
 		a. Agera enligt det mer restriktiva beskedet och hantera situationen som passage av en signal i stopp.
 		b. Stanna, underrätta tågklareraren och fortsätt inte utan nödvändigt medgivande.
 	6. En huvudsignal eller försignal är släckt och du har inte fått någon säkerhetsorder om felet. Hur agerar du?
-		a. Anmäl felet snarast till tågklareraren och invänta besked eller tillämplig säkerhetsorder.
-		b. Dra inte egna slutsatser om signalens betydelse eller fortsättningsvillkor.
+		a. Anmäl felet snarast till tågklareraren. En släckt huvudljussignal eller huvuddvärgsignal jämställs med stopp; en släckt fristående försignal jämställs med vänta stopp.
+		b. Följ reglerna för respektive signal och skaffa nödvändigt medgivande innan en huvudsignal i stopp passeras.
 	7. Vid orienteringstavlan ser du att V-signalen visar stopp före plankorsningen. Vad gör du?
 		a. Börja bromsa genast och ge ljudsignalen ”tåg kommer” upprepade gånger enligt reglerna.
 		b. Stanna före plankorsningen om det är möjligt. Passera först när du har förvissat dig om att det kan ske säkert och följer gällande regler.
@@ -64,4 +64,107 @@ järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
 	20. Efter en störning föreslår någon att tåget backas en bit. Vad måste vara klart innan du börjar backa?
 		a. Backning vid tågfärd ska bedömas som nödvändig och ske efter tillstånd från tågklareraren, utom i det särskilda fall vid plattform som reglerna uttryckligen medger.
 		b. Tågklareraren ska fastställa och dokumentera backningssträckan och säkra den enligt reglerna. Kontrollera att du har rätt uppsikt, kommunikation och hastighet för den beslutade backningsformen.
-
+	21. En infartssignal visar stopp och du har inget stoppassagemedgivande. Vad gör du?
+		a. Stanna före signalen, anmäl signalens beteckning och besked till tågklareraren och invänta besked.
+		b. Passera inte förrän du har fått och dokumenterat ett bekräftat stoppassagemedgivande och eventuella växelbesked.
+	22. Du har fått stoppassagemedgivande för en infartssignal och beskedet ”växlarna ligger rätt”. Hur fortsätter du?
+		a. Kontrollera signalens beteckning och följ medgivandet och eventuella ytterligare villkor.
+		b. Enligt modul 8HM framförs tåget i hel siktfart fram till nästa huvudsignal.
+	23. En mellansignal visar stopp och du saknar stoppassagemedgivande. Hur agerar du?
+		a. Stanna, anmäl signalen till tågklareraren och invänta besked. En tidigare säkerhetsorder om ett signalfel ersätter inte stoppassagemedgivandet.
+	24. Du får passera en mellansignal i stopp med beskedet ”kontrollera växlarna”. Vad innebär det?
+		a. Repetera och dokumentera medgivandet och eventuella angivna växellägen. Kontrollera signalens beteckning.
+		b. Kontrollera växlarna enligt modulens regler. Kör i krypfart genom växlar och förbi spårspärrar och i halv siktfart där du säkert kan konstatera att sådana saknas, med de undantag som gäller vid dvärgsignal.
+	25. En utfartsblocksignal visar stopp och du har inget medgivande. Vad gör du?
+		a. Stanna och anmäl signalen till tågklareraren. Fortsätt inte förbi den utan bekräftat stoppassagemedgivande.
+	26. Du har fått medgivande att passera en utfartsblocksignal i stopp som kontrollbekräftar en växel. Hur fortsätter du?
+		a. Kontrollera signalens beteckning och följ medgivandet. Kontrollera att den berörda växeln ligger rätt.
+		b. Kör i hel siktfart, men i halv siktfart vid passage av växeln. Kontrollen får ske under gång om växeln tydligt kan ses.
+	27. En mellanblocksignal visar stopp och du har inte fått stoppassagemedgivande för den. Vad gör du?
+		a. Stanna före signalen, anmäl beteckningen till tågklareraren och invänta besked. Passera inte utan medgivande.
+	28. Du har medgivande för flera mellanblocksignaler, men en av dem visar kör. Vad händer med medgivandet?
+		a. Medgivandet upphör att gälla för den signal som visar kör och för efterföljande mellanblocksignaler.
+		b. Om en efterföljande mellanblocksignal visar stopp ska du anmäla det och skaffa ett nytt stoppassagemedgivande.
+	29. En blocksignal som kontrollbekräftar en rörlig bro visar stopp och du får medgivande att passera den. Vad kontrollerar du?
+		a. Kontrollera signalens beteckning och att brosignalen visar passera. Följ medgivandet och modulens regler för blocksignal.
+		b. Kör i hel siktfart, men i halv siktfart vid passage av bron. Brosignalen får kontrolleras under gång om den tydligt kan ses.
+	30. En växlingsdvärgsignal visar stopp under tågfärden och du har inget medgivande för den. Vad gör du?
+		a. Stanna och anmäl signalen till tågklareraren. Invänta stoppassagemedgivande för signalen.
+		b. En släckt, otydlig eller felaktig växlingsdvärgsignal jämställs med stopp.
+	31. Du har fått medgivande att passera en växlingsdvärgsignal i stopp längs tågfärdvägen. Hur agerar du?
+		a. Repetera och dokumentera medgivandet och följ dess omfattning samt eventuella växelbesked och hastighetsvillkor. Passera inte andra stoppsignaler som inte omfattas.
+	32. En skyddsstopplykta visar stopp och du saknar medgivande för den. Vad gör du?
+		a. Stanna, anmäl signalen till tågklareraren och invänta medgivande. En släckt skyddsstopplykta saknar signalbetydelse.
+	33. Du har fått medgivande att passera en skyddsstopplykta i stopp. Vad behöver du kontrollera?
+		a. Kontrollera att medgivandet omfattar lyktan och följ de dokumenterade beskeden om passage och eventuella växlar.
+	34. En slutpunktsstopplykta visar stopp och du saknar medgivande för den. Hur agerar du?
+		a. Stanna och anmäl signalen till tågklareraren. Passera inte utan medgivande. En släckt slutpunktsstopplykta saknar signalbetydelse.
+	35. Du har fått medgivande att passera en slutpunktsstopplykta i stopp. Hur fortsätter du?
+		a. Kontrollera att lyktan omfattas av det bekräftade medgivandet och följ beskeden om fortsatt färd och eventuella växlar.
+	36. En brosignal visar stopp och du har inget medgivande att passera. Vad gör du?
+		a. Stanna och anmäl brosignalens beteckning till tågklareraren. Passera inte utan tågklarerarens medgivande.
+		b. Normalt krävs infrastrukturförvaltarens besiktning och tillstånd innan medgivande lämnas; lokala säkerhetsbestämmelser kan ange särskilda undantag för vissa broar.
+	37. Du får ett stoppassagemedgivande för en brosignal som visar stopp. Vad gör du?
+		a. Repetera och dokumentera medgivandet på blankett 21, invänta bekräftelse och följ medgivandet och övriga besked.
+	38. En skredvarningsstopplykta visar ”stopp, skredvarning” och du har inget medgivande. Vad gör du?
+		a. Stanna och anmäl lyktans beteckning till tågklareraren. Passera inte utan medgivande; tågklareraren ska först inhämta infrastrukturförvaltarens tillstånd enligt reglerna.
+		b. En släckt skredvarningsstopplykta saknar signalbetydelse.
+	39. Du får medgivande att passera en skredvarningsstopplykta som visar ”stopp, skredvarning”. Hur agerar du?
+		a. Repetera och dokumentera medgivandet på blankett 21, invänta bekräftelse och följ medgivandet och eventuella ytterligare besked.
+	40. En huvudljussignal visar kör, men du har en säkerhetsorder om att just den huvudsignalen är felaktig. Vad gäller?
+		a. Betrakta signalen som stopp oavsett vad den visar. Ordern är inte i sig ett stoppassagemedgivande.
+		b. Om du ser att signalen visar kör och tågklareraren bekräftar att den ska visa kör för din färd upphör ordern att gälla och signalen får passeras.
+	41. En fristående försignal är släckt och du har ingen säkerhetsorder om felet. Vad gör du?
+		a. Jämställ signalen med vänta stopp och anmäl felet snarast till tågklareraren. Anpassa körningen efter det förväntade stoppbeskedet och gällande ATC-besked.
+	42. Du har säkerhetsorder om att en försignal är felaktig, men den visar vänta kör. Hur kör du?
+		a. Betrakta försignalen som vänta stopp oavsett signalbild och anpassa körningen efter det beskedet och gällande ATC-besked.
+	43. En riktningssignal verkar felaktig och du har ingen säkerhetsorder om den. Vad gör du?
+		a. Anmäl avvikelsen till tågklareraren och begär besked om färdvägen. Anta inte på egen hand att signalen saknar betydelse eller att färdvägen är korrekt.
+	44. Du har fått säkerhetsorder om en felaktig riktningssignal. Vad gäller om den ändå visar en riktning?
+		a. Riktningssignalen saknar signalbetydelse oavsett vad den visar. Följ säkerhetsordern och övriga gällande signaler och besked.
+	45. En riktningsförsignal verkar felaktig och du saknar säkerhetsorder om felet. Hur agerar du?
+		a. Anmäl avvikelsen till tågklareraren och begär besked. Anta inte själv att signalen saknar betydelse eller att färdvägen är korrekt.
+	46. Du har säkerhetsorder om en felaktig riktningsförsignal, men den visar en riktning. Vad gäller?
+		a. Riktningsförsignalen saknar signalbetydelse oavsett vad den visar. Följ säkerhetsordern och övriga gällande signaler och besked.
+	47. En V-försignal eller V-signal är släckt och du har ingen säkerhetsorder om felet. Hur agerar du?
+		a. En släckt, otydlig eller felaktig V-försignal eller V-signal jämställs med ”stopp före plankorsningen”. Följ reglerna för signalen och anmäl fel på vägskyddsanläggningen snarast.
+		b. Efter orienteringstavlan: börja bromsa och ge ”tåg kommer” upprepade gånger enligt reglerna; ljudsignalen behövs inte om du är säker på att tåget kan stanna före korsningen.
+	48. Du har säkerhetsorder om fel på en V-försignal. Hur närmar du dig plankorsningen?
+		a. Anpassa körningen så att du kan stanna omedelbart före plankorsningen om V-signalen visar ”stopp före plankorsningen”. Följ även andra tillämpliga order och regler.
+	49. Du har säkerhetsorder om fel på en V-signal. V-försignalen visar passera och anläggningen varnar vägtrafikanterna. Får du fortsätta?
+		a. Enligt modul 8HM får tåget då fortsätta utan att stanna. Kontrollera båda förutsättningarna och följ eventuella övriga begränsningar och order.
+		b. Om du inte kan konstatera att båda förutsättningarna är uppfyllda får du inte använda detta undantag.
+	50. Du har säkerhetsorder om fel på vägskyddsanläggningen och ingen vägvakt anges. Hur passerar du plankorsningen?
+		a. Stanna omedelbart före korsningen och fortsätt först när du har förvissat dig om att inget hinder finns. Ge ”tåg kommer” upprepade gånger.
+		b. Hastigheten får vara högst 40 km/tim när det främsta fordonet passerar korsningen.
+	51. Du ser inte V-försignalen eller V-signalen när du passerar orienteringstavlan och har ingen order om fel. Vad gör du?
+		a. Ge ”tåg kommer” upprepade gånger enligt reglerna. Du behöver inte börja bromsa förrän du ser att signalen visar ”stopp före plankorsningen”.
+		b. Ljudsignalen behövs inte om du är säker på att tåget kan stanna före plankorsningen. Om V-signalen växlar till passera får bromsning och ljudsignalering upphöra.
+	52. En V-signal visar stopp före plankorsningen och du har ingen säkerhetsorder om anläggningen. Vad gör du efter att tåget stannat?
+		a. Fortsätt först när du har förvissat dig om att passage kan ske utan fara. Ge ”tåg kommer” upprepade gånger från igångsättningen tills tåget har kommit fram till korsningen.
+		b. Anmäl fel på vägskyddsanläggningens funktion snarast till tågklareraren.
+	53. Du får se en A-signal, rangersignal, blinkande frontljus eller rörlig stoppsignal som betyder stopp. Vad gör du?
+		a. Stanna tåget genast och undersök förhållandena. Fortsätt först när tillämpliga villkor och eventuella medgivanden är uppfyllda.
+	54. Tågklareraren vill återta kör i en huvudsignal framför ditt tåg i rörelse. Vad behöver klarläggas?
+		a. Vid normalt förfarande ska tågklareraren samråda med dig om tåget kan ha nåtts av försignaleringen. Kör får återtas om du kan avgöra att tåget kan stanna före huvudsignalen.
+		b. Vid akut fara får tågklareraren återta kör utan föregående samråd. Följ stoppsignalen och anmäl enligt reglerna.
+	55. Kör återtas i en huvudsignal framför ditt stillastående tåg. Vad gäller?
+		a. Utgå inte från det tidigare körbeskedet. Tågklareraren ska genom samtal försäkra sig om att du uppfattat att signalen inte längre visar kör innan tågvägslåsningen upphävs.
+		b. Följ reglerna om återkallat körtillstånd och fortsätt först när nödvändiga villkor för fortsatt färd är uppfyllda.
+	56. Du har säkerhetsorder om fel på en huvudsignal som fortfarande visar stopp. Räcker ordern för passage?
+		a. Nej. Anmäl signalen och invänta ett bekräftat stoppassagemedgivande. Repetera och dokumentera det och följ eventuella växelbesked och hastighetsvillkor.
+	57. En huvuddvärgsignal är släckt eller visar en otydlig signalbild och du har ingen säkerhetsorder. Vad gör du?
+		a. Jämställ signalen med stopp, stanna före den och anmäl felet snarast till tågklareraren.
+		b. Passera inte utan nödvändigt stoppassagemedgivande. En eventuell order om signalfel ersätter inte detta medgivande.
+	58. Du har säkerhetsorder om fel på en huvuddvärgsignal och den visar kör. Vad gör du?
+		a. Betrakta huvudsignalen som stopp trots signalbilden. Ordern om felet är inte ett stoppassagemedgivande.
+		b. Om du ser att signalen visar kör och tågklareraren bekräftar att den ska visa kör för färden upphör ordern att gälla och signalen får passeras.
+	59. En huvudljussignal visar stopp och medgivandedvärgsignalen intill visar rörelse tillåten. Du har inget stoppassagemedgivande. Vad gäller?
+		a. Stanna och anmäl huvudsignalens stoppbesked till tågklareraren. Dvärgsignalens rörelse tillåten upphäver inte huvudsignalens stopp för tågfärden.
+	60. Du får stoppassagemedgivande för en huvudsignal med en medgivandedvärgsignal intill. Behöver du ett separat medgivande för dvärgsignalen?
+		a. Nej, enligt modul 8HM krävs inget särskilt medgivande för att passera medgivandedvärgsignalen vid huvudsignalen.
+		b. Repetera och dokumentera huvudsignalens medgivande och följ växelbesked och övriga villkor.
+	61. Under tågfärd möter du huvuddvärgsignalen på bilden och har ingen säkerhetsorder om felet. Hur agerar du?
+		[image: huvuddvargsignal-felaktig.png|Exempel på en otydlig eller felaktig huvuddvärgsignal]
+		a. Signalbilden är ett exempel på en otydlig eller felaktig huvuddvärgsignal och jämställs med stopp. Stanna före signalen och anmäl felet snarast till tågklareraren.
+		b. Passera inte utan nödvändigt stoppassagemedgivande. Vid växling finns ett särskilt undantag om signalen varken visar rött eller grönt sken.

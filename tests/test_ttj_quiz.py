@@ -26,10 +26,11 @@ class CatalogTests(unittest.TestCase):
         modules = ttj_quiz.load_catalog()
 
         self.assertEqual(len(modules), 35)
-        self.assertEqual(sum(module.question_count for module in modules), 701)
+        self.assertEqual(sum(module.question_count for module in modules), 826)
         self.assertEqual(next(m.question_count for m in modules if m.id == "01-termer"), 69)
+        self.assertEqual(next(m.question_count for m in modules if m.id == "03-signaler-gemensamma-regler"), 17)
         self.assertEqual(next(m.question_count for m in modules if m.id == "08hm-tagfard-system-h-m"), 223)
-        self.assertEqual(next(m.question_count for m in modules if m.id == "situationer"), 20)
+        self.assertEqual(next(m.question_count for m in modules if m.id == "situationer"), 61)
         self.assertEqual(next(m.question_count for m in modules if m.id == "atc"), 49)
         self.assertEqual(modules[-1].id, "situationer")
         self.assertEqual(len({module.id for module in modules}), len(modules))
@@ -57,10 +58,33 @@ class CatalogTests(unittest.TestCase):
             with self.subTest(image=image_name):
                 self.assertTrue((ttj_quiz.RESOURCE_DIR / "images" / image_name).is_file())
 
+    def test_signal_question_images_exist_in_gui_resource_directory(self):
+        module = next(
+            item
+            for item in ttj_quiz.load_catalog()
+            if item.id == "03-signaler-gemensamma-regler"
+        )
+        questions = ttj_quiz.load_questions(module)
+
+        image_names = [question.image for question in questions if question.image]
+
+        self.assertEqual(len(image_names), 2)
+        for image_name in image_names:
+            with self.subTest(image=image_name):
+                self.assertTrue((ttj_quiz.RESOURCE_DIR / "images" / image_name).is_file())
+
     def test_question_banks_match_all_app_copies(self):
-        for module_id in ("01-termer", "08hm-tagfard-system-h-m", "atc", "situationer"):
+        for module_id in (
+            "01-termer",
+            "03-signaler-gemensamma-regler",
+            "08hm-tagfard-system-h-m",
+            "atc",
+            "situationer",
+        ):
             source = ttj_quiz.MODULES_DIR / f"{module_id}.txt"
             app_copies = (
+                *((PROJECT_ROOT / "TTJ" / "Situationer" / "fragor-svar.txt",)
+                  if module_id == "situationer" else ()),
                 PROJECT_ROOT / "ttj-android-app" / "modules" / f"{module_id}.txt",
                 PROJECT_ROOT / "ttj-android-app-native" / "app" / "src" / "main" / "assets"
                 / "modules" / f"{module_id}.txt",
@@ -84,6 +108,42 @@ class CatalogTests(unittest.TestCase):
             with self.subTest(path=catalog_path):
                 catalog = json.loads(catalog_path.read_text(encoding="utf-8-sig"))
                 self.assertEqual(catalog["modules"][-1]["id"], "situationer")
+                self.assertEqual(catalog["modules"][-1]["questionCount"], 61)
+
+    def test_situationer_signal_scenarios_cover_orders_and_stop_permission(self):
+        module = next(item for item in ttj_quiz.load_catalog() if item.id == "situationer")
+        questions = {question.number: question for question in ttj_quiz.load_questions(module)}
+        self.assertEqual(list(questions), list(range(1, 62)))
+        for number, signal in {
+            21: "infartssignal", 23: "mellansignal", 25: "utfartsblocksignal",
+            27: "mellanblocksignal", 30: "växlingsdvärgsignal",
+            32: "skyddsstopplykta", 34: "slutpunktsstopplykta",
+            36: "brosignal", 38: "skredvarningsstopplykta",
+            40: "huvudljussignal", 41: "försignal", 43: "riktningssignal",
+            45: "riktningsförsignal", 47: "V-försignal", 49: "V-signal",
+            58: "huvuddvärgsignal", 59: "medgivandedvärgsignal",
+        }.items():
+            with self.subTest(number=number):
+                self.assertIn(signal, questions[number].prompt)
+        self.assertIn("inte i sig ett stoppassagemedgivande", questions[40].answer)
+        self.assertIn("inte detta medgivande", questions[57].answer)
+
+    def test_situation_signal_image_is_available_in_all_apps(self):
+        module = next(item for item in ttj_quiz.load_catalog() if item.id == "situationer")
+        question = next(q for q in ttj_quiz.load_questions(module) if q.number == 61)
+        self.assertEqual(question.image, "huvuddvargsignal-felaktig.png")
+        image_paths = (
+            PROJECT_ROOT / "ttj_study-pwa" / "images",
+            PROJECT_ROOT / "ttj-android-app" / "images",
+            PROJECT_ROOT / "ttj-android-app-native" / "app" / "src" / "main" / "assets" / "images",
+            PROJECT_ROOT / "TTJ" / "_gemensamt" / "android-pwa-kallkod" / "images",
+        )
+        reference = (image_paths[0] / question.image).read_bytes()
+        self.assertTrue(reference.startswith(b"\x89PNG\r\n\x1a\n"))
+        for directory in image_paths:
+            with self.subTest(path=directory):
+                self.assertEqual((directory / question.image).read_bytes(), reference)
+                self.assertIn(question.image, (directory.parent / "sw.js").read_text(encoding="utf-8"))
 
     def test_catalog_rejects_empty_module_list(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -1,39 +1,53 @@
-Modul 9S – Spärrfärd – Tillägg för system S
-Källtexten är äldre: giltig från och med 1 juni 2022.
-1. Hur skiljer sig system S från system H?
-	a. Bevakningssträckan avspärras med manuella rutiner.
-	b. Modulen är tillägg; i övrigt gäller reglerna för spärrfärd i system H.
-2. Vilken högsta hastighet gäller i system S?
-	a. Aldrig högre än 40 km/tim.
-3. Vad gäller för stopp framför huvudsignaltavla?
-	a. Ett spärrfärdssätt i säkrad rörelse ska kunna stanna före huvudsignaltavla eller infartssignal till gränsdriftplats, även utan försignalering.
-4. Vem ansvarar för och när får K16-nyckel tas?
-	a. Tillsyningsmannen hämtar nyckeln.
-	b. Den får inte användas före starttillstånd.
-	c. Den ska återlämnas snarast och senast inom ett dygn efter att den inte behövs.
-	d. Om den inte återlämnas vid avslut ska tillsyningsmannen anmäla att den är i förvar.
-5. Gäller kortslutningskravet vid uppförande från sidan?
-	a. Nej, kravet gäller inte i system S.
-6. Vad gäller vid linjeplats utan huvudspår?
-	a. Tågsättet ska stanna vid huvudsignaltavlan.
-	b. Om tillsyningsmannen ser att sidospåret är fritt får det passeras.
-	c. Vid pågående växling ska personal visa signal ”framåt” eller ”klart” innan passagen.
-	d. Halv siktfart får inte överskridas på sidospåret.
-	e. Tillsyningsmannen kontrollerar växellägen och hinderfrihet.
-7. Hur får infart till sidospår på driftplats ske vid anslutande linje?
-	a. Med medgivandetavla får tillsyningsmannen passera enligt linjeplatsreglerna.
-	b. Med medgivandedvärgsignal får huvudsignaltavlan passeras om signalen visar rörelse tillåten.
-	c. Utan tavla eller dvärgsignal ska tillsyningsmannen stanna och inhämta muntligt stoppassagemedgivande.
-8. Vad ska sägas i muntligt stoppassagemedgivande vid driftplats?
-	a. ”Huvudsignaltavlan vid infarten till A-stad får passeras.”
-9. Hur avslutas en spärrfärd på linjen i system S?
-	a. Alla fordon ska vara bortförda från bevakningssträckans huvudspår.
-	b. De ska stå hinderfritt och säkrade mot rullning enligt modul 11.
-	c. Spårspärrar eller skyddsväxlar ska hindra uppställda fordon från att rulla ut i huvudspåret.
-10. Vad gäller avslut på linjeplats utan huvudspår?
-	a. Spärrfärden får avslutas när hela spärrfärdssättet är innanför linjeplatsens gräns.
-	b. Eventuella spårspärrar eller skyddsväxlar ska hindra rullning mot huvudspåret.
-11. Hur ska avslutsanmälan kompletteras?
-	a. Tillsyningsmannen ska ange att uteblivet återlämnade K16-nycklar inte används och att ”K16 är i förvar”.
-12. Vilken uppsikt gäller under färd i system S?
-	a. Uppsikt i rörelseriktningen och förmågan att stanna i systemets särskilda signalfall ska följas.
+Modul 9S ? Sp?rrf?rd ? Till?gg f?r system S
+K?lltexten g?ller fr?n 1 juni 2022. Modulen inneh?ller till?gg till modul 9HMS.
+
+1. Vad k?nnetecknar sp?rrf?rd i system S?
+	a. Bevakningsstr?ckan sp?rras av med manuella rutiner.
+	b. I ?vrigt g?ller reglerna f?r sp?rrf?rd i system H.
+2. Vilken h?gsta hastighet f?r sp?rrf?rdss?ttet ha i system S?
+	a. H?gst 40 km/tim, oavsett andra hastighetsuppgifter.
+3. Vad ska planeras och vem tar ut en K16-nyckel?
+	a. Om en K16-nyckel beh?vs ska tillsyningsmannen h?mta ut den.
+	b. Nyckeln f?r inte anv?ndas innan starttillst?nd f?r sp?rrf?rden har erh?llits.
+4. N?r ska K16-nyckeln ?terl?mnas?
+	a. Snarast, och senast ett dygn efter att den inte l?ngre beh?vs.
+	b. Infrastrukturf?rvaltaren f?r i sina s?kerhetsbest?mmelser medge senare ?terl?mning i s?rskilt angivna fall.
+5. Vad ska tillsyningsmannen g?ra om K16-nyckeln inte ?terl?mnats n?r sp?rrf?rden avslutas?
+	a. Anm?la att nyckeln inte l?ngre anv?nds, med beskedet ?K16 ?r i f?rvar?.
+6. Vilket undantag fr?n kortslutningskrav g?ller n?r fordon f?rs upp p? linjen fr?n sidan?
+	a. Kravet p? kortslutning g?ller inte i system S.
+7. Vilken s?rskild f?rm?ga kr?vs av sp?rrf?rdss?ttet enligt 3.1?
+	a. Det ska kunna stanna vid en huvudsignaltavla ?ven om tavlan inte ?r f?rsignalerad.
+8. Vad ska ett sp?rrf?rdss?tt g?ra vid en linjeplats utan huvudsp?r?
+	a. Stanna vid huvudsignaltavlan.
+9. N?r f?r tillsyningsmannen f?ra sp?rrf?rdss?ttet f?rbi tavlan vid en s?dan linjeplats utan att inv?nta v?xlingssignal?
+	a. Om tillsyningsmannen inte kan se n?gra r?relser med sp?rfordon p? linjeplatsens sidosp?r.
+10. Vad g?ller om v?xling p?g?r p? linjeplatsens sidosp?r?
+	a. Personal vid v?xlingss?ttet ska visa signal ?fram?t? eller ?klart? innan sp?rrf?rdss?ttet f?rs f?rbi huvudsignaltavlan.
+11. Vilken hastighet g?ller p? sidosp?ret vid linjeplatsen?
+	a. Sp?rrf?rdss?ttet f?r inte ?verskrida halv siktfart.
+12. Vilka kontroller ska tillsyningsmannen g?ra innan sp?rrf?rdss?ttet f?rs vidare p? sidosp?ret?
+	a. Kontrollera v?xell?gen och att sp?ret ?r fritt fr?n hinder enligt v?xlingsreglerna.
+13. N?r g?ller de s?rskilda reglerna f?r infart fr?n linjen till ett sidosp?r p? driftplats?
+	a. N?r linjen ansluter till ett sidosp?r p? driftplatsen; reglerna g?ller sp?rrf?rdens infart till driftplatsen.
+14. Hur f?r huvudsignaltavlan vid driftplatsgr?nsen passeras om den har medgivandetavla?
+	a. Tillsyningsmannen f?r f?ra sp?rrf?rdss?ttet f?rbi enligt samma regler som vid linjeplats utan huvudsp?r.
+15. Vad g?ller om huvudsignaltavlan ?r kompletterad med medgivandedv?rgsignal?
+	a. Tavlan f?r passeras n?r medgivandedv?rgsignalen visar ?r?relse till?ten?.
+16. Vad kr?vs om huvudsignaltavlan saknar b?de medgivandetavla och medgivandedv?rgsignal?
+	a. Sp?rrf?rdss?ttet ska f?rst stanna vid tavlan.
+	b. Tillsyningsmannen ska inh?mta muntligt stoppassagemedgivande fr?n t?gklareraren.
+17. Hur ska muntligt stoppassagemedgivande formuleras?
+	a. ?Huvudsignaltavlan vid infarten till A-stad f?r passeras.? Ortsnamnet anpassas till den aktuella platsen.
+18. Vad m?ste vara gjort innan sp?rrf?rd p? linjen avslutas?
+	a. Alla fordon ska ha f?rts bort fr?n bevakningsstr?ckans huvudsp?r.
+	b. Fordonen ska st? hinderfritt och vara s?krade mot rullning enligt modul 11.
+19. Hur ska fordon som st?r kvar skyddas mot att rulla ut p? huvudsp?ret?
+	a. Sp?rsp?rrar eller skyddsv?xlar ska l?ggas s? att de hindrar fordonen fr?n att rulla ut i huvudsp?ret.
+20. N?r f?r sp?rrf?rden avslutas p? en linjeplats utan huvudsp?r?
+	a. N?r hela sp?rrf?rdss?ttet har kommit innanf?r linjeplatsens gr?nser.
+	b. Eventuella sp?rsp?rrar eller skyddsv?xlar ska hindra uppst?llda fordon fr?n att rulla ut i huvudsp?ret.
+21. Vilket extra besked l?mnas vid avslutsanm?lan om K16-nyckel inte har ?terl?mnats?
+	a. Tillsyningsmannen anm?ler att nyckeln inte anv?nds: ?K16 ?r i f?rvar?.
+22. Vad g?ller n?r ?stopp? signaleras till sp?rrf?rdss?ttet i s?krad r?relse?
+	a. Sp?rrf?rdss?ttet ska kunna stanna f?re en huvudsignaltavla eller infartssignalen till gr?nsdriftplatsen, ?ven om den inte ?r f?rsignalerad.

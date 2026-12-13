@@ -1,21 +1,75 @@
-Modul 17E – Trafikledning – system E2 och E3 – giltig från 1 juni 2025
+Modul 17E ? Trafikledning ? system E2 och E3 ? giltig fr?n 1 juni 2025
 
-1. Vilka trafikledningsfunktioner riktar sig modulen till?
-	a. Tågledare och tågklarerare. Den beskriver bland annat kontroller vid avspärrning och innan en färd får framföras utan tekniskt körbesked.
-2. Vad kontrollerar ett fullständigt signalställverk vid normal tågväg med full övervakning?
-	a. Hinderfrihet, sidoskydd och skyddssträcka, växlar och spårspärrar i rätt läge och kontroll samt att andra otillåtna tågvägar inte är låsta.
-	b. Det låser tågvägen och aktiverar nödvändiga vägskyddsanläggningar.
-3. Vad skiljer normal tågväg med driftläge ”på sikt” från ”full övervakning” i den automatiska kontrollen?
-	a. Kontrollerna är desamma förutom kontroll av hinderfrihet i tågvägen och eventuellt skyddssträckan.
-4. Vad gör ställverket vid förenklad tågväg?
-	a. Kontrollerar att andra otillåtna tågvägar inte är låsta och låser den reserverade tågvägen. Detta är inte samma uppsättning automatiska kontroller som för normal tågväg.
-5. Hur behandlas magasinering och automatiserad tågvägsläggning för en tågfärd?
-	a. De jämställs med att lämna körtillstånd. Magasinering kan ändå tillåtas när hindret enbart är att tågvägen eller nästa blocksträcka inte är fri från storfordon eller att en annan reserverad väg delar spåravsnitt.
-6. Vad ska tågklareraren säkerställa före avspärrning om området måste vara fritt?
-	a. Att spårområdet är fritt från tåg och andra trafikverksamheter genom kontroll av tågklarerardokumentation och eventuella ställverksindikeringar.
-7. Vad består en avspärrning av?
-	a. Dokumentation av vilket område eller spår som spärras och varför, samt spärråtgärder som förhindrar tekniskt körbesked eller signalbilden ”lodrätt” in mot området.
-8. Hur ska uppgifter hanteras vid avlösning av tågklarerare?
-	a. Säkerhetskritiska uppgifter överlämnas muntligt och genom dokumentationen. Om muntlig överlämning inte går ska uppgifterna vara skriftliga; tillträdande tågklarerare sätter sig in i läget och kontrollerar spärråtgärder.
-9. Vad gäller för dokumentation vid överlämning?
-	a. Uppgifter dokumenteras med tidpunkt och signatur. Avlösning ska dokumenteras av båda parter.
+A Fullst?ndiga signalst?llverk
+1. Vad kontrollerar st?llverket vid normal t?gv?g med full ?vervakning?
+	a. Hinderfrihet, sidoskydd och skyddsstr?cka; v?xlar/sp?rsp?rrar i avsett l?ge och kontroll; inga otill?tna t?gv?gar l?sta.
+	b. St?llverket l?ser t?gv?gen och aktiverar n?dv?ndiga v?gskyddsanl?ggningar.
+2. Vad skiljer driftl?ge ?p? sikt?, f?renklad och s?rskild t?gv?g?
+	a. ?P? sikt? g?r samma kontroller som full ?vervakning utom hinderfrihet i t?gv?gen och eventuellt skyddsstr?ckan.
+	b. F?renklad t?gv?g kontrollerar endast otill?tna l?sta t?gv?gar och l?ser den aktuella v?gen. S?rskild t?gv?g kontrollerar dessutom sidoskydd och v?xlar/sp?rsp?rrar.
+3. Vad g?ller f?r magasinering och automatisk t?gv?gsl?ggning?
+	a. F?r t?gf?rd j?mst?lls det med l?mnat k?rtillst?nd. Magasinering f?r ?nd? ske om enda hindret ?r storfordon p? v?g/blockstr?cka eller gemensamt sp?ravsnitt med annan reserverad v?g.
+	b. I situationer d?r reglerna f?rbjuder det ska magasinering inte ske och automatisk l?ggning kopplas ur.
+4. N?r ska t?gklareraren sj?lv uppr?tth?lla skyddsstr?cka?
+	a. N?r tekniskt k?rbesked saknas och reglerna i kapitel F kr?ver manuell skyddshantering; d? uppr?tth?lls samma str?cka som systemet annars skulle ha uppr?tth?llit.
+B Avl?sning och dokumentation
+5. Vilka dokument och regler g?ller f?r t?gklareraren?
+	a. Driftplatser i E2/E3 ?r fj?rrbevakade. T?gklareraren ska omedelbart kunna n? trafiks?kerhetsdokument och k?nna till s?kerhetsbest?mmelser f?r ?vervakade sp?r.
+6. Hur sker avl?sning?
+	a. S?kerhetskritiska uppgifter ?verl?mnas muntligt och genom dokumentationen; om muntligt inte g?r ska uppgifterna vara skriftliga.
+	b. Tilltr?dande s?tter sig in i l?get och kontrollerar sp?rr?tg?rder. Uppgifter dokumenteras med tid och signatur; b?da dokumenterar avl?sningen.
+D Avsp?rrning och E Markering
+7. Vad best?r avsp?rrning av och vad ska kontrolleras f?rst?
+	a. Dokumentation av omr?de/sp?r och orsak, samt sp?rr?tg?rder som hindrar tekniskt k?rbesked eller ?lodr?tt? signal in i omr?det.
+	b. Om omr?det m?ste vara fritt fr?n t?g/verksamhet kontrolleras detta med dokumentation och eventuella indikeringar.
+8. Vilka sp?rr?tg?rder f?r anv?ndas och n?r underr?ttas angr?nsande driftplats?
+	a. Sp?rra sp?ravsnitt, dv?rgsignal eller signalpunkt; l?sa skyddande v?xlar; f?r sp?rrf?rd anv?nda uppl?sningssp?rrad t?gv?g. Bevakningsstr?cka sp?rras normalt vid utfartssignalpunkterna i b?da ?ndar.
+	b. F?r en ensam sp?rrf?rd fr?n driftplats kan uppl?sningssp?rrad, iordningst?lld t?gv?g anv?ndas; annars sp?rras b?da ?ndar. V?xling utanf?r utfartssignalpunkt kr?ver sp?rr av utfartspunkterna.
+	c. Avsp?rrning anm?ls till angr?nsande t?gklarerare; f?r varje trafikverksamhet och annan sp?rrorsak dokumenteras n?r den upph?r.
+9. Hur upph?vs avsp?rrning och hur ?ndras sp?rr?tg?rder s?kert?
+	a. F?rst n?r alla verksamheter avslutats och andra orsaker upph?rt tas sp?rrarna bort; angr?nsande t?gklarerare underr?ttas och dokumenterar.
+	b. Vid byte av sp?rr?tg?rd utf?rs den nya sp?rren innan den gamla tas bort. I E3 sp?rras samtliga ing?ende sp?ravsnitt f?r A- eller D-skydd.
+10. Vad ?r separatmarkering i E3?
+	a. T?gklareraren dokumenterar markering av signalpunktsavgr?nsat sp?ravsnitt s? att fordon som inte automatmarkeras ?nd? upptas i systemet.
+	b. Den tas bort f?rst efter anm?lan att alla fordon f?rts undan, och ?tg?rden dokumenteras.
+F ?tg?rder vid tillst?nd och medgivanden
+11. Vad kontrolleras innan tillst?nd utan tekniskt k?rbesked ges?
+	a. Dokumentation och indikeringar granskas. T?g ska ha fri str?cka fr?n annan trafikverksamhet och fordon (avsiktligt uppst?llda p? driftplats f?r finnas); bel?ggningar ska vara bed?mda som felaktiga.
+	b. F?r sp?rrf?rd till?ts endast planerade samtidiga verksamheter. F?r v?xling ska v?gen vara fri fr?n t?g, sp?rrf?rd och andra v?xlingar, och motv?xlar skydda andra r?relser.
+12. Hur ska sp?ravsnitt reserveras och hur hanteras ok?nd position?
+	a. S? l?ngt m?jligt reserveras med t?gv?g, v?xlingsv?g eller lokalreservering. P? linjen reserveras till n?sta driftplats. Med f?renklad/s?rskild t?gv?g f?r andra v?gar inte magasineras och automatisk l?ggning ska vara urkopplad.
+	b. Vid ok?nd position vid signalpunktstavla reserveras normal t?gv?g fr?n uppgiven plats och ges skriftligt Avd. 07-tillst?nd i ?s?rskilt ansvar? tills tekniskt k?rbesked; ange uttryckligen eventuell signalpassage.
+13. Vad g?ller efter ?n?dstopp? respektive order att st? stilla?
+	a. Om normal t?gv?g ligger kvar efter n?dstopp, l?mnas Avd. 02 skriftligt tillst?nd utan att ?terta den. Annars reserveras till n?rmaste signalpunkt p? annat s?tt.
+	b. Efter order om att st? stilla kr?vs Avd. 04 f?r att upph?va ordern; reservera normal t?gv?g om den inte ligger kvar. Utan tekniskt k?rbesked till?mpas ?ven ?vriga skriftliga tillst?ndsregler.
+14. Hur ges skriftligt tillst?nd i andra situationer och vilket besked om v?xlar l?mnas?
+	a. Reservera s?rskild/f?renklad t?gv?g, v?xlingsv?g eller lokalreservera; ?terta eventuell normal t?gv?g. Avd. 01 g?ller passage av en signalpunkt och l?ngst till n?sta.
+	b. Med t?gv?g/v?xlingsv?g l?mnas ?v?xlarna ligger r?tt?; vid lokalreservering ?kontrollera v?xlarna?. F?renklad t?gv?g: ?ligger r?tt? endast om v?xlar/sp?rsp?rrar ?r l?sta eller bevakade i r?tt kontroll.
+15. N?r f?r reservering ?tertas och hur medges driftl?ge ?p? sikt??
+	a. F?rst n?r f?rden i sin helhet l?mnat avsnittet eller avslutats, verifierat genom tillf?rlitlig indikering, anm?lan eller order om att st? stilla.
+	b. F?re ?p? sikt? kontrolleras att v?gen till n?sta signalpunkt ?r fri fr?n andra ?n planerade hinder och inte reserverad f?r annan verksamhet; fordon som t?get ska n?rma sig ska st? stilla.
+	c. Vid oplanerad tillkoppling ska ber?rda f?rare/tillsyningsm?n informeras.
+16. Vad g?ller f?r skyddsstr?cka n?r sp?ravsnitt inte kan reserveras?
+	a. T?gklareraren uppr?tth?ller systemets normala skyddsstr?ckor f?r samtliga konfliktande r?relser. Om l?ngden ?r oklar anv?nds 200 m.
+	b. Skyddet uppr?tth?lls tills f?raren anm?ler stopp vid slutpunkt, minst fem minuter g?tt efter passage, eller t?gv?g reserverats f?r skyddsstr?ckan. F?r sp?rrf?rd anm?ler tillsyningsmannen stopp.
+17. Vilka kontroller g?ller vid infarts-/mellansignalpunkt och utfart/linjesignalpunkt?
+	a. Vid infart/mellan: granska dokumentation, indikeringar och t?gens l?gen fr?n angr?nsande ?vervakningsomr?den; t?g kr?ver ocks? kontroll att inga andra verksamheter f?tt starttillst?nd. Automatisk v?gmagasinering urkopplas.
+	b. Vid risk f?r konflikt skyddas andra r?relser med l?sta motv?xlar; i varje m?jlig konfliktv?g ska minst en motv?xel l?sas skyddande. L?mna annars ?kontrollera v?xlarna?.
+	c. Vid utfart/linje verifieras str?ckan, t?gl?gen och att inget t?g g?r i motsatt riktning; vid t?gf?rd sp?rras utfartspunkten i andra ?nden.
+18. Vad kontrolleras f?re stoppassagemedgivande vid dv?rgsignal?
+	a. T?gf?rdens v?g till n?sta signalpunkt/dv?rgsignal f?r inte vara reserverad f?r annan trafik. F?r sp?rrf?rd/v?xling kontrolleras ?ven att planerade verksamheter och r?relser inte st?r i konflikt.
+G?I Indikeringar, avregistrering och ordergivning
+19. N?r f?r en indikering betraktas som tillf?rlitlig?
+	a. En f?r?ndring f?r tilltro endast som svar p? uts?nd man?ver; fordonsposition f?rst efter logisk f?rflyttning.
+20. Vad g?rs vid indikeringsst?rning och systemstopp?
+	a. Dokumentera t?gens positioner, avsp?rrningar och orsaker, uppl?sningssp?rrade v?gar, lokalreserveringar och i E3 separatmarkeringar.
+	b. Vid st?rning f?r tillst?nd f?rst efter att orsaken konstaterats och enligt infrastrukturf?rvaltarens till?gg. Under systemstopp f?r inga ?tg?rder g?ras som kr?ver st?llverksman?ver, men vissa tillst?nd f?r passage enligt F f?r l?mnas.
+	c. Vid systemstart verifieras sp?rrar, reserveringar, n?dstopp, t?gs positioner, tillf?lliga hastighetsneds?ttningar och i E3 separat-/externmarkeringar innan omstart kvitteras.
+21. N?r f?r f?rd avregistreras och vad g?ller i E3?
+	a. N?r f?rden avslutats eller m?ste omregistreras; kvarvarande fordon ska verifieras st? stilla. I E3 separatmarkeras sp?ravsnittet innan avregistrering.
+22. Hur f?rdelas ordergivning och kontroll?
+	a. Tv? t?gklarerare deltar: en f?r omr?det och en som p? uppdrag delger ordern. Ber?rda f?rder ska ha f?tt order f?re passage.
+	b. T?gledaren utf?rdar och delger order till t?gklarerare samt f?ljer upp kvittenser. T?gklareraren dokumenterar vilka som ska orderges; omr?dets t?gklarerare f?r bekr?ftelse f?re k?rtillst?nd.
+23. Vad g?ller vid tillf?llig k?rplan, inst?llt t?g och t?g utan giltig t?gorder?
+	a. T?gledaren delger k?rplan/order; t?gklareraren dokumenterar beteckning, str?cka och datum och kvitterar enligt reglerna. Kvittens f?r extrat?g ska ha n?tt t?gledaren f?re avg?ng.
+	b. T?g utan giltig order meddelas l?ngs hela f?rdv?gen; ansvariga t?gklarerare delger till?mpliga order och dokumenterar detta.

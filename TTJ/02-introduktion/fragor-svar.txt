@@ -1,28 +1,79 @@
 Modul 2 – Introduktion (fil: 02-introduktion.pdf; giltig från 1 juni 2025)
 
-	1. Vilka huvudområden är TTJ-modulerna indelade i?
-		a. Generella trafikbestämmelser, färd, skydd och trafikledning.
-		b. Färdmodulerna behandlar bland annat tågfärd, spärrfärd och växling; skyddsmodulerna behandlar trafiksäkerhetspåverkande arbeten.
-	2. Vad kännetecknar system H?
-		a. Linjen har linjeblockering, driftplatserna har fullständiga signalställverk och driftplatserna är bevakade eller stängda.
-	3. Hur övervakas trafiken i system M?
-		a. Tågklarerarna vid bevakningssträckans gränsdriftplatser övervakar sträckan gemensamt med manuella rutiner. Driftplatser kan vara obevakade, bevakade eller stängda.
-	4. Vad är särskilt för system S enligt introduktionen?
-		a. Sträckan saknar driftplatser och signalställverk; linjeplatser utan huvudspår kan förekomma.
-		b. En tågklarerare övervakar sträckan manuellt. Systemet trafikeras enbart med spärrfärder och högsta tillåtna hastighet anges som 40 km/tim.
-	5. Vad skiljer system E2 från E3 i fråga om hinderfrihetskontroll?
-		a. I E2 finns hinderfrihetsspårledningar.
-		b. I E3 saknas hinderfrihetsspårledningar på linjen, men de kan finnas på driftplatser.
-		c. Båda använder ETCS nivå 2 och lämnar körtillstånd till tåg genom hyttsignalbesked, inte yttre signaler.
-	6. Hur ska regler för ett tilläggssystem läsas tillsammans med grundsystemets regler?
-		a. Reglerna för tilläggssystemet läses som tillägg till grundsystemet. Grundsystemets motsvarande regler gäller också om tillägget inte säger något annat.
-		b. Luckor i tilläggstextens avsnittsnumrering betyder inte i sig att grundsystemets regel har upphört att gälla.
-	7. I vilken ordning är moduler för färd och skydd i huvudsak uppbyggda?
+	1. Vad beskriver modulen Introduktion och hur är resten av TTJ ordnat?
+		a. Den ger en läsanvisning, beskriver modulernas uppbyggnad och tar upp allmänna bestämmelser om trafikeringssystem och regelverkens tillämpning.
+		b. Modulerna omfattar generella trafikbestämmelser, färd, skydd och trafikledning.
+	2. Vad behandlar de fyra huvudgrupperna av moduler?
+		a. Generella trafikbestämmelser gäller gemensamt för flera trafikverksamheter och system.
+		b. Färd gäller tågfärd, spärrfärd och växling; skydd gäller trafiksäkerhetspåverkande arbeten; trafikledning gäller särskilt trafikledningspersonalens åtgärder.
+	3. Vad ligger till grund för trafikeringssystemen och var finns reglerna för sidospår?
+		a. Systemen baseras främst på hur linjen är utrustad. Sidospår kan finnas på driftplatser och linjeplatser i alla system.
+		b. Sidospårsreglerna är oberoende av trafikeringssystemet och desamma i H, M och S.
+	4. Var går gränsen mellan trafikeringssystem och hur markeras den?
+		a. Gränsen går i regel vid en driftplatsgräns; mellan H och E2 kan den gå mellan driftplatsdelar.
+		b. Systemgränstavla anger gränsen. Linjeboken anger vilket system banans delar, driftplatser och driftplatsdelar tillhör.
+	5. Vad behöver beaktas när en färd passerar in i ett annat trafikeringssystem?
+		a. Det nya systemets regler kan kräva förberedelser eller åtgärder redan före gränspassagen.
+		b. Särskilda anvisningar kan gälla för vissa systemgränser.
+	6. Vad kännetecknar system H?
+		a. Linjen har linjeblockering, driftplatserna fullständiga signalställverk och driftplatserna är bevakade av fjärr- eller lokaltågklarerare, utom när de är stängda.
+	7. Hur övervakas system M och vilka driftplatstillstånd kan förekomma?
+		a. Tågklarerarna för bevakningssträckans gränsdriftplatser övervakar sträckan gemensamt med manuella rutiner.
+		b. Driftplatser kan sakna fullständiga signalställverk och vara obevakade, bevakade eller stängda.
+	8. Vad kännetecknar system S och vilka trafikverksamheter och hastigheter gäller?
+		a. Sträckan saknar driftplatser och signalställverk; linjeplatser utan huvudspår kan förekomma. En tågklarerare övervakar sträckan manuellt.
+		b. Systemet trafikeras enbart med spärrfärder och högsta tillåtna hastighet är 40 km/tim.
+	9. Vad kännetecknar system R?
+		a. Linjen övervakas i ett ställverk som får trafikverksamheternas position via radio. Körtillstånd till tåg ges med hyttsignalbesked, inte yttre signaler.
+		b. Driftplatserna är bevakade och det finns objekt som tågklareraren inte kan styra.
+	10. Vad är gemensamt för E2 och E3 och hur skiljer de sig beträffande hinderfrihetsspårledningar?
+		a. Båda använder ETCS nivå 2 för övervakning och lämnar körtillstånd till tåg genom hyttsignalbesked; driftplatserna är bevakade.
+		b. E2 har hinderfrihetsspårledningar. E3 saknar dem på linjen, men de kan finnas på driftplatser.
+	11. Hur är modulerna indelade och hur ska ett grundsystem och dess tillägg läsas?
+		a. En modul gäller en trafikverksamhet eller ett övergripande område samt ett eller flera trafikeringssystem.
+		b. H är grundsystem för M, S och R; E2 är grundsystem för E3. Den som arbetar i ett system behöver även kunna dess grundsystem.
+	12. Vad innebär att reglerna i en tilläggsmodul kompletterar grundsystemet?
+		a. Tillägget läses tillsammans med grundsystemets regler. Grundsystemets motsvarande regler gäller om tillägget inte säger annat.
+		b. Om ett grundsystemsavsnitt saknas i tillägget kan regeln ändå gälla oförändrad; luckor i numreringen betyder alltså inte att regeln upphört.
+		c. Avsnitt som saknar motsvarighet i grundsystemet kan numreras som fortsättning på grundsystemets text.
+	13. Var finns närmare instruktioner för trafikledningsåtgärder?
+		a. I särskilda trafikledningsmoduler, till exempel anvisningar om hur avspärrning utförs.
+	14. Vad skiljer funktionella regler från mer detaljerade regler?
+		a. Funktionella regler beskriver vad en åtgärd ska uppnå, men inte alltid exakt hur den utförs.
+		b. Infrastrukturförvaltarens eller järnvägsföretagets säkerhetsbestämmelser kan därför behövas för rätt tillämpning.
+	15. I vilken ordning är färd- och skyddsmoduler i huvudsak uppbyggda?
 		a. Planera, anordna, genomföra och avsluta. Benämningarna kan variera mellan moduler.
-	8. Vad visar en dialogslinga och hur ska den användas?
-		a. Den visar i turordning vad respektive part ska göra och säga i ett samspel.
-		b. Läs kommentarer till slingan också; de kan innehålla förklaringar och anvisningar som behövs för rätt tillämpning.
-	9. Vad gäller om det är oklart vilken av flera regler som ska tillämpas?
-		a. Säkerhetsåtgärder ska planeras och genomföras i god tid och får inte åsidosättas på grund av tidsbrist.
-		b. Om regeln är oklar ska den bestämmelse som bedöms ge högst säkerhet följas.
-		c. Den som ansvarar för en åtgärd ska kontrollera att den blivit utförd när det inte framgår vem som utför den.
+		b. Grundfallet beskrivs först; därefter behandlas under rubriken Särfall situationer som avviker, till exempel teknikfel eller alternativa förfaranden.
+	16. Vad visar en dialogslinga och vilken betydelse kan kommentarerna ha?
+		a. Den visar i turordning vad parterna ska göra och säga i samspelet.
+		b. Kommentarerna kan innehålla viktiga förklaringar och anvisningar. Slingans färg och linjens avslutning kan visa vilken part som agerar och om dialogen fortsätter på nästa sida.
+		c. Gråtonad text i vissa särfallsslingor är densamma som i grundfallet; den övriga texten visar särfallets särskilda moment.
+	17. Hur ska säkerhetsåtgärder planeras och hanteras vid tidsbrist?
+		a. De ska planeras och genomföras i så god tid att tidsbrist inte uppstår. Om tidsbrist ändå uppstår får åtgärderna inte åsidosättas.
+	18. Vad gäller om det är oklart vilken av flera regler som ska följas?
+		a. Följ den bestämmelse som bedöms ge högst säkerhet.
+	19. Vem utför en säkerhetsåtgärd när texten bara anger vem som ansvarar?
+		a. Den ansvariga ska kontrollera att åtgärden har utförts.
+		b. Om endast infrastrukturförvaltaren eller järnvägsföretaget anges, ska deras säkerhetsbestämmelser ange ansvarig funktion eller utförare.
+	20. Vem ska tågklareraren kontakta när reglerna kräver kontakt med infrastrukturförvaltaren?
+		a. Infrastrukturförvaltarens säkerhetsbestämmelser ska ange vilken funktion som ska kontaktas, även om tågklareraren själv tillhör förvaltaren.
+	21. Hur ska ordet ”närmaste” tolkas i samband med en färd?
+		a. Det avser närmast i färdriktningen, om inte något annat uttryckligen anges.
+	22. Var finns de säkerhetsbestämmelser som TTJ hänvisar till?
+		a. Hänvisningen avser de bestämmelser som infrastrukturförvaltaren eller järnvägsföretaget ska ha enligt lagstiftningen.
+	23. Vad betyder de vanliga förkortningarna tkl, ltkl, fjtkl och fjbc?
+		a. tkl är tågklarerare, ltkl lokaltågklarerare, fjtkl fjärrtågklarerare och fjbc fjärrbevakningscentral.
+	24. Vad betyder tpl, dp, dpd, lp, hp och hst?
+		a. tpl är trafikplats, dp driftplats, dpd driftplatsdel, lp linjeplats, hp hållplats och hst hållställe.
+	25. Vad betyder hsp, ssp, nhsp och ahsp?
+		a. hsp är huvudspår, ssp sidospår, nhsp normalhuvudspår och ahsp avvikande huvudspår.
+	26. Vad betyder vx och hfp vx?
+		a. vx är växel och hfp vx är hinderfrihetspunkt vid växel.
+	27. Vad betyder hsi, hlsi, hdvsi, dvsi och vdvsi?
+		a. hsi är huvudsignal, hlsi huvudljussignal, hdvsi huvuddvärgsignal, dvsi dvärgsignal och vdvsi växlingsdvärgsignal.
+	28. Vad betyder mdvsi, infsi, msi, utfsi, blsi, ublsi och mblsi?
+		a. mdvsi är medgivandedvärgsignal; infsi infartssignal; msi mellansignal; utfsi utfartssignal; blsi blocksignal; ublsi utfartsblocksignal och mblsi mellanblocksignal.
+	29. Vad betyder sl, sksl, spsl, inft, mt, utft och lt?
+		a. sl är stopplykta, sksl skyddsstopplykta, spsl slutpunktsstopplykta; inft infartstavla, mt mellantavla, utft utfartstavla och lt linjetavla.
+	30. Vad betyder vsi, vfsi, sb, spf, vxl, tsm och htsm?
+		a. vsi är vägskyddssignal (V-signal), vfsi vägskyddsförsignal (V-försignal), sb stoppbock, spf spärrfärd, vxl växling, tsm tillsyningsman och htsm huvudtillsyningsman.

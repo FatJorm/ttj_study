@@ -22,7 +22,7 @@
       "title": "Signaler – gemensamma regler",
       "subtitle": "Grundläggande signalregler",
       "file": "./modules/03-signaler-gemensamma-regler.txt",
-      "questionCount": 15
+      "questionCount": 17
     },
     {
       "id": "03e-signaler-system-e2-e3",
@@ -206,7 +206,7 @@
       "title": "D-skydd",
       "subtitle": "Samordnat skyddsområde",
       "file": "./modules/16-d-skydd.txt",
-      "questionCount": 10
+      "questionCount": 18
     },
     {
       "id": "17e-trafikledning-system-e2-e3",
@@ -214,7 +214,7 @@
       "title": "Trafikledning – system E2/E3",
       "subtitle": "Tågväg och skyddssträcka",
       "file": "./modules/17e-trafikledning-system-e2-e3.txt",
-      "questionCount": 9
+      "questionCount": 23
     },
     {
       "id": "17hms-trafikledning-system-h-m-s",
@@ -222,7 +222,7 @@
       "title": "Trafikledning – system H, M och S",
       "subtitle": "Tågväg och skyddssträcka",
       "file": "./modules/17hms-trafikledning-system-h-m-s.txt",
-      "questionCount": 9
+      "questionCount": 25
     },
     {
       "id": "17r-trafikledning",
@@ -230,7 +230,7 @@
       "title": "Trafikledning – system R",
       "subtitle": "Trafikledning i system R",
       "file": "./modules/17r-trafikledning.txt",
-      "questionCount": 8
+      "questionCount": 18
     },
     {
       "id": "18-trafikledning-enkla",
@@ -238,7 +238,7 @@
       "title": "Trafikledning – enkla signalställverk",
       "subtitle": "Tågväg och hinderfrihet",
       "file": "./modules/18-trafikledning-enkla.txt",
-      "questionCount": 9
+      "questionCount": 10
     },
     {
       "id": "19-trafikledning-obevakade",
@@ -246,7 +246,7 @@
       "title": "Trafikledning – obevakade vänddriftplatser",
       "subtitle": "Tåganmälan och bevakning",
       "file": "./modules/19-trafikledning-obevakade.txt",
-      "questionCount": 9
+      "questionCount": 13
     },
     {
       "id": "20-sidospar",
@@ -254,7 +254,7 @@
       "title": "Sidospår",
       "subtitle": "Regler för sidospår",
       "file": "./modules/20-sidospar.txt",
-      "questionCount": 10
+      "questionCount": 18
     },
     {
       "id": "22-trafikverksamheter-system-r",
@@ -262,7 +262,7 @@
       "title": "Trafikverksamheter – system R",
       "subtitle": "Trafikverksamhet i system R",
       "file": "./modules/22-trafikverksamheter-system-r.txt",
-      "questionCount": 10
+      "questionCount": 31
     },
     {
       "id": "atc",
@@ -278,7 +278,7 @@
       "title": "Situationer",
       "subtitle": "Scenarier under tågfärd",
       "file": "./modules/situationer.txt",
-      "questionCount": 20
+      "questionCount": 61
     }
   ]
 }

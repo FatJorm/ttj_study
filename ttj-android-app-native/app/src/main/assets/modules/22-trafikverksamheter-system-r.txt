@@ -1,25 +1,76 @@
-Modul 22 – Trafikverksamheter – system R – giltig från 1 juni 2025
+Modul 22 ? Trafikverksamheter ? system R ? giltig fr?n 1 juni 2025
 
-1. Hur förhåller sig system R-reglerna till reglerna för system H?
-	a. System R bygger på H-reglerna med tillägg och ändringar i modul 22 samt särskilda trafikledningsregler i modul 17R.
-2. Vad kontrollerar radioblockcentralen och vad kontrollerar den inte?
-	a. Den tar emot uppgifter från RATC-fordon och externmarkeringsterminaler om tågpositioner och belagda vägavsnitt.
-	b. Den har inte direkt information om lokala signaler, fjäderväxellägen eller hinderfrihet; föraren måste därför göra föreskrivna kontroller på plats.
-3. Vad ska föraren anmäla före avgång från driftplats?
-	a. Om fordon lämnas kvar på huvudspår. Anmälan ska omfatta hela vägavsnittet där tåget står.
-	b. Om anmälan uteblir ska tågklareraren förutsätta att fordon lämnats kvar och separatmarkera vägavsnittet.
-4. Vem kontrollerar växlar och hinderfrihet vid körning på driftplats?
-	a. Föraren. Om kontrollsignal finns följs dess besked för det kontrollerade avsnittet; annars kontrolleras växelsignalens läge och föraren kör med högst hel siktfart tills spåret konstaterats hinderfritt fram till utfartsblocksignalen.
-5. Vad ska föraren göra efter att ha stannat på driftplats utan verksam RATC, eller på tågklarerarens begäran?
-	a. Anmäla att tåget står hinderfritt från andra huvudspår på driftplatsen.
-6. Vad gäller när fordon kopplas av och lämnas på huvudspår?
-	a. Föraren anmäler detta till tågklareraren innan färden fortsätter. Tågklareraren separatmarkerar det berörda vägavsnittet.
-7. Vilka skyddsåtgärder gäller för spärrfärd i system R?
-	a. Tillsyningsmannen externmarkerar bevakningssträckan. Före start kontrollerar tågklareraren bland annat att sträckan är fri från tåg, avspärrar den och verifierar externmarkeringen.
-8. Vad gäller särskilt för växling på driftplats i system R?
-	a. Endast en växling får pågå samtidigt. Växling på huvudspår och växling som kräver K13-nyckel kräver muntlig överenskommelse och starttillstånd.
-	b. Tågklareraren lokalreserverar driftplatsen före tillståndet; tillsyningsmannen ansvarar för att K13-nyckeln återlämnas och att växlar och spårspärrar säkras.
-9. Vilka gränspunkter får användas för A-skydd i system R?
-	a. Endast infartssignalpunkter. På linjen externmarkeras bevakningssträckan; på driftplats används hindertavlor och K13-låset enligt R-reglerna.
-10. Vad begränsar användningen av S-skydd i system R?
-	a. Det får bara användas för arbete i en vägskyddsanläggning eller en fristående försignal.
+Inledning och A Termer
+1. Hur anv?nds system R-reglerna tillsammans med H?
+	a. Modul 22 anger till?gg/?ndringar; H-regler g?ller i till?mpliga delar, med trafikledning enligt 17R och ?vriga angivna H-moduler.
+2. Vad ?r radioblockcentral, signalpunkt och v?gavsnitt?
+	a. Radioblockcentral tar emot position/bel?ggning fr?n RATC och externmarkeringsterminaler och s?nder k?rbesked. Den saknar direkt information fr?n lokala signaler/v?xlar.
+	b. Signalpunkter avgr?nsar v?gavsnitt; avsnittet ligger mellan signalpunkter, med- eller motriktade.
+3. Vad skiljer normal, s?rskild och f?rberedande t?gv?gsreservering?
+	a. Normal f?r RATC-t?g; s?rskild f?r manuell hantering av t?g utan RATC/sp?rrf?rd; f?rberedande v?g inf?r automatisk inskrivning av inkommande RATC-t?g.
+4. Vad betyder automat-, separat- och externmarkering?
+	a. Automatisk sker med positionsrapport/manuell inskrivning; separatmarkering g?rs av t?gklareraren p? v?gavsnitt; externmarkering g?rs lokalt och markerar hela bevakningsstr?ckan.
+	b. Avmarkering ?tertar markering; n?dfallsavmarkering g?rs av t?gklareraren. Lokalreservering reserverar driftplatsavsnitt f?r v?xling; sp?rrning hindrar reservering/k?rbesked.
+5. Vad inneb?r restriktivt respektive okontrollerat l?ge?
+	a. Okontrollerat: RBC saknar statusinformation. Restriktivt: informationen ?r inte fullt s?ker; det kan uppst? vid manuell/n?dfallsavmarkering och ?tertagna reserveringar.
+6. Vad ?r k?rbeg?ran, positionsrapport, k?rbesked och avanm?lan?
+	a. K?rbeg?ran beg?r passage; positionsrapport ger position och automatmarkerar n?sta avsnitt; k?rbesked/F-indikering till?ter passage av n?sta signalpunkt; avanm?lan anger att hela t?gl?ngden l?mnat bakomliggande avsnitt.
+7. Vilka regler g?ller f?r S-skydd i system R?
+	a. S-skydd f?r endast anv?ndas f?r arbete i v?gskyddsanl?ggning eller frist?ende f?rsignal.
+B?D Signaler
+8. Vad g?ller signalpunktstavla vid t?g med/utan RATC, sp?rrf?rd och v?xling?
+	a. RATC-t?g f?r passera med F-indikering; utan den kr?vs medgivande. T?g utan RATC/sp?rrf?rd kr?ver medgivande p? driftplats, medan linjens mellanblocksignal har s?rskilda regler; v?xling kr?ver s?rskilt meddelande.
+9. Vad anger S-tavla och orienteringstavla f?r huvudsignal?
+	a. S-tavla ?r t?gf?rdv?gens slutpunkt och f?r passeras bara med tillst?nd f?r n?sta signalpunkt. Utan RATC/sp?rrf?rd s?nks farten till h?gst 40 km/tim senast vid orienteringstavlan.
+10. Vad inneb?r F-indikering i hyttsignalering?
+	a. K?rbesked f?r n?rmast f?ljande signalpunkt. F kan visas med hastighetsbesked/del?vervakning eller ensamt; ?ven efter passerad stoppsignal visar den tillst?nd till n?sta signalpunkt.
+11. Vad kontrollerar kontrollsignal?
+	a. Hinderfrihet, v?xell?ge eller v?gskydd inom omr?det fram till driftplatsgr?ns, n?sta kontrollsignal eller sluttavla. Stopp/sl?ckt signal kr?ver medgivande; medgivandetavla g?ller bara v?xling.
+12. Vad visar fj?derv?xelns v?xelsignal och v?xellanternin?
+	a. V?xelsignal visar normall?ge eller stopp; stanna och kontrollera v?xeln vid stopp. Lanternin visar normall?gets riktning och saknar viss signalbetydelse n?r RATC/kontrollsignal redan verifierat.
+E Dialog, F Fara och olycka
+13. Vilka hastighetsorder g?ller restriktivt l?ge och avsyning?
+	a. T?g utan RATC och sp?rrf?rd f?r order om h?gst 40 km/tim n?r v?gavsnitt ?r restriktivt. Vid avsyning av sannolikt fri men markerad str?cka g?ller h?gst hel siktfart.
+14. Vad g?r den som uppt?cker ofarbart sp?r eller sp?rfel?
+	a. Om m?jligt externmarkera str?ckan, eller p? driftplats l?s upp K13, underr?tta t?gklareraren och ?terta skydd f?rst efter besked om avsp?rrning.
+15. Hur avsynas en str?cka som inte avmarkeras?
+	a. Beh?rig f?rare/tillsyningsman inspekterar v?gavsnitten och anm?ler signalpunktstavlornas beteckningar som avgr?nsar fri str?cka.
+G T?gf?rd
+16. Vilka fordon f?r k?ras i R och vad g?ller utan RATC?
+	a. T?g utan RATC ska ha annat t?gskyddssystem avst?ngt; s?rskilda regler f?r k?rning utan ATC/RATC till?mpas.
+17. Hur ges k?rtillst?nd och n?r upph?r det?
+	a. Normalt genom F-indikering, inte muntligt. P? driftplats g?ller utan F-indikering till n?sta signalpunkt (h?gst S-tavla) och upph?r normalt vid stopp; p? linjen forts?tter det efter stopp, men kan ?terkallas n?r t?get st?r.
+18. Vad anm?ler f?raren f?re avg?ng och efter v?xling?
+	a. Om fordon l?mnas kvar p? huvudsp?r eller inte, f?r hela v?gavsnittet. Utebliven anm?lan tolkas som kvarl?mnade fordon; t?gklareraren separatmarkerar avsnittet.
+19. Hur framf?rs t?g p? driftplats och vilken hastighet g?ller vid start?
+	a. F?raren kontrollerar v?xlar och hinderfrihet, via kontrollsignal eller v?xelsignal; utan kontrollsignal k?rs h?gst hel siktfart tills hinderfrihet konstaterats fram till utfartsblocksignal.
+	b. Efter start med F-indikering anv?nds hel siktfart tills alla lanterniner visar normall?ge och sp?ret ?r fritt till utfartsblocksignal; d?refter g?ller t?gets str?ckhastighet.
+20. N?r kr?vs hinderfrihetsanm?lan och anm?lan vid avkoppling?
+	a. Utan RATC eller p? beg?ran anm?ler f?raren efter stopp att t?get st?r hinderfritt fr?n andra huvudsp?r. Avkopplade fordon anm?ls innan fortsatt f?rd och separatmarkeras.
+21. Vad g?ller n?r k?rtillst?nd ?tertas, signal visar stopp eller F uteblir?
+	a. Samr?d med f?raren innan n?dfallsannullering om t?get kan ha f?tt F. Stoppassagemedgivande ges en signalpunkt i taget efter kontroller; RATC-t?g f?r inte medgivande f?r utfartsblocksignal.
+22. Vad g?rs om kontrollsignal/v?xelsignal visar stopp?
+	a. Kontrollsignal passeras endast med medgivande och regler g?ller till avsnittets gr?ns. Vid fj?derv?xel stanna f?re v?xel, kontrollera lanternin/tungor och k?r endast efter tillst?nd om v?xeln inte sluter normalt.
+23. Hur hanteras fel p? t?gskydd, hj?lpfordon, kvarl?mnade fordon, p?lok och backning?
+	a. F?lj respektive s?rfall i modul 8HM: underr?tta t?gklarerare, s?kra r?relsen och beg?r r?tt tillst?nd. Backning/fortsatt f?rd f?r inte ske utan s?rskilt medgivande och skyddad v?g.
+H Sp?rrf?rd
+24. Vad ska planeras och skyddas f?r sp?rrf?rd i R?
+	a. Fordonskrav, str?cka, gr?nspunkter och skydd planeras; tillsyningsman externmarkerar bevakningsstr?ckan. T?gklareraren verifierar frihet, avsp?rrar och kontrollerar markeringen f?re starttillst?nd.
+25. Vilka hastighets- och signalregler g?ller sp?rrf?rd?
+	a. St?rsta till?tna fart och passage av signalpunkt f?ljer sp?rrf?rdsreglerna; stopp kr?ver s?rskilt medgivande. F?r v?g till/fr?n sp?rrf?rdsstr?cka g?ller s?rskilda kopplingsregler.
+26. Vad g?ller vid sp?rrf?rd med hj?lpfordon eller ?terg?ende p?lok?
+	a. T?gklareraren sp?rrar ber?rd str?cka och f?ljer s?rskild samordning/anm?lan; skydd ?tertas f?rst n?r hj?lpfordon och t?gs?tt verifierats undan.
+I V?xling
+27. Vad g?ller f?r starttillst?nd, K13-nyckel och antal samtidiga v?xlingar?
+	a. Lokalreservera driftplats f?re tillst?nd. Endast en v?xling ?t g?ngen; v?xling p? huvudsp?r och K13-kr?vande v?xling kr?ver ?verenskommelse/starttillst?nd.
+	b. Tillsyningsmannen ansvarar f?r K13-nyckel, s?kring av v?xlar/sp?rsp?rrar och avslutsanm?lan.
+J?L Skyddsformer
+28. Vilka gr?nspunkter och skydd g?ller f?r A-skydd i R?
+	a. Endast infartssignalpunkter f?r vara gr?ns. P? linjen externmarkeras bevakningsstr?ckan; p? driftplats anv?nds hindertavlor och K13-l?s.
+29. Vad g?ller A-skydd inom D-skydd och byte av tillsyningsman?
+	a. F?lj ?verf?rings- och samordningsregler; ansvar och dokumentation ?verl?mnas utan avbrott i skydds?tg?rder.
+30. Vilka begr?nsningar och regler g?ller D-skydd i R?
+	a. Planera gr?nser, l?s och skydd; inf?r start avsp?rras/lokalreserveras aktuellt omr?de enligt 17R, och avslut sker f?rst n?r verksamheterna ?r avslutade och skydd kan ?tertas.
+31. Vad inneh?ller t?gklarerardokumentationen i R?
+	a. Anteckna h?ndelser som RBC inte markerar: t?gl?gen, t?gorder, manuella inskrivningar/utskrivningar, markeringar, lokalreservering, v?xling och avsp?rrning.
+	b. Vid systemstopp anv?nds hj?lpblankett f?r t?g, avsp?rrningar, lokalreserveringar och separatmarkeringar.

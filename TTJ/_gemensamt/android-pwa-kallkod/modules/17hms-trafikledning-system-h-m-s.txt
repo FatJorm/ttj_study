@@ -1,23 +1,68 @@
-Modul 17HMS – Trafikledning – system H, M och S – giltig från 1 juni 2025
+Modul 17HMS ? Trafikledning ? system H, M och S ? giltig fr?n 1 juni 2025
 
-1. Vilka driftlägen för bevakning förekommer i H respektive M?
-	a. I system H är driftplatser bevakade eller stängda; en bevakad driftplats kan vara fjärr- eller lokalbevakad.
-	b. I system M kan driftplatser vara bevakade, obevakade eller stängda.
-2. Vad kontrollerar ett fullständigt signalställverk när en normal tågväg reserveras?
-	a. Hinderfrihet och sidoskydd, skyddssträcka, växlars och spårspärrars lägen, frånvaro av otillåtna låsta tågvägar, låsning av tågvägen och nödvändig aktivering av vägskydd.
-3. Vilka kontroller ingår enligt modulen för en förenklad tågväg?
-	a. Att andra otillåtna tågvägar inte är låsta och att den aktuella tågvägen reserveras och låses.
-4. Vad ska tillträdande tågklarerare göra vid avlösning?
-	a. Ta del av muntligt överlämnade uppgifter och dokumentationen, sätta sig in i läget samt kontrollera att spärr- och påminnelseåtgärder har utförts.
-5. Vad ansvarar en kontakttågklarerare för vid stängd driftplats?
-	a. Dokumenterar pågående trafik och överenskommelser, är larmmottagare och tar emot, dokumenterar och vidarebefordrar avslutsanmälningar.
-	b. Kan också ge spärrfärd medgivande att passera de signaler som driftplatsens tågklarerare angav innan stängningen.
-6. Vad krävs normalt för att ta upp bevakningen av en obevakad driftplats i system M?
-	a. De omgivande driftplatserna ska normalt vara bevakade och bevakningssträckan fri från trafikverksamheter och avspärrning. Tågklareraren kontrollerar detta, ställer signalerna till stopp och anmäler ändringen.
-7. Vilka villkor gäller innan en bevakad driftplats i M lämnas obevakad?
-	a. Högst ett tåg får finnas på den omgivande bevakningssträckan och det ska i så fall ha passerat driftplatsen. Driftplatsen får inte vara gräns för D-skydd.
-	b. Eventuella stängda angränsande driftplatser ska känna till ändringen; vid trafik på sträckan ska båda ändarna vara bevakade.
-8. Vad gör tågklareraren innan driftplatsen i M ställs för obevakad drift?
-	a. Kontrollerar att den avsedda tågvägen är fri, skyddar mot att uppställda fordon kommer ut i den och ställer om ställverket enligt dess instruktion.
-9. Hur fördelas säkerhetsorder mellan ordergivnings- och kontrolldriftplats?
-	a. Ordergivningsdriftplatsens tågklarerare delger ordern till berörda förare. Kontrolldriftplatsens tågklarerare kontrollerar att förare eller spärrfärdens tillsyningsman tagit emot den innan färden når det berörda området.
+A Fullst?ndiga signalst?llverk
+1. Vad kontrollerar ett fullst?ndigt signalst?llverk f?r normal t?gv?g?
+	a. Hinderfrihet, sidoskydd, skyddsstr?cka, r?tt l?ge och kontroll f?r v?xlar/sp?rsp?rrar, fr?nvaro av otill?tna l?sta t?gv?gar, l?sning och aktiverat v?gskydd.
+2. Vad ing?r i f?renklad t?gv?g och vad betyder magasinering?
+	a. F?renklad t?gv?g kontrollerar konkurrerande l?sta v?gar och l?ser den reserverade v?gen. Magasinering/automatisk l?ggning j?mst?lls med l?mnat k?rtillst?nd; s?rskilda situationer f?rbjuder detta.
+C Bevakning av driftplatser
+3. Vilka bevakningsl?gen finns i H och M?
+	a. H: bevakad (fj?rr- eller lokalbevakad) eller st?ngd. M: bevakad, obevakad eller st?ngd.
+4. Vad kr?vs av t?gklareraren vid avl?sning?
+	a. ?verl?mning av trafiks?kerhetsuppgifter muntligt och genom dokumentation; om?jligt muntligt ska de vara skriftliga. Tilltr?dande s?tter sig in i l?get och kontrollerar sp?rr- och p?minnelse?tg?rder.
+	b. ?verl?mningar/anm?lningar dokumenteras av b?da med tid och signatur.
+5. Vilka uppgifter har kontaktt?gklareraren f?r st?ngd driftplats?
+	a. Dokumenterar p?g?ende trafik och tidigare ?verenskommelser, ?r larmmottagare och tar emot/vidarebefordrar avslutsanm?lningar.
+	b. F?r medge sp?rrf?rd att passera de signaler som driftplatsens t?gklarerare angav f?re st?ngning.
+6. Vad g?ller n?r H-driftplats ?verg?r fj?rr/lokalbevakad eller st?ngs/?ppnas?
+	a. Trafikverksamheter, avsp?rrningar, t?g p? angr?nsande str?ckor och s?kerhetskritiska uppgifter ?verl?mnas mellan t?gklarerare.
+	b. Vid st?ngning underr?ttas angr?nsande t?gklarerare; f?r planerad verksamhet utses kontaktt?gklarerare och signaler som f?r stoppassagemedgivande anges och dokumenteras.
+7. Vilka huvudvillkor g?ller f?r att ta upp bevakning i M?
+	a. Normalt ?r b?da omgivande driftplatser bevakade och str?ckan fri fr?n verksamhet och avsp?rrning; t?gklareraren kontrollerar, st?ller signaler till stopp och anm?ler bevaknings?ndringen.
+	b. En angr?nsande plats kan vara st?ngd endast under s?rskilda villkor om t?ganm?lan, avsp?rrning och k?nnedom om ?ndringen ?r uppfyllda.
+8. Vad kr?vs f?r att l?mna M-driftplats obevakad?
+	a. H?gst ett t?g p? str?ckan och det ska ha passerat platsen; platsen f?r inte vara gr?ns f?r D-skydd. Vid trafik ska b?da ?ndar vara bevakade och st?ngd angr?nsande plats k?nna till ?ndringen.
+	b. T?gklareraren kontrollerar fri t?gv?g, skyddar mot uppst?llda fordon med skyddsv?xlar/sp?rsp?rrar och st?ller anl?ggningen enligt instruktion.
+9. Vad g?ller trafik mellan tv? st?ngda driftplatser och ?ter?ppning?
+	a. F?lj s?rskilda regler och dokumentera vilken bevakning/t?ganm?lan som g?ller; f?re ?ter?ppning inh?mtas s?kerhetskritiska uppgifter fr?n kontaktt?gklarerare och angr?nsande driftplatser underr?ttas.
+10. N?r f?r bevakning tas upp trots t?g p? bevakningsstr?ckan?
+	a. Endast enligt s?rreglerna: identifiera t?gens positioner, skydda mot konflikter och samordna med ber?rda t?gklarerare och tillsyningsm?n innan ?ndringen anm?ls.
+D Avsp?rrning
+11. Vad ?r grundprincipen f?r avsp?rrning och kontroll f?re?
+	a. Dokumentera omr?de/sp?r, trafikverksamheter och orsak, samt skydds?tg?rd som hindrar tillst?nd/signalk?rning. D?r omr?det m?ste vara fritt kontrolleras dokumentation och signalst?llverk.
+12. Hur skiljer avsp?rrning mellan driftplats och bevakningsstr?cka i H, M och S?
+	a. Sp?rra de angivna signalerna/sp?romr?dena enligt systemets gr?nser och dokumentera varje verksamhet. Bevakningsstr?cka i H/S och M har s?rskilda sp?rrpunkter/anm?lningar till angr?nsande t?gklarerare.
+	b. Trafikverksamheter avslutas och dokumenteras innan sp?rrar h?vs; b?da ?ndar samordnar upph?vandet.
+13. Vilka s?rfall p?verkar sp?rr?tg?rder?
+	a. ?ndra aldrig sp?rr genom att f?rst ta bort den gamla; utf?r nya sp?rr?tg?rder f?rst. ?terg?ende p?lok och M-str?cka utan avsp?rrningsanm?lan f?ljer s?rskilda procedurer.
+F Signal i stopp
+14. Vilka f?ruts?ttningar kontrolleras f?re stoppassagemedgivande?
+	a. Dokumentation och indikeringar: fri v?g fr?n otill?tna verksamheter/fordon, k?nnedom om bel?ggningar och om motriktade/efterf?ljande t?g f?tt tillst?nd.
+15. Hur ska sp?ravsnitt reserveras och senare ?tertas?
+	a. Reservera t?gv?g/v?xlingsv?g om m?jligt. ?terta f?rst n?r f?rden l?mnat hela avsnittet eller avslutats och detta verifierats genom tillf?rlitlig indikering eller anm?lan.
+16. N?r uppr?tth?ller t?gklareraren skyddsstr?cka manuellt?
+	a. N?r st?llverket inte kan reservera/kontrollera den och reglerna kr?ver manuell hantering; beh?ll den tills f?rden stannat eller annan s?kerst?lld reservation tagit ?ver.
+17. Vad g?ller vid signal p? driftplats, utfart, utfartsblocksignal och mellanblocksignal?
+	a. Kontrollera positioner, fri str?cka, andra tillst?nd och konfliktrisk. Vid konflikt skyddas andra r?relser med motv?xlar/sp?rsp?rrar l?sta i skyddande l?ge.
+	b. F?r utfarts-/linjesignalpunkt kontrolleras bevakningsstr?ckan och motriktad trafik; vid mellanblocksignal s?kerst?lls f?reg?ende t?gs l?ge och n?sta blockstr?cka.
+18. Hur hanteras v?xlingsdv?rgsignal eller stopplykta i stopp?
+	a. Kontrollera att avsedd v?g inte ?r reserverad f?r of?renlig trafik; ge endast medgivande n?r v?xlingsomr?de och skydd ?r s?krade.
+G St?llverksindikeringar
+19. N?r f?r indikeringar anses tillf?rlitliga och vad g?rs vid st?rning?
+	a. F?rlita sig p? indikering som svar p? man?ver och logisk fordonsf?rflyttning. Vid st?rning klarl?gg l?get genom dokumentation och f?lj s?rskilda f?rsiktighets?tg?rder f?re tillst?nd.
+20. Vad g?rs vid omstart av datorst?llverk?
+	a. Under omstart ges inte tillst?nd som kr?ver man?ver. Efter?t verifieras sp?rrar, lokalreserveringar, n?dstoppsomr?den, t?gpositioner, t?gv?gar och tillf?lliga hastighetsneds?ttningar innan normal drift ?terupptas.
+I Ordergivning
+21. Hur f?rdelas uppgifterna mellan ordergivnings- och kontrolldriftplats?
+	a. Ordergivningsdriftplats delger ordern; kontrolldriftplatsen kontrollerar att f?rare/tillsyningsman tagit emot den innan f?rden n?r omr?det.
+22. Vad g?ller f?r tillf?llig k?rplan, inst?llt t?g och s?kerhetsorder?
+	a. T?gledaren utf?rdar och delger; t?gklarerare dokumenterar, kontrollerar och kvitterar enligt reglerna. F?raren ska ha relevanta order f?re tillst?nd till ber?rt omr?de.
+23. Hur hanteras t?g utan giltig t?gorder?
+	a. T?gklarerarna f?r samtliga ber?rda str?ckor underr?ttas, dokumenterar och ansvarar f?r att tillkommande order n?r t?get.
+J T?gf?ljd och kontrollm?te
+24. Vad kr?vs vid ?ndrad t?gf?ljd eller kontrollm?te?
+	a. Planerade m?ten kontrolleras; ?ndringar, extrat?g, inst?llda/tidiga/f?rsenade t?g kommuniceras och orderges s? att ber?rda f?rare och t?gklarerare har samma trafikl?ge.
+K T?ganm?lan
+25. Vad dokumenteras vid t?ganm?lan?
+	a. Klart-, utan-, in- och d?-klart-anm?lan dokumenteras med erforderliga beteckningar, tider och kontroll. Felaktig anm?lan ?terkallas enligt reglerna.
+	b. Vid sp?rrf?rd med hj?lpfordon g?ller s?rskild anm?lan s? att str?ckan inte frig?rs f?rr?n fordonen ?r undan.

@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "ttj-study-v8";
+const CACHE_NAME = "ttj-study-v11";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -16,6 +16,9 @@ const APP_SHELL = [
   "./images/atc-overhastighet.png",
   "./images/atc-p-bortflyttning.png",
   "./images/atc-vaxlingslage.png",
+  "./images/handsignaler-overblick.png",
+  "./images/signaltavlor-overblick.png",
+  "./images/huvuddvargsignal-felaktig.png",
 ];
 
 self.addEventListener("install", (event) => {

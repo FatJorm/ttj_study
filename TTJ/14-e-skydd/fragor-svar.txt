@@ -1,21 +1,70 @@
-Modul 14 – E-skydd – system E2, H, M och S – giltig från 1 juni 2023
+Modul 14 ? E-skydd ? system E2, H, M och S
+Giltig fr?n 1 juni 2023.
 
-1. Vad är syftet med E-skydd?
-	a. Att hindra spårfordon med uppfälld strömavtagare från att leda spänning till en kontaktledningssektion där arbete pågår. E-skydd förekommer inte i system E3.
-2. Vilka rörelser får inte förekomma inom E-skyddsområdet?
-	a. Tågfärder får inte förekomma. Spärrfärd eller växling kan förekomma efter samråd.
-3. Vilket spår får omfattas och vad ska arbetsplanen ange?
-	a. Endast huvudspår. Planen anger berörda driftplatser, bevakningssträckor och spår, gränspunkter samt start- och sluttid.
-	b. I förekommande fall anges kopplingsledare, driftorder, planerade arbetsuppehåll och kontakttågklarerare.
-4. Vilket ansvar har tillsyningsmannen?
-	a. Ansvarar för trafiksäkerheten och samordnar den med kopplingsledarens elsäkerhetsåtgärder samt sköter kontakterna med tågklareraren, kopplingsledaren och andra tillsyningsmän.
-5. Vad ska samråden särskilt hantera?
-	a. Trafikverksamheternas art, position och sluttid, risk för spänningsöverbryggning, farbarhet, vägskydd och andra trafiksäkerhetsfrågor. Samrådet dokumenteras.
-6. Vad stämmer tillsyningsmannen av med tågklareraren före start?
-	a. Att arbetsplanerna överensstämmer, berörda spår och gränspunkter är entydiga och området kan upplåtas. Gränspunkter får inte ändras utan ny planering.
-7. När får E-skyddet starta?
-	a. Omedelbart före start begär tillsyningsmannen starttillstånd. Om en växling eller spärrfärd berör området krävs samråd innan E-skyddet anordnas.
-8. Vilket besked krävs från kopplingsledaren före avslut?
-	a. Tillsyningsmannen ska ha fått och dokumenterat besked om att fordon med uppfälld strömavtagare får köras på de berörda spåren.
-9. Hur avslutas E-skyddet?
-	a. Tillsyningsmannen gör avslutsanmälan. Tågklareraren repeterar och dokumenterar den och häver avspärrningen om ingen annan trafikverksamhet pågår. Kvarstående brister hindrar avslut.
+1. Vad ?r syftet med E-skydd?
+	a. Att hindra sp?rfordon med uppf?lld str?mavtagare fr?n att leda sp?nning till en kontaktledningssektion d?r arbete p?g?r.
+	b. E-skydd f?rekommer inte i system E3.
+2. Vilka trafikverksamheter f?r f?rekomma inom E-skyddsomr?de?
+	a. T?gf?rd f?r inte f?rekomma.
+	b. Sp?rrf?rd eller v?xling kan f?rekomma efter samr?d med E-skyddets tillsyningsman.
+3. Var f?r E-skydd anordnas och hur ska omr?det vara?
+	a. Endast p? huvudsp?r; sammanh?ngande och inom samma t?gklarerares ?vervakningsomr?de och trafikeringssystem.
+4. Vilka uppgifter ska E-skyddets arbetsplan inneh?lla?
+	a. Ber?rda driftplatser, bevakningsstr?ckor och sp?r, gr?nspunkter samt start- och sluttid.
+	b. I f?rekommande fall kopplingsledare, driftorderbeteckning, arbetsuppeh?ll och kontaktt?gklarerare.
+5. Vem planerar E-skydd och vem har trafiks?kerhetsansvar?
+	a. Sp?rentrepren?ren g?r arbetsplan som infrastrukturf?rvaltaren godk?nner och ger unik beteckning.
+	b. Sp?rentrepren?ren utser tillsyningsman, som ansvarar f?r trafiks?kerhet och samordning med kopplingsledarens els?kerhets?tg?rder.
+6. Vilka kontakter ansvarar tillsyningsmannen f?r?
+	a. T?gklarerare, kopplingsledare och andra tillsyningsm?n.
+	b. Tillsyningsmannen ska ha god k?nnedom om anl?ggningen och tillr?cklig geografisk k?nnedom f?r att verifiera arbetsplanen.
+7. Vilka krav g?ller f?r gr?nspunkterna?
+	a. De ska vara entydigt definierade; arbetsplanen anger ber?rda sp?r p? bevakningsstr?ckor.
+8. Vad inneb?r E-skyddets grundl?ggande skydds?tg?rd?
+	a. E-skyddsomr?det ?r avsp?rrat av t?gklareraren.
+9. Vad ska kontrolleras f?re anordnande och avst?mning?
+	a. Tillsyningsmannen och t?gklareraren kontrollerar samst?mmiga arbetsplaner.
+	b. Strax f?re start l?mnar tillsyningsmannen identitet, kontaktuppgifter, beteckning, ber?rda sp?r/gr?nser och tider; gr?nspunkter f?r inte ?ndras utan ny planering.
+10. N?r f?r E-skydd anordnas samtidigt med annan trafik?
+	a. Inte om t?gf?rd p?g?r inom omr?det.
+	b. Annan trafik ?n t?gf?rd kan helt eller delvis uppta omr?det; ber?r v?xling eller sp?rrf?rd det kr?vs samr?d.
+11. Vad ska samr?den behandla och dokumentera?
+	a. Trafikverksamheternas art, l?gen och sluttider, risk f?r sp?nnings?verbryggning, farbarhet, v?gskydd och ?vriga trafiks?kerhetsfaktorer.
+	b. Alla deltagare dokumenterar. Om E-skyddets tillsyningsman sj?lv ocks? ?r tillsyningsman f?r den ber?rda v?xlingen/sp?rrf?rden kr?vs inte separat samr?d och dokumentation.
+12. Vad ska ske innan starttillst?nd l?mnas?
+	a. Tillsyningsmannen beg?r tillst?nd omedelbart f?re start och anger genomf?rda samr?d.
+	b. T?gklareraren verifierar samr?d, att omr?det ?r fritt fr?n t?g, avsp?rrar omr?de som omfattar E-skyddet och dokumenterar.
+	c. T?gklareraren l?mnar beskedet ?E-skydd xx f?r starta?; tillsyningsmannen repeterar, dokumenterar och genomf?r samr?ds?tg?rder.
+13. Vilka n?rvarokrav g?ller?
+	a. Tillsyningsmannen ska vara antr?ffbar under hela skyddet ?ven n?r arbete inte p?g?r.
+	b. Undantag kan bara avtalas med t?gklareraren f?r planerade arbetsuppeh?ll med tider angivna i arbetsplanen.
+14. Hur ska byte av tillsyningsman genomf?ras?
+	a. Fr?ntr?dande ?verf?r arbetsplan och aktuella samr?d; tilltr?dande dokumenterar eller tar ?ver dokumentationen och b?da antecknar tid.
+	b. Tilltr?dande meddelar t?gklareraren namn, telefon, beteckning och eventuellt nytt samr?d.
+	c. Om fr?ntr?dande forts?tter som tillsyningsman f?r ber?rd v?xling/sp?rrf?rd ska ny tillsyningsman samr?da med denne.
+15. Vilket besked m?ste finnas f?re avslut?
+	a. Tillsyningsmannen ska f? och dokumentera kopplingsledarens besked att fordon med uppf?lld str?mavtagare f?r k?ras p? ber?rda sp?r.
+16. Vad g?ller om det finns brister vid avslut?
+	a. E-skyddet f?r inte avslutas; tillsyningsmannen kontaktar infrastrukturf?rvaltaren om fortsatta ?tg?rder.
+17. Hur avslutas E-skydd och hur hanteras avsp?rrningen?
+	a. Tillsyningsmannen anm?ler avslut med tid; t?gklareraren repeterar, dokumenterar och h?ver avsp?rrningen endast om inga andra verksamheter p?g?r.
+	b. Tillsyningsmannen dokumenterar ocks? avslutstiden.
+18. Vad g?ller vid avslut p? st?ngd driftplats?
+	a. Anm?lan g?rs n?r driftplatsen ?ter ?r bevakad, eller till kontaktt?gklarerare som anges i arbetsplanen om detta planerats.
+19. Hur direktplaneras E-skydd?
+	a. F?r kort varsel g?r tillsyningsmannen en arbetsplan; gr?nspunkter och tider best?ms tillsammans med t?gklareraren.
+	b. T?gklareraren kontrollerar m?jlighet, ger unik beteckning, repeterar och dokumenterar; tillsyningsmannen repeterar och skriver in uppgifterna.
+	c. Ordinarie regler f?ljer, med samr?d och starttillst?nd som n?sta steg.
+20. Hur fungerar E-skydd inom D-skydd?
+	a. D-skyddets huvudtillsyningsman ?vertar t?gklarerarens roll; E-skydd kan omfatta ett eller flera D-skyddsdelomr?den och f?ljer annars ordinarie regler.
+21. Vilka gr?nspunkter g?ller i E2?
+	a. P? driftplats anv?nds signalpunkter, dv?rgsignaler och stoppbockar.
+22. Vilka gr?nspunkter anv?nds i H och M?
+	a. P? bevakad driftplats huvudsignaler, dv?rgsignaler, slutpunktstavlor, stopplyktor eller stoppbockar; hinderfrihetspunkt kan anv?ndas om s?kert.
+	b. I M ing?r obevakad driftplats i bevakningsstr?ckan; omr?de d?r ska begr?nsas av n?rmaste driftplats.
+23. Vilka gr?nser g?ller f?r E-skydd i M?
+	a. Omr?det f?r h?gst omfatta en bevakningsstr?cka och en intilliggande driftplats.
+	b. Om b?da gr?nsdriftplatser ?r st?ngda avslutas n?r en ?ter ?r bevakad eller till planerad kontaktt?gklarerare.
+24. Vilka gr?nspunkter g?ller i S?
+	a. E-skydd omfattar endast hela banan; gr?nspunkterna ?r banans ?ndpunkter.
+	b. Om gr?nsdriftplatsen ?r st?ngd anm?ls avslut n?r den ?ter ?r bevakad eller till planerad kontaktt?gklarerare.

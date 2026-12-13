@@ -1,23 +1,44 @@
-Modul 17R – Trafikledning – system R – giltig från 1 juni 2020
+Modul 17R ? Trafikledning ? system R ? giltig fr?n 1 juni 2020
 
-1. Hur ska modul 17R användas tillsammans med trafikledningsreglerna?
-	a. Reglerna för system R bygger på modul 17HMS. Modul 17R innehåller tillägg och ändringar; H/M/S-regler gäller i tillämpliga delar där inget annat anges.
-2. Vad skiljer radioblockcentralens information från ett fullständigt signalställverk?
-	a. Radioblockcentralen får positions- och beläggningsuppgifter från RATC och externmarkeringsterminaler, men har ingen direkt förbindelse med banan eller lokala signalanläggningar.
-	b. Tågklareraren kan därför inte tekniskt kontrollera tågväg, växellägen och hinderfrihet lika fullständigt som i system H.
-3. När ska tågklareraren i system R vara i tjänst?
-	a. När tåg finns på banan, när en verksamhet som kräver tillstånd pågår eller när ett vägavsnitt är avspärrat.
-4. Vad får tågklareraren lämna under systemstopp?
-	a. Inte tillstånd som kräver en manöver i radioblockcentralen.
-	b. Modulen medger särskilda stoppassagemedgivanden för angivna signaler och färdtyper; de är inte ett generellt tillstånd att fortsätta.
-5. Vad krävs normalt vid stoppassagemedgivande för infarts- eller mellansignalpunkt?
-	a. Om möjligt reserveras normal tågväg för tåg med verksam RATC eller särskild tågväg för andra angivna färder; sista vägavsnittet separatmarkeras.
-	b. Om tågväg inte kan reserveras ska i den angivna situationen separatmarkeras samtliga vägavsnitt utom sträckan mellan infartssignal och motriktad utfartsblocksignal.
-6. Hur skiljer sig reglerna för utfartsblocksignal?
-	a. Tåg med verksam RATC får inte få stoppassagemedgivande där; fortsatt färd hanteras enligt reglerna för tåg utan RATC.
-	b. För tåg utan RATC krävs särskild tågväg och externmarkering; för spärrfärd krävs avspärrad bevakningssträcka och externmarkering.
-7. Vad ska tågklareraren göra när en fjäderväxel inte sluter i normalläge?
-	a. Om växeln kan fås att sluta i normalläge ska föraren, efter tågklarerarens kontroll av motsatt riktning, låsa upp och försöka avlägsna hindret. Tågklareraren får ge fortsatt körtillstånd först när växeln sluter i normalläge och K13-nyckeln är tillbaka på sin plats.
-	b. Om växeln bara sluter i omlagt läge ska tågklareraren separatmarkera vägavsnittet dit växeln leder och ge särskilt tillstånd. Efter passage säkras växeln i normalläge och K13-nyckeln återförs; fortsatt körtillstånd kräver bekräftelse.
-8. Vad ska dokumenteras vid systemstopp och återstart?
-	a. Lägen för tåg, avspärrningar, externmarkeringar, lokalreserveringar och separatmarkeringar. När centralen fungerar igen ska tågpositioner identifieras och nödvändiga skydd och markeringar återställas.
+F Signal i stopp
+1. Hur kompletterar 17R trafikledningsreglerna?
+	a. H/M/S-regler g?ller i till?mpliga delar; 17R tillf?r ?ndringar f?r radioblockcentral, signalpunkter, v?gavsnittsmarkeringar och fj?derv?xlar.
+2. Vad kontrolleras f?re stoppassagemedgivande vid infarts- eller mellansignalpunkt?
+	a. Reservera om m?jligt normal t?gv?g f?r RATC-t?g eller s?rskild v?g f?r annan f?rd och separatmarkera sista v?gavsnittet.
+	b. Kan ingen v?g reserveras separatmarkeras alla avsnitt utom mellan infartssignal och motriktad utfartsblocksignal.
+3. Vad g?ller stoppassagemedgivande vid utfartsblocksignal?
+	a. Aldrig till t?g med verksam RATC; det hanteras som t?g utan RATC. Utan RATC kr?vs s?rskild t?gv?g och externmarkering; sp?rrf?rd kr?ver avsp?rrning samt externmarkering.
+4. Vilka villkor g?ller vid mellanblocksignal i stopp?
+	a. Reservera normal t?gv?g om m?jligt. Annars verifiera att str?ckan inte ?r uppl?ten i motsatt riktning och att f?reg?ende t?g l?mnat den; separatmarkera n?sta blockstr?ckas alla avsnitt.
+5. Vad g?rs n?r fj?derv?xel inte sluter i normall?ge?
+	a. T?gklareraren s?kerst?ller att inget t?g ?r p? v?g in i motsatt riktning. F?raren h?mtar K-nyckel enligt instruktion, unders?ker hindret och ?terst?ller v?xeln.
+	b. Fortsatt k?rning kr?ver bekr?ftelse att v?xeln sluter i normall?ge och K13-nyckeln ?ter ?r p? plats.
+6. Hur hanteras v?xel som endast sluter i omlagt l?ge?
+	a. Separatmarkera v?gavsnittet dit den leder, ge s?rskilt tillst?nd f?rst efter kontroll av hinder. Efter passage s?kras v?xel i normall?ge och K13-nyckel ?terf?rs; bekr?fta innan fortsatt k?rtillst?nd.
+G St?llverk och systemstopp
+7. Vad antecknar t?gklareraren vid systemstopp?
+	a. T?g och positioner, avsp?rrade str?ckor/v?gavsnitt och orsak, externmarkeringar, lokalreserveringar och separatmarkeringar f?r uppst?llda fordon.
+8. Vilka medgivanden f?r l?mnas under systemstopp?
+	a. Inga tillst?nd som kr?ver radioblockcentralens man?ver. Undantagsvis f?r s?rskilda stoppassagemedgivanden ges f?r RATC-t?g vid mellanblock/infart och f?r t?g utan RATC/sp?rrf?rd vid infart.
+9. Vad m?ste g?ras innan radioblockcentralen ?terst?lls efter stopp?
+	a. Identifiera och vid behov manuellt skriv in t?g; ?terst?ll sp?rr/lokalreservering, beg?r ny externmarkering och separatmarkera tidigare markerade avsnitt. F?rst d?refter g?rs uppstarts?terst?llning.
+10. Vad g?ller planerat systemstopp?
+	a. Medges inte n?r t?gf?rd, sp?rrf?rd, A- eller D-skydd p?g?r p? ber?rd str?cka. Anteckna separatmarkeringar och var i tj?nst vid ?terstart; ?termarkera innan tillst?nd ges.
+11. Vad inneb?r restriktivt l?ge f?r t?g utan RATC och sp?rrf?rd?
+	a. T?gklareraren ger s?kerhetsorder om h?gst 40 km/tim p? bevakningsstr?ckan, med ?restriktivt l?ge? som orsak.
+12. N?r reserveras normal respektive s?rskild t?gv?g?
+	a. Normal v?g f?r t?g med RATC; s?rskild v?g f?r t?g utan RATC och sp?rrf?rd. F?re reservering kontrolleras K13-nyckelns l?ge och att avsnitt inte ?r markerat, lokalreserverat eller sp?rrat.
+13. N?r g?rs f?rberedande t?gv?gsreservering och n?r annulleras den?
+	a. N?r RATC-t?g v?ntas in fr?n M eller H. Annullera genast om klartanm?lan ?terkallas eller t?gf?ljden ?ndras s? n?sta t?g g?r motsatt riktning.
+14. N?r f?r manuell annullering av s?rskild t?gv?g ske?
+	a. F?rst n?r f?rden l?mnat str?ckan eller tillst?nd ?terkallats, enligt s?rskilda regler f?r infart, utfart och linje.
+15. N?r ska separatmarkering anv?ndas?
+	a. F?r fordon som st?r kvar, efter anm?lan om avslutad verksamhet, f?re stoppassagemedgivande/backning och n?r fordon ska f?ras in p? v?gavsnitt utan automatmarkering.
+	b. Avmarkera endast med s?rskild verifiering; f?re manuell utskrivning separatmarkeras ber?rt avsnitt.
+16. N?r anv?nds lokalreservering och hur ?tertas den?
+	a. F?re v?xling samt A-/D-skydd p? driftplats. ?terta f?rst efter avslutsanm?lan och bekr?ftelse p? K13-nyckel; separatmarkera kvarst?ende fordon f?rst.
+17. N?r sp?rras v?gavsnitt eller signalpunkt?
+	a. Sp?rra str?cka vid hj?lpfordon utan externmarkering eller ofarbart sp?r; sp?rra utfartsblocksignaler vid bevakningsstr?cka och infartssignaler vid A-skydd.
+18. Vad ska t?gklarerardokumentationen s?rskilt inneh?lla?
+	a. F?r RATC-t?g: gr?ns?verg?ngar, manuella inskrivningar/utskrivningar och klartanm?lningar. F?r t?g utan RATC: klassificering och ankomstanm?lan.
+	b. Dokumentera ?ven lokalreservering, separatmarkering, v?xling och avslut; anv?nd hj?lpblankett vid systemstopp.

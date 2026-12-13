@@ -1,35 +1,107 @@
 Modul 4 – Dialog och ordergivning (fil: 04-dialog-och-ordergivning.pdf; giltig från 1 juni 2025)
 
-	1. Vad är syftet med reglerna för säkerhetskommunikation?
-		a. Att styra utväxlingen av säkerhetsmeddelanden och minska risken för missförstånd. Samtalen ska vara kortfattade och entydiga och använda TTJ:s termer.
-	2. Hur ska parterna inleda ett säkerhetssamtal?
-		a. Utom vid nödmeddelande ska parterna identifiera sig och kontrollera att de har kontakt med rätt part. Efter ett avbrott identifierar de sig på nytt.
-		b. Den som tar emot samtalet identifierar sig först; initiativtagaren bekräftar mottagarens identitet och anger sin egen, varefter mottagaren bekräftar den andres identitet.
-	3. Vad ska man göra om ett meddelande inte uppfattas eller är oklart?
-		a. Be motparten repetera eller tala långsamt. Den som är osäker på innebörden ska be om ett förtydligande.
-		b. Använd ”Rätt uppfattat” för att bekräfta, eller ”Fel, jag repeterar” för att rätta en repetition.
-	4. Hur ska bokstäver och siffror läsas när tydlighet kräver det?
-		a. Bokstavera med de fastställda orden, exempelvis Alpha, Bravo och Charlie.
-		b. Läs uttryck med siffror siffra för siffra; tågnummer anges normalt i tiotalsgrupper, men kan vid behov läsas siffra för siffra.
-	5. Vad är ett nödmeddelande och vilka minimikrav gäller?
-		a. Det ger besked om brådskande åtgärder. Det får sändas under färd och behöver inte föregås av identifiering.
-		b. Mottagaren ska omedelbart upprepa meddelandet; avsändaren ska upprepa den exakta ordalydelsen en gång och komplettera med uppgifter så snart som möjligt.
-	6. Vilka typer av nödmeddelanden nämns i modulen?
-		a. Meddelande om att samtliga tåg ska stanna, att ett visst tåg eller en spärrfärd ska stanna samt att kontaktledningsspänningen ska brytas.
-	7. Vad måste en säkerhetsorder minst innehålla?
-		a. Ett identifikationsnummer, uppgift om var ordern gäller och spårangivelse när den inte gäller alla huvudspår, samt de uppgifter som är specifika för ordertypen.
-		b. Platser och kilometertal anges i den ordning färden kommer till dem.
-	8. Hur ska mottagaren kvittera en säkerhetsorder?
-		a. Efter kontroll att den är komplett, begriplig och gäller för den aktuella färden ska mottagaren kvittera till ordergivaren.
-		b. En order som tas ut från ett tekniskt system med personlig inloggning kräver ingen ytterligare kvittering.
-	9. Hur går ordergivning med diktamen till?
-		a. Båda parter dokumenterar ordern i särskild blankett. Tågklareraren fyller i sin blankett innan ordern dikteras.
-		b. Mottagaren dokumenterar och repeterar angivna delar; ordergivaren bekräftar eller rättar, och båda dokumenterar de uppgifter och kvittenser som krävs.
-	10. Vem ansvarar för att ha aktuella order för tågfärd respektive spärrfärd?
-		a. Föraren ska inför tågfärd ha så aktuell tågorder som möjligt; vid förarbyte lämnas giltiga säkerhetsorder över till den tillträdande föraren.
-		b. Tillsyningsmannen ska inför spärrfärd ha så aktuell sträckorder som möjligt och stämma av den hos tågklareraren innan spärrfärden påbörjas.
-	11. Vad innebär informationsmeddelanden och hur bekräftas de?
-		a. De informerar om förhållanden som berör trafikverksamhet eller fordonens/infrastrukturens tekniska status.
-		b. De föregås av identifiering, anger plats och hålls korta. Mottagaren repeterar innehållet och avsändaren bekräftar att det uppfattats rätt.
-	12. Vad ska föraren göra om hen saknar tågorder med körplan?
-		a. Kontakta tågklareraren och meddela detta. Innan tåget fortsätter ska föraren ha delgetts en tågorder med körplan.
+	1. Vad är syftet med reglerna för säkerhetskommunikation och vilka samtal omfattas?
+		a. De ska styra utväxlingen av säkerhetsmeddelanden och minska risken för missförstånd. Samtal ska vara kortfattade, entydiga och använda TTJ:s termer.
+		b. De gäller även samtal mellan huvudtillsyningsman och tillsyningsman inom ett D-skydd.
+	2. Vilka slags säkerhetsmeddelanden skiljer modulen mellan?
+		a. Nödmeddelanden, säkerhetsorder, tillståndsmeddelanden, säkerhetsmeddelanden från trafikverksamheter och informationsmeddelanden.
+	3. Vilken tågklarerare ska kontaktas och vad ska mottagaren göra om ärendet gäller ett annat område?
+		a. Kontakta tågklareraren för den driftplats eller bevakningssträcka som är aktuell.
+		b. En tågklarerare som tar emot ett ärende för ett annat område ska hänvisa eller vidarekoppla till rätt tågklarerare.
+		c. I system M får endera av de båda gränsdriftplatsernas tågklarerare kontaktas; den kontaktade ska delge den andra berörda tågklareraren relevanta uppgifter.
+	4. Hur inleds ett säkerhetssamtal och vad gäller efter avbrott?
+		a. Med undantag för nödmeddelanden identifierar sig parterna och kontrollerar att de har rätt kontakt.
+		b. Mottagaren identifierar sig först. Initiativtagaren bekräftar mottagarens identitet och anger sin egen; mottagaren bekräftar sedan den andres identitet.
+		c. Efter avbrott ska parterna identifiera sig på nytt när kommunikationen återupptas.
+	5. Vad ska den som kontaktar tågklareraren göra efter identifieringen?
+		a. Anmäla sitt ärende. Om tågklareraren ska ge en säkerhetsorder ska hen även ange vilken blankett som ska användas.
+	6. Vilka standardfraser används för att reda ut ett oklart eller feluppfattat meddelande?
+		a. ”Repetera” eller ”Repetera, tala långsamt” begär upprepning; ”Rätt uppfattat” bekräftar en repetition.
+		b. ”Fel, jag repeterar” eller ”Fel tågnummer, jag repeterar” rättar en repetition. ”Fel, jag ändrar” återkallar ett eget meddelande.
+		c. ”Vänta” håller kvar förbindelsen; ”Jag ringer upp igen” meddelar att samtalet återupptas senare; ”Kom!” lämnar ordet vid radio; ”Klart, slut” avslutar meddelandet.
+	7. Hur ska bokstäver och siffror uttalas när tydlighet kräver det?
+		a. Bokstavera med fastställda ord, exempelvis Alpha, Bravo och Charlie; Å, Ä och Ö uttalas Åke, Ärlig och Östen.
+		b. Sifferuttryck läses siffra för siffra med de fastställda sifferorden, exempelvis 22,5 som ”tvåa-tvåa-komma-femma”.
+	8. Hur anges tågnummer, tid, datum och snedstreck?
+		a. Tågnummer anges normalt i tiotalsgrupper, men vid behov siffra för siffra. Tid och datum anges på vanligt sätt; snedstreck läses ”genom”.
+	9. Vad kännetecknar ett nödmeddelande och vem får sända det?
+		a. Det ger besked om brådskande åtgärder. Det får sändas och tas emot under färd och behöver inte föregås av identifiering.
+		b. Tågklarerare, förare, tillsyningsman eller annan personal får sända det till en eller flera mottagare.
+		c. Mottagaren ska omedelbart upprepa meddelandet; avsändaren ska upprepa exakt ordalydelse en gång och komplettera med uppgifter så snart som möjligt.
+		d. Utanför GSM-R:s nödanropsfunktion ska det inledas med ”mayday, mayday, mayday”.
+	10. Vilka slags nödmeddelanden anges i modulen och vilka uppgifter kompletterar dem?
+		a. Meddelande om att alla tåg ska stanna, att ett visst tåg eller en viss spärrfärd ska stanna, samt att kontaktledningsspänningen ska brytas.
+		b. Ange vid behov plats och sträcka; ett meddelande om visst tåg/spärrfärd kan kompletteras med linje eller spår. Begäran om strömavbrott kompletteras snarast med plats, orsak och avsändarens identitet.
+	11. Vad är en säkerhetsorder och vilka minimikrav gäller för dess innehåll?
+		a. En skriftlig order från tågklareraren till tågförare eller spärrfärdstillsyningsman, given enligt fastställt formulär.
+		b. Den ska ha identifikationsnummer, ange driftplats/driftplatsdel eller sträckan den gäller för och spår om den inte gäller alla huvudspår, samt innehålla ordertypens särskilda uppgifter.
+		c. Trafikplatser eller kilometertal anges i färdriktningens ordning. Hastighetsnedsättningens längd ska anges om den inte kan utläsas av kilometertalen.
+	12. När får flera säkerhetsorder skrivas på samma blankett och hur anges en utelämnad gränspunkt?
+		a. Orderna ska gälla samma driftplats, driftplatsdel eller sträcka och ha samma kilometertal och spårangivelse; de ska också stå enbart på blankettens framsida eller enbart på dess baksida.
+		b. Om en trafikplats som är gränspunkt inte omfattas anges dess namn inom parentes.
+	13. Vilka former kan säkerhetsorder och ordersammanställningar ha?
+		a. En order ges till en enskild färd och kan delges via tekniskt system, skriftlig överlämning eller diktamen.
+		b. Sammanställningar är tågorder för ett visst tåg och begränsad giltighet, sträckorder för en viss sträcka och dygnsorder för ett kalenderdygn och de tåg och sträckor trafikledningen bestämt.
+	14. När ska tågklareraren ge en säkerhetsorder?
+		a. Vid avvikelse från körplan eller linjebok och vid andra uppgifter av betydelse för trafiksäkerheten.
+	15. Hur ska en säkerhetsorder kvitteras och när behövs ingen separat kvittering?
+		a. Mottagaren kontrollerar att ordern är komplett, begriplig och gäller den aktuella färden och kvitterar därefter till ordergivaren.
+		b. Order som tas ut från ett tekniskt system med krav på personlig inloggning behöver ingen annan kvittering.
+	16. Hur annulleras en säkerhetsorder?
+		a. Annulleringen är själv en säkerhetsorder och ska därför omfatta identifiering, kvittering och dokumentation.
+		b. Ordergivaren anger identifikations- eller tillståndsnumret på ordern som annulleras.
+	17. Vilket ansvar har föraren för tågorder och vad gäller vid förarbyte?
+		a. Föraren ska inför färd skaffa så aktuell tågorder som möjligt. Om giltig tågorder saknas får tåget inte lämna en bevakad driftplats utan tågklarerarens tillstånd att köra utan den.
+		b. Vid förarbyte överlämnar den avlöste föraren giltiga säkerhetsorder. På sträckor som anges i linjeboken kan tågorder ersättas av dygnsorder.
+		c. Tågklareraren delger föraren säkerhetsorder som saknas för tågfärden.
+	18. Vilket ansvar har spärrfärdens tillsyningsman för sträckorder?
+		a. Ska inför färden skaffa så aktuell sträckorder som möjligt och stämma av den med tågklareraren innan spärrfärden börjar.
+		b. Om spärrfärden är inlagd med en beteckning som motsvarar tågnummer kan sträckorder ersättas av tågorder. Tågklareraren delger saknade order.
+	19. Vilka krav gäller när säkerhetsorder ges genom diktamen?
+		a. Båda parter dokumenterar ordern i särskild blankett; tågklareraren ska ha fyllt i sin blankett innan dikteringen börjar.
+		b. Mottagaren dokumenterar och repeterar de angivna delarna, begär vid behov repetition och kvitterar med namn. Ordergivaren bekräftar eller rättar, anger namn och dokumenterar kvittens och tid.
+		c. I E2/E3 får motsvarande text överföras i tågskyddssystemets textmeddelandefält, men kontakt, nedskrivning, repetition, kvittens och dokumentation följer i övrigt diktamensrutinen.
+	20. Till vilka färder ges normalt säkerhetsorder vid vissa infrastrukturavvikelser?
+		a. Order om hastighetsnedsättning, felaktig vägskyddsanläggning/V-signal/V-försignal, felaktig huvudsignal/försignal, felaktig riktningssignal/riktningsförsignal samt balisfel ges i båda riktningarna om avvikelsen inte bara gäller en riktning.
+		b. På driftplats gäller ordern tåg och spärrfärder på något av driftplatsens spår. På linjen gäller den alla tåg på bevakningssträckan och spärrfärder på berört spår.
+	21. I vilka fall kan säkerhetsorder för sådana avvikelser utelämnas?
+		a. När färden inte kan komma att passera avvikelsen på något spår, eller när tågklareraren med spärråtgärder hindrar färder från att komma in på det berörda spåravsnittet.
+		b. Om spärråtgärder tillfälligt tas bort för en ordergiven färd, ska ordern först vara given och färden stå strax före närmaste huvudsignal/signalpunktstavla före avsnittet. Tågklareraren ska skydda mot andra färder och återställa spärråtgärderna så snart färden förts in på avsnittet.
+	22. Vilka särskilda regler gäller för hastighetsnedsättning utan signalering?
+		a. Den får bara användas vid banavsyning, tillfällig begäran från polis/räddningstjänst, beslut om särskild uppmärksamhet eller annat plötsligt behov.
+		b. Infrastrukturförvaltaren ska snarast signalera nedsättningen, om den inte väntas upphöra innan signalering kan ordnas.
+		c. Den omfattar hela driftplatsen/driftplatsdelen; på linjen i H/E2/E3/R hela bevakningssträckan och alla spår; i M den angivna sträckan mellan driftplatser/linjeplatser, vid behov utsträckt till nästa plats.
+	23. Vad ska tågklareraren kontrollera innan körtillstånd ges till en nedsättningssträcka utan signalering?
+		a. Föraren ska ha bekräftat att ordern är uppfattad och rätt hastighet inmatad i tågskyddssystemet. Tågklareraren ska använda spärråtgärder som hindrar körtillstånd tills dess.
+		b. Efter att den ordergivna färden förts in på sträckan ska spärråtgärder åter hindra körtillstånd till andra tåg. Motsvarande rutiner gäller spärrfärd; föraren bekräftar hastighetsinmatning till tillsyningsmannen.
+	24. Vilka särskilda villkor gäller för halvutrustad hastighetsnedsättning?
+		a. Den får användas om sträckan är högst 800 meter, vid plötsligt behov tills helutrustad nedsättning ordnats, eller vid nedsättning för en arbetsplats som flyttas eller ändras.
+	25. När får signalerad hastighetsnedsättning inom ATC-område sakna ATC-baliser?
+		a. När banans hastighet eller aktuell tågfärdväg är högst 40 km/tim, eller när nedsättningen bara gäller en viss tågkategori och infrastrukturförvaltaren beslutat att använda den lösningen.
+	26. Hur ska punktnedsättning för specialtransport hanteras om platsen är svår att identifiera?
+		a. Om föraren eller tillsyningsmannen inte lätt kan hitta platsen ska järnvägsföretaget se till att en person medföljer som kan hjälpa till. Detsamma gäller om antalet punktnedsättningar är för stort för säker tillämpning.
+	27. När ges order om felaktig huvudsignal/försignal, riktningssignal eller balisfel?
+		a. Huvudsignal/försignal: när huvudsignal inte tydligt kan visa stopp, fristående försignal inte tydligt kan visa vänta stopp eller inbyggd försignal med skylten ”försignalering” är felaktig.
+		b. Riktningssignal/försignal: när den är släckt fast den ska lysa eller lyser fast den ska vara släckt.
+		c. Balisinformationsfel: efter att två färder i följd rapporterat felet, på berört spår och endast om felet lett till 80-övervakning. Balisöverensstämmelsefel: endast i felriktningen och om felet lett till nödbromsning.
+	28. Vilka särskilda begränsningar finns för körplanen vid spärrfärd med hjälpfordon?
+		a. Den får inte ange en preciserad position för det hjälpbehövande tåget.
+		b. I H anges bara angränsande driftplatser. I M får platsen också beskrivas med angränsande linjeplatser; om tåget helt är på obevakad driftplats eller inom linjeplatsens växlar/plattform får platsens namn anges.
+	29. Vad är ett tillståndsmeddelande och var finns reglerna för det?
+		a. Ett meddelande från tågklareraren som inte är nödmeddelande, säkerhetsorder eller informationsmeddelande men som ger ett enligt reglerna krävt medgivande eller tillstånd.
+		b. Förfarandet och eventuella dokumentationskrav finns i modulen för den aktuella trafikverksamheten.
+	30. Vilka krav gäller för säkerhetsmeddelanden från en trafikverksamhet?
+		a. Följ i första hand reglerna för den aktuella verksamheten. Meddelande från tågförare ska innehålla tågnummer och ordertypens särskilda uppgifter.
+		b. Trafikplatser anges i den ordning tåget framförs.
+	31. Vad ska ett informationsmeddelande innehålla och hur bekräftas det?
+		a. Det lämnar information om trafikverksamhet eller teknisk status hos fordon/infrastruktur; det kan gå i båda riktningarna mellan förare/tillsyningsman och tågklarerare.
+		b. Parterna identifierar sig; meddelandet hålls kort och anger plats. Mottagaren repeterar väsentliga uppgifter och avsändaren bekräftar eller rättar.
+	32. När får tågklareraren lämna utdrag ur körplan och vilka uppgifter ska ingå?
+		a. Om en förare på sträcka i E2, E3, H eller R inte kan få en fullständig körplan.
+		b. Utdraget ska ange tågnummer, datum, avgångstid och utgångs-/slutdriftplats, mellanliggande driftplatser med trafikutbyte och hastighetsbegränsning till följd av specialtransport. Alternativa färdvägar ska göras entydiga med flera driftplatser.
+	33. Vad ska föraren göra om tåget saknar tågorder med körplan?
+		a. Kontakta tågklareraren. Innan tåget fortsätter ska föraren ha delgetts en tågorder med körplan; tågklarerarens övriga hantering följer infrastrukturförvaltarens säkerhetsbestämmelser.
+	34. Vad gör tågklareraren när en tågorders giltighetstid riskerar att gå ut?
+		a. Försöker först ta ut och delge en ny order. Om det inte går stäms giltiga order och uppgifter om specialtransport av med föraren; därefter anges att den gamla ordern gäller till en bestämd tid.
+		b. Om en ny order inte kan tas ut, stäms de giltiga uppgifterna i den gamla ordern av och föraren orderges att köra utan giltig tågorder till en angiven plats där en ny kan skaffas.
+		c. I båda fallen delges uppgifter/order som gäller men saknas på förarens tågorder.

@@ -1,7 +1,7 @@
 # TTJ Android app
 
 Native Android WebView app for the offline TTJ self-test. It bundles the study
-UI, catalog, and question banks for all 34 modules, including **Situationer**; no website or network
+UI, catalog, and question banks for all 35 modules, including **ATC** and **Situationer**; no website or network
 connection is needed at runtime. Question progress is saved separately per module.
 
 ## Build

@@ -36,6 +36,7 @@ class QuizQuestion:
     number: int
     prompt: str
     answer: str
+    image: str | None = None
 
 
 def load_catalog() -> list[TTJModule]:
@@ -73,6 +74,7 @@ def load_questions(module: TTJModule) -> list[QuizQuestion]:
         raise OSError(f"Kunde inte läsa frågefilen {module_path.name}: {error}") from error
 
     answer_pattern = re.compile(r"^([a-z])\.\s+(.+?)\s*$", re.IGNORECASE)
+    image_pattern = re.compile(r"^\[image:\s*([a-z0-9_.-]+)\|([^]]+)\]\s*$", re.IGNORECASE)
     records: list[QuizQuestion] = []
     current: dict[str, object] | None = None
 
@@ -91,6 +93,7 @@ def load_questions(module: TTJModule) -> list[QuizQuestion]:
                 number=int(current["number"]),
                 prompt=str(current["prompt"]),
                 answer=" • ".join(rendered),
+                image=current.get("image"),
             )
         )
 
@@ -108,9 +111,15 @@ def load_questions(module: TTJModule) -> list[QuizQuestion]:
                 "indent_width": indent_width,
                 "answers": [],
                 "current_answer": None,
+                "image": None,
             }
             continue
         if current is None or not content:
+            continue
+
+        image_match = image_pattern.match(content)
+        if image_match and indent_width > int(current["indent_width"]):
+            current["image"] = image_match.group(1)
             continue
 
         answer_match = answer_pattern.match(content)
@@ -499,6 +508,11 @@ class QuizApp:
             question_row, text="", wraplength=820, justify="left", style="Question.TLabel",
         )
         self.question_label.pack(side="left", anchor="w", fill="x", expand=True)
+        self.question_image_label = tk.Label(
+            self.card, bg=self.COLORS["white"], bd=0,
+        )
+        self.question_image_label.pack_forget()
+        self.question_image: tk.PhotoImage | None = None
         self.answer_hint = ttk.Label(
             self.card, text="Ta en stund och formulera ditt svar innan du visar facit.",
             wraplength=880, justify="left", style="Meta.TLabel",
@@ -542,6 +556,8 @@ class QuizApp:
         ).pack(anchor="w", pady=(16, 0))
 
     def _filter_modules(self, *_args: object) -> None:
+        if not hasattr(self, "module_list"):
+            return
         search_text = self.search_var.get().strip()
         query = "" if search_text == self.search_placeholder else search_text.casefold()
         for child in self.module_list.winfo_children():
@@ -761,6 +777,24 @@ class QuizApp:
         self.progress_bar.configure(maximum=len(self.questions), value=self.position + 1)
         self.question_label.config(text=question.prompt)
         self.answer_label.config(text=question.answer)
+        self.question_image_label.pack_forget()
+        self.question_image = None
+        if question.image:
+            image_path = RESOURCE_DIR / "images" / question.image
+            try:
+                if not re.fullmatch(r"[a-z0-9_.-]+", question.image):
+                    raise OSError("Ogiltigt bildnamn")
+                source_image = tk.PhotoImage(file=str(image_path))
+                self.question_image = source_image.subsample(2, 2)
+                self.question_image_label.configure(image=self.question_image)
+                self.question_image_label.pack(
+                    fill="x", pady=(18, 0), before=self.answer_hint,
+                )
+            except (OSError, tk.TclError):
+                self.question_image_label.configure(image="", text=f"Bild kunde inte läsas: {question.image}")
+                self.question_image_label.pack(
+                    fill="x", pady=(18, 0), before=self.answer_hint,
+                )
         self.answer_frame.pack_forget()
         self.answer_visible = False
         self.show_answer_button.config(text="Visa svar")

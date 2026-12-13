@@ -25,11 +25,12 @@ class CatalogTests(unittest.TestCase):
     def test_project_catalog_has_all_expected_modules(self):
         modules = ttj_quiz.load_catalog()
 
-        self.assertEqual(len(modules), 34)
-        self.assertEqual(sum(module.question_count for module in modules), 652)
+        self.assertEqual(len(modules), 35)
+        self.assertEqual(sum(module.question_count for module in modules), 701)
         self.assertEqual(next(m.question_count for m in modules if m.id == "01-termer"), 69)
         self.assertEqual(next(m.question_count for m in modules if m.id == "08hm-tagfard-system-h-m"), 223)
         self.assertEqual(next(m.question_count for m in modules if m.id == "situationer"), 20)
+        self.assertEqual(next(m.question_count for m in modules if m.id == "atc"), 49)
         self.assertEqual(modules[-1].id, "situationer")
         self.assertEqual(len({module.id for module in modules}), len(modules))
         for module in modules:
@@ -45,8 +46,19 @@ class CatalogTests(unittest.TestCase):
                 self.assertTrue(all(question.prompt for question in questions))
                 self.assertTrue(all(question.answer for question in questions))
 
+    def test_atc_question_images_exist_in_gui_resource_directory(self):
+        module = next(item for item in ttj_quiz.load_catalog() if item.id == "atc")
+        questions = ttj_quiz.load_questions(module)
+
+        image_names = [question.image for question in questions if question.image]
+
+        self.assertEqual(len(image_names), 6)
+        for image_name in image_names:
+            with self.subTest(image=image_name):
+                self.assertTrue((ttj_quiz.RESOURCE_DIR / "images" / image_name).is_file())
+
     def test_question_banks_match_all_app_copies(self):
-        for module_id in ("01-termer", "08hm-tagfard-system-h-m", "situationer"):
+        for module_id in ("01-termer", "08hm-tagfard-system-h-m", "atc", "situationer"):
             source = ttj_quiz.MODULES_DIR / f"{module_id}.txt"
             app_copies = (
                 PROJECT_ROOT / "ttj-android-app" / "modules" / f"{module_id}.txt",
@@ -145,6 +157,18 @@ class QuestionParserTests(unittest.TestCase):
                 questions = ttj_quiz.load_questions(module)
 
         self.assertEqual(questions[0].answer, "Answer")
+
+    def test_parses_optional_question_image(self):
+        module = make_module()
+        text = "1. Which panel is shown?\n    [image: atc-panel.png|ATC panel]\n    a. The test panel\n"
+        with tempfile.TemporaryDirectory() as directory:
+            modules_dir = Path(directory) / "modules"
+            modules_dir.mkdir()
+            (modules_dir / "images").mkdir()
+            patch_modules = self.write_questions(directory, module, text)
+            with patch_modules:
+                questions = ttj_quiz.load_questions(module)
+        self.assertEqual(questions[0].image, "atc-panel.png")
 
     def test_rejects_question_without_answer(self):
         module = make_module()

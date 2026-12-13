@@ -51,7 +51,7 @@ De ordinarie modulmapparna innehåller en PDF, extraherad text och `fragor-svar.
 | `20-sidospar` | 20 – Sidospår | 10 |
 | `22-trafikverksamheter-system-r` | 22 – Trafikverksamheter, system R | 10 |
 
-Totalt finns **652 frågor** i 34 moduler: 223 i modul 8HM, 20 i Situationer och 409 i övriga moduler. Modul 1 har utökats med frågor som täcker fler centrala termer. De tre ursprungliga samlingsfilerna finns bevarade i `_gemensamt\originala-samlingsfiler`.
+Totalt finns **701 frågor** i 35 moduler: 223 i modul 8HM, 49 i ATC, 20 i Situationer och 409 i övriga moduler. Modul 1 har utökats med frågor som täcker fler centrala termer. De tre ursprungliga samlingsfilerna finns bevarade i `_gemensamt\originala-samlingsfiler`.
 
 ## Viktigt om källor
 

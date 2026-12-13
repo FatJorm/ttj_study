@@ -1,0 +1,106 @@
+ATC – frågor och svar
+Frågorna bygger på ATC-grundmaterialet, Trafikverkets ATC-handbok TRVINFRA 90001, ATC-övningshäften, bromsprocenttabeller, linjeboksmaterial samt ERTMS/ETCS-STM och system R. Källorna har olika datum och status. Kontrollera alltid trafikregler och handhavande mot aktuell TTJ, linjebok och järnvägsföretagets säkerhetsbestämmelser.
+1. Vilka uppgifter ska ställas in eller väljas för ATC?
+    a. Fordonssättets största tillåtna hastighet, längd, bromstillsättningstid och retardationsförmåga. Tågegenskapskod och procentuellt hastighetsöverskridande ställs också in när de är tillämpliga. För konventionell ATC matas bromsförmågan in som retardation och tillsättningstid, inte som bromsprocent direkt.
+2. Hur många baliser finns det i en balisgrupp?
+    a. Minst två och högst fem baliser. Minst två behövs för att ATC ska kunna avgöra i vilken riktning gruppen gäller.
+3. Vad kallas det när ATC har genomfört sitt starttest, och hur syns det på panelen?
+    a. ATC är tillslagen men ännu inte verksam. Lamporna för höjning (blinkande grönt) och inmatning (blinkande rött) blinkar.
+4. Vilka tågegenskapskoder används enligt ATC-handboken?
+    a. 298 är normalinställningen. 258 är Stax D-inställningen. Särskild tågegenskapskod används när den är angiven för fordonssättet.
+5. Hur kontrollerar man vilken tågegenskapskod som är inställd?
+    a. Ställ hundratalssiffran på retardationstumhjulen på 2–9 utan att trycka på någon knapp. Koden visas i huvudindikatorn. Återställ vredet enligt fordonets instruktioner.
+6. Vad kallas det när starttestet är klart och tågdata har matats in, och hur visas det?
+    a. ATC är verksam. Höjningslampan lyser med fast sken och ATC övervakar initialt 40 km/h tills ett signalbesked läses.
+7. Höjningslampan börjar blinka efter 100 meters körning. När får den kvitteras?
+    a. Normalt utanför ATC-område när en hastighetstavla med besked över 40 km/h passeras. Inom ATC-område ska 40-övervakningen normalt inte kvitteras; följ aktuell TTJ och särskilda regler för system M.
+8. Vilka övervakningsgrader finns och vad övervakas i respektive grad?
+    a. Tågövervakning: inställd takhastighet. Delövervakning: takhastigheten och hastighetsbeskedet från signalens baliser. Fullständig övervakning: takhastigheten och det aktuella hastighetsbeskedet från baliser.
+9. Hur stor överhastighet kan uppstå innan ATC ingriper med broms?
+    a. Upp till 4 km/h över beskedet ger ingen reaktion. Vid 5–9 km/h varnar ATC. Vid 10 km/h utlöses systembroms och vid minst 15 km/h systemnödbroms.
+10. Vad betyder bokstäverna L, A, P och H i ATC-indikeringen?
+    a. L betyder att ett ännu lägre besked finns längre fram. A betyder annan målpunkt. P betyder preliminär försignalering. H betyder hinder vid en ATC-övervakad vägskyddsanläggning.
+11. Vad kan vara målpunkt för en A-bortflyttning?
+    a. En plats efter nästa signal, vanligtvis den första huvudspårsskiljande motväxeln. Om målpunkten ligger någon annanstans kan den markeras med en målpunkttavla.
+12. Vad kan vara målpunkt för en P-bortflyttning?
+    a. En huvudsignal längre bort än nästa signal. Beskedet kan avse en signal upp till 10,5 km bort.
+13. Vad kallas det gemensamt när ATC-beskedets målpunkt har flyttats från den närmaste signalen?
+    a. Bortflyttad målpunkt. A anger annan målpunkt än signal, medan P anger preliminär försignalering mot en signal längre bort.
+14. Vad är målhastigheten vid indikeringen 4H?
+    a. Målhastigheten är 0 km/h. H anger att hinder kan finnas vid vägskyddsanläggningen.
+15. Vad är frisläppningshastigheten vid 4H?
+    a. 40 km/h. Andra frisläppningshastigheter kan förekomma, så följ det aktuella beskedet.
+16. Hur långt kan ATC vara i växlingsläge?
+    a. Högst 900 meter sammanlagt, inklusive riktningsbyten. Växlingsläget kan förlängas med en ny tryckning på växlingsknappen.
+17. Efter hur många meter varnas föraren om att växlingsläget är på väg att avslutas?
+    a. Efter 850 meter. Om växlingsläget inte förlängs lämnar ATC det efter ytterligare 50 meter.
+18. I växlingsläge, vid vilka stoppsignaler ingriper ATC med systemnödbroms?
+    a. ATC övervakar då 40 km/h och stoppbesked från huvudsignalernas baliser påverkar inte ATC-utrustningen. När växlingsläget upphör återgår övervakningen. Nödvändigt tillstånd för färden krävs fortfarande enligt gällande regler.
+19. Hur påverkas mottagen försignalinformation om tåget stannar?
+    a. Om tåget stannar mellan för- och huvudsignal ändrar ATC informationen till ”vänta stopp”, oavsett det ursprungliga beskedet.
+20. Vad är ATC-systemets huvuduppgift?
+    a. ATC tar emot signal- och hastighetsinformation, övervakar hastigheten och kan varna eller begära bromsning. Det ersätter inte förarens ansvar för tågets säkra framförande.
+21. Hur överförs information från banan till ATC-utrustningen ombord?
+    a. Balisgrupper sänder ATC-information när fordonets antenn passerar. Informationen överförs till ATC-utrustningens datordel för bearbetning.
+22. Vilka tre huvudtyper av baliser beskrivs i ATC-handboken?
+    a. Styrbara baliser kan ändra information, fast kodade baliser sänder fast information och markörbaliser markerar närvaro av en informationspunkt och kan hjälpa till med riktningsbestämning.
+23. Hur får en balis den energi som behövs för att sända information?
+    a. ATC-antennen sänder energi till balisen när fordonet passerar. Balisen behöver därför ingen stationär strömförsörjning.
+24. Vad kännetecknar ett ATC-område jämfört med ett område utan ATC?
+    a. I ett ATC-område finns baliser vid relevanta signaler och hastighetstavlor. Ett område utan ATC kännetecknas normalt av att baliser saknas.
+25. Vad är ett ATC-arbetsområde?
+    a. En del av ett ATC-område där fordonsutrustningen inte ska behandla den ATC-information som tas emot från baliserna. Gränserna markeras särskilt.
+26. Vilka delar ingår vanligtvis i fordonets ATC-utrustning?
+    a. ATC-panel, hastighetsgivare, ATC-antenn och datordel, med anslutningar till fordonets el- och bromssystem.
+27. Vilka tre hastighetsminnen använder ATC?
+    a. Förarens inställda takhastighet, hastighetsbesked från huvudsignalbaliser och hastighetsbesked från hastighetstavlebaliser.
+28. Hur väljer ATC vilket hastighetsbesked som ska gälla?
+    a. ATC jämför de hastigheter som finns tillgängliga i hastighetsminnena och visar den lägsta som gäller.
+29. Hur används bromsprocent och tåglängd vid inmatning i konventionell ATC?
+    a. Enligt TDOK 2024:0179 matas tågsättets retardation och bromstillsättningstid in i ATC. Bromsprocent och tåglängd översätts till dessa värden enligt tillämpliga tabeller.
+30. Hur skiljer sig bromsförmågeuppgifterna som matas in i ATC från ETCS?
+    a. I konventionell ATC matas retardation och bromstillsättningstid in. I ETCS och ETCS-STM matas tillgänglig bromsprocent och tåglängd in, som systemet använder för att beräkna bromskurvor.
+31. Vad har STM för roll när ett ETCS-utrustat fordon kör på en ATC-bana?
+    a. STM översätter information från det nationella ATC-systemet så att ETCS-utrustningen kan hantera ATC-banan. ETCS presenterar samtidigt information i sin förarpanel.
+32. Vad är RATC i system R?
+    a. En radioförsedd variant av ATC som rapporterar tågets position via radio till en radioblockcentral när tåget passerar en balisgrupp.
+33. Vad innebär procentuellt hastighetsöverskridande i ATC?
+    a. För vissa hastighetsbegränsningar kan ett angivet fordonssätt få ett högre hastighetsbesked. Tillåtet värde beror på sträckan och fordonssättet och framgår av linjeboken.
+34. Vad gör ATC när den får information om en kommande hastighetssänkning?
+    a. ATC beräknar varnings- och bromskurvor utifrån målhastighet, avstånd och de inmatade uppgifterna om fordonssättet.
+35. Vilka varningsintervall anges i ATC-grundmaterialet före ett bromsingrepp?
+    a. Vid konstant hastighet anges ungefär 13 sekunder till ingrepp vid förblinkintervallet, 8 sekunder vid huvudblinkintervallet och 3 sekunder vid tonintervallet.
+36. Vad är skillnaden mellan en helutrustad och en halvutrustad hastighetsnedsättning?
+    a. Vid en helutrustad nedsättning finns baliser vid förvarning eller orientering samt vid nedsättningens början och slut. Vid en halvutrustad nedsättning finns bara baliser vid förvarnings- eller orienteringstavlan.
+37. Vad menas med ett balisinformationsfel respektive ett balisöverensstämmelsefel?
+    a. Balisinformationsfel innebär fel eller bortfall i överförd balisinformation. Balisöverensstämmelsefel innebär att ATC visar ett mer restriktivt besked än den yttre signaleringen.
+38. Varför kan ATC sakna en uppdatering om en signal har ändrats efter att tåget passerat en balisgrupp?
+    a. ATC får normalt ny signalinformation när antennen passerar en balisgrupp. Repeterbaliser kan ge en senare uppdatering innan nästa huvudsignal.
+39. Varför är tåglängd en viktig uppgift för ATC?
+    a. ATC behöver kunna avgöra när hela fordonssättet har passerat en punkt där hastigheten får höjas.
+40. Vad kontrollerar en retardationskontroll med ATC i princip?
+    a. Den jämför tågets uppmätta retardation med den retardation som matats in. Funktionen ersätter inte övriga bromsprov eller gällande rutiner.
+41. Hur används bromsprocenttabellerna i förhållande till ATC?
+    a. Tabellen som anvisas för den aktuella sträckan används för att fastställa tillåten hastighet med hänsyn till tågsättets bromsförmåga. Anvisningen finns i underlaget till linjeboken.
+42. Vilken viktig skillnad beskriver materialet mellan ATC och ETCS när signalinformation ändras?
+    a. ATC får normalt ny information vid passage av en balisgrupp. ETCS kan uppdatera information via sin radioförbindelse utan att fordonet först passerar en ny balisgrupp.
+43. Vad visar förindikatorn respektive huvudindikatorn?
+    a. Förindikatorn visar ett kommande besked i förväg. Huvudindikatorn visar det aktuella hastighetsbesked som ATC övervakar.
+44. Vilken indikator visar försignaleringen i den här ATC-panelen?
+    [image: atc-forindikator.png|En förenklad ATC-panel med förindikatorn och huvudindikatorn]
+    a. Förindikatorn är den övre indikatorn till vänster. Den visar kommande besked innan det ska gälla.
+45. Vilka överhastighetsgränser visas i diagrammet?
+    [image: atc-overhastighet.png|Diagram över ATC:s överhastighetsnivåer]
+    a. Ingen reaktion upp till 4 km/h över beskedet, varning vid 5–9 km/h, systembroms vid 10 km/h och systemnödbroms vid minst 15 km/h.
+46. Hur långt får växlingsläget vara aktiverat?
+    [image: atc-vaxlingslage.png|Diagram som visar 850 meter och den maximala sträckan 900 meter i växlingsläge]
+    a. Högst 900 meter sammanlagt. Vid 850 meter varnar ATC för att läget snart avslutas; läget kan förlängas med en ny knapptryckning.
+47. Vad betyder indikeringen i diagrammet med bokstaven A?
+    [image: atc-a-bortflyttning.png|Förenklad ATC-indikering med A-bortflyttning mot en annan målpunkt]
+    a. Målpunkten är flyttad till en annan punkt än nästa signal, normalt första huvudspårsskiljande motväxeln efter nästa signal.
+48. Vad betyder indikeringen i diagrammet med bokstaven P?
+    [image: atc-p-bortflyttning.png|Förenklad ATC-indikering med P-bortflyttning mot en längre huvudsignal]
+    a. P betyder preliminär försignalering mot en huvudsignal längre bort. Beskedet kan avse en signal upp till 10,5 km bort.
+49. Vilken målhastighet och frisläppningshastighet visas av indikeringen 4H?
+    [image: atc-4h.png|Förenklad ATC-indikering 4H]
+    a. Målhastigheten är 0 km/h och frisläppningshastigheten är 40 km/h. H betyder hinder vid en ATC-övervakad vägskyddsanläggning.

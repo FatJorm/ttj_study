@@ -8,6 +8,11 @@ question_files = [
     (str(question_file), "modules")
     for question_file in module_dir.glob("*.txt")
 ]
+image_dir = project_dir / "ttj_study-pwa" / "images"
+image_files = [
+    (str(image_file), "images")
+    for image_file in image_dir.glob("*.png")
+]
 
 a = Analysis(
     [str(project_dir / "ttj_quiz.py")],
@@ -16,6 +21,7 @@ a = Analysis(
     datas=[
         (str(project_dir / "ttj_study-pwa" / "modules.json"), "."),
         *question_files,
+        *image_files,
     ],
     hiddenimports=[],
     hookspath=[],

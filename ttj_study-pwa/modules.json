@@ -265,6 +265,14 @@
       "questionCount": 10
     },
     {
+      "id": "atc",
+      "code": "ATC",
+      "title": "ATC",
+      "subtitle": "ATC-systemet, panelen och övervakningen",
+      "file": "./modules/atc.txt",
+      "questionCount": 49
+    },
+    {
       "id": "situationer",
       "code": "SIT",
       "title": "Situationer",

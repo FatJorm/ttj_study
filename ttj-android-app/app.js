@@ -16,6 +16,7 @@ const elements = {
   question: document.querySelector("#question-label"),
   answerPanel: document.querySelector("#answer-panel"),
   answer: document.querySelector("#answer-text"),
+  questionImage: document.querySelector("#question-image"),
   revealButton: document.querySelector("#reveal-button"),
   revealLabel: document.querySelector("#reveal-label"),
   previous: document.querySelector("#previous-button"),
@@ -92,6 +93,7 @@ function parseQuestionFile(text, moduleTitle) {
       number: current.number,
       prompt: current.prompt,
       answer: answers.join(" • "),
+      image: current.image,
       moduleId: moduleTitle.id,
       moduleCode: moduleTitle.code,
     });
@@ -111,10 +113,17 @@ function parseQuestionFile(text, moduleTitle) {
         indentWidth,
         answers: [],
         currentAnswer: null,
+        image: null,
       };
       continue;
     }
     if (!current || !content) continue;
+
+    const imageMatch = content.match(/^\[image:\s*([a-z0-9_.-]+)\|([^\]]+)\]\s*$/i);
+    if (imageMatch && indentWidth > current.indentWidth) {
+      current.image = { file: imageMatch[1], alt: imageMatch[2].trim() };
+      continue;
+    }
 
     const answerMatch = content.match(/^([a-z])\.\s+(.+?)\s*$/i);
     const answerIndent = current.indentWidth + 4;
@@ -265,6 +274,15 @@ function renderQuestion() {
   elements.questionNumber.textContent = `FRÅGA ${String(question.number).padStart(3, "0")}`;
   elements.question.textContent = question.prompt;
   elements.answer.textContent = question.answer;
+  if (question.image) {
+    elements.questionImage.hidden = false;
+    elements.questionImage.src = `./images/${question.image.file}`;
+    elements.questionImage.alt = question.image.alt;
+  } else {
+    elements.questionImage.hidden = true;
+    elements.questionImage.removeAttribute("src");
+    elements.questionImage.alt = "";
+  }
   elements.answerPanel.hidden = true;
   elements.revealButton.setAttribute("aria-expanded", "false");
   elements.revealLabel.textContent = "Visa svar";

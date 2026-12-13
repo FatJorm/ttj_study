@@ -306,6 +306,20 @@ h1 {
 }
 .question-heading .question-text { flex: 1; min-width: 0; }
 
+.question-image {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  max-height: 150px;
+  height: auto;
+  margin: 18px auto 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  object-fit: contain;
+}
+.question-image[hidden] { display: none; }
+
 .think-prompt {
   margin: 17px 0 0;
   color: var(--muted);

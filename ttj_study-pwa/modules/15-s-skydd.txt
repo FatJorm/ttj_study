@@ -1,23 +1,76 @@
-Modul 15 – S-skydd – system H, M och S – giltig från 1 juni 2025
+Modul 15 ? S-skydd ? system H, M och S
+Giltig fr?n 1 juni 2025.
 
-1. När används S-skydd?
-	a. För arbete i en signalanläggning som kan utföras utan att spåret stängs. S-skydd förekommer inte i system E2 eller E3.
-2. Vilka objekt kan omfattas på en driftplats respektive bevakningssträcka?
-	a. På driftplats: huvudsignal, dvärgsignal, växel eller vägskyddsanläggning.
-	b. På bevakningssträcka: fristående försignal eller vägskyddsanläggning.
-3. Vad ska arbetsplanen beskriva?
-	a. Berörd driftplats eller bevakningssträcka och spår, berörda signaler, växlar och vägskyddsanläggningar samt start- och sluttid.
-	b. Planen anger även skyddsåtgärder, ordergivning, kontroller före avslut och eventuell ställverksvakt.
-4. Vem ansvarar för trafiksäkerhetsåtgärderna?
-	a. Spårentreprenören utser en tillsyningsman med kännedom om berörda anläggningar. Tillsyningsmannen ansvarar för åtgärder och kontakt med tågklareraren.
-5. Vilka skyddsåtgärder kan tågklareraren utföra på tillsyningsmannens uppmaning?
-	a. Exempelvis lokalfrigivning av växel, spärrning av växel i avvisande läge, spåravsnitt, huvudsignal eller dvärgsignal, samt andra åtgärder som infrastrukturförvaltaren fastställt.
-6. Kan S-skydd finnas samtidigt med annan trafikverksamhet?
-	a. Ja, området kan helt eller delvis vara upplåtet för andra trafikverksamheter. Tågklareraren ska dock kontrollera att berörda tåg eller spärrfärder hinner få nödvändig order innan de når anläggningen.
-7. Hur går startförfarandet till?
-	a. Tillsyningsmannen begär starttillstånd, anger vilka skyddsåtgärder och vilken ordergivning som behövs, och upplyser om eventuell ställverksvakt.
-	b. Tågklareraren repeterar anvisningarna, utför skyddsåtgärderna, ger och dokumenterar starttillståndet; tillsyningsmannen repeterar och dokumenterar det.
-8. Vad gäller under arbetet?
-	a. Tillsyningsmannen utför de egna skyddsåtgärderna. Tågklareraren orderger tåg och spärrfärder när det behövs på grund av felaktiga huvudsignaler, fristående försignaler eller vägskydd.
-9. Vad ska vara återställt innan S-skyddet avslutas?
-	a. Planerade kontroller och besiktningar ska vara utförda, egna skyddsåtgärder upphävda och vägskydd återställt. Tillsyningsmannen anmäler avslut; tågklareraren häver sina skyddsåtgärder och båda dokumenterar tiden.
+1. N?r anv?nds S-skydd och i vilka system f?rekommer det?
+	a. N?r arbete i signalanl?ggning kan utf?ras utan att sp?ret st?ngs.
+	b. S-skydd anv?nds inte i system E2 eller E3.
+2. Vilka objekt kan omfattas p? driftplats respektive bevakningsstr?cka?
+	a. Driftplats: en eller flera huvudsignaler, dv?rgsignaler, v?xlar eller v?gskyddsanl?ggningar.
+	b. Bevakningsstr?cka: frist?ende f?rsignal eller v?gskyddsanl?ggning.
+	c. Objekt identifieras med beteckning och driftplats/bevakningsstr?cka.
+3. Vilka uppgifter ska arbetsplanen ange?
+	a. Ber?rd driftplats/bevakningsstr?cka och sp?r, signaler/v?xlar/v?gskydd, start- och sluttid.
+	b. ?ven tillsyningsmannens skydd, ?tg?rder vid v?gskydd, kontroller/besiktningar f?re avslut, arbetsuppeh?ll, ordergivning, kontaktt?gklarerare och eventuell st?llverksvakt.
+4. Vem godk?nner och betecknar S-skyddet?
+	a. Sp?rentrepren?ren planerar; infrastrukturf?rvaltaren godk?nner uppgifterna och ger skyddet unik beteckning.
+5. Vem har ansvar f?r trafiks?kerhets?tg?rderna?
+	a. Sp?rentrepren?ren utser tillsyningsman, som ansvarar f?r ?tg?rder och kontakt med t?gklareraren.
+	b. Tillsyningsmannen ska ha god k?nnedom om ber?rda anl?ggningar och tillr?cklig geografisk k?nnedom.
+6. Vilka skydds?tg?rder utf?r t?gklareraren p? tillsyningsmannens uppmaning?
+	a. Orderger t?g/sp?rrf?rder vid felaktiga huvudsignaler, frist?ende f?rsignaler eller v?gskydd.
+	b. Kan lokalfrig?ra v?xel, sp?rra v?xel i avvisande l?ge, sp?rra sp?ravsnitt eller signal, eller anv?nda annan av infrastrukturf?rvaltaren fastst?lld ?tg?rd.
+7. Vad g?ller om anl?ggningen saknar m?jlighet till lokalfrigivning/sp?rrning?
+	a. Tillsyningsmannen kan f?rbjuda t?gklareraren att man?vrera signal/v?xel utan tillst?nd; t?gklareraren ansvarar f?r att f?rbudet f?ljs.
+8. Kan S-skydd finnas samtidigt med annan trafikverksamhet?
+	a. Ja, omr?det kan helt eller delvis vara uppl?tet f?r andra verksamheter.
+9. Vilka uppgifter st?ms av f?re start och vad f?r ?ndras?
+	a. Tillsyningsmannen anger beteckning, plats/sp?r, objekt och tider; t?gklareraren j?mf?r med sina uppgifter och unders?ker om skyddet kan anordnas.
+	b. Start- och sluttider f?r ?ndras genom ?verenskommelse; ?vriga uppgifter kr?ver ny planering.
+10. Vilka steg ing?r i startf?rfarandet?
+	a. Tillsyningsmannen beg?r starttillst?nd och anger beg?rda skydds?tg?rder/ordergivning samt eventuell st?llverksvakt.
+	b. T?gklareraren repeterar, kontrollerar att t?g/sp?rrf?rd hinner orderges, genomf?r ?tg?rder och ger/dokumenterar tillst?nd.
+	c. Tillsyningsmannen repeterar och dokumenterar tillst?ndet och genomf?r egna skydds?tg?rder.
+11. Vad m?ste vara s?krat innan tillst?nd ges med h?nsyn till n?rmande t?g?
+	a. T?gklareraren ska kontrollera att t?g eller sp?rrf?rd inte ?r s? n?ra att de inte s?kert hinner f? n?dv?ndig order innan anl?ggningen.
+12. Vad g?ller efter starttillst?nd?
+	a. Skydds?tg?rderna ska uppr?tth?llas utan avbrott.
+	b. T?gklareraren f?r bara man?vrera ber?rd del av anl?ggningen efter tillsyningsmannens tillst?nd.
+13. Hur f?r fordon passera signaler som ing?r i S-skydd?
+	a. T?gklareraren kan medge r?relse enligt regler f?r passage av signal i stopp f?r respektive trafikverksamhet.
+	b. Varje v?xel anses ur kontroll om inte tillsyningsmannen meddelat att den ?r l?st; vid v?xling ska tillsyningsmannen underr?ttas.
+14. N?r ska tillsyningsmannen vara n?rvarande och antr?ffbar?
+	a. N?r arbete p?g?r ska hen n?rvara om inte arbetsplanen anger ett annat beslut.
+	b. Hen ska vara antr?ffbar under hela skyddet; fr?nvaro medges endast efter ?verenskommelse vid planerat uppeh?ll angivet i planen.
+15. Hur g?r byte av tillsyningsman till?
+	a. Fr?ntr?dande ?verf?r arbetsplanens inneh?ll; b?da antecknar tid och tilltr?dande meddelar t?gklareraren sina kontaktuppgifter.
+16. Vad m?ste g?ras innan S-skydd avslutas?
+	a. Kontroller och besiktningar genomf?rs, egna skydds?tg?rder upph?vs och v?gskydd ?terst?lls.
+	b. Banan ska ?terl?mnas farbar; vid brister avslutas inte skyddet utan infrastrukturf?rvaltaren kontaktas.
+17. Vad g?ller om signalanl?ggningen avviker fr?n linjeboken efter arbete?
+	a. Tillsyningsmannen meddelar t?gklareraren, om inte infrastrukturf?rvaltaren redan meddelat ?ndringen n?r anl?ggningen ?ter tas i bruk.
+18. Hur sker avslutsanm?lan och dokumentation?
+	a. Tillsyningsmannen anm?ler skyddets beteckning och tid; t?gklareraren repeterar, h?ver sina skydd och dokumenterar.
+	b. Tillsyningsmannen dokumenterar ocks? sluttiden.
+19. Hur avslutas S-skydd p? en driftplats som ?r st?ngd?
+	a. N?r driftplatsen ?ter ?r bevakad, eller till planerad kontaktt?gklarerare enligt arbetsplanen.
+20. Hur direktplaneras S-skydd vid kort varsel?
+	a. En arbetsplan g?rs ?nd?; objekt, ber?rt sp?r och start-/sluttid best?ms i samtal med t?gklareraren.
+	b. T?gklareraren kontrollerar m?jlighet, ger unik beteckning och repeterar/dokumenterar; d?refter f?ljer ordinarie starttillst?nd.
+21. Vilka regler g?ller n?r huvudsignal provas inom S-skydd?
+	a. Signal f?r st?llas till ?k?r? under prov endast om t?gklareraren till?tit det n?r skydd inte kan uppr?tth?llas med lokalfrigivning/sp?rrning.
+	b. Om t?g/sp?rrf?rd st?r vid signal ska f?raren/tillsyningsmannen underr?ttas om att prov p?g?r och att ?k?r? inte g?ller.
+	c. Om t?g/sp?rrf?rd n?rmar sig ska provet avbrytas senast 10 minuter f?re ber?knad ankomst.
+22. Hur ?verg?r ett p?g?ende A-skydd till S-skydd?
+	a. A-skyddet avslutas; S-skyddets starttillst?nd ges omedelbart f?re A-skyddets avslutsanm?lan.
+23. Vad kr?vs f?r att en st?llverksvakt ska man?vrera anl?ggningen i H?
+	a. Tillsyningsmannen utser st?llverksvakten f?r lokal man?vrering p? driftplats och automatisk t?gv?gsl?ggning ska vara fr?nkopplad.
+	b. St?llverksvakten f?r man?vrera v?xel, signal eller v?gskydd efter tillsyningsmannens medgivande; huvudsignal kr?ver dessutom t?gklarerarens tillst?nd.
+24. Vad g?ller vid S-skydd p? obevakad driftplats i M?
+	a. Obevakad driftplats ing?r i bevakningsstr?ckan; motsvarande regler som f?r S-skydd p? bevakningsstr?cka g?ller.
+25. Hur avslutas S-skydd i M om b?da gr?nsdriftplatserna ?r st?ngda?
+	a. N?r en av driftplatserna ?ter ?r bevakad eller till planerad kontaktt?gklarerare enligt arbetsplanen.
+26. Vad g?ller f?r direktplanering i system M?
+	a. T?gklareraren ska samr?da med t?gklareraren f?r bevakningsstr?ckans gr?nsdriftplats innan arbetsplanen godk?nns.
+27. Vilka objekt f?r S-skydd omfatta i system S?
+	a. Eftersom en bana motsvarar en bevakningsstr?cka kan S-skydd bara omfatta v?gskyddsanl?ggning eller frist?ende f?rsignal.
+	b. F?rsignalen ska f?rsignalerar en infartssignal till driftplats i angr?nsande trafikeringssystem.

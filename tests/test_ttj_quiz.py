@@ -26,11 +26,11 @@ class CatalogTests(unittest.TestCase):
         modules = ttj_quiz.load_catalog()
 
         self.assertEqual(len(modules), 35)
-        self.assertEqual(sum(module.question_count for module in modules), 826)
+        self.assertEqual(sum(module.question_count for module in modules), 1142)
         self.assertEqual(next(m.question_count for m in modules if m.id == "01-termer"), 69)
         self.assertEqual(next(m.question_count for m in modules if m.id == "03-signaler-gemensamma-regler"), 17)
         self.assertEqual(next(m.question_count for m in modules if m.id == "08hm-tagfard-system-h-m"), 223)
-        self.assertEqual(next(m.question_count for m in modules if m.id == "situationer"), 61)
+        self.assertEqual(next(m.question_count for m in modules if m.id == "situationer"), 81)
         self.assertEqual(next(m.question_count for m in modules if m.id == "atc"), 49)
         self.assertEqual(modules[-1].id, "situationer")
         self.assertEqual(len({module.id for module in modules}), len(modules))
@@ -108,12 +108,12 @@ class CatalogTests(unittest.TestCase):
             with self.subTest(path=catalog_path):
                 catalog = json.loads(catalog_path.read_text(encoding="utf-8-sig"))
                 self.assertEqual(catalog["modules"][-1]["id"], "situationer")
-                self.assertEqual(catalog["modules"][-1]["questionCount"], 61)
+                self.assertEqual(catalog["modules"][-1]["questionCount"], 81)
 
     def test_situationer_signal_scenarios_cover_orders_and_stop_permission(self):
         module = next(item for item in ttj_quiz.load_catalog() if item.id == "situationer")
         questions = {question.number: question for question in ttj_quiz.load_questions(module)}
-        self.assertEqual(list(questions), list(range(1, 62)))
+        self.assertEqual(list(questions), list(range(1, 82)))
         for number, signal in {
             21: "infartssignal", 23: "mellansignal", 25: "utfartsblocksignal",
             27: "mellanblocksignal", 30: "växlingsdvärgsignal",
@@ -128,22 +128,66 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("inte i sig ett stoppassagemedgivande", questions[40].answer)
         self.assertIn("inte detta medgivande", questions[57].answer)
 
-    def test_situation_signal_image_is_available_in_all_apps(self):
+    def test_situationer_covers_10hms_shunting_special_cases(self):
         module = next(item for item in ttj_quiz.load_catalog() if item.id == "situationer")
-        question = next(q for q in ttj_quiz.load_questions(module) if q.number == 61)
-        self.assertEqual(question.image, "huvuddvargsignal-felaktig.png")
+        questions = {q.number: q for q in ttj_quiz.load_questions(module)}
+        expected_topics = {
+            62: "sidospår",
+            64: "huvudsignal",
+            67: "dvärgsignal",
+            68: "obehörigt",
+            69: "växlingsområdet",
+            71: "växlingsgränsen",
+            74: "uppsikt",
+            75: "växlingsvall",
+            76: "redskap",
+            77: "D-skydd",
+            79: "system M",
+            80: "system M",
+            81: "system S",
+        }
+        for number, topic in expected_topics.items():
+            with self.subTest(question=number):
+                self.assertIn(topic, questions[number].prompt)
+
+    def test_situation_signal_images_are_available_in_all_apps(self):
+        module = next(item for item in ttj_quiz.load_catalog() if item.id == "situationer")
+        questions = {q.number: q for q in ttj_quiz.load_questions(module)}
+        expected = {
+            "huvudsignal-stopp.png": (2, 3, 21, 22, 23, 24, 25, 26, 27, 56),
+            "huvudsignal-kor.png": (28, 40),
+            "dvargsignal-stopp.png": (30, 31),
+            "skyddsstopplykta.png": (32, 33),
+            "slutpunktsstopplykta.png": (34, 35),
+            "brosignal-stopp.png": (36, 37),
+            "brosignal-passera.png": (29,),
+            "skredvarningsstopplykta.png": (38, 39),
+            "forsignal-vanta-kor.png": (42,),
+            "riktningssignal.png": (44,),
+            "vsignal-stopp.png": (7, 52),
+            "vforsignal-passera.png": (49,),
+            "huvuddvargsignal-felaktig.png": (57, 61),
+        }
+        for image, numbers in expected.items():
+            for number in numbers:
+                with self.subTest(question=number):
+                    self.assertEqual(questions[number].image, image)
+        self.assertEqual(
+            {q.image for q in questions.values() if q.image}, set(expected)
+        )
         image_paths = (
             PROJECT_ROOT / "ttj_study-pwa" / "images",
             PROJECT_ROOT / "ttj-android-app" / "images",
             PROJECT_ROOT / "ttj-android-app-native" / "app" / "src" / "main" / "assets" / "images",
             PROJECT_ROOT / "TTJ" / "_gemensamt" / "android-pwa-kallkod" / "images",
         )
-        reference = (image_paths[0] / question.image).read_bytes()
-        self.assertTrue(reference.startswith(b"\x89PNG\r\n\x1a\n"))
-        for directory in image_paths:
-            with self.subTest(path=directory):
-                self.assertEqual((directory / question.image).read_bytes(), reference)
-                self.assertIn(question.image, (directory.parent / "sw.js").read_text(encoding="utf-8"))
+        for image in expected:
+            reference = (image_paths[0] / image).read_bytes()
+            self.assertTrue(reference.startswith(b"\x89PNG\r\n\x1a\n"))
+            for directory in image_paths:
+                with self.subTest(image=image, path=directory):
+                    self.assertEqual((directory / image).read_bytes(), reference)
+                    self.assertIn(image, (directory.parent / "sw.js").read_text(encoding="utf-8"))
 
     def test_catalog_rejects_empty_module_list(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -347,6 +391,7 @@ class NavigationTests(unittest.TestCase):
             app._next()
 
         self.assertTrue(app.picker_shown)
+        self.assertEqual(app.position, 0)
         showinfo.assert_called_once()
 
     def test_next_does_nothing_without_active_module(self):

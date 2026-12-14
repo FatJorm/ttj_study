@@ -1,28 +1,51 @@
 Modul 3M – Signaler, tillägg för system M (fil: 03m-signaler-tillagg-system-m.pdf; giltig från 1 juni 2025)
 
 	1. Hur ska signalreglerna för system M läsas?
-		a. Modul 3M är ett tillägg till både modul 3, Signaler – Gemensamma regler, och modul 3HMS, Signaler – System H, M och S.
+		a. Modul 3M kompletterar både modul 3, Signaler – Gemensamma regler, och modul 3HMS, Signaler – System H, M och S.
 	2. Var finns utfartssignaler i system M och vad reglerar de?
-		a. De finns på driftplatser vid eller strax innanför driftplatsgränsen mot linjen och reglerar rörelser ut på linjen.
-		b. Vissa driftplatser saknar utfartssignal mot system M-linje.
-	3. Hur kan växlar eller rörliga broar vid linjeplats kontrollbekräftas i system M?
+		a. De är ytterplacerade vid eller strax innanför driftplatsgränsen mot system M-linje och reglerar rörelser från driftplats ut på linjen.
+		b. Vissa driftplatser saknar utfartssignal mot system M-linje. Utfartsblocksignal förekommer vid driftplats mot system H-linje.
+	3. Hur kontrollbekräftas linjeplats i system M?
 		a. Av en linjeplatssignal eller av närmast föregående utfartssignal med linjeplatsfunktion.
 		b. Det kan också förekomma att linjeplatsens växlar inte kontrollbekräftas i någon huvudsignal.
-	4. När får en huvudljussignal passeras vid växling i system M?
-		a. På obevakad driftplats eller vid linjeplatssignal får den passeras oavsett om den visar stopp eller kör.
-		b. På bevakad driftplats får en körställning för infarts- eller mellansignal bara användas för växling när det anges i säkerhetsbestämmelser eller efter särskild överenskommelse. Utfartssignal ställs inte till kör för växling.
-	5. Vad anger S-tavlan för tågfärd på en bevakad driftplats i system M?
-		a. Den anger slutpunkten för ankommande tågs tågfärdväg. Den får passeras endast efter tågklarerarens handsignal ”körtillstånd”.
-	6. Vad gäller för S-tavla på en obevakad driftplats i system M?
-		a. Om driftplatsen är tågfärdens slutplats markerar tavlan slutpunkten och får inte passeras.
-		b. Om den obevakade driftplatsen inte är tågfärdens slutplats har tavlan ingen signalbetydelse för tågfärd.
-	7. Vad betyder tågklarerarens handsignal ”körtillstånd” för tåget?
-		a. Ett stillastående tåg får sättas igång. Säkrad rörelse gäller om tågklareraren inte angett annat; en S-tavla får passeras och närmaste huvudsignal visar kör, med angivet undantag om stoppassage har medgetts.
-		b. På driftplats utan utfartssignal eller utfartsblocksignal innebär signalen också att tåget får lämna driftplatsen.
-	8. Hur visar föraren att handsignalen ”körtillstånd” är uppfattad?
-		a. Vid behov kan föraren ge en kort tyfonton eller blinka två gånger med strålkastaren till eller från helljus.
-	9. Vad betyder tavlan ”stopp vid plankorsning” i system M?
-		a. Tåget eller spärrfärdssättet kan behöva stanna före plankorsningen innan V-signalen växlar till ”passera”.
-	10. Vad betyder växellanterninens besked ”kontrollera växelläget”?
-		a. Fordonssättet ska stannas före växeln. Den får passeras efter att man kontrollerat att växeltungorna sluter.
-		b. Växellanterninen saknar signalbetydelse för tågfärd eller spärrfärd i säkrad rörelse.
+	4. När gäller huvudljussignal och får passeras vid växling i system M?
+		a. På obevakad driftplats eller vid linjeplatssignal får huvudljussignalen passeras oavsett om den visar stopp eller kör.
+		b. På bevakad driftplats får infarts- och mellansignal som visar kör passeras vid växling endast om det anges i säkerhetsbestämmelser eller efter särskild överenskommelse. Utfartssignal ställs inte till kör för växling.
+		c. Efter passage av kör gäller reglerna som efter en dvärgsignal med ”rörelse tillåten, kontrollera växlar och hinderfrihet”.
+	5. Vilka märkskyltar och tilläggsskyltar kan förekomma på huvudsignaler i system M?
+		a. Fyrkantig gul märkskylt finns på infarts- och mellansignaler samt utfartssignaler mot system M.
+		b. Tilläggsskylt kan ange att en signal med kör kontrollbekräftar växel eller rörlig bro på linjen; den förekommer på linjeplatssignal eller utfartssignal med linjeplatsfunktion.
+	6. Vilken betydelse har S-tavlan för tågfärd på en bevakad driftplats?
+		a. Den anger tågfärdvägens slutpunkt för ett ankommande tåg och får passeras endast efter tågklarerarens handsignal ”körtillstånd”.
+		b. Föraren av genomfartståg får räkna med handsignalen när infarts- eller mellansignalen närmast före tågklarerarens expedition visar ”en grön och vit blink” eller ”en grön”.
+	7. Vad gäller för S-tavla vid tågfärd på obevakad driftplats?
+		a. Om driftplatsen är tågfärdens slutplats anger S-tavlan slutpunkten och får inte passeras.
+		b. Om driftplatsen inte är tågfärdens slutplats har tavlan ingen signalbetydelse för tågfärd.
+	8. Vad gäller för S-tavla vid spärrfärd i system M?
+		a. På bevakad driftplats får den passeras först efter tågklarerarens starttillstånd.
+		b. På obevakad driftplats som är spärrfärdens gränsplats får den passeras endast i siktrörelse; på annan obevakad driftplats saknar den signalbetydelse.
+	9. Vad innebär en S-tavla med signalbaliser?
+		a. En tilläggsskylt markerar en balisgrupp för huvudsignal; platsen är då ATC-övervakad som en huvudsignal.
+		b. Detta förekommer när tågfärdvägens slutpunkt vid S-tavlan ligger före en huvudspårsskiljande medväxel; tilläggsskylten anger signalpunktens beteckning.
+	10. Hur kan balisgruppen vid en S-tavla med signalbaliser lämna körinformation?
+		a. Om dvärgsignalen intill visar ”rörelse tillåten, fri väg” lämnas ATC-information som ger ATC-huvudbesked ”kör …” efter passagen.
+		b. Utan dvärgsignal ges den informationen när tågfärdvägens växlar ligger rätt och nästa huvudsignal visar kör; annars lämnas ATC-informationen stopp.
+	11. Vad innebär tågklarerarens handsignal ”körtillstånd”?
+		a. Ett stillastående tåg får sättas igång och säkrad rörelse gäller om tågklareraren inte angett annat. En S-tavla får passeras och närmaste huvudsignal visar kör.
+		b. Om tågklareraren har medgett passage av närmaste huvudsignal i stopp gäller inte antagandet att den visar kör. På driftplats utan utfartssignal/utfartsblocksignal innebär signalen också tillstånd att lämna driftplatsen.
+	12. Hur visar föraren att handsignalen ”körtillstånd” är uppfattad?
+		a. Vid behov ger föraren en kort tyfonton eller blinkar två gånger med strålkastaren till eller från helljus.
+		b. När tåget står stilla innebär blinkande gult sken från indikeringslampa på drivfordon eller manövervagn att signalen uppfattats.
+	13. Vad innebär orienteringstavlan ”stopp vid plankorsning” i system M?
+		a. Den kan ersätta orienteringstavla för vägskydd på huvudspår med högst 40 km/tim, cirka 300 meter före en korsning där vägskyddet startar sent.
+		b. Tåg eller spärrfärdssätt kan behöva stanna före plankorsningen tills V-signalen växlar till passera. Om normal stopplats ligger mindre än 300 meter före korsningen finns ytterligare en sådan tavla mellan stopplatsen och korsningen.
+	14. Vad visar växellanternin vid en fjäderväxel?
+		a. Skylten med vågrät pil, sedd i motväxelriktningen, anger om höger- eller vänsterläge är växelns normalläge; ”normalläge” betyder att växeln är i kontroll i normalläge.
+		b. ”Kontrollera växelläget” kräver stopp före växeln; den får passeras sedan man kontrollerat att den sluter.
+		c. Växellanterninen saknar signalbetydelse vid tågfärd eller spärrfärd i säkrad rörelse och har ingen pilskylt för avvikande sidoplacering.
+	15. När ska ljudsignalen ”fara” även användas i system M?
+		a. Om föraren inte lyckats stanna vid tågfärdvägens slutpunkt och därmed inte står hinderfritt för andra tågfärdvägar, för att särskilt uppmärksamma tågklareraren.
+	16. Vad gäller för de äldre signaleringsformer som modulen tar upp?
+		a. En innerplacerad utfartssignal kan stå innanför yttersta växeln; placeringen framgår av linjeboken.
+		b. Om signalbild ”två gröna” inte följs av en annan huvudsignal på driftplatsen gäller 40 km/tim längst till driftplatsgränsen mot linjen.
+		c. En infartssignal, mellansignal i driftplatsens infartsände eller linjeplatssignal som inte försignaleras anges i linjeboken. Föraren ska senast vid föregående orienteringstavla börja minska till högst 40 km/tim och får åter höja hastigheten när huvudsignalen tydligt visar ”kör 80, ...”.

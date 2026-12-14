@@ -1,28 +1,85 @@
 Modul 3E – Signaler (system E2 och E3; fil: 03e-signaler-system-e2-e3.pdf; giltig från 1 juni 2025)
 
-	1. Vad är en signalpunkt och vad krävs för att passera den?
-		a. Den utgör gräns för en signalsträcka. Färden behöver tekniskt körbesked eller stoppassagemedgivande för att passera.
-	2. Vad visar en signalpunktstavla för färd med respektive utan tekniskt körbesked?
-		a. Med tekniskt körbesked har tavlan ingen signalbetydelse.
+	1. Hur ska modul 3E användas tillsammans med övriga signalregler?
+		a. Den kompletterar modul 3, Signaler – Gemensamma regler, och anger signalregler för system E2 och E3.
+	2. Vad är en signalpunkt och vad krävs för att passera den?
+		a. En signalpunkt avgränsar en signalsträcka. Färden behöver tekniskt körbesked eller stoppassagemedgivande för att passera.
+	3. Vilka signalpunkter kan en signalpunktstavla markera och hur skiljer märkskyltarna sig?
+		a. Den kan markera infarts- eller mellansignalpunkt, med kvadratisk gul märkskylt, eller utfarts- eller linjesignalpunkt, med rund märkskylt.
+		b. Tavlorna kallas infartstavla, mellantavla, utfartstavla och linjetavla. Infartstavla står vid driftplatsgränsen från linjen; mellantavla kan markera gräns mellan driftplatser som angränsar utan linje.
+	4. Vad visar signalpunktstavlan med och utan tekniskt körbesked?
+		a. Med tekniskt körbesked har den ingen signalbetydelse.
 		b. Utan tekniskt körbesked betyder den stopp och får inte passeras utan stoppassagemedgivande.
-	3. Hur identifieras signalpunktstavlorna för olika signalpunkter?
-		a. Infarts- och mellantavlor har kvadratisk märkskylt; utfarts- och linjetavlor har rund märkskylt. Märkskylten visar signalpunktens beteckning.
-	4. Vilka är de två typerna av dvärgsignaler och vad är deras huvudsakliga uppgifter?
-		a. Växlingsdvärgsignaler reglerar växling och kan utgöra sido- eller frontskydd.
-		b. Medgivandedvärgsignaler sitter vid signalpunktstavla och kan vid växling upphäva dess stoppbesked samt reglera växlingsrörelser.
-	5. Vad anger ”rörelse tillåten, kontrollera växlar och hinderfrihet”?
-		a. Signalen får passeras, men den som håller uppsikt ska själv kontrollera både spåret och växlars och spårspärrars lägen.
-	6. När upphör en dvärgsignalsträckas kontroll att gälla?
-		a. Sträckan slutar vid den första av bland annat nästa dvärgsignal, signalpunktstavla, dvärgsignalsluttavla, stoppbock, växlingsgräns eller driftplatsgräns mot linjen.
-		b. Kontrollen upphör också om växlingssättet byter riktning eller stannar på sträckan.
-	7. Hur ska en släckt, otydlig eller felaktig dvärgsignal hanteras?
-		a. Vid färd utan tekniskt körbesked jämställs den med stopp.
-		b. Vid färd med tekniskt körbesked saknar den signalbetydelse. För medgivandedvärgsignal saknar sådan signalbild signalbetydelse.
-	8. Vad markerar tavlan ”gräns för växling”?
-		a. Växlingsgränsen. Växling får inte ske utanför den utan särskilt medgivande av tågklareraren; tavlan har ingen signalbetydelse vid tågfärd eller spärrfärd.
-	9. Vad visar hyttpanelens huvudbesked och förbesked?
-		a. Huvudbeskedet visar den största tillåtna hastigheten; förbeskedet visar målhastigheten vid en målpunkt längre fram.
-		b. Föraren får inte överskrida största tillåtna hastighet och ska anpassa hastigheten så att målhastigheten hålls vid målpunkten.
-	10. Vad gäller vid driftlägena ”nödstopp” och ”särskilt ansvar”?
-		a. Vid nödstopp ska föraren vara beredd på fara och vidta åtgärder för att förhindra olycka. Fortsättning efter kvitterat nödstopp kräver tillstånd enligt den angivna ETCS-samlingsblanketten.
-		b. Vid särskilt ansvar krävs muntligt körtillstånd från tågklareraren för tågfärd eller spärrfärd; därefter sker färden som siktrörelse med de villkor som gäller för färden och de restriktioner som meddelats.
+		c. Tavlans pilspets pekar ut spåret den gäller för; avvikande placering markeras inte med vanlig pilskylt.
+	5. Vad betyder en tågvägssignal vid signalpunktstavla?
+		a. Fast vitt sken anger att tågväg reserverats från tavlan med tekniskt körbesked i full övervakning.
+		b. Släckt signal saknar betydelse. I nivå 0/outrustat eller NTC/nationellt system får tavlan passeras innan tekniskt körbesked erhållits.
+	6. Vilka funktioner har växlingsdvärgsignaler och medgivandedvärgsignaler?
+		a. Växlingsdvärgsignaler reglerar växling och kan ge sido- eller frontskydd; de sitter inte invid signalpunktstavla.
+		b. Medgivandedvärgsignaler sitter invid signalpunktstavla och kan vid växling upphäva tavlans stoppbesked samt reglera växlingsrörelser.
+		c. Båda typerna visar vita sken; de kan ha olika utföranden och kan vara normalt släckta.
+	7. Vad gäller för en dvärgsignal placerad invid en medväxel eller korsningsväxel?
+		a. Den kan gälla för båda spåren som leder in i växeln. Om växelläget inte kontrolleras av signalen ska den som håller uppsikt själv kontrollera det.
+		b. Vid en signal mitt för korsningsväxel ska stopp innebära stopp före tungorna i motväxeldelen; medväxeldelen kan behöva kontrolleras separat.
+		c. Växeln är redan kontrollerad om närmast föregående signal i samma riktning gav ”rörelse tillåten, fri väg”/”hinder finns” eller färden har tekniskt körbesked.
+	8. Vad är dvärgsignalsträcka och när upphör dess kontroll?
+		a. ”Rörelse tillåten, fri väg” eller ”hinder finns” kontrollerar sträckan fram till den första av nästa dvärgsignal, signalpunktstavla, dvärgsignalsluttavla, stoppbock, växlingsgräns eller driftplatsgräns mot linjen.
+		b. Kontrollen upphör om växlingssättet byter riktning eller stannar på sträckan.
+	9. Vad betyder dvärgsignalens besked ”rörelse tillåten, fri väg” vid växling?
+		a. Signalen får passeras; växlar och spårspärrar på sträckan är kontrollerade och låsta, och sträckan är hinderfri.
+		b. Beskedet gäller bara det första fordonssättet om flera ska framföras efter varandra. Nästa fordonssätt väntar tills signalen visat stopp och därefter åter visar rörelse tillåten.
+	10. Vad betyder ”rörelse tillåten, hinder finns” respektive ”kontrollera växlar och hinderfrihet”?
+		a. ”Hinder finns” tillåter passage och anger att fordon finns på sträckan, nära anslutande spår eller att särskild försiktighet krävs. Sträckans växlar och spårspärrar är kontrollerade och låsta.
+		b. Vid ”kontrollera växlar och hinderfrihet” ska den som håller uppsikt själv kontrollera spåret, växlars och spårspärrars lägen; växlarna bortom signalen är i regel lokalfrigivna.
+		c. Även ”hinder finns” gäller bara första fordonssättet vid upprepade rörelser.
+	11. När upphäver en medgivandedvärgsignal stoppbesked från signalpunktstavla?
+		a. Vid växling upphäver ”rörelse tillåten” stopp från signalpunktstavlan intill. Vissa medgivandedvärgsignaler visar stopp genom att vara släckta.
+	12. Vad innebär dvärgsignalernas besked vid tågfärd och spärrfärd?
+		a. Med tekniskt körbesked gäller dvärgsignalens stopp inte passage utan särskilt medgivande; i full övervakning kan signalen visa lodrätt eller vara släckt och i på sikt kan den vara släckt.
+		b. Utan tekniskt körbesked har beskeden i huvudsak samma betydelse som vid växling, men medgivandedvärgsignalens tillåtelse upphäver inte signalpunktstavlans stopp för tågfärd eller spärrfärd.
+		c. Rangerbromsskyddande dvärgsignal kan visa villkorligt stopp: drivfordon får inte passera, men vagnar får passera.
+	13. Hur hanteras släckt, otydlig eller felaktig dvärgsignal?
+		a. Utan tekniskt körbesked jämställs den med stopp; med tekniskt körbesked saknar en sådan växlingsdvärgsignal signalbetydelse.
+		b. Släckt, otydlig eller felaktig medgivandedvärgsignal saknar egen signalbetydelse.
+	14. Vad anger dvärgsignalsluttavla och tavla ”gräns för växling”?
+		a. Dvärgsignalsluttavla anger dvärgsignalsträckans slutpunkt.
+		b. ”Gräns för växling” markerar gränsen utanför vilken växling kräver särskilt medgivande från tågklareraren; tavlan har ingen signalbetydelse vid tågfärd eller spärrfärd.
+	15. Var används hastighetstavlor i E2/E3 och vad anger de?
+		a. På huvudspår anger de bland annat nedsättning, ändrad banhastighet eller permanent begränsning; på sidospår anger de sträckor med lägre hastighet än 30 km/tim.
+		b. De kan upprepa besked för startande tåg eller fordonssätt från anslutande spår. Akut teknisk hastighetsnedsättning till 40 km/tim behöver inte ha tavlor men orderges.
+	16. Vad gäller för hastighetstavla med tilläggsskylt ”V” före plankorsning på sidospår?
+		a. Tavlan anger hastigheten fram till plankorsningen och står högst 100 meter före den. När fordonssättets främsta fordon nått korsningen återgår hastigheten till nivån före tavlan.
+	17. Vad visar förarpanelens huvudbesked och förbesked?
+		a. Huvudbeskedet visar största tillåtna hastighet; aktuell hastighet visas separat.
+		b. Förbeskedet visar målhastigheten vid en målpunkt längre fram. Föraren får inte överskrida största tillåtna hastighet och ska anpassa hastigheten så att målhastigheten hålls vid målpunkten.
+	18. Hur visas hastighetsöverskridande, bromsingrepp och frisläppningshastighet?
+		a. Överskriden hastighet visas orange och bromsingrepp rött.
+		b. Frisläppningshastighet är nivån under vilken systemet inte ingriper när färden närmar sig tekniskt körbeskeds slutpunkt. Föraren ska ändå kunna stanna vid slutpunkten och får inte överskrida den största tillåtna hastigheten.
+	19. Vad visar förvarning om ny systemnivå respektive nivåstatus?
+		a. Förvarning visas grått; gul blinkning anger att föraren ska kvittera informationen.
+		b. Nivåstatus visas med fast grå indikering. Färden ska normalt ha den nivå som motsvarar trafikeringssystemet den befinner sig i.
+	20. Vad innebär ETCS-driftlägena full övervakning och på sikt?
+		a. Full övervakning innebär tekniskt körbesked och säkrad rörelse för tåg- och spärrfärd; föraren följer högsta hastighet, målhastighet och målavstånd.
+		b. ”Ingång till full övervakning” innebär att hastighetsbeskedet inte gäller förrän hela fordonssättet passerat signalpunktstavlan.
+		c. På sikt innebär siktrörelse; föraren får använda hel siktfart och anpassar hastighet efter målbesked.
+	21. Vad innebär driftlägena skiftning och särskilt ansvar?
+		a. Vid skiftning kan spärrfärd efter starttillstånd framföras i siktrörelse i valfri riktning enligt tågklarerarens begränsningar; växling sker enligt växlingsreglerna inom växlingsområdet.
+		b. Vid särskilt ansvar krävs muntligt körtillstånd från tågklareraren för tågfärd eller spärrfärd; därefter sker färden som siktrörelse med hastighet enligt färdreglerna och meddelade restriktioner.
+	22. Vad betyder driftläget nödstopp och vad krävs efter kvitterat nödstopp?
+		a. Vid nödstopp ska föraren vara beredd på fara och vidta åtgärder för att förhindra olycka.
+		b. Efter kvitterat nödstopp krävs tillstånd enligt Samlingsblankett E2/E3, Avd. 02, innan färden fortsätter.
+	23. När får driftläge nödbackning användas?
+		a. Vid tågfärd får backning ske först efter tågklarerarens tillstånd enligt tågfärdsreglerna.
+		b. Vid spärrfärd får läget användas för att flytta spärrfärdssättet enligt ordinarie spärrfärdsregler.
+		c. Nödbackning medger färd motsatt riktning mot det tekniska körbeskedet; symbolen visas i E2 inom backningsområde efter stopp och i E3 när tågklareraren lagt backningstågväg.
+	24. Vad innebär indikeringen ”spåret hinderfritt”?
+		a. Föraren får kvittera den när hen kan konstatera att sträckan till närmaste signalpunkt är fri från hinder och därefter fortsätta som säkrad rörelse.
+	25. Vilka åtgärder anger övriga hyttbesked för eldrift och plankorsning?
+		a. ”Stopp före plankorsningen” innebär bromsning för att om möjligt stanna före korsningen. Indikering om skyddssektion anger när drivmotorström ska slås ifrån eller åter kopplas in.
+		b. Föraren ska ge ljudsignal ”tåg kommer” upprepade gånger när den indikeringen visas.
+		c. Indikering om övergång till annat traktionssystem anger om övergången sker automatiskt eller om föraren ska koppla om manuellt.
+	26. Vad gör föraren eller tillsyningsmannen när hyttpanelen visar bruten radiokommunikation?
+		a. Kontakta tågklareraren och meddela avbrottet. När färden har stannat får den fortsätta enligt reglerna för respektive färd.
+	27. Vad gäller för radiosignaleringstavla och orienteringstavla för radiosignalering?
+		a. Radiosignaleringstavlan anger var radiouppkopplingen ska vara utförd för färd som ska ha tekniskt körbesked efter systemgränsen.
+		b. Orienteringstavlan står på stoppavstånd före radiosignaleringstavlan. Om radiouppkoppling inte är genomförd ska föraren stanna före tavlan.

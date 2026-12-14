@@ -1,21 +1,78 @@
-Modul 13 – L-skydd – gemensamma regler för system E2, H, M och S – giltig från 1 juni 2025
+Modul 13 ? L-skydd ? system E2, H, M och S
+Giltig fr?n 1 juni 2025.
 
-1. Vad kännetecknar ett L-skydd?
-	a. Ett område på en bevakningssträcka upplåts för arbete med lätta arbetsredskap som medföljande personal snabbt kan flytta undan. Tågfärder får inte gå över arbetsplatsen.
-2. Vilket område får ett L-skydd omfatta?
-	a. Endast en bevakningssträcka eller en del av den. Arbetet ska bedrivas inom det avspärrade området.
-3. Vilka uppgifter ska finnas i arbetsplanen?
-	a. Berörd bevakningssträcka och spår, L-skyddsområdets gränspunkter samt start- och sluttid. Uppgifterna godkänns av infrastrukturförvaltaren, som också tilldelar skyddet en unik beteckning.
-4. Vem leder trafiksäkerheten inom L-skyddet?
-	a. Spårentreprenören utser en tillsyningsman som ansvarar för trafiksäkerheten och kontakten med tågklareraren och andra tillsyningsmän.
-5. Vad gäller för L-skyddets gränspunkter?
-	a. De ska vara entydigt definierade. Arbetsplanen ska ange vilket spår på bevakningssträckan som omfattas.
-6. När får L-skydd anordnas samtidigt med annan trafikverksamhet?
-	a. Inte om en tågfärd pågår inom området. Om spärrfärd berör området krävs samråd mellan tillsyningsmännen; annan trafikverksamhet kan i övrigt helt eller delvis upplåta området.
-7. Vad ska samråden och avstämningen säkerställa?
-	a. Att arbetsplanerna stämmer och att risker från andra trafikverksamheter, kontaktledning, farbarhet och vägskydd hanteras. Samrådet dokumenteras av deltagarna.
-8. Vad krävs för att L-skyddet ska få börja?
-	a. Tågklareraren ska först avspärra området. Omedelbart före start begär tillsyningsmannen starttillstånd. Finns spårledning ska den kortslutas tillfälligt enligt modulens bestämmelser.
-9. Hur avslutas L-skyddet?
-	a. Tillsyningsmannen kontrollerar att inga hinder finns kvar och anmäler avslut. Banan ska återlämnas farbar; kvarstående brister ska utredas innan skyddet kan avslutas.
-	b. Båda dokumenterar sluttiden. Tågklareraren häver avspärrningen endast om inga andra trafikverksamheter pågår inom området.
+1. Vad k?nnetecknar ett L-skydd?
+	a. Ett omr?de p? bevakningsstr?cka uppl?ts f?r arbete med l?tta arbetsredskap som medf?ljande personal snabbt kan flytta undan.
+	b. T?gf?rder f?r inte g? ?ver arbetsplatsen; sp?rrf?rd f?r f?rekomma efter samr?d.
+2. Hur stort f?r L-skyddsomr?det vara?
+	a. Endast en bevakningsstr?cka eller del av en s?dan; arbetet ska bedrivas inom det avsp?rrade omr?det.
+3. Vem planerar och godk?nner L-skyddet?
+	a. Sp?rentrepren?ren planerar i f?rv?g och g?r arbetsplan; infrastrukturf?rvaltaren godk?nner uppgifterna och ger skyddet unik beteckning.
+	b. Kortvarselsskydd kan direktplaneras enligt 5.1.
+4. Vilka uppgifter ska arbetsplanen inneh?lla?
+	a. Ber?rd bevakningsstr?cka och sp?r, gr?nspunkter samt start- och sluttid.
+	b. Eventuell kontaktt?gklarerare.
+5. Vem ?r tillsyningsman och vilket ansvar har hen?
+	a. Sp?rentrepren?ren utser tillsyningsman, som ansvarar f?r trafiks?kerheten och kontakten med t?gklarerare och andra tillsyningsm?n.
+	b. Hen ska ha tillr?cklig geografisk k?nnedom f?r att verifiera att omr?det st?mmer med arbetsplanen.
+6. Vilka krav g?ller f?r gr?nspunkter?
+	a. De ska vara entydigt definierade och arbetsplanen ska ange vilket sp?r som omfattas.
+7. Vad inneb?r skydds?tg?rden f?r ett L-skydd?
+	a. Omr?det ?r avsp?rrat av t?gklareraren; systemtill?gget anger gr?nser och eventuella kompletterande ?tg?rder.
+8. Vad kontrolleras f?re anordnande?
+	a. Tillsyningsmannen och t?gklareraren kontrollerar att arbetsplanerna har samst?mmiga uppgifter.
+9. N?r f?r L-skydd inte anordnas samtidigt med annan verksamhet?
+	a. Inte om t?gf?rd p?g?r inom L-skyddsomr?det.
+	b. Om sp?rrf?rd ber?r omr?det kr?vs samr?d med sp?rrf?rdens tillsyningsman; annan trafik kan i ?vrigt helt eller delvis uppl?ta omr?det.
+10. N?r f?r planens gr?nspunkter ?ndras?
+	a. Inte vid avst?mningen. ?ndrade gr?nspunkter kr?ver ny planering; andra godk?nda uppgifter f?r ?ndras efter ?verenskommelse.
+11. Vad ska avst?mningen inneh?lla?
+	a. Tillsyningsman l?mnar funktion, namn, telefon, skyddsbeteckning, bevakningsstr?cka/sp?r, gr?nspunkter och tider.
+	b. T?gklareraren repeterar och antecknar kontaktuppgifterna, j?mf?r planerna och kontrollerar att omr?det kan uppl?tas.
+12. Vad ska samr?den ta upp och vem dokumenterar?
+	a. Trafikverksamheters art, l?gen och sluttider, risk f?r sp?nnings?verbryggning, minskad farbarhet, v?gskydd och andra risker.
+	b. Alla deltagare dokumenterar; normalt kontaktar den senast tillkommande tillsyningsmannen ?vriga.
+13. Vilka steg kr?vs f?re starttillst?nd?
+	a. Tillsyningsmannen beg?r tillst?nd omedelbart f?re start och meddelar genomf?rda samr?d.
+	b. T?gklareraren kontrollerar att omr?det ?r fritt fr?n t?g, avsp?rrar det och dokumenterar samr?den.
+14. N?r ska sp?rledning kortslutas och i vilken ordning?
+	a. Om det finns sp?rledning ska den kortslutas tillf?lligt s? att t?gklareraren ser att tillsyningsmannen st?r p? avsp?rrat omr?de och r?tt sp?r.
+	b. Avsp?rrning ska g?ras f?rst, d?refter kortslutning, s? att den som betr?der banan ?r skyddad.
+15. Hur l?mnas och kvitteras starttillst?nd?
+	a. T?gklareraren ger och dokumenterar starttillst?nd efter avsp?rrning och eventuell kontroll av kortslutning.
+	b. Tillsyningsmannen repeterar och dokumenterar tillst?ndet och utf?r ?verenskomna ?tg?rder.
+16. Vad g?ller under ett L-skydd?
+	a. Avsp?rrningen ska uppr?tth?llas oavbrutet till avslut.
+	b. N?r arbete p?g?r ska tillsyningsmannen befinna sig vid och kunna ?verblicka arbetsplatsen; hen ska vara antr?ffbar s? l?nge skyddet ?r anordnat.
+17. Hur g?r byte av tillsyningsman till?
+	a. Fr?ntr?dande tillsyningsman informerar om arbetsplan och aktuella samr?d; tilltr?dande dokumenterar eller ?vertar dokumentationen.
+	b. B?da antecknar avl?sningstid och tilltr?dande meddelar t?gklareraren, som repeterar/antecknar namn och telefon.
+18. Hur avslutas L-skydd?
+	a. Tillsyningsmannen kontrollerar att hinder/farliga f?rem?l saknas och anm?ler avslut med tid.
+	b. T?gklareraren repeterar, dokumenterar och h?ver avsp?rrningen bara om inga andra trafikverksamheter p?g?r; b?da dokumenterar tiden.
+19. Vad g?ller om banan inte ?r farbar vid planerat avslut?
+	a. L-skyddet f?r inte avslutas; tillsyningsmannen kontaktar infrastrukturf?rvaltaren f?r besked om ?tg?rder.
+20. Hur direktplaneras L-skydd?
+	a. Tillsyningsmannen g?r arbetsplan; i samtal best?ms gr?nspunkter och start-/sluttid.
+	b. T?gklareraren unders?ker om omr?det kan uppl?tas, ger unik beteckning, repeterar och dokumenterar; tillsyningsmannen repeterar och fyller i planen.
+	c. D?refter g?ller ordinarie regler, med samr?d och starttillst?nd.
+21. Hur fungerar L-skydd inom D-skydd?
+	a. D-skyddets huvudtillsyningsman tar t?gklarerarens roll; L-skydd f?r omfatta ett eller flera D-skyddsdelomr?den och f?ljer annars ordinarie L-skyddsregler.
+22. Vilka gr?nspunkter g?ller i E2?
+	a. Intilliggande driftplatsers infartstavlor; de f?r anges med driftplatsernas namn.
+23. Vilka gr?nspunkter g?ller i H och M?
+	a. Intilliggande driftplatsers infartssignaler eller bevakningsstr?ckans linjeplatser; en linjeplats som gr?ns ing?r inte i L-skyddsomr?det.
+24. Vilka gr?nspunkter g?ller i S?
+	a. Linjeplats, huvudsignaltavla vid linjeplats utan huvudsp?r, huvudsignaltavla till gr?nsdriftplats eller infartssignal till gr?nsdriftplats.
+	b. Om linjeplats ?r gr?nspunkt ing?r den inte i skyddsomr?det.
+25. Hur avslutas L-skydd om gr?nsdriftplats ?r st?ngd?
+	a. I S g?rs avslutsanm?lan n?r gr?nsdriftplatsen ?ter ?r bevakad, eller till planerad kontaktt?gklarerare.
+	b. I M g?ller motsvarande n?r b?da gr?nsdriftplatser p? bevakningsstr?ckan ?r st?ngda.
+26. Vad g?ller f?r direktplanering i system M?
+	a. T?gklareraren ska samr?da med t?gklareraren f?r bevakningsstr?ckans gr?nsdriftplats innan arbetsplanen godk?nns.
+27. N?r f?r L-skydd efter t?g anordnas?
+	a. Endast i system M, om linjeboken inte f?rbjuder det och t?get saknar p?lok.
+	b. Skyddet anges i arbetsplanen; vid akut behov f?r det direktplaneras.
+28. Vad m?ste tillsyningsmannen och t?gklareraren kontrollera innan L-skydd efter t?g f?r starta?
+	a. Tillsyningsmannen ska ha sett det angivna t?get passera med slutsignal och beg?ra starttillst?nd efter samr?d.
+	b. T?gklareraren st?mmer av samr?d, kontrollerar t?gets identitet och att det saknar p?lok, avsp?rrar omr?det och ger s?rskilt starttillst?nd.

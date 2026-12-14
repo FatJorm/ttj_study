@@ -1,23 +1,103 @@
-Modul 12 – A-skydd – system E2, E3, H, M och S – giltig från 1 juni 2023
+Modul 12 ? A-skydd ? system E2, E3, H, M och S
+Giltig fr?n 1 juni 2023.
 
-1. Vad innebär A-skydd?
-	a. Ett område upplåts för arbete där tågfärder inte får ske över arbetsplatsen. Spärrfärd och växling kan förekomma efter samråd.
-2. Hur stort får ett A-skyddsområde vara?
-	a. Högst en bevakningssträcka och en intilliggande driftplats, eller två driftplatser som gränsar till varandra. Området ska vara sammanhängande och rymmas inom samma tågklarerares övervakningsområde och trafikeringssystem; annars anordnas flera A-skydd.
-3. Vad ska A-skyddets arbetsplan ange?
-	a. Berörda driftplatser, bevakningssträckor och spår; gränspunkter samt start- och sluttid.
-	b. Där det behövs även växellägen och låsning, skyddsåtgärder, vägskydd, besiktningar, arbetsuppehåll och kontaktvägar.
-4. Vem ansvarar för säkerheten inom A-skyddsområdet?
-	a. Spårentreprenören utser en tillsyningsman. Tillsyningsmannen ansvarar för trafiksäkerheten inom området och kontakterna med tågklareraren och andra tillsyningsmän.
-5. Hur skyddas området mot tågfärder?
-	a. Tågklareraren avspärrar området och tillsyningsmannen skyddsmarkerar det. Arbetsplatsen ska ligga innanför gränspunkterna, som i sin tur ska ligga inom det avspärrade området.
-6. Hur ska spårfordon röra sig inom A-skyddet?
-	a. På driftplats och sidospår enligt reglerna för växling; på linjen enligt reglerna för spärrfärd. Spårgående arbetsredskap hanteras enligt infrastrukturförvaltarens säkerhetsbestämmelser.
-7. Vad ska samråden ta upp?
-	a. Andra trafikverksamheters art, position och sluttid, risk för spänningsöverbryggning, banans farbarhet, vägskyddsanläggningar och andra trafiksäkerhetsrisker.
-	b. Deltagarna dokumenterar samrådet; tillsyningsmannen genomför samråden.
-8. Vad krävs innan arbetet får starta?
-	a. Tillsyningsmannen och tågklareraren stämmer av uppgifterna och området. A-skyddet får starta först efter starttillstånd från tågklareraren.
-9. Vad måste vara klart innan A-skyddet avslutas?
-	a. Angivna besiktningar ska vara gjorda, hinder och farliga föremål borttagna, vägskydd återställt och skyddsåtgärder upphävda.
-	b. Tillsyningsmannen gör avslutsanmälan. Banan ska återlämnas farbar; kvarstående brister innebär att skyddet inte får avslutas.
+1. Vad inneb?r A-skydd och vilka r?relser ?r uteslutna eller m?jliga?
+	a. Ett omr?de uppl?ts f?r arbete och t?gf?rder f?r inte g? ?ver arbetsplatsen.
+	b. Sp?rrf?rd och v?xling kan f?rekomma efter samr?d.
+2. Hur stort f?r A-skyddsomr?det vara?
+	a. H?gst en bevakningsstr?cka och en intilliggande driftplats eller tv? intilliggande driftplatser.
+	b. Omr?det ska vara sammanh?ngande och inom samma t?gklarerares ?vervakningsomr?de och trafikeringssystem; annars anordnas flera A-skydd.
+3. Hur samspelar arbetsplats, gr?nspunkter och avsp?rrat omr?de?
+	a. Arbetsplatsen ska ligga innanf?r A-skyddets gr?nspunkter.
+	b. Gr?nspunkterna ska i sin tur ligga innanf?r det omr?de t?gklareraren har avsp?rrat.
+4. Hur f?r sp?rfordon och sp?rg?ende arbetsredskap r?ra sig inom skyddet?
+	a. P? driftplats och sidosp?r enligt v?xlingsreglerna; p? linjen enligt sp?rrf?rdsreglerna.
+	b. Sp?rg?ende arbetsredskap hanteras enligt infrastrukturf?rvaltarens s?kerhetsbest?mmelser.
+5. Vad ska arbetsplanen inneh?lla?
+	a. Ber?rda driftplatser, bevakningsstr?ckor och sp?r, gr?nspunkter samt start- och sluttid.
+	b. Vid behov: v?xlar som ska lokalfrigivas/l?sas och hur, tillsyningsmannens skydds?tg?rder, v?gskydd, besiktningar, arbetsuppeh?ll, kontaktv?gar och tillkommande trafiks?kerhetskrav.
+6. Vem godk?nner plan och vem har trafiks?kerhetsansvar?
+	a. Sp?rentrepren?ren g?r arbetsplanen i f?rv?g; infrastrukturf?rvaltaren godk?nner uppgifterna och ger skyddet unik beteckning.
+	b. Sp?rentrepren?ren utser tillsyningsman, som ansvarar f?r trafiks?kerheten och kontakterna.
+7. Vad g?ller f?r gr?nspunkter och skyddsmarkering?
+	a. Gr?nspunkter ska vara tydliga och arbetsplatsen ska skyddsmarkeras av tillsyningsmannen enligt respektive systems regler.
+	b. Om s?rskilda risker finns ska skydds?tg?rder ?ven hindra r?relser ut fr?n omr?det mot trafikerat huvudsp?r.
+8. Hur ska risk f?r p?verkan p? v?gskydd hanteras?
+	a. Om arbetet p?verkar v?gskyddsanl?ggning kan den beh?va kopplas ur och ers?ttas med tillf?lliga skydd f?r v?gtrafikanter; arbetsplanen anger hur.
+9. Vad g?ller om A-skyddet avser arbete p? fordon?
+	a. H?nvisningar till sp?rentrepren?ren avser i st?llet j?rnv?gsf?retaget.
+10. N?r f?r A-skydd inte anordnas samtidigt med annan trafik?
+	a. Inte om t?gf?rd p?g?r inom omr?det.
+	b. Helt eller delvis uppl?tet omr?de f?r annan trafik ?n t?gf?rd kan anv?ndas; ber?r v?xling eller sp?rrf?rd omr?det kr?vs samr?d med respektive tillsyningsman.
+11. N?r och hur st?ms arbetsplanen av?
+	a. Tillsyningsmannen kontaktar t?gklareraren strax f?re planerad start och uppger identitet, kontaktuppgifter, beteckning, plats/sp?r, gr?nser, tider och eventuella v?xell?gen.
+	b. Gr?nspunkter f?r inte ?ndras utan ny planering; andra godk?nda uppgifter f?r ?ndras efter ?verenskommelse.
+12. Vad ska samr?den behandla och dokumenteras?
+	a. Trafikverksamheters slag, l?gen och sluttider, risk f?r sp?nnings?verbryggning, banans farbarhet, v?gskydd och ?vriga trafiks?kerhetsfr?gor.
+	b. Alla deltagare dokumenterar inneh?llet.
+13. Vad ska t?gklareraren g?ra f?re starttillst?nd?
+	a. Kontrollera samst?mmighet, att omr?det kan uppl?tas och ?r fritt fr?n t?g, avsp?rra omr?det och dokumentera att samr?d h?llits.
+	b. Tillsyningsmannen beg?r tillst?nd omedelbart f?re start, repeterar och dokumenterar det samt utf?r sina skydds?tg?rder.
+14. Vad g?ller under arbetet och vid byte av tillsyningsman?
+	a. Avsp?rrningen ska uppr?tth?llas; tillsyningsmannen ska vara p?/vid arbetsplatsen n?r arbete p?g?r och antr?ffbar under skyddet.
+	b. Vid byte ?verf?rs arbetsplan och aktuella samr?d, b?da antecknar tid och den tilltr?dande meddelar t?gklareraren.
+15. Vad m?ste kontrolleras innan A-skyddet avslutas?
+	a. Besiktningar och efter?tg?rder ska vara klara, hinder/farliga f?rem?l borttagna, v?gskydd ?terst?llt och egna skydds?tg?rder upph?vda.
+	b. Banan l?mnas farbar. Om brister kvarst?r f?r skyddet inte avslutas; tillsyningsmannen kontaktar infrastrukturf?rvaltaren.
+16. Hur g?rs avslut p? st?ngd driftplats?
+	a. Avslutsanm?lan g?rs n?r driftplatsen ?ter ?r bevakad, eller till i arbetsplanen angiven kontaktt?gklarerare om detta planerats.
+17. N?r f?r A-skydd direktplaneras?
+	a. N?r det m?ste ordnas med kort varsel och inte kan f?rplaneras; tillsyningsmannen g?r ?nd? arbetsplan.
+	b. Gr?nser, tider och vid behov v?xell?sning best?ms muntligt; t?gklareraren ger unik beteckning och dokumenterar/repetitionss?krar uppgifterna.
+	c. D?refter g?ller ordinarie samr?d och starttillst?nd.
+18. N?r f?r ordinarie skydds?tg?rder ers?ttas?
+	a. Endast efter infrastrukturf?rvaltarens pr?vning och beslut; ?tg?rderna ska vara minst lika s?kra och anges i arbetsplanen.
+19. Hur anordnas A-skydd inom D-skydd?
+	a. D-skyddets huvudtillsyningsman ?vertar t?gklarerarens roll; A-skydd kan omfatta ett eller flera D-skyddsdelomr?den och f?ljer i ?vrigt ordinarie regler.
+20. Hur f?rs ett p?b?rjat A-skydd till eller fr?n D-skydd?
+	a. Efter ?verenskommelse tar den nya trafikledande funktionen ?ver, genomf?r direktplanering med tillsyningsmannen och l?mnar ett nytt starttillst?nd.
+21. Vilka s?rskilda villkor g?ller f?r A-skydd p? sidosp?r?
+	a. Det ska planeras i arbetsplan; gr?nserna ?r signaler eller annan tydlig punkt och godk?nns av infrastrukturf?rvaltaren/trafikledningen.
+	b. Starttillst?nd beh?vs bara om lokala s?kerhetsbest?mmelser kr?ver det; kortslutning g?rs vid sp?rledning och hindertavlor s?tts p? b?da sidor eller v?xlar s?kras avvisande.
+	c. D?r det finns s?rskild samordningsfunktion tar tillsyningsmannen reda p? p?g?ende v?xlingar och samr?der; omr?det ?terl?mnas farbart.
+22. Hur g?r ?verg?ng fr?n A-skydd till S-skydd till?
+	a. A-skyddet avslutas f?rst; S-skyddets starttillst?nd ges omedelbart innan A-skyddets tillsyningsman g?r avslutsanm?lan.
+23. Vad g?ller vid olycka eller ofarbart sp?r n?r t?g redan finns i omr?det?
+	a. A-skydd f?r anordnas f?r omedelbara ?tg?rder, men t?gklareraren m?ste ?terkalla ber?rda t?gs k?rtillst?nd och kontrollera att detta skett f?re starttillst?nd.
+24. Vilka gr?nspunkter anv?nds i system E2?
+	a. P? driftplats signalpunkter, dv?rgsignaler eller stoppbockar; p? linjen endast intilliggande driftplatsers infartstavlor.
+25. Hur skyddsmarkeras A-skydd i E2?
+	a. Kortslut sp?rledningen p? b?da sidor om arbetsplatsen och st?ng av sp?ret med hindertavlor.
+	b. P? linjen ska tavlorna synas f?r f?rare/tillsyningsman fr?n minst 200 m; till?ten alternativ sp?rledning kr?ver infrastrukturf?rvaltarens beslut.
+26. Vilka E2-undantag finns f?r kortslutning?
+	a. Om arbete endast bedrivs p? eller med storfordon kortsluter fordonet sp?rledningen, s? ytterligare kortslutning beh?vs inte.
+	b. Infrastrukturf?rvaltaren kan besluta att kortsluta annan sp?rledning ?n de som omger arbetsplatsen.
+27. Hur skyddas A-skydd i E3?
+	a. Tillsyningsmannen externmarkerar hela omr?det genom personlig registrering; endast den som etablerade externmarkeringen f?r ta bort den.
+	b. P? driftplats anv?nds dessutom hindertavlor; p? linjen s?tts tavlor ut om sp?rrf?rd p?g?r, synliga fr?n minst 200 m.
+28. Hur flyttas externmarkering i E3?
+	a. Den nya externmarkeringen etableras innan den gamla tas bort; andra skydds?tg?rder kan komplettera men inte ers?tta externmarkeringen.
+29. Vilka gr?nspunkter och skydd g?ller i H?
+	a. P? driftplats: huvud- eller dv?rgsignal, slutpunktstavla, stoppljus/stopplykta eller stoppbock; hinderfrihetspunkt kan anv?ndas om trafiks?kerheten medger.
+	b. P? linjen: intilliggande driftplatsers infartssignaler eller linjeplatser; en linjeplats som gr?ns ing?r inte i omr?det.
+	c. Kortslutning p? b?da sidor kr?vs; p? driftplats ?ven hindertavlor. P? linjen s?tts tavlor ut vid samtidig sp?rrf?rd, synliga p? minst 200 m.
+30. Vad g?ller i M om driftplatsen ?r obevakad?
+	a. Den ing?r i bevakningsstr?ckan. P? normalhuvudsp?r begr?nsas A-skyddsomr?det av n?rmaste linjeplats/driftplats; p? avvikande huvudsp?r kan s?rskilda regler till?mpas om skyddsv?xel/sp?rsp?rr skyddar normalhuvudsp?ret.
+31. Vilka gr?nspunkter och markeringar g?ller normalt i M?
+	a. Driftplatsens signaler, tavlor, stopplyktor/bockar och i l?mpligt fall hinderfrihetspunkt; p? linjen intilliggande driftplatsers infartssignaler eller linjeplatser.
+	b. Hindertavlor anv?nds; sp?rledning kortsluts p? b?da sidor om s?dan finns. Utan sp?rledning beh?vs ingen s?dan skyddsmarkering.
+32. Vad g?ller f?r K16-nyckel i M och S?
+	a. Tillsyningsmannen h?mtar ut den och f?r inte anv?nda den f?re starttillst?nd; ?terl?mnas snarast, senast ett dygn efter att den inte l?ngre beh?vs.
+	b. Om nyckeln inte ?terl?mnats vid avslut anm?ls att den inte anv?nds: ?K16 ?r i f?rvar?.
+33. Hur avslutas A-skydd i M n?r b?da gr?nsdriftplatser ?r st?ngda?
+	a. Avslutsanm?lan g?rs n?r en av driftplatserna ?ter ?r bevakad eller till planerad kontaktt?gklarerare.
+34. N?r f?r A-skydd efter t?g anv?ndas i M?
+	a. Endast p? bevakningsstr?cka, om linjeboken inte f?rbjuder det och t?get inte har p?lok; skyddet anges i plan och t?get ska passera med slutsignal.
+	b. T?gklareraren kontrollerar t?gets identitet, att det passerat och saknar p?lok, avsp?rrar och ger ett s?rskilt starttillst?nd efter samr?d.
+35. Vilka s?rskilda gr?nspunkter g?ller i system S?
+	a. En bana motsvarar en bevakningsstr?cka; A-skydd f?r omfatta hela eller del av den.
+	b. Gr?nspunkt ?r linjeplats, huvudsignaltavla vid linjeplats utan huvudsp?r eller huvudsignaltavla/infartssignal till gr?nsdriftplats; gr?nspunktslinjeplats ing?r inte i omr?det.
+36. Hur skyddas och avslutas A-skydd i system S?
+	a. Hindertavlor st?nger av sp?ret och ska p? linjen synas fr?n minst 200 m; sp?rledning kortsluts p? b?da sidor om s?dan finns.
+	b. K16-nyckel f?ljer ettdygnsregeln; vid avslut aviseras kvarvarande nyckel som ?K16 ?r i f?rvar?.
+	c. Om gr?nsdriftplatsen ?r st?ngd anm?ls avslut n?r den ?ter ?r bevakad eller till planerad kontaktt?gklarerare.

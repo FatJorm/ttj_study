@@ -878,6 +878,7 @@ class QuizApp:
             return
         if self.position >= len(self.questions) - 1:
             completed_title = self.active_module.title
+            self.position = 0
             self._show_module_picker()
             messagebox.showinfo(
                 "Självtest klart",

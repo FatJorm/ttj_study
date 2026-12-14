@@ -7,9 +7,11 @@ järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
 		b. Följ reglerna för igångsättning: kör med hel siktfart tills du säkert kan konstatera att närmaste huvudsignal visar kör och att sträckan fram till den är fri enligt reglerna.
 		c. Tillämpa bara ett undantag från hel siktfart om du säkert vet att villkoren i aktuell TTJ är uppfyllda.
 	2. Du kommer fram till en huvudsignal som visar stopp. Vad gör du?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Stanna före signalen och anmäl till tågklareraren vilken signal det gäller och att den visar stopp.
 		b. Repetera och dokumentera eventuellt stoppassagemedgivande enligt gällande rutin. Passera inte signalen utan det medgivande som krävs.
 	3. Du upptäcker att tåget har passerat en huvudsignal som visade stopp utan att du hade tillstånd. Hur agerar du?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Stanna omedelbart och kontakta tågklareraren.
 		b. Ange vilken signal som passerats, eller beskriv den så noggrant som möjligt. Fortsätt inte förrän tågklareraren lämnat det medgivande som krävs.
 	4. En stoppsignal visas oväntat nära framför tåget. Vad gör du?
@@ -22,6 +24,7 @@ järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
 		a. Anmäl felet snarast till tågklareraren. En släckt huvudljussignal eller huvuddvärgsignal jämställs med stopp; en släckt fristående försignal jämställs med vänta stopp.
 		b. Följ reglerna för respektive signal och skaffa nödvändigt medgivande innan en huvudsignal i stopp passeras.
 	7. Vid orienteringstavlan ser du att V-signalen visar stopp före plankorsningen. Vad gör du?
+		[image: vsignal-stopp.png|V-signal som visar stopp före plankorsningen]
 		a. Börja bromsa genast och ge ljudsignalen ”tåg kommer” upprepade gånger enligt reglerna.
 		b. Stanna före plankorsningen om det är möjligt. Passera först när du har förvissat dig om att det kan ske säkert och följer gällande regler.
 	8. Du har fått en säkerhetsorder om fel på en plankorsning. I ordern står att en vägvakt finns på plats. Vad gör du?
@@ -65,62 +68,84 @@ järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
 		a. Backning vid tågfärd ska bedömas som nödvändig och ske efter tillstånd från tågklareraren, utom i det särskilda fall vid plattform som reglerna uttryckligen medger.
 		b. Tågklareraren ska fastställa och dokumentera backningssträckan och säkra den enligt reglerna. Kontrollera att du har rätt uppsikt, kommunikation och hastighet för den beslutade backningsformen.
 	21. En infartssignal visar stopp och du har inget stoppassagemedgivande. Vad gör du?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Stanna före signalen, anmäl signalens beteckning och besked till tågklareraren och invänta besked.
 		b. Passera inte förrän du har fått och dokumenterat ett bekräftat stoppassagemedgivande och eventuella växelbesked.
 	22. Du har fått stoppassagemedgivande för en infartssignal och beskedet ”växlarna ligger rätt”. Hur fortsätter du?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Kontrollera signalens beteckning och följ medgivandet och eventuella ytterligare villkor.
 		b. Enligt modul 8HM framförs tåget i hel siktfart fram till nästa huvudsignal.
 	23. En mellansignal visar stopp och du saknar stoppassagemedgivande. Hur agerar du?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Stanna, anmäl signalen till tågklareraren och invänta besked. En tidigare säkerhetsorder om ett signalfel ersätter inte stoppassagemedgivandet.
 	24. Du får passera en mellansignal i stopp med beskedet ”kontrollera växlarna”. Vad innebär det?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Repetera och dokumentera medgivandet och eventuella angivna växellägen. Kontrollera signalens beteckning.
 		b. Kontrollera växlarna enligt modulens regler. Kör i krypfart genom växlar och förbi spårspärrar och i halv siktfart där du säkert kan konstatera att sådana saknas, med de undantag som gäller vid dvärgsignal.
 	25. En utfartsblocksignal visar stopp och du har inget medgivande. Vad gör du?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Stanna och anmäl signalen till tågklareraren. Fortsätt inte förbi den utan bekräftat stoppassagemedgivande.
 	26. Du har fått medgivande att passera en utfartsblocksignal i stopp som kontrollbekräftar en växel. Hur fortsätter du?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Kontrollera signalens beteckning och följ medgivandet. Kontrollera att den berörda växeln ligger rätt.
 		b. Kör i hel siktfart, men i halv siktfart vid passage av växeln. Kontrollen får ske under gång om växeln tydligt kan ses.
 	27. En mellanblocksignal visar stopp och du har inte fått stoppassagemedgivande för den. Vad gör du?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Stanna före signalen, anmäl beteckningen till tågklareraren och invänta besked. Passera inte utan medgivande.
 	28. Du har medgivande för flera mellanblocksignaler, men en av dem visar kör. Vad händer med medgivandet?
+		[image: huvudsignal-kor.png|Exempel på huvudljussignal som visar kör]
 		a. Medgivandet upphör att gälla för den signal som visar kör och för efterföljande mellanblocksignaler.
 		b. Om en efterföljande mellanblocksignal visar stopp ska du anmäla det och skaffa ett nytt stoppassagemedgivande.
 	29. En blocksignal som kontrollbekräftar en rörlig bro visar stopp och du får medgivande att passera den. Vad kontrollerar du?
+		[image: brosignal-passera.png|Brosignal som visar passera]
 		a. Kontrollera signalens beteckning och att brosignalen visar passera. Följ medgivandet och modulens regler för blocksignal.
 		b. Kör i hel siktfart, men i halv siktfart vid passage av bron. Brosignalen får kontrolleras under gång om den tydligt kan ses.
 	30. En växlingsdvärgsignal visar stopp under tågfärden och du har inget medgivande för den. Vad gör du?
+		[image: dvargsignal-stopp.png|Växlingsdvärgsignal som visar stopp]
 		a. Stanna och anmäl signalen till tågklareraren. Invänta stoppassagemedgivande för signalen.
 		b. En släckt, otydlig eller felaktig växlingsdvärgsignal jämställs med stopp.
 	31. Du har fått medgivande att passera en växlingsdvärgsignal i stopp längs tågfärdvägen. Hur agerar du?
+		[image: dvargsignal-stopp.png|Växlingsdvärgsignal som visar stopp]
 		a. Repetera och dokumentera medgivandet och följ dess omfattning samt eventuella växelbesked och hastighetsvillkor. Passera inte andra stoppsignaler som inte omfattas.
 	32. En skyddsstopplykta visar stopp och du saknar medgivande för den. Vad gör du?
+		[image: skyddsstopplykta.png|Skyddsstopplykta som visar stopp]
 		a. Stanna, anmäl signalen till tågklareraren och invänta medgivande. En släckt skyddsstopplykta saknar signalbetydelse.
 	33. Du har fått medgivande att passera en skyddsstopplykta i stopp. Vad behöver du kontrollera?
+		[image: skyddsstopplykta.png|Skyddsstopplykta som visar stopp]
 		a. Kontrollera att medgivandet omfattar lyktan och följ de dokumenterade beskeden om passage och eventuella växlar.
 	34. En slutpunktsstopplykta visar stopp och du saknar medgivande för den. Hur agerar du?
+		[image: slutpunktsstopplykta.png|Slutpunktsstopplykta som visar stopp]
 		a. Stanna och anmäl signalen till tågklareraren. Passera inte utan medgivande. En släckt slutpunktsstopplykta saknar signalbetydelse.
 	35. Du har fått medgivande att passera en slutpunktsstopplykta i stopp. Hur fortsätter du?
+		[image: slutpunktsstopplykta.png|Slutpunktsstopplykta som visar stopp]
 		a. Kontrollera att lyktan omfattas av det bekräftade medgivandet och följ beskeden om fortsatt färd och eventuella växlar.
 	36. En brosignal visar stopp och du har inget medgivande att passera. Vad gör du?
+		[image: brosignal-stopp.png|Brosignal som visar stopp]
 		a. Stanna och anmäl brosignalens beteckning till tågklareraren. Passera inte utan tågklarerarens medgivande.
 		b. Normalt krävs infrastrukturförvaltarens besiktning och tillstånd innan medgivande lämnas; lokala säkerhetsbestämmelser kan ange särskilda undantag för vissa broar.
 	37. Du får ett stoppassagemedgivande för en brosignal som visar stopp. Vad gör du?
+		[image: brosignal-stopp.png|Brosignal som visar stopp]
 		a. Repetera och dokumentera medgivandet på blankett 21, invänta bekräftelse och följ medgivandet och övriga besked.
 	38. En skredvarningsstopplykta visar ”stopp, skredvarning” och du har inget medgivande. Vad gör du?
+		[image: skredvarningsstopplykta.png|Skredvarningsstopplykta som visar stopp]
 		a. Stanna och anmäl lyktans beteckning till tågklareraren. Passera inte utan medgivande; tågklareraren ska först inhämta infrastrukturförvaltarens tillstånd enligt reglerna.
 		b. En släckt skredvarningsstopplykta saknar signalbetydelse.
 	39. Du får medgivande att passera en skredvarningsstopplykta som visar ”stopp, skredvarning”. Hur agerar du?
+		[image: skredvarningsstopplykta.png|Skredvarningsstopplykta som visar stopp]
 		a. Repetera och dokumentera medgivandet på blankett 21, invänta bekräftelse och följ medgivandet och eventuella ytterligare besked.
 	40. En huvudljussignal visar kör, men du har en säkerhetsorder om att just den huvudsignalen är felaktig. Vad gäller?
+		[image: huvudsignal-kor.png|Exempel på huvudljussignal som visar kör]
 		a. Betrakta signalen som stopp oavsett vad den visar. Ordern är inte i sig ett stoppassagemedgivande.
 		b. Om du ser att signalen visar kör och tågklareraren bekräftar att den ska visa kör för din färd upphör ordern att gälla och signalen får passeras.
 	41. En fristående försignal är släckt och du har ingen säkerhetsorder om felet. Vad gör du?
 		a. Jämställ signalen med vänta stopp och anmäl felet snarast till tågklareraren. Anpassa körningen efter det förväntade stoppbeskedet och gällande ATC-besked.
 	42. Du har säkerhetsorder om att en försignal är felaktig, men den visar vänta kör. Hur kör du?
+		[image: forsignal-vanta-kor.png|Exempel på fristående försignal som visar vänta kör 80 med vitt blinkande sken]
 		a. Betrakta försignalen som vänta stopp oavsett signalbild och anpassa körningen efter det beskedet och gällande ATC-besked.
 	43. En riktningssignal verkar felaktig och du har ingen säkerhetsorder om den. Vad gör du?
 		a. Anmäl avvikelsen till tågklareraren och begär besked om färdvägen. Anta inte på egen hand att signalen saknar betydelse eller att färdvägen är korrekt.
 	44. Du har fått säkerhetsorder om en felaktig riktningssignal. Vad gäller om den ändå visar en riktning?
+		[image: riktningssignal.png|Exempel på riktningssignal som visar tågfärdväg mot vänster]
 		a. Riktningssignalen saknar signalbetydelse oavsett vad den visar. Följ säkerhetsordern och övriga gällande signaler och besked.
 	45. En riktningsförsignal verkar felaktig och du saknar säkerhetsorder om felet. Hur agerar du?
 		a. Anmäl avvikelsen till tågklareraren och begär besked. Anta inte själv att signalen saknar betydelse eller att färdvägen är korrekt.
@@ -132,6 +157,7 @@ järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
 	48. Du har säkerhetsorder om fel på en V-försignal. Hur närmar du dig plankorsningen?
 		a. Anpassa körningen så att du kan stanna omedelbart före plankorsningen om V-signalen visar ”stopp före plankorsningen”. Följ även andra tillämpliga order och regler.
 	49. Du har säkerhetsorder om fel på en V-signal. V-försignalen visar passera och anläggningen varnar vägtrafikanterna. Får du fortsätta?
+		[image: vforsignal-passera.png|V-försignal som visar passera]
 		a. Enligt modul 8HM får tåget då fortsätta utan att stanna. Kontrollera båda förutsättningarna och följ eventuella övriga begränsningar och order.
 		b. Om du inte kan konstatera att båda förutsättningarna är uppfyllda får du inte använda detta undantag.
 	50. Du har säkerhetsorder om fel på vägskyddsanläggningen och ingen vägvakt anges. Hur passerar du plankorsningen?
@@ -141,6 +167,7 @@ järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
 		a. Ge ”tåg kommer” upprepade gånger enligt reglerna. Du behöver inte börja bromsa förrän du ser att signalen visar ”stopp före plankorsningen”.
 		b. Ljudsignalen behövs inte om du är säker på att tåget kan stanna före plankorsningen. Om V-signalen växlar till passera får bromsning och ljudsignalering upphöra.
 	52. En V-signal visar stopp före plankorsningen och du har ingen säkerhetsorder om anläggningen. Vad gör du efter att tåget stannat?
+		[image: vsignal-stopp.png|V-signal som visar stopp före plankorsningen]
 		a. Fortsätt först när du har förvissat dig om att passage kan ske utan fara. Ge ”tåg kommer” upprepade gånger från igångsättningen tills tåget har kommit fram till korsningen.
 		b. Anmäl fel på vägskyddsanläggningens funktion snarast till tågklareraren.
 	53. Du får se en A-signal, rangersignal, blinkande frontljus eller rörlig stoppsignal som betyder stopp. Vad gör du?
@@ -152,8 +179,10 @@ järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
 		a. Utgå inte från det tidigare körbeskedet. Tågklareraren ska genom samtal försäkra sig om att du uppfattat att signalen inte längre visar kör innan tågvägslåsningen upphävs.
 		b. Följ reglerna om återkallat körtillstånd och fortsätt först när nödvändiga villkor för fortsatt färd är uppfyllda.
 	56. Du har säkerhetsorder om fel på en huvudsignal som fortfarande visar stopp. Räcker ordern för passage?
+		[image: huvudsignal-stopp.png|Exempel på huvudljussignal som visar stopp]
 		a. Nej. Anmäl signalen och invänta ett bekräftat stoppassagemedgivande. Repetera och dokumentera det och följ eventuella växelbesked och hastighetsvillkor.
 	57. En huvuddvärgsignal är släckt eller visar en otydlig signalbild och du har ingen säkerhetsorder. Vad gör du?
+		[image: huvuddvargsignal-felaktig.png|Exempel på en otydlig eller felaktig huvuddvärgsignal]
 		a. Jämställ signalen med stopp, stanna före den och anmäl felet snarast till tågklareraren.
 		b. Passera inte utan nödvändigt stoppassagemedgivande. En eventuell order om signalfel ersätter inte detta medgivande.
 	58. Du har säkerhetsorder om fel på en huvuddvärgsignal och den visar kör. Vad gör du?
@@ -168,3 +197,69 @@ järnvägsföretagets säkerhetsbestämmelser och tågklarerarens besked.
 		[image: huvuddvargsignal-felaktig.png|Exempel på en otydlig eller felaktig huvuddvärgsignal]
 		a. Signalbilden är ett exempel på en otydlig eller felaktig huvuddvärgsignal och jämställs med stopp. Stanna före signalen och anmäl felet snarast till tågklareraren.
 		b. Passera inte utan nödvändigt stoppassagemedgivande. Vid växling finns ett särskilt undantag om signalen varken visar rött eller grönt sken.
+	62. Du ska växla på ett sidospår. När får växlingen genomföras utan muntlig överenskommelse eller starttillstånd?
+		a. När en godkänd växlingsplan finns och en skyddsväxel eller spårspärr skyddar det intilliggande huvudspåret.
+		b. Kontrollera ändå infrastrukturförvaltarens säkerhetsbestämmelser; de kan kräva muntlig överenskommelse eller starttillstånd även på sidospår.
+	63. Sidospåret har en utsedd funktion som känner till andra pågående växlingar och A-skydd. Vad gör du före växlingen?
+		a. Kontakta funktionen för att få uppgifter om verksamheter inom växlingsområdet och kontaktvägar till berörda tillsyningsmän.
+		b. Ta själv kontakt med berörda tillsyningsmän och ordna nödvändiga överenskommelser och samråd. Om du saknar kännedom om området eller lokala regler kontaktar du arbetsledningen.
+	64. Du ska passera en huvudsignal som visar kör under växling. Räcker signalbeskedet?
+		a. Nej. Växlingssättet får passera en huvudsignal i kör endast om det är tillåtet enligt infrastrukturförvaltarens säkerhetsbestämmelser eller efter en särskild överenskommelse mellan tillsyningsmannen och tågklareraren.
+	65. Växlingen står framför en huvudljussignal i stopp på en driftplats. Det finns varken medgivandetavla eller medgivandedvärgsignal med rörelse tillåten, och inget tidigare stoppassagemedgivande. Vad gör ni?
+		a. Stanna framför signalen och anmäl till tågklareraren att den visar stopp.
+		b. Passera först efter ett stoppassagemedgivande som omfattar rätt växling och signal. Ett medgivande kan omfatta flera huvudljussignaler bara om säkerhetsbestämmelserna tillåter det och tågklareraren anger samtliga signaler.
+	66. Tågklareraren erbjuder medgivande att växla förbi alla mellansignaler i stopp på driftplatsen. Vilka villkor gäller för ett sådant medgivande?
+		a. Tågklareraren ska först ha förvissat sig om att passagen kan ske utan fara och att växlingsområdet är lokalfrigivet.
+		b. Medgivandet kan gälla upprepade passager tills växlingen avslutats och även omfatta innerplacerade utfartssignaler. Om bara en viss grupp signaler omfattas ska tågklareraren precisera vilka, exempelvis med spårnummer.
+		c. En lokalfrigivning som gjorts i samband med medgivandet får inte återtas innan växlingen anmälts avslutad. Om växlingsområdet ändras gäller i stället ändringsrutinen.
+	67. En dvärgsignal, slutpunktstopplykta eller skyddsstopplykta visar stopp under växling. Vad ska göras?
+		a. Stanna före signalen eller lyktan och anmäl stoppbeskedet till tågklareraren.
+		b. Tågklareraren får medge passage först när hen förvissat sig om att växlingen kan fortsätta utan fara. Ett sådant stoppassagemedgivande får bara omfatta en signal åt gången.
+	68. Växlingssättet har obehörigt passerat en signal i stopp. Hur återupptas växlingen?
+		a. Föraren stannar omedelbart. Tillsyningsmannen meddelar tågklareraren vilken signal som passerats, med beteckning eller så noggrann beskrivning som möjligt.
+		b. Växlingen får fortsätta först efter stoppassagemedgivande, enligt rutinen som om växlingssättet stod vid den signal som passerats.
+	69. Mitt under växlingen behöver växlingsområdet utökas. Vad måste ske innan rörelsen fortsätter?
+		a. Om det inte är vägväxling ska växlingen först stannas. Tillsyningsmannen och tågklareraren stämmer av det nya området och tillsyningsmannen begär ändringen.
+		b. En utökning kräver en ny muntlig överenskommelse. Tågklareraren kan behöva återta tidigare lokalfrigivning och ska ange om ett tidigare stoppassagemedgivande inte längre gäller.
+		c. Fortsätt inte in i det nya området innan nödvändigt nytt starttillstånd har lämnats.
+	70. Växlingsområdet ska minskas och fordon blir kvar i den del som tas bort. Vad behöver ordnas?
+		a. Växlingen avslutas för den borttagna delen. Tågklareraren måste medge att fordon lämnas kvar; de ska stå hinderfritt och säkras mot rullning.
+		b. Om småfordon lämnas på spår med hinderfrihetsspårledning ska spårledningen kortslutas med kontaktdon eller storfordon.
+		c. Innan växlingen fortsätter krävs nytt starttillstånd. För passage av signaler i stopp inom det nya området krävs också nytt stoppassagemedgivande.
+	71. Du behöver växla utanför växlingsgränsen. Vilka tillstånd och begränsningar gäller?
+		a. Begär särskilt medgivande av tågklareraren. Om utfartsblocksignalen ska passeras i stopp krävs dessutom stoppassagemedgivande; passage i kör kräver en överenskommelse med tågklareraren.
+		b. Rörelsen får inte gå längre ut än att det sista spårfordonet är omedelbart utanför driftplatsgränsen. Längre rörelse eller uppställning på linjen ska ske som spärrfärd.
+	72. Driftplatsens växlingsgräns ligger nära driftplatsgränsen mot linjen. Vad kontrollerar tågklareraren innan växling utanför växlingsgränsen medges?
+		a. Medgivande får normalt inte lämnas om ett tåg på bevakningssträckan är på väg mot driftplatsen. Undantag gäller om tåget står vid infartssignalen och föraren har underrättats om växlingen.
+		b. Medgivande får inte lämnas om driftplatsens infartssignal är gränspunkt för ett A-, E-, L- eller D-skyddsområde eller för en spärrfärdssträcka.
+		c. Tågklareraren ska reservera området och ge muntligt starttillstånd. I system H krävs inte avspärrning av bevakningssträckan om utfartsblocksignalen ställs till kör för växlingen.
+	73. Småfordon ingår i växlingen utanför en växlingsgräns nära driftplatsgränsen. Vilka extra skydd gäller?
+		a. Sådant medgivande får bara lämnas i undantagsfall. Innan det lämnas ska ett direktplanerat A-skydd ordnas för området mellan växlingsgränsen och driftplatsgränsen.
+		b. Växlingssätt med småfordon får inte helt eller delvis föras utanför driftplatsgränsen. Om småfordon behöver föras dit ska det ske som spärrfärd.
+	74. Lokala säkerhetsbestämmelser tillåter växling utan uppsikt i rörelseriktningen inom ett avgränsat spårområde. Vilka ytterligare villkor måste vara uppfyllda?
+		a. Inga andra fordonsrörelser får kunna komma in i växlingsområdet.
+		b. Området får inte innehålla plankorsningar, plattformsövergångar, nedsänkta spår, gångvägskorsningar eller någon annan plats dit allmänheten har tillträde.
+	75. Växlingen ska gå över en växlingsvall. Vilka regler ska styra genomförandet?
+		a. Infrastrukturförvaltarens och järnvägsföretagets säkerhetsbestämmelser ska innehålla särskilda regler för växling över växlingsvall. Utgå inte från att de vanliga växlingsreglerna ensamma täcker vallpassagen.
+	76. Ett vägfordon eller annat redskap som inte går på spåret ska användas vid växlingen. Vilken högsta hastighet gäller?
+		a. Högst vanlig gånghastighet, cirka 3 km/tim eller 1 m/s.
+	77. En växling ska genomföras inom ett D-skydd. Vem leder växlingen och var får den ske?
+		a. D-skyddet upplåter ett område på huvudspår för flera skyddsformer och färder; tågfärder får inte förekomma där. Spårentreprenören planerar det i en dispositionsarbetsplan som trafikledningen godkänner.
+		b. D-skyddets huvudtillsyningsman tar över trafikledningen och tågklarerarens roll och avgör med stöd av arbetsplanering och planeringssamtal vilka verksamheter som får genomföras.
+		c. Tillsyningsmannen ska medföra dispositionsarbetsplanen och få information om ändringar. Växlingen får pågå inom den del av D-skyddet som ligger inom en driftplats.
+	78. Växlingen inom D-skydd ska passera en gräns till eller från skyddsområdet eller mellan delområden. Vilka tillstånd och anmälningar krävs?
+		a. Före passage in i D-skyddet ska tillsyningsmannen få starttillstånd från huvudtillsyningsmannen. När hela växlingssättet kommit in anmäls till tågklareraren att färden fram till området är avslutad.
+		b. Före passage ut ur D-skyddet ska tillsyningsmannen få starttillstånd från tågklareraren. När hela växlingssättet kommit ut anmäls växlingen avslutad till huvudtillsyningsmannen.
+		c. Starttillstånd för ett delområde medger passage av dess gränspunkt och eventuell signal där. Tillstånd för flera delområden medger passage av mellanliggande gränser utan stopp; signaler inom ett delområde som inte utgör gräns får passeras oavsett signalbild.
+		d. Om gränsen in till D-skyddet är en signal som gäller rörelse ut ur skyddsområdet får tågklareraren inte medge passage av den närmaste huvud- eller dvärgsignalen före gränsen förrän tillsyningsmannen bekräftat att huvudtillsyningsmannen gett starttillstånd.
+	79. På en driftplats i system M behöver ett växlingssätt flyttas en kort sträcka för till- eller frånkoppling, men starttillstånd saknas. När får det röra sig i krypfart utan starttillstånd?
+		a. Bara om infrastrukturförvaltarens regler medger det och rörelsen enbart görs för den korta till- eller frånkopplingen.
+		b. Rörelsen får inte gå förbi en växels hinderfrihetspunkt, närmaste medriktade huvudsignal, stopplykta eller dvärgsignal (oavsett besked), eller punkten för någon motriktad huvudsignal, stopplykta, dvärgsignal eller dvärgsignalsluttavla.
+		c. Om infrastrukturförvaltarens säkerhetsbestämmelser anger det får i stället H-reglerna för krypfart utan starttillstånd användas.
+	80. Du växlar i system M på en linjeplats eller obevakad driftplats och en huvudsignal visar stopp. Krävs stoppassagemedgivande?
+		a. Enligt M-tillägget får huvudsignaler i stopp passeras utan stoppassagemedgivande på en linjeplats eller obevakad driftplats. På bevakad driftplats gäller H-reglerna.
+		b. Vid växling utanför växlingsgränsen gäller H-regeln om stoppassagemedgivande för utfartsblocksignal i stället för en ytterplacerad utfartssignal.
+		c. En huvudsignal i kör får ändå bara passeras om infrastrukturförvaltarens säkerhetsbestämmelser tillåter det eller efter särskild överenskommelse med tågklareraren.
+	81. En spärrfärd kommer till en linjeplats utan huvudspår i system S där växling pågår. Hur ska den närma sig och när får den föras in?
+		a. Gränsen mot huvudspåret markeras med tavla ”gräns för växling”. Innanför tavlorna får växling pågå utan samband med spärrfärd och utan starttillstånd från tågklareraren eller spärrfärdens tillsyningsman.
+		b. Spärrfärdssättet förs in i halv siktfart. Om personalen ser att växling pågår ska det vänta utanför linjeplatsen tills växlingspersonalen visar ”framåt” eller ”klart”.

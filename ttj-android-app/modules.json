@@ -14,7 +14,7 @@
       "title": "Introduktion",
       "subtitle": "TTJ:s upplägg och trafikeringssystem",
       "file": "./modules/02-introduktion.txt",
-      "questionCount": 9
+      "questionCount": 30
     },
     {
       "id": "03-signaler-gemensamma-regler",
@@ -30,7 +30,7 @@
       "title": "Signaler – system E2/E3",
       "subtitle": "Signalregler för E2 och E3",
       "file": "./modules/03e-signaler-system-e2-e3.txt",
-      "questionCount": 10
+      "questionCount": 27
     },
     {
       "id": "03hms-signaler-system-h-m-s",
@@ -38,7 +38,7 @@
       "title": "Signaler – system H, M och S",
       "subtitle": "Signalregler för H, M och S",
       "file": "./modules/03hms-signaler-system-h-m-s.txt",
-      "questionCount": 10
+      "questionCount": 52
     },
     {
       "id": "03m-signaler-tillagg-system-m",
@@ -46,7 +46,7 @@
       "title": "Signaler – tillägg system M",
       "subtitle": "System M",
       "file": "./modules/03m-signaler-tillagg-system-m.txt",
-      "questionCount": 10
+      "questionCount": 16
     },
     {
       "id": "03s-signaler-tillagg-system-s",
@@ -54,7 +54,7 @@
       "title": "Signaler – tillägg system S",
       "subtitle": "System S",
       "file": "./modules/03s-signaler-tillagg-system-s.txt",
-      "questionCount": 9
+      "questionCount": 11
     },
     {
       "id": "04-dialog-och-ordergivning",
@@ -62,7 +62,7 @@
       "title": "Dialog och ordergivning",
       "subtitle": "Säkerhetskommunikation och order",
       "file": "./modules/04-dialog-och-ordergivning.txt",
-      "questionCount": 12
+      "questionCount": 34
     },
     {
       "id": "05-blanketter",
@@ -142,7 +142,7 @@
       "title": "Spärrfärd – tillägg system S",
       "subtitle": "System S",
       "file": "./modules/09s-sparrfard-system-s.txt",
-      "questionCount": 12
+      "questionCount": 22
     },
     {
       "id": "10e-vaxling-system-e2-e3",
@@ -150,7 +150,7 @@
       "title": "Växling – system E2/E3",
       "subtitle": "Grundregler för växling",
       "file": "./modules/10e-vaxling-system-e2-e3.txt",
-      "questionCount": 15
+      "questionCount": 54
     },
     {
       "id": "10hms-vaxling-system-h-m-s",
@@ -158,7 +158,7 @@
       "title": "Växling – system H, M och S",
       "subtitle": "Växling",
       "file": "./modules/10hms-vaxling-system-h-m-s.txt",
-      "questionCount": 15
+      "questionCount": 43
     },
     {
       "id": "11-broms",
@@ -166,7 +166,7 @@
       "title": "Broms",
       "subtitle": "Bromssystem och bromsberäkning",
       "file": "./modules/11-broms.txt",
-      "questionCount": 15
+      "questionCount": 45
     },
     {
       "id": "12-a-skydd",
@@ -174,7 +174,7 @@
       "title": "A-skydd",
       "subtitle": "Arbete på huvudspår",
       "file": "./modules/12-a-skydd.txt",
-      "questionCount": 9
+      "questionCount": 36
     },
     {
       "id": "13-l-skydd",
@@ -182,7 +182,7 @@
       "title": "L-skydd",
       "subtitle": "Arbete med lätta arbetsredskap",
       "file": "./modules/13-l-skydd.txt",
-      "questionCount": 9
+      "questionCount": 28
     },
     {
       "id": "14-e-skydd",
@@ -190,7 +190,7 @@
       "title": "E-skydd",
       "subtitle": "Arbete vid kontaktledning",
       "file": "./modules/14-e-skydd.txt",
-      "questionCount": 9
+      "questionCount": 24
     },
     {
       "id": "15-s-skydd",
@@ -198,7 +198,7 @@
       "title": "S-skydd",
       "subtitle": "Arbete i signalanläggning",
       "file": "./modules/15-s-skydd.txt",
-      "questionCount": 9
+      "questionCount": 27
     },
     {
       "id": "16-d-skydd",
@@ -276,9 +276,9 @@
       "id": "situationer",
       "code": "SIT",
       "title": "Situationer",
-      "subtitle": "Scenarier under tågfärd",
+      "subtitle": "Scenarier för tågfärd och växling",
       "file": "./modules/situationer.txt",
-      "questionCount": 61
+      "questionCount": 81
     }
   ]
 }

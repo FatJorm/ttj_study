@@ -1,58 +1,130 @@
-Modul 11 – Broms
-Giltig i källtexten från och med 1 juni 2025.
-1. Vilka trafikverksamheter omfattar bromsmodulen?
-	a. Broms vid tågfärd, spärrfärd och växling samt säkrande av stillastående fordon.
-2. Vilka grundkrav gäller vid tågfärd?
-	a. Främsta och sista fordonet ska vara bromsade av huvudbromssystemet.
-	b. Med undantag får loket vara bromsat av annan broms om fordonet närmast bakom är bromsat av huvudbromssystem från drivfordonet.
-	c. Endast lok med högst sex axlar eller motorvagn med högst sex axlar får ersätta huvudbromssystemet med annat.
-3. Vilka bromsregler gäller vid spärrfärd med storfordon?
-	a. Samma huvudbromskrav som vid tågfärd.
-	b. Sista obromsade fordonsgrupp får tas med om tillräcklig bromsprocent uppnås, hastigheten högst 40 km/tim och huvudledningen kopplas till sista fordonet om möjligt.
-	c. Samma villkor gäller främst om spärrfärdssättet skjuts.
-	d. Om bara arbetsfordon ingår får annat bromssystem användas.
-4. Vad gäller för spärrfärd med enbart småfordon?
-	a. Annat bromssystem än huvudbromssystem får användas.
-5. Vilka bromskrav gäller vid växling?
-	a. Om resande medföljer eller infrastrukturförvaltaren så anger ska minst en fjärdedel av fordonen vara bromsade med huvudbromssystem.
-	b. Infrastrukturens bestämmelser kan kräva huvudbroms för längre växling eller mellan driftplatsdelar.
-	c. Annars får växlingssättet bromsas av drivfordonets broms, om inte järnvägsföretaget kräver annat.
-6. Vad är ett huvudbromssystem?
-	a. Ett genomgående bromssystem som automatiskt tillsätter broms om huvudledningen går av.
-7. Vilka bromskategorier finns för normal tryckluftbroms?
-	a. R-broms: snabb tillsättning/lossning och hög bromskraft.
-	b. P-broms: snabb tillsättning/lossning och lägre bromskraft.
-	c. G-broms: långsam tillsättning/lossning och lägre bromskraft.
-8. Vilka bromsgrupper finns?
-	a. P/R, G eller Ö.
-	b. P/R krävs om alla inkopplade bromsar är P/R eller om mindre antal G-fordon främst kompletteras av P-fordon.
-	c. G används om samtliga inkopplade fordon har G-broms.
-	d. Ö används om villkoren för P/R eller G inte uppfylls.
-	e. Resandetåg ska ha bromsgrupp P/R.
-9. Hur räknas tågvikt och bromsvikt?
-	a. Tågvikt: totalvikt för vagnar plus dynamisk vikt för drivfordon.
-	b. Tågvikt avrundas till helt ton: minst 0,5 ton uppåt.
-	c. Bromsvikt: summan av bromsvikter för fordon med inkopplad broms.
-	d. G-bromsvikt i P/R eller Ö multipliceras med 0,8 innan addition.
-10. Hur beräknas bromsprocenten?
-	a. Beräknad bromsvikt dividerad med tågvikt, multiplicerad med 100.
-	b. Resultatet avrundas nedåt till närmaste lägre heltal.
-11. Vilken hastighet gäller per bromsgrupp?
-	a. Bromsgrupp G: högst 80 km/tim.
-	b. Bromsgrupp Ö: högst 40 km/tim.
-	c. P/R-hastighet och längd fastställs från bromsprocenttabellerna.
-12. Vilken längd gäller för bromsgrupp Ö?
-	a. Högst 300 m.
-13. Vilka typer av bromsprov finns?
-	a. Grundprov.
-	b. Genomslagsprov.
-	c. Förkortat genomslagsprov.
-	d. Separatprov.
-	e. Kontrollbromsprov.
-14. Vad ska ett bromsprov säkerställa?
-	a. Huvudledningen är öppen och styr huvudbromssystemet genom fordonssättet.
-	b. Huvudbromssystemet fungerar på varje fordon med inkopplad broms.
-	c. Huvudledningen är tillräckligt tät vid normal tryckluftbroms.
-15. Hur ska stillastående fordon säkras?
-	a. Säkring ska göras enligt modulens parkeringsspår, uppställningsbroms, förarövervakning och tågskyddsövervakning.
-	b. På linje i system S ska fordon stå hinderfritt och spårspärrar/skyddsväxlar hindra rullning in i huvudspåret.
+Modul 11 ? Broms
+Giltig fr?n 1 juni 2025.
+
+1. Vilka situationer reglerar modul 11?
+	a. Broms vid t?gf?rd, sp?rrf?rd och v?xling samt s?kring av stillast?ende fordon mot rullning.
+2. Vilka bromskrav g?ller vid t?gf?rd?
+	a. T?gs?ttet ska ha huvudbromssystem; det fr?msta och sista fordonet ska bromsas av systemet.
+	b. Drivfordonet f?r bromsas med annan broms om fordonet n?rmast bakom bromsas med huvudbromssystem som man?vreras fr?n drivfordonet.
+	c. Ett ensamt lok eller en motorvagn med h?gst sex axlar f?r ha annat bromssystem i st?llet f?r huvudbromssystem.
+3. Vilket undantag medges vid sp?rrf?rd med storfordon?
+	a. En obromsad fordonsgrupp f?r sist framf?ras om bromsprocenten r?cker, hastigheten ?r h?gst 40 km/tim och huvudledningen om m?jligt ?r kopplad till sista fordonet.
+	b. Vid skjutsning g?ller motsvarande villkor f?r obromsad grupp fr?mst i r?relseriktningen.
+4. Vilken broms f?r anv?ndas om sp?rrf?rden bara omfattar arbetsfordon eller sm?fordon?
+	a. Enbart arbetsfordon f?r bromsas med annat bromssystem.
+	b. Ett sp?rrf?rdss?tt med enbart sm?fordon f?r anv?nda annat bromssystem ?n huvudbromssystem.
+5. Vad g?ller f?r broms vid v?xling?
+	a. Om resande medf?ljer eller infrastrukturf?rvaltarens regler kr?ver det ska minst en fj?rdedel av fordonen vara bromsade med huvudbromssystem.
+	b. S?kerhetsbest?mmelser kan kr?va broms vid l?ngre r?relser eller mellan driftplatsdelar.
+	c. I ?vrigt r?cker drivfordonets broms om inte j?rnv?gsf?retagets regler kr?ver mer.
+6. Vad ?r ett huvudbromssystem?
+	a. Ett genomg?ende system i fordonss?ttet d?r bromsen automatiskt tills?tts om huvudledningen g?r av.
+7. Vilka bromskategorier finns vid normal tryckluftbroms?
+	a. R har snabb tills?ttning/lossning och h?g bromskraft; P har snabb tills?ttning/lossning och l?gre kraft; G har l?ngsam tills?ttning/lossning och l?gre kraft.
+	b. Andra huvudbromssystem ska i j?rnv?gsf?retagets best?mmelser j?mst?llas med R eller P.
+8. Hur v?ljs bromsgrupp P/R, G eller ??
+	a. P/R anv?nds n?r alla inkopplade bromsar ?r P/R eller n?r en mindre grupp G-bromsade fordon finns fr?mst och ?vriga ?r P-bromsade.
+	b. G anv?nds n?r alla inkopplade bromsar ?r G; ? n?r ingetdera villkoret uppfylls.
+	c. Resandet?g ska ha P/R. F?retaget ska ha regler f?r G-anv?ndning och inst?llning av bromskategori i lokt?g.
+9. Vad ska s?kerhetsbest?mmelserna reglera om bromsavst?ngning och huvudbromskontroller?
+	a. N?r och hur broms st?ngs av samt hur bromsber?kningens uppgifter korrigeras.
+	b. Endast en huvudbromskontroller f?r vara aktiv ?t g?ngen.
+10. Hur ber?knas t?gvikt och bromsvikt?
+	a. T?gvikt ?r vagnarnas totalvikt plus drivfordonens dynamiska vikt, avrundad till helt ton; 0,5 ton eller mer avrundas upp?t.
+	b. Bromsvikt ?r summan av bromsvikterna f?r fordon med inkopplad broms.
+11. Hur hanteras G-bromsvikt och s?rskilda bromsvikter i ber?kningen?
+	a. I bromsgrupp P/R eller ? multipliceras G-bromsvikt med 0,8 f?re addition.
+	b. Om personvagn har tv? R-v?rden i romb anv?nds det l?gre; tillsatsbroms f?r r?knas bara om f?retagets regler medger det.
+12. Hur ber?knas bromsprocenten och hur avrundas den?
+	a. Bromsvikt divideras med t?gvikt och multipliceras med 100; resultatet avrundas ned?t till heltal.
+13. Hur ber?knas bromsprocent f?r sp?rrf?rd?
+	a. P? samma s?tt som f?r t?gs?tt, men f?retagets best?mmelser f?r medge att ber?kning utel?mnas vid siktr?relse.
+14. Vem fastst?ller hastighet med h?nsyn till broms och vad anv?nds?
+	a. F?raren anv?nder infrastrukturf?rvaltarens bromsprocenttabeller, som kan vara olika f?r olika str?ckor och f?rsignalavst?nd.
+15. Vilka absoluta gr?nser g?ller f?r bromsgrupp G och ??
+	a. G: h?gst 80 km/tim. ?: h?gst 40 km/tim.
+	b. H?gsta l?ngd f?r ? ?r 300 meter; f?r P/R och G framg?r l?ngd av bromsprocenttabellerna.
+16. Vilka typer av bromsprov finns?
+	a. Grundprov, genomslagsprov, f?rkortat genomslagsprov, separatprov och kontrollbromsprov.
+17. Vad visar respektive prov?
+	a. Grundprov kontrollerar alla inkopplade bromsar; genomslagsprov kontrollerar sista bromsade fordonet.
+	b. F?rkortat genomslagsprov kontrollerar bortom tidigare avbrott; separatprov kontrollerar enskilda fordon.
+	c. Kontrollbromsprov g?rs av f?raren genom tills?ttning/lossning och bed?mning av genomslag.
+18. Vad ska varje bromsprov s?kerst?lla?
+	a. Huvudledningen ?r ?ppen och styr systemet genom fordonss?ttet, varje inkopplad broms fungerar och tryckluftsystemet ?r tillr?ckligt t?tt.
+19. N?r ska grundprov normalt g?ras f?re t?gs avg?ng?
+	a. Efter avbrott i huvudledningen, avst?ngd/t?md broms, fr?nkoppling fr?n drivfordon eller station?r anl?ggning ?ver en timme, bristande f?rarn?rvaro eller n?r mer ?n 24 timmar g?tt sedan grundprov.
+	b. Ett annat prov f?r ers?tta grundprov endast i de uttryckliga undantagsfall som anges i modulen.
+20. N?r kan genomslagsprov ers?tta grundprov efter tillkoppling?
+	a. Efter tillkoppling sist av ett fordon eller en tidigare grundprovad fordonsgrupp, om huvudledningen inte brutits inom gruppen sedan provet.
+21. N?r kan genomslagsprov eller f?rkortat genomslagsprov anv?ndas efter ?ndring av t?gs?tt?
+	a. Vid tillkoppling av fordon/grupp inne i t?get, tillkoppling av drivfordon till tidigare provad grupp, avkoppling inne i t?get eller enstaka avbrott i huvudledningen.
+	b. Om bromsprovaren ?r os?ker p? var avbrottet skett ska genomslagsprov g?ras.
+22. N?r kan separatprov anv?ndas?
+	a. N?r ett fordons broms varit avst?ngd eller tryckluften t?md samt f?r tillkopplat enstaka fordon eller en intilliggande grupp.
+	b. F?r tillkoppling inne i t?get ska separatprov kombineras med genomslagsprov eller f?rkortat genomslagsprov.
+23. N?r kan kontrollbromsprov ers?tta prov efter avbrott eller fr?nvaro?
+	a. Vid ett enda avbrott inne i t?gs?ttet; vid f?rarfr?nvaro om f?raren varit borta h?gst en timme.
+24. Vilka regler g?ller f?r bromsprov p? sp?rrf?rd och v?xling?
+	a. Sp?rrf?rdss?tt med huvudbromssystem f?ljer t?gs?ttskraven; annan broms regleras av f?retagets best?mmelser.
+	b. V?xlingss?tt bromsprovas n?r infrastrukturf?rvaltarens regler kr?ver huvudbromssystem eller f?retagets regler anger det; grund- eller genomslagsprov anv?nds.
+25. Vilka f?rberedelser g?r bromsprovaren?
+	a. Koppla in felfria bromsar, lossa parkerings-/handbroms och st?ll lastv?xel och bromskategori r?tt.
+	b. Felaktig vagn m?rks med skadeanslag; en broms avst?ngd utan synligt fel ska kopplas in och provas om den kan ha r?tt kategori.
+26. Vilka moment ing?r i prov av normal tryckluftbroms?
+	a. Laddning, t?thetskontroll, kontroll av loss broms, tills?ttning, kontroll av tillsatt broms, lossning och kontroll av loss broms samt besked att provet ?r klart.
+	b. Fordonss?ttet ska st? stilla; otillfredsst?llande prov g?rs om.
+27. Vilka huvudtryck och bromsniv?er g?ller vid prov med drivfordon?
+	a. Huvudledningen laddas till 5,0 bar; tills?ttning genom s?nkning med 0,5?0,6 bar, eller 0,6?0,7 bar om ventilen kr?ver det.
+	b. Efter tills?ttning h?js trycket till 5,0 bar f?r lossning; tiderna ska vara rimliga i f?rh?llande till t?gl?ngden.
+28. Vilka gr?nser g?ller vid t?thetskontroll?
+	a. Trycket f?r inte sjunka mer ?n 0,5 bar p? en minut, eller 0,7 bar p? en minut n?r temperaturen ?r l?gre ?n ?10 ?C.
+	b. Station?r anl?ggning anv?nder h?gst 4,7 bar; efter prov ?terst?lls trycket till 4,7 bar.
+29. Vad g?rs vid kontrollbromsprov?
+	a. F?raren laddar till 5,0 bar, kontrollerar t?thet, g?r fullbromsning och bed?mer genomslag/tider, lossar till normalt tryck och bed?mer att bromsen lossar.
+30. Vad g?ller f?r andra huvudbromssystem och system utan huvudbroms?
+	a. J?rnv?gsf?retagets regler beskriver prov som s?krar motsvarande funktion; de ska i till?mpliga delar f?lja normal tryckluftbroms.
+31. N?r ska f?raren prova huvudbromskontroller och direktbroms?
+	a. En ny huvudbromskontroller provas n?r den tas i bruk genom kontroll att bromsen tills?tts och lossar.
+	b. Direktbromsen provas vid fordonsklarg?ring, n?r annan ventil ska anv?ndas och n?r drivfordonet kopplats fr?n ?vriga fordonss?ttet.
+32. Vad ?r retardationskontroll och n?r ska den g?ras?
+	a. Kontroll av att verklig bromsf?rm?ga motsvarar ber?knad bromsprocent.
+	b. Efter bromsprov, ?ndrad sammans?ttning/bromsinst?llning, avst?ngd broms eller f?rarbyte p? lokt?g, samt n?r bromsf?rm?ga/v?der motiverar det.
+33. Hur utf?rs retardationskontroll?
+	a. Tekniskt genom framr?kning n?r m?jligt; f?retagets regler anger metod och ?tg?rder vid avvikelse.
+	b. Annars g?r f?raren en driftbromsning tills retardationen m?rks tydligt; vid s?mre verkan stoppas fordonss?ttet och orsaken unders?ks.
+34. Vad g?r f?raren vid ov?ntad trycks?nkning i huvudledningen?
+	a. L?gger omedelbart huvudbromskontrollern i snabbromsl?ge och unders?ker orsaken.
+	b. Om intilliggande sp?r finns vidtas ?tg?rder enligt modul 6.
+35. N?r f?r n?dbroms?verbryggning anv?ndas?
+	a. Om resandet?g med s?dan funktion riskerar att stanna i tunnel eller p? bro och ingen uppenbar fara finns; t?get stannas d?refter utanf?r tunneln/bortom bron eller vid plattform d?r.
+36. Vad ?r obetydlig f?rflyttning och vilka gr?nser g?ller?
+	a. N?gra meters r?relse bak?t/fram?t f?r att undvika fastfrusna bromsar eller vid ig?ngs?ttning ?r till?ten om den inte inneb?r fara.
+	b. Stoppsignal och hinderfrihetspunkt f?r inte passeras; den r?knas inte som trafikverksamhet.
+37. Vad g?ller vid slangbrott?
+	a. F?retagets s?kerhetsbest?mmelser ska ange hur slangkoppling byts vid slangbrott i normal tryckluftbroms.
+38. Vad ?r parkeringssp?r och vilka krav st?lls?
+	a. Sp?r d?r l?gre krav g?ller f?r s?kring av fordon; sp?ret ska vara plant eller luta h?gst 2,5 ?.
+	b. D?r rullning kan ske ut mot linje eller huvudsp?r med STH ?ver 40 km/tim kr?vs skyddsv?xel eller sp?rsp?rr.
+	c. Sidosp?r ?r normalt parkeringssp?r om de inte undantagits; fastst?llda huvudsp?r anges i linjebok och s?kerhetsbest?mmelser.
+39. Vad r?knas som uppst?llningsbroms?
+	a. Tillsatt hand-/parkeringsbroms, vagnf?rst?ngare, bromssko i lutningsriktning eller tv? bromsskor i b?da riktningarna p? sp?r utan tydlig lutning.
+	b. I f?rsta hand anv?nds fordon med h?g axellast.
+40. Hur s?kras f?rar?vervakade fordon?
+	a. Med direkt tillg?ng till huvudbromskontrollern vidtar f?raren ?tg?rder mot rullning och tills?tter direktbroms om s?dan finns.
+	b. Utan direkt tillg?ng s?kras med driftbromsning eller som uppst?llda fordon.
+41. Vilka antal uppst?llningsbromsar kr?vs p? parkeringssp?r och ?vrig driftplats?
+	a. Parkeringssp?r: minst en per p?b?rjade 300 meter; h?gst en timme kan huvudbromssystem anv?ndas i st?llet.
+	b. Driftplats p? sp?r som inte ?r parkeringssp?r: minst en per p?b?rjade 100 meter och minst tv? om fler ?n tv? fordon ing?r.
+42. Vad g?ller f?r uppst?llning p? sp?r utan skyddsv?xel/sp?rsp?rr?
+	a. Om fordon l?mnas utan tillsyn och riskerar att rulla ut i huvudsp?r med STH ?ver 40 km/tim eller p? linjen ska en broms vara sv?r f?r obeh?rig att lossa.
+	b. Vid tillf?llig huvudbromss?kring h?gst en timme kr?vs minst tv? sammankopplade fordon eller ett drivfordon; utan skydd f?r de inte l?mnas utan tillsyn.
+43. Vilka krav g?ller f?r s?kring p? linjen?
+	a. Minst en uppst?llningsbroms per p?b?rjade 50 meter, eller per 100 meter om lutningen ?r h?gst 10 ?.
+	b. Minst tv? om fler ?n tv? fordon; huvudbroms f?r ers?tta f?r vagnar h?gst en timme endast om de ?r sammankopplade och under tillsyn.
+44. N?r f?r t?gskyddssystemets rullningsvakt anv?ndas?
+	a. Fordonss?tt med drivfordon/man?vervagn och verksam t?gskyddssystem bromsas automatiskt om det rullar mer ?n n?gra meter.
+	b. Direktbroms ska vara tillsatt och minst en uppst?llningsbroms anv?ndas; s?rskilda avst?nds-, plats- och tidsvillkor g?ller vid bromsprov och ankommande t?g.
+45. Hur s?kras kvarl?mnade fordon och vad sker om bromssystemets funktion hotas?
+	a. Kvarl?mnade fordon p? linje eller ej parkeringssp?r s?kras med en broms per 50 meter, eller 100 meter vid lutning h?gst 10 ?, och minst tv? vid fler ?n tv? fordon; annars f?r de inte l?mnas.
+	b. Vid risk att huvudbromssystemet inte kan uppr?tth?llas g?rs fullbromsning, huvudledning t?ms n?r trycket n?rmar sig 5,0 bar och fordonen s?kras; t?gklareraren underr?ttas om s?ker s?kring inte kan g?ras.

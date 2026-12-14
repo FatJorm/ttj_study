@@ -51,7 +51,7 @@ De ordinarie modulmapparna innehåller en PDF, extraherad text och `fragor-svar.
 | `20-sidospar` | 20 – Sidospår | 10 |
 | `22-trafikverksamheter-system-r` | 22 – Trafikverksamheter, system R | 10 |
 
-Apparnas frågebanker innehåller totalt **826 frågor** i 35 moduler: 223 i modul 8HM, 49 i ATC, 61 i Situationer och 493 i övriga moduler. Situationerna om signaler utgår från de lokala kopiornas regler för tågfärd i system H och M, bland annat särfallen i modul 8HM. Bilden av huvuddvärgsignalen i situationsfråga 61 kommer från den lokala kopian av modul 3HMS, sidan 33. De tre ursprungliga samlingsfilerna finns bevarade i `_gemensamt\originala-samlingsfiler`.
+Apparnas frågebanker innehåller totalt **826 frågor** i 35 moduler: 223 i modul 8HM, 49 i ATC, 61 i Situationer och 493 i övriga moduler. Situationerna om signaler utgår från de lokala kopiornas regler för tågfärd i system H och M, bland annat särfallen i modul 8HM. Signalbilderna i situationsfrågorna är exempel hämtade från de lokala kopiorna av modul 3, sidorna 19, 23 och 25, och 3HMS, sidorna 12, 21, 23, 25, 31, 33 och 34. En huvudsignals kategori bestäms inte enbart av signalbilden. De tre ursprungliga samlingsfilerna finns bevarade i `_gemensamt\originala-samlingsfiler`.
 
 ## Viktigt om källor
 

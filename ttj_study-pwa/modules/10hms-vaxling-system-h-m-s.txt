@@ -1,59 +1,106 @@
-Modul 10HMS – Växling – System H, M och S
-Giltig i källtexten från och med 1 juni 2025.
-1. Vad används växling till i H, M och S?
-	a. Att flytta spårfordon inom trafikplatser på huvud- och sidospår.
-	b. Den kan även flytta fordon på huvudspår på linjen under uppehåll för tågfärd eller spärrfärd.
-	c. All växling ska ske som siktrörelse.
-2. Hur skiljs växlingsplanen i HMS från 10E?
-	a. Den ska ange beteckning, område, syfte, i vilken utsträckning vägväxling används och när den ska utföras.
-	b. Växlingsplanen godkänns av trafikledningen.
-3. Vilka roller utses i HMS?
-	a. Järnvägsföretaget utser tillsyningsman.
-	b. Om inget annat anges är föraren tillsyningsman.
-	c. Tillsyningsmannen ansvarar för trafiksäkerhet och kontakt med tågklarerare och andra tillsyningsmän.
-	d. Tillsyningsmannen ska instruera föraren och signalgivaren.
-4. Vad får tillsyningsmannen bestämma?
-	a. Vem som beslutar om igångsättning.
-	b. Vem som håller uppsikt i rörelseriktningen.
-	c. Det kan vara tillsyningsmannen, föraren eller utsedd signalgivare.
-5. När behöver tillsyningsmannen begränsad eller utökad kännedom?
-	a. Vid normal växling krävs normal god kännedom om området.
-	b. Vid vägväxling krävs begränsad kännedom.
-	c. Om nödvändig kännedom saknas ska detta meddelas tågklareraren.
-6. Vad är växlingsområdet i HMS?
-	a. Ett sammanhängande område som normalt är en bevakad driftplats eller del av den.
-	b. Det kan omfatta sidospår vid linjeplats.
-	c. Vid underordnad växling under tågfärd/spärrfärd kan huvudspår på bevakningssträcka ingå.
-7. Vilken är normal växlingsgräns på driftplats?
-	a. Vid innersta av tavla gräns för växling, utfartsblocksignal eller driftplatsgränsen mot linjen.
-8. Vilka grundkrav gäller för drivfordonet?
-	a. Egen utrustning enligt järnvägsföretagets bestämmelser.
-	b. Fungerande broms.
-	c. Fram- och bakändessignal samt ljudsignaler.
-	d. Tillsyningsmannen ansvarar för fordonens löpduglighet och broms enligt modul 11.
-9. När ska muntlig överenskommelse användas?
-	a. Om växlingen saknar växlingsplan.
-	b. Om planen ska kompletteras eller korrigeras.
-	c. Om den innehåller småfordon.
-	d. Om tillsyningsmannen saknar kännedom om området.
-10. Vad ska samråd behandla?
-	a. Trafikverksamheters art, sluttider och positioner.
-	b. Risk för överbryggning av spänning till spänningslös kontaktledning.
-	c. Minskad farbarhet, vägskyddsanläggningar och andra säkerhetsfaktorer.
-	d. Alla deltagare ska dokumentera samrådet.
-11. Hur skyddas samtidig växling?
-	a. Samtidiga växlingssätt ska skyddas mot varandra genom låsta växlar, bromsslädar, signaler eller liknande.
-	b. Annars ska tillsyningsmännen komma överens om särskilda försiktighetsåtgärder.
-12. Vilka systemregler gäller för växling med småfordon?
-	a. Särskilda tillsyningsmansåtgärder gäller i både 10E och 10HMS.
-	b. Växlingssättet ska beaktas med hänsyn till risk att småfordon inte säkert kortsluter spårledning.
-13. Vad gäller vid stopp-, växlings- eller passagerestriktion?
-	a. Dvärgsignal, stopplykta eller huvudsignal som visar stopp ska hanteras enligt modulens särfall.
-	b. Obehörig passage ska stoppas och rapporteras enligt systemreglerna.
-14. Vilka systemtillägg finns i modul 10HMS?
-	a. System M har M-tillägg för passage av huvudsignal och växling utanför gränsen.
-	b. System S har S-tillägg för linjeplatser utan huvudspår.
-15. Hur avslutas växlingen i HMS?
-	a. På bevakad driftplats enligt 4.1.
-	b. På linjeplats enligt 4.2.
-	c. Avslutsanmälan görs enligt 4.3.
+Modul 10HMS ? V?xling ? system H, M och S
+Giltig fr?n 1 juni 2025.
+
+1. Vad anv?nds v?xling till i H, M och S?
+	a. Fr?mst f?r att flytta sp?rfordon inom trafikplatser p? huvud- och sidosp?r.
+	b. Den kan ?ven flytta fordon p? huvudsp?r p? linjen under uppeh?ll f?r t?gf?rd eller sp?rrf?rd.
+	c. All v?xling ska ske som siktr?relse.
+2. Vad g?ller n?r v?xlingss?ttet inneh?ller sm?fordon?
+	a. Eftersom sm?fordon inte s?kert kortsluter sp?rledning g?ller s?rskilda ?tg?rder i vissa situationer.
+3. Vilka delar omfattar modulen?
+	a. Gemensamma regler f?r H, M och S, f?ljda av till?gg f?r system M respektive system S.
+4. Vem planerar v?xlingen och vem godk?nner planen?
+	a. J?rnv?gsf?retaget g?r v?xlingsplanen och trafikledningen godk?nner den.
+5. Vilka uppgifter ska v?xlingsplanen ange?
+	a. Beteckning, v?xlingsomr?de, syfte, i vilken utstr?ckning v?gv?xling anv?nds och n?r v?xlingen ska utf?ras.
+6. Vem utser tillsyningsmannen och vad ansvarar hen f?r?
+	a. J?rnv?gsf?retaget utser tillsyningsman, som ansvarar f?r trafiks?kerheten och kontakten med t?gklarerare/andra tillsyningsm?n.
+	b. Om ingen annan anges ?r f?raren tillsyningsman.
+7. Vilken k?nnedom ska tillsyningsmannen ha?
+	a. Normalt god k?nnedom om sp?ranl?ggningen och regler samt tillr?cklig geografisk k?nnedom f?r att kontrollera planens omr?de.
+	b. Vid v?gv?xling r?cker begr?nsad k?nnedom; saknas n?dv?ndig k?nnedom ska t?gklareraren underr?ttas.
+8. Vilka funktioner f?rdelar tillsyningsmannen?
+	a. Vem som beslutar om ig?ngs?ttning och vem som h?ller uppsikt; uppgifterna kan l?ggas p? tillsyningsman, f?rare eller utsedd signalgivare.
+	b. Tillsyningsmannen instruerar f?raren och signalgivaren. F?raren man?vrerar drivfordonet.
+9. Vad ?r ett v?xlingsomr?de?
+	a. Ett sammanh?ngande omr?de som uppl?ts f?r v?xling, normalt bevakad driftplats eller del av den.
+	b. Det kan omfatta sidosp?r vid linjeplats och, vid underordnad v?xling under t?gf?rd/sp?rrf?rd, huvudsp?r p? bevakningsstr?cka.
+10. Var g?r v?xlingsgr?nsen normalt?
+	a. Vid den innersta av tavla ?gr?ns f?r v?xling?, utfartsblocksignal och driftplatsgr?ns mot linjen.
+11. Vad kontrollerar f?raren f?re start?
+	a. Drivfordonet ?r r?tt utrustat, bromsen fungerar och fram-/bak?ndessignal och ljudsignaler finns.
+	b. T?gskyddssystemet ?r tillslaget och inst?llt enligt f?ruts?ttningarna.
+12. Vad ansvarar tillsyningsmannen f?r vad g?ller fordon och broms?
+	a. Att medf?ljande fordon f?r framf?ras p? avsedda sp?r, ?r flyttbara och har broms n?r modul 11 kr?ver det.
+13. N?r beh?vs muntlig ?verenskommelse med t?gklareraren?
+	a. N?r v?xlingsplan saknas, beh?ver ?ndras/kompletteras, inneh?ller sm?fordon eller tillsyningsmannen saknar n?dv?ndig k?nnedom.
+14. Vad ska samr?d ta upp och vem dokumenterar?
+	a. Trafikverksamheters art, l?gen och sluttider, risk f?r sp?nnings?verbryggning, farbarhet, v?gskydd och andra trafiks?kerhetsrisker.
+	b. Alla deltagare dokumenterar samr?det.
+15. Hur skyddas samtidiga v?xlingss?tt?
+	a. Genom avskiljning med l?sta v?xlar, bromssl?dar, signaler eller liknande.
+	b. Om s?dant skydd saknas ska tillsyningsm?nnen avtala om s?rskilda f?rsiktighets?tg?rder och informera ber?rd personal.
+16. N?r f?r v?xling b?rja om den kr?ver starttillst?nd?
+	a. Efter att t?gklareraren kontrollerat att omr?det kan uppl?tas och l?mnat starttillst?nd; tillsyningsmannen repeterar och dokumenterar.
+	b. V?xling som inte kr?ver tillst?nd startar n?r v?xlingss?ttet s?tts i r?relse.
+17. Hur ber?knas st?rsta till?tna hastighet?
+	a. Den l?gsta av v?xlingss?ttets STH, sp?rets STH och halv eller hel siktfart.
+18. N?r f?r hel siktfart anv?ndas?
+	a. N?r dv?rgsignal visar ?r?relse till?ten, fri v?g?, eller i system H n?r huvudljussignal visar ?k?r?. I ?vrigt g?ller halv siktfart.
+19. Vad m?ste vara s?krat innan ig?ngs?ttning?
+	a. Ig?ngs?ttningssignal/muntligt besked ska ges och ansvarig ska kontrollera att starten kan ske utan fara.
+	b. Personer varnas vid behov, utrustning hindrar inte r?relsen och d?rrar p? fordon med personer ?r st?ngda.
+20. Vilka regler g?ller f?r uppsikt och kontakt med f?raren?
+	a. Uppsikt h?lls framf?r v?xlingss?ttet och p? anslutande sp?r; om f?raren inte kan h?lla uppsikt tar tillsyningsmannen eller signalgivare ?ver.
+	b. Kontakten ska vara st?ndig; vid kontaktavbrott stannar f?raren utom vid till?tet kort avbrott eller om uppsiktsh?llaren har signal- och bromsapparat.
+21. Vad g?ller vid plankorsning, plattforms?verg?ng och neds?nkt sp?r?
+	a. V?gskydd ska sp?rra v?gtrafiken, annars varnar v?gvakt. Vid plattforms?verg?ng s?kras/bevakas ?verg?ngen eller r?relsen stannar f?r kontroll.
+	b. P? neds?nkt sp?r dit allm?nheten har tilltr?de g?r varningsvakt kort f?re om inte lokala regler anger annat.
+22. Vilka regler g?ller f?r skjutsning och sl?ppning?
+	a. Innan skjutsning ska risk f?r fara och att fordon hamnar i t?gf?rdv?g uteslutas; efter att fordon satts i r?relse beh?vs inte fortsatt uppsikt f?r just det fordonet.
+	b. Fordon med varningsetikett 15, personvagn, sm?fordon, fordon med ?verg?ngskoppel och vissa lastade vagnar f?r inte skjutsas/f?lja med vid skjuts.
+23. N?r kr?vs s?rskilt tillst?nd f?r skjutsning?
+	a. P? huvudsp?r eller sp?r som kan ansluta till huvudsp?r kr?vs muntligt starttillst?nd om inte lokala s?kerhetsbest?mmelser anger annat.
+	b. Mot dv?rgsignal i stopp eller gr?nstavla kr?vs s?rskilt medgivande om vagnar kan rulla f?rbi.
+24. Hur kontrolleras och l?ggs v?xlar/sp?rsp?rrar om?
+	a. De f?r inte l?ggas om under fordon; den som l?gger om ska s?kerst?lla att v?xeln sluter i nytt l?ge.
+	b. Om v?xeln inte sluter ska t?gklareraren/infrastrukturf?rvaltaren underr?ttas; om det inte g?r ska den skyddas fr?n motv?xelriktningen med hindertavla.
+25. Hur s?kras fordon vid tillf?llig uppst?llning?
+	a. De ska st?llas hinderfritt och s?kras mot rullning enligt modul 11; skydds?tg?rder f?r inte upph?vas innan s?kert avslut.
+26. Hur avslutas v?xling p? bevakad driftplats?
+	a. Tillsyningsmannen anm?ler v?xlingen avslutad n?r den avslutats eller v?xlingss?ttet l?mnat omr?det; t?gklareraren repeterar och dokumenterar.
+27. N?r f?r v?xling p? linjeplats avslutas?
+	a. Enligt linjeplatsreglerna: v?xlingss?ttet ska vara helt innanf?r gr?nsen och s?krat enligt de best?mmelser som g?ller.
+28. Vad g?ller vid v?xling p? sidosp?r?
+	a. Om sidosp?ret inte ?vervakas av t?gklarerare och v?xlingen avviker fr?n planen f?ljs s?rfallsreglerna och lokala villkor.
+29. Hur hanteras passage av huvudsignal vid v?xling i H/M/S?
+	a. V?xling f?r passera huvudsignal bara enligt till?mpligt medgivande eller s?rskilda systemregler; reglerna skiljer mellan H och M.
+30. Vad g?ller n?r dv?rgsignal eller stopplykta visar ?stopp??
+	a. Stoppbesked ska respekteras; passage kr?ver f?reskrivet muntligt medgivande och bekr?ftelse fr?n t?gklareraren.
+31. Vad g?rs vid obeh?rig passage av signal i stopp?
+	a. Stanna omedelbart, underr?tta t?gklareraren och f?lj f?reskrivna regler innan v?xlingen ?terupptas.
+32. N?r f?r v?xlingsomr?dets omfattning ?ndras?
+	a. Efter ny ?verenskommelse och n?dv?ndigt tillst?nd; ?ndringen f?r inte tas i bruk f?rr?n t?gklareraren godk?nt den.
+33. N?r f?r v?xling ske utanf?r v?xlingsgr?nsen?
+	a. Endast med s?rskilt medgivande fr?n t?gklareraren enligt systemets s?rfallsregler.
+34. Vad g?ller f?r v?xling utan uppsikt i r?relseriktningen?
+	a. Endast i angivna undantag med s?rskilda villkor och hastighetsbegr?nsningar; normalregeln ?r uppsikt i f?rdriktningen.
+35. Vilka s?rfall g?ller v?xlingsvall och icke sp?rg?ende redskap?
+	a. Passage av v?xlingsvall och anv?ndning av redskap som inte ?r sp?rg?ende regleras s?rskilt och kr?ver angivna f?rsiktighets- och skydds?tg?rder.
+36. Vad g?ller f?r v?xling inom D-skydd?
+	a. Huvudtillsyningsmannen samordnar trafikverksamheten och v?xlingen ska f?lja dispositionsarbetsplan och planeringssamtal.
+37. Hur hanteras sm?fordon i system M?
+	a. M-till?gget inneh?ller s?rskilda ?tg?rder f?r sm?fordon; tillsyningsmannen ska s?kerst?lla att sp?rledningens hinderfrihetskontroll inte vilseleds.
+38. Vilka tv? s?rskilda M-fall regleras ut?ver sm?fordon?
+	a. Passage av huvudsignaler vid v?xling och v?xling utanf?r v?xlingsgr?nsen.
+39. Vad g?ller vid huvudsignalpassage i M?
+	a. M-till?ggets regler och eventuella muntliga medgivanden g?ller; en v?xlingsr?relse f?r inte grundas p? signalbesked som inte g?ller f?r v?xlingen.
+40. Vad g?ller f?r linjeplatser utan huvudsp?r i system S?
+	a. S-till?gget till?ter passage enligt s?rskilda regler; tillsyningsmannen ska kontrollera att sidosp?ret ?r fritt och v?xlarna r?tt lagda.
+41. N?r f?r sp?rrf?rd/v?xling passera huvudsignaltavla p? en s?dan linjeplats?
+	a. Efter stopp vid tavlan och n?r sidosp?ret ?r fritt; vid p?g?ende v?xling kr?vs ?fram?t? eller ?klart? fr?n personalen.
+	b. H?gst halv siktfart g?ller p? sidosp?ret.
+42. Vad ska tillsyningsmannen kontrollera inf?r passage p? linjeplatsens sidosp?r?
+	a. V?xell?gen, hinderfrihet och att eventuella v?xlingsr?relser ?r samordnade.
+43. Hur avslutas v?xlingen och vad ska avslutsanm?lan inneh?lla?
+	a. Tillsyningsmannen anm?ler avslut enligt 4.3; t?gklareraren repeterar och dokumenterar avslutet och h?ver skydd n?r det kan ske s?kert.

@@ -1,28 +1,168 @@
-Modul 3HMS – Signaler (grundregler för system H, M och S; fil: 03hms-signaler-system-h-m-s.pdf; giltig från 1 juni 2025)
+Modul 3HMS – Signaler (system H, M och S; fil: 03hms-signaler-system-h-m-s.pdf; giltig från 1 juni 2025)
 
-	1. Vad används huvudsignaler till?
-		a. De reglerar rörelser vid tågfärd och spärrfärd. På driftplats kan de också ge sido- eller frontskydd för tågvägar och växlingsvägar.
-	2. Vilka huvudsignalkategorier förekommer och vad reglerar de?
-		a. Infartssignaler reglerar rörelser från linjen in på driftplats.
-		b. Mellansignaler reglerar rörelser inom driftplats eller mellan angränsande driftplatser.
-		c. Utfartsblocksignaler och mellanblocksignaler reglerar rörelser ut på blocksträckor på linjen.
-	3. Vad innebär ett huvudljussignalbesked ”stopp” vid tågfärd eller spärrfärd?
-		a. Signalen får inte passeras utan särskilt medgivande av tågklareraren enligt reglerna för den aktuella färden.
-	4. Vad måste föraren beakta när huvudljussignalen visar ett körbesked?
-		a. Den angivna hastighetsbegränsningen och försignalbeskedet om nästa signal eller tågfärdvägens slutpunkt.
-		b. Med ATC-besked framgår största tillåtna hastighet av ATC. Utan ATC-besked gäller signalens angivna hastighetsbesked till nästa huvudsignal.
-	5. Hur hanteras en släckt, otydlig eller felaktig huvudljussignal?
-		a. Den jämställs med signalbeskedet ”stopp”.
-	6. Vad är en fristående försignal och hur hanteras ett fel på den?
-		a. Den försignalerar alltid den följande huvudljussignalen och saknar signalbetydelse vid växling.
-		b. En släckt, otydlig eller felaktig försignal jämställs med ”vänta stopp”.
-	7. Vad innebär tavlan ”fortsatt körtillstånd” för ett tåg som stannat?
-		a. Om närmast föregående huvudsignal i samma riktning visade kör för tåget, får tåget sättas igång utan nytt körtillstånd, så länge tågklareraren inte återtagit körtillståndet.
-		b. Tavlan har ingen signalbetydelse vid spärrfärd eller växling.
-	8. Vad är en slutpunktsstopplykta respektive en S-tavla?
-		a. Slutpunktsstopplyktan kan utgöra tågfärdvägens slutpunkt i stället för en huvudsignal; stopp får inte passeras utan särskilt medgivande.
-		b. S-tavlan anger i regel tågfärdvägens slutpunkt för tågfärd och spärrfärd och får inte passeras.
-	9. Vilka funktioner har växlings-, medgivande- och huvuddvärgsignaler?
-		a. Växlingsdvärgsignaler reglerar växling. Medgivandedvärgsignaler kan upphäva stoppbesked vid växling. Huvuddvärgsignaler kombinerar funktioner från huvudsignal och dvärgsignal.
-	10. Vad ska föraren göra om en visad riktningssignal inte stämmer med planerad färdväg?
-		a. Om möjligt stoppa före huvudsignalen; annars stoppa så snart som möjligt efter den.
+	1. Hur ska modul 3HMS användas?
+		a. Den kompletterar modul 3, Signaler – Gemensamma regler, och innehåller signalbestämmelser för system H, M och S.
+	2. Vilka slags huvudsignaler finns och vad används de till?
+		a. Huvudljussignaler och huvuddvärgsignaler reglerar rörelser vid tågfärd och spärrfärd; på driftplats kan de också ge sido- eller frontskydd för tågvägar och växlingsvägar.
+	3. Vad reglerar infarts-, mellan- och blocksignaler?
+		a. Infartssignal reglerar rörelser från linjen in på driftplats; mellansignal rörelser inom eller mellan direkt angränsande driftplatser.
+		b. Utfartsblocksignal reglerar rörelser från driftplats ut på första blocksträckan; mellanblocksignal reglerar rörelser ut på följande blocksträcka.
+	4. Hur kan växlar och rörliga broar vid linjeplats kontrollbekräftas?
+		a. I närmast föregående blocksignal med linjeplatsfunktion.
+	5. Vad betyder ”stopp” i huvudljussignal och hur hanteras felaktig signal?
+		a. Vid tågfärd och spärrfärd får stopp inte passeras utan särskilt medgivande av tågklareraren enligt reglerna för färden.
+		b. Släckt, otydlig eller felaktig huvudljussignal jämställs med stopp.
+	6. Vad anger huvudljussignalernas körbesked om hastighet och nästa signal?
+		a. ”Kör 40, kort väg”: högst 40 km/tim eller ATC-beskedets hastighet; räkna med stopp i nästa huvudsignal eller tågfärdvägens slutpunkt inom cirka 450 meter.
+		b. ”Kör 40, varsamhet”: högst 40 km/tim eller ATC-beskedets hastighet; nästa signal kan visa stopp vid längre avstånd än cirka 450 meter, medan signal på kortare avstånd väntas visa kör.
+		c. ”Kör 80”: högst 80 km/tim eller ATC-beskedets hastighet; räkna med kör 80 eller att nästa huvudsignal försignaleras.
+	7. Vad gäller vid signalbeskedet ”kör 80, vänta stopp”?
+		a. Kör högst 80 km/tim eller enligt ATC och räkna med stopp i nästa huvudljussignal.
+		b. Utan ATC-besked ska föraren senast vid signalen börja minska hastigheten till högst 40 km/tim. Hastigheten får höjas först när nästa signal syns visa kör 80, om inte föraren vet att den föregås av orienteringstavla för huvudsignal.
+	8. Vad anger de övriga försignalerade körbeskeden i huvudljussignal?
+		a. ”Kör 80, vänta kör 80” betyder att nästa signal väntas visa kör 80.
+		b. ”Kör 80, vänta kör 40” innebär att nästa huvudljussignal väntas visa kör 40; på driftplats kan en huvuddvärgsignal visa kör 80 före den.
+	9. Vilken hastighet gäller efter huvudljussignal som visar kör?
+		a. Med ATC-besked följs den hastighet ATC anger.
+		b. Utan ATC-besked gäller signalens angivna 40 eller 80 km/tim till nästa huvudsignal; begränsningen till 80 gäller inte inom område utan ATC.
+	10. Vad gäller för växling vid huvudljussignal som visar kör respektive stopp?
+		a. Kör får passeras endast om det anges i infrastrukturförvaltarens säkerhetsbestämmelser eller efter särskild överenskommelse; därefter gäller regler som efter dvärgsignal lodrätt.
+		b. Stopp får passeras om medgivandedvärgsignal visar rörelse tillåten eller signalen har medgivandetavla; annars krävs tågklarerarens medgivande.
+	11. Vad innebär tilläggsskylten ”försignalering” på huvudljussignal?
+		a. Om signalen oväntat endast visar ”kör 80” (en grön) ska föraren handla som om den visade ”kör 80, vänta stopp”.
+	12. Vad är huvuddvärgsignal och hur skiljer den sig från huvudljussignal?
+		a. Den förenar huvudsignalens och dvärgsignalens funktioner och kan ersätta en huvudljussignal och en intilliggande medgivandedvärgsignal.
+		b. Avståndet till nästa huvudsignal i stopp eller tågfärdvägens slutpunkt kan vara mycket kort, dock minst 100 meter.
+	13. Vad gäller för huvuddvärgsignalens körbesked vid tågfärd och spärrfärd?
+		a. ”Kör 40” medger 40 km/tim eller ATC-beskedets hastighet och anger att nästa huvudsignal visar kör.
+		b. ”Kör 40, varsamhet” medger 40 km/tim eller ATC-beskedets hastighet; nästa signal eller tågfärdvägens slutpunkt kan ligga mycket nära och visa stopp.
+		c. ”Kör 80, varsamhet” medger 80 km/tim eller enligt ATC och varnar för nära stopp, med angivet undantag efter kör 80, vänta kör 40.
+		d. ”Kör 80” medger 80 km/tim eller enligt ATC och innebär att nästa huvudsignal väntas visa kör 80.
+	14. Vad gäller för huvuddvärgsignalens hastighet utan ATC-besked?
+		a. Högst 40 eller 80 km/tim enligt beskedet till nästa huvudsignal; 80-begränsningen gäller inte i område utan ATC.
+	15. Hur hanteras släckt eller felaktig huvuddvärgsignal?
+		a. Den jämställs med stopp.
+		b. Vid tågfärd och spärrfärd jämställs ett vitt sken tillsammans med grönt fast eller blinkande sken med motsvarande korrekt signalbild med två lodräta vita sken.
+		c. Vid växling jämställs en huvuddvärgsignal som saknar både rött och grönt sken med en växlingsdvärgsignal.
+	16. Vad visar huvudsignalernas märkskyltar?
+		a. Infarts- och mellansignaler har fyrkantig gul märkskylt; blocksignaler har rund gul märkskylt.
+		b. Blocksignal med linjeplatsfunktion har tilläggsskylt som anger kontrollbekräftelse av växel eller rörlig bro på linjen.
+	17. Vad är en fristående försignal och hur placeras den?
+		a. Den försignalerar alltid följande huvudljussignal och har ingen signalbetydelse vid växling.
+		b. Normalt står den cirka 800–1 200 meter före huvudsignalen; avvikande avstånd anges med tilläggsskylt. Trafikplatssignatur på skylten visar att signalen försignalerar en infartssignal.
+		c. Repeterförsignal kan finnas efter tidigare försignalering, exempelvis på grund av kort sikt eller efter uppehåll; avstånd under cirka 800 meter anges med skylt.
+	18. Vad betyder fristående försignals signalbilder och vad gäller vid fel?
+		a. ”Vänta stopp” innebär stopp i nästa huvudljussignal; utan ATC ska hastigheten senast vid försignalen minskas till högst 40 och får åter höjas först när nästa signal syns visa kör 80.
+		b. ”Vänta kör 40” respektive ”vänta kör 80” anger nästa huvudsignals väntade besked.
+		c. Släckt, otydlig eller felaktig försignal jämställs med ”vänta stopp”.
+	19. Vad kan ATC-information från huvudljussignal och försignal komplettera?
+		a. Inom ATC-område är huvudljussignaler och fristående försignaler övervakade av balisgrupper. Huvudbesked anger takhastighet; förbesked anger målhastighet vid kommande målpunkt.
+		b. Målpunkten är normalt nästa huvudsignal, men kan även vara slutpunktsstopplykta, S-tavla eller stoppbock; frånvaro av ”vänta 00/000” efter signalpassage kan under de angivna förutsättningarna innebära att nästa signal visar kör.
+	20. När får ett tåg starta utan nytt körtillstånd vid tavlan ”fortsatt körtillstånd”?
+		a. Om närmast föregående huvudsignal i samma riktning visade kör för tåget får det starta utan nytt körtillstånd, så länge tågklareraren inte återtagit tillståndet.
+		b. Tavlan saknar signalbetydelse vid spärrfärd och växling.
+	21. Vad gäller för slutpunktsstopplykta?
+		a. Den kan utgöra tågfärdvägens slutpunkt i stället för huvudsignal. Tänd stopp får inte passeras utan särskilt medgivande av tågklareraren enligt respektive färdregler; släckt lykta saknar signalbetydelse.
+		b. Tända lyktor gäller vid tågfärd, spärrfärd och växling; den kan vara normalt släckt eller normalt visa stopp.
+		c. I ATC-område är den övervakad av balisgrupp; stopp ger ATC-information stopp och släckt lykta försignaleringsinformation som repeterbaliser.
+	22. Vad anger S-tavla och huvudsignaltavla i system H?
+		a. S-tavlan anger i regel tågfärdvägens slutpunkt för tågfärd och spärrfärd och får inte passeras.
+		b. Huvudsignaltavla ersätter tillfälligt nedtagen infarts- eller mellansignal och får passeras endast enligt tågklarerarens medgivande för motsvarande huvudsignal i stopp.
+	23. När gäller en målpunktstavla?
+		a. Bara vid körning med ATC-besked; den anger målpunkten för A-bortflyttning när målpunkten inte ligger strax före första huvudspårsskiljande motväxeln.
+	24. Vad gör riktningssignal och riktningsförsignal?
+		a. Riktningssignal tillsammans med kör i huvudsignal anger tågvägens riktning; betydelsen av symbolen framgår av linjeboken.
+		b. Riktningsförsignal har samma signalbilder men blinkar. Om visad riktning inte stämmer med planerad färdväg ska rörelsen om möjligt stoppas före huvudsignalen, annars snarast därefter.
+	25. När används orienteringstavla för huvudsignal och hur ska den tillämpas utan ATC-besked?
+		a. Den orienterar när mellanblock- eller infartssignal saknar fristående försignal; den står normalt 800–1 000 meter före signalen och kan även förekomma före mellansignal eller utfartsblocksignal.
+		b. Utan ATC tillämpas föregående huvudsignals försignalbesked som om det visats vid orienteringstavlan. Efter ”vänta stopp” ska hastigheten senast vid tavlan minskas till högst 40; den får ökas först när nästa signal syns visa kör 80.
+		c. Tavla kan också varna för kort siktavstånd, högst 300 meter, vilket anges på tilläggsskylt.
+	26. Vad visar tavlorna ”försignalbaliser” och ”repeterbaliser”?
+		a. ”Försignalbaliser” markerar balisgrupp som lämnar tidigare inte lämnad ATC-försignalinformation; räkna med restriktivt förbesked.
+		b. ”Repeterbaliser” markerar uppdatering av tidigare restriktiv ATC-försignalering; tavlan finns i regel inte vid repeterbaliser vid plattform.
+	27. Vad betyder repetersignal?
+		a. Den visar att närmaste huvudsignal visar kör och kan finnas där huvudsignalen inte syns från tågets normala startplats. Släckt repetersignal saknar betydelse.
+	28. Vilka är de tre typerna av dvärgsignaler och vilka funktioner har de?
+		a. Växlingsdvärgsignal reglerar växling och kan ge sido-/frontskydd; medgivandedvärgsignal kan vid växling upphäva stopp i intilliggande huvudljussignal; huvuddvärgsignal förenar huvud- och dvärgsignal.
+	29. Vad gäller när dvärgsignal är placerad vid växel?
+		a. Signal vid medväxel kan gälla båda spåren; den som håller uppsikt kontrollerar växelläget om det inte redan kontrollerats av föregående signal.
+		b. Vid korsningsväxel ska stopp innebära stopp före tungorna i motväxeldelen; medväxeldelen kan behöva kontrolleras särskilt.
+	30. Hur långt gäller en dvärgsignals kontroll av sträckan?
+		a. Till första av nästa dvärgsignal, huvudljussignal (utom huvudljussignal med medgivandetavla), dvärgsignalsluttavla, stoppbock, växlingsgräns eller driftplatsgräns mot linjen.
+		b. Kontrollen upphör när växlingssättet byter riktning eller stannar på sträckan.
+	31. Vad innebär dvärgsignalbeskeden ”fri väg”, ”hinder finns” och ”kontrollera växlar och hinderfrihet”?
+		a. Fri väg innebär att signalen får passeras och sträckans växlar/spårspärrar är kontrollerade och låsta samt sträckan hinderfri.
+		b. Hinder finns tillåter passage men anger fordon, farlig närhet eller särskild försiktighet; växlar/spårspärrar är kontrollerade och låsta.
+		c. Kontrollera växlar och hinderfrihet kräver egen kontroll av spår, hinderfrihet och lägen; växlarna bortom signalen är i regel lokalfrigivna.
+	32. Vad gäller om flera växlingssätt ska framföras efter varandra på en kontrollerad dvärgsignalsträcka?
+		a. Beskedet gäller bara första fordonssättet. Följande inväntar att signalen visar stopp och därefter på nytt rörelse tillåten.
+	33. Vad innebär dvärgsignalbesked och fel för tågfärd/spärrfärd?
+		a. Vid säkrad rörelse får växlingsdvärgsignal normalt visa fri väg och medgivandedvärgsignal vid kör kan visa fri väg eller vara släckt; ”snett vänster/höger” ska normalt inte visas.
+		b. Om ”snett vänster/höger” oväntat visas ska tåget/spärrfärdssättet om möjligt stoppas och föraren kontakta tågklareraren.
+		c. Vid siktrörelse gäller i huvudsak växlingsreglerna, men medgivandedvärgsignalens rörelse tillåten upphäver inte stopp i huvudljussignal för tågfärd/spärrfärd.
+		d. Släckt eller felaktig växlingsdvärgsignal jämställs med stopp; medgivandedvärgsignal saknar egen signalbetydelse. Huvuddvärgsignal jämställs med stopp, med angivet undantag vid växling om inget rött eller grönt sken visas.
+	34. Vad betyder ”villkorligt stopp” vid rangerbroms?
+		a. Drivfordon får inte passera signalen; vagnar får passera.
+	35. Vad är skyddsstopplykta och hur hanteras den?
+		a. Den kan ersätta växlingsdvärgsignal som sido- eller frontskydd. Tänd stopp gäller vid tågfärd, spärrfärd och växling och kräver särskilt medgivande för passage; släckt lykta saknar betydelse.
+		b. Den kan normalt vara släckt med stopp endast när skydd behövs, eller normalt visa stopp och släckas när väg/rörelse tillåts. Vid säkrad färd får föraren räkna med att den inte visar stopp.
+	36. Vad anger dvärgsignalsluttavla, medgivandetavla och tavla ”gräns för växling”?
+		a. Dvärgsignalsluttavla markerar dvärgsignalsträckans slut.
+		b. Medgivandetavla på huvudljussignal upphäver stopp för växling och låter närmast föregående dvärgsignals lodräta/snett vänstra besked gälla förbi huvudsignalen; tavlan gäller inte tåg- eller spärrfärd.
+		c. ”Gräns för växling” markerar växlingsgräns; passage för växling kräver särskilt medgivande och tavlan saknar signalbetydelse vid tågfärd/spärrfärd.
+	37. Hur försignaleras hastighetstavla med lägre hastighet på huvudspår?
+		a. Inom ATC-område med förvarningstavla och orienteringstavla; förvarningstavla kan saknas om avståndet räcker för ATC. Utan ATC används orienteringstavla.
+		b. Försignaleringskravet kan saknas om hastigheten sänks från 40 km/tim eller lägre. På sidospår anger tavlor avsnitt med högsta hastighet under 30 km/tim.
+	38. Vad anger hastighetstavlans siffror, pilspets och inskränkning?
+		a. Siffrorna anger största tillåtna hastighet från tavlan. Pilspets nedåt anger början på avsnitt med lägre banhastighet; uppåtriktad pil används i övriga fall.
+		b. Tilläggsskylt ”inskränkning” begränsar beskedet till angivet fordonssätt. ATC-överskridande kan medge högre hastighet enligt ATC-besked.
+		c. Tavla med V före plankorsning anger hastighet till korsningen; efter främsta fordonets ankomst dit återgår tidigare hastighet.
+	39. När får föraren bortse från orienteringstavla för lägre hastighet efter motväxel?
+		a. Utan ATC-besked när det blir uppenbart att färden inte går på angivet spår/i angiven riktning. Med ATC följs särskilda regler beroende på om balisgruppen är signalberoende eller tvingande.
+		b. Vid ATC-information som ändå gavs för alla spår får höjningsknappen användas först när föraren konstaterat att färden går på annat spår och systemet medger hastighetsökning.
+	40. Vad anger hastighetstavlors ATC-information och vad gäller vid nedsättning som inte ingår i ATC?
+		a. Inom ATC-område finns balisgrupper vid hastighetstavlor/förvarningstavlor och ibland orienteringstavlor; huvud- och förbesked övervakar hastigheten mot tavlan.
+		b. Om nedsättningen anges som ”Ingår ej i ATC-systemet” gäller hastigheten på tavla/order oavsett högre ATC-huvudbesked.
+		c. Halvutrustad nedsättning kan förekomma vid högst 800 m, akut fram till helutrustning eller vid flyttbar arbetsplats; den anges i order. Höjningsknappen används först när tågets framände passerat slutet.
+		d. Vid vissa helutrustade nedsättningar tänds också höjningslampan; knappen trycks efter att framänden passerat slutet.
+	41. Hur hanteras fördröjt ATC-förbesked och nedsättning efter motväxel?
+		a. Förbesked kan visas först efter 100 meter eller vid en signal strax bortom tavlan.
+		b. Vid signalberoende balisgrupp kan ATC-information utebli för färd som inte ska gå på nedsättningsspåret; uteblivet besked gör tavlan betydelselös vid körning med ATC-besked.
+		c. Vid tvingande balisgrupp visas beskedet för alla färder; om färden sedan går på annat spår får höjningsknappen tryckas när systemet medger det.
+	42. Vad betyder ATC-huvudbesked, delövervakning och passerad stoppsignal?
+		a. Huvudbeskedet visar takhastigheten. Bokstav tillsammans med siffra döljer en nolla, exempelvis 7A = 70 km/tim.
+		b. Delövervakning innebär att signalinformation övervakas men hastighetstavlor inte fullständigt; huvudindikatorn visar tre streck och högsta hastigheten är 80 km/tim.
+		c. Fast 00 betyder att ATC-information stopp har mottagits (”stoppsignal passerad”).
+	43. Vad visar ATC-förbesked och hur hanteras ändrat besked vid målpunkten?
+		a. Förbesked visar målhastigheten från en målpunkt längre fram. Beskedet kan ändras mindre restriktivt, men undantagsvis kan signal visa stopp; då ska föraren försöka stanna före eller snarast efter signalen.
+	44. Vad är A- respektive P-bortflyttning?
+		a. A-bortflyttning flyttar målpunkten bortom närmaste huvudsignal till första huvudspårsskiljande motväxel eller målpunktstavla.
+		b. P-bortflyttning flyttar den till en av de följande huvudsignalerna.
+	45. Vad innebär ”vänta 00”, ”vänta 000”, ”vänta 0P” och ”vänta …L”?
+		a. Vänta 00/000 innebär stopp vid målpunkt och bromsövervakning till frisläppningshastighet 40/10 km/tim.
+		b. Vänta 0P innebär stoppmålpunkt bortom närmaste huvudsignal vid en efterföljande huvudsignal.
+		c. Vänta …L betyder att det finns andra mer restriktiva hastighetsbegränsningar utöver angiven målhastighet.
+	46. Vad visar de särskilda ATC-beskeden för plankorsning och tunnelport?
+		a. ”Vänta …H” visar att bromsning övervakas ner till angiven hastighet; ”kör …H” anger övervakad hastighet.
+		b. ATC-övervakade plankorsningar finns angivna i linjeboken; plattformsövergångar kan vara övervakade men anges inte där. Portsignaler ger ATC-besked på motsvarande sätt som vägskydd.
+	47. Vad anger tavlorna för ATC-områden och ATC-arbetsområden?
+		a. ”ATC börjar/slutar” markerar gräns mellan område utan ATC och ATC-område.
+		b. ”ATC-arbete börjar/slutar” markerar arbetsområdets gränser; ”Starta ATC” anger plats där systemet får göras verksamt inom arbetsområdet.
+		c. Om gränsen för ATC-arbetsområde sammanfaller med ATC-områdesgräns finns båda starttavlorna i riktning in; i motsatt riktning endast ”ATC slutar”.
+	48. Vilka begränsningar gäller för äldre signaleringsformer?
+		a. De används inte vid nyanläggningar och kommer successivt att försvinna; plats för flera äldre signalbilder ska framgå av linjeboken eller säkerhetsbestämmelser.
+		b. Äldre ”två gröna” kan förekomma trots kort avstånd; äldre grön blink i blocksignal motsvarar kör 80, vänta stopp.
+		c. Huvuddvärgsignal utan rött/grönt sken kan på kort avstånd från slutpunkten betraktas som växlingsdvärgsignal; äldre repeterbalistavla kan vara blå.
+		d. Äldre hastighetstavla för växelförbindelse gäller angiven hastighet genom växelförbindelse, men inte vid säkrad rörelse med besked över 40 eller när föraren säkert vet att den inte används.
+	49. Vilka andra äldre signaler tas upp?
+		a. Äldre V-försignal kan ha annan tilläggstext; ploglyfttavla innebär att snöplog/spårrensare ska lyftas.
+		b. Äldre A-signal ”avgång” motsvarar avgångssignal; äldre rangersignal har betydelserna framåt, back, back/öka hastigheten eller stopp.
+		c. Äldre gräns mot driftplatsdel anger signaturen bortom tavlan; blå U-tavla har samma betydelse som vit U-tavla; A-signal ”stopp” kräver stopp snarast möjligt.
+	50. Vad kännetecknar tvåskenssignalering?
+		a. Den förekommer inom vissa områden på driftplatser i H: huvudljussignaler har två ljusöppningar, beskedens betydelse avviker delvis, huvudsignaler har blå märkskylt och fristående försignaler saknas.
+		b. Gränser markeras med tavlor för början och slut; en orienteringstavla står normalt 800–1 000 meter före signalen och avvikande avstånd anges.
+	51. Vad betyder huvudljussignal i tvåskenssignalering?
+		a. Stopp kräver särskilt medgivande för passage enligt respektive färdregler.
+		b. ”En grön” betyder kör 40; grönt blink betyder kör 40, varsamhet. Utan ATC gäller 40 km/tim till nästa huvudsignal; med ATC gäller ATC-beskedet.
+	52. Vilka märkskyltar och ATC-besked gäller i tvåskenssignalering?
+		a. Huvudsignaler har blå märkskylt. ATC-besked kompletterar signaleringen; de särskilda kombinationerna anges i modulens tvåskenssignaleringstabell.
